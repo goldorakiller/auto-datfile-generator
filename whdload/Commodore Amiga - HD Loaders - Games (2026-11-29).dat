@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - HD Loaders - Games</name>
 		<description>Commodore Amiga - HD Loaders - Games</description>
 		<category>Standard DatFile</category>
-		<version>2026-11-28</version>
-		<date>2026-11-28</date>
+		<version>2026-11-29</version>
+		<date>2026-11-29</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -108,6 +108,7 @@
 	<machine name="L">
 		<description>L</description>
 		<rom name="Lemmings2_HD_BlackHawk.lha" size="2571213" crc="e6afeb47" md5="9ad8bbb36a7aae67b2612491431611df" sha1="2861ae393dc478bb0f4c4591babf65db39e93aba"/>
+		<rom name="Loom_v1.0_AGA.lha" size="145381482" crc="11f93c47" md5="329760147a02636cb2295e9978c5da4b" sha1="599e444c807a1e299d31916d0273a0c4a5b4a9ae"/>
 	</machine>
 	<machine name="M">
 		<description>M</description>
@@ -171,6 +172,6 @@
 	</machine>
 	<machine name="Z">
 		<description>Z</description>
-		<rom name="ZakMcKracken_v1.01_AGA.lha" size="86586998" crc="6167eebf" md5="a95252006ca7ec9ab5b6937aa7fc3b9e" sha1="a62d951db503044b87ea18356ee146adca83abe6"/>
+		<rom name="ZakMcKracken_v1.01_AGA.lha" size="86587035" crc="bf456316" md5="ff3c13ae941e9f19627883a73d2bf6fe" sha1="403fbe3906e7e4b927427d2b336445b109603056"/>
 	</machine>
 </datafile>
