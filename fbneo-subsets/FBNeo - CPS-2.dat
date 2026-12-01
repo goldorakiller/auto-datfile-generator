@@ -3659,21 +3659,21 @@
 	</game>
 	<game name="mshexj" cloneof="msh" romof="msh" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Marvel Super Heroes EX (Hack, Japan RC1)</description>
+		<description>Marvel Super Heroes EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="mshexj.03g" size="524288" crc="f5bd99aa" />
-		<rom name="mshexj.04g" size="524288" crc="b0442438" />
-		<rom name="mshexj.05a" size="524288" crc="8dbbb6aa" />
-		<rom name="mshexj.06b" size="524288" crc="eb4b1fc7" />
+		<rom name="mshexj.03g" size="524288" crc="83442335" />
+		<rom name="mshexj.04g" size="524288" crc="0cc916e6" />
+		<rom name="mshexj.05a" size="524288" crc="a236ef43" />
+		<rom name="mshexj.06b" size="524288" crc="e86b880d" />
 		<rom name="msh.07a" merge="msh.07a" size="524288" crc="c45f8e27" />
-		<rom name="mshexj.08a" size="524288" crc="25621e31" />
+		<rom name="mshexj.08a" size="524288" crc="7bd4bec3" />
 		<rom name="msh.09a" merge="msh.09a" size="524288" crc="82ec27af" />
-		<rom name="mshexj.10b" size="524288" crc="7016bea5" />
-		<rom name="mshexj.13m" size="4194304" crc="9ff36d73" />
-		<rom name="mshexj.15m" size="4194304" crc="ef7aef7e" />
-		<rom name="mshexj.17m" size="4194304" crc="b48f7b69" />
-		<rom name="mshexj.19m" size="4194304" crc="22d65cf2" />
+		<rom name="mshexj.10b" size="524288" crc="d3a537e6" />
+		<rom name="mshexj.13m" size="4194304" crc="7d5655f3" />
+		<rom name="mshexj.15m" size="4194304" crc="3e225fc2" />
+		<rom name="mshexj.17m" size="4194304" crc="edb400e4" />
+		<rom name="mshexj.19m" size="4194304" crc="41ff6c5a" />
 		<rom name="msh.14m" merge="msh.14m" size="4194304" crc="4197973e" />
 		<rom name="msh.16m" merge="msh.16m" size="4194304" crc="438da4a0" />
 		<rom name="msh.18m" merge="msh.18m" size="4194304" crc="4db92d94" />
@@ -3688,21 +3688,21 @@
 	</game>
 	<game name="mshex" cloneof="msh" romof="msh" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Marvel Super Heroes EX (Hack, USA RC1)</description>
+		<description>Marvel Super Heroes EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="mshex.03g" size="524288" crc="9a543ebb" />
-		<rom name="mshex.04g" size="524288" crc="e8daf366" />
-		<rom name="mshex.05a" size="524288" crc="bf91a894" />
-		<rom name="mshex.06b" size="524288" crc="97005e2b" />
+		<rom name="mshex.03g" size="524288" crc="c7953d04" />
+		<rom name="mshex.04g" size="524288" crc="5457c1b8" />
+		<rom name="mshex.05a" size="524288" crc="1aac2a1a" />
+		<rom name="mshex.06b" size="524288" crc="b2903199" />
 		<rom name="msh.07a" merge="msh.07a" size="524288" crc="c45f8e27" />
-		<rom name="mshex.08a" size="524288" crc="b2926dcf" />
+		<rom name="mshex.08a" size="524288" crc="1fc2a988" />
 		<rom name="msh.09a" merge="msh.09a" size="524288" crc="82ec27af" />
-		<rom name="mshex.10b" size="524288" crc="a827956b" />
-		<rom name="mshex.13m" size="4194304" crc="b7c12f12" />
-		<rom name="mshex.15m" size="4194304" crc="884f6643" />
-		<rom name="mshex.17m" size="4194304" crc="581fe6da" />
-		<rom name="mshex.19m" size="4194304" crc="28820261" />
+		<rom name="mshex.10b" size="524288" crc="b2bc3b1c" />
+		<rom name="mshex.13m" size="4194304" crc="7d5655f3" />
+		<rom name="mshex.15m" size="4194304" crc="3e225fc2" />
+		<rom name="mshex.17m" size="4194304" crc="edb400e4" />
+		<rom name="mshex.19m" size="4194304" crc="41ff6c5a" />
 		<rom name="msh.14m" merge="msh.14m" size="4194304" crc="4197973e" />
 		<rom name="msh.16m" merge="msh.16m" size="4194304" crc="438da4a0" />
 		<rom name="msh.18m" merge="msh.18m" size="4194304" crc="4db92d94" />
@@ -6404,11 +6404,11 @@
 	</game>
 	<game name="sfa3re" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC6)</description>
+		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3re.03c" size="524288" crc="67ffd763" />
-		<rom name="sz3re.04c" size="524288" crc="400cc57a" />
+		<rom name="sz3re.03c" size="524288" crc="fe4e9a96" />
+		<rom name="sz3re.04c" size="524288" crc="7033f13d" />
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40" />
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b" />
 		<rom name="sz3.07c" merge="sz3.07c" size="524288" crc="6eab0f6f" />
@@ -7681,10 +7681,10 @@
 	</game>
 	<game name="sfz3rej" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC6)</description>
+		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3rej.03c" size="524288" crc="afc5b63b" />
+		<rom name="sz3rej.03c" size="524288" crc="17d9f938" />
 		<rom name="sz3rej.04c" size="524288" crc="44c06332" />
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40" />
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b" />
@@ -10735,20 +10735,20 @@
 	</game>
 	<game name="xmvsfexj" cloneof="xmvsf" romof="xmvsf" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>X-Men Vs. Street Fighter EX (Hack, Japan RC1)</description>
+		<description>X-Men Vs. Street Fighter EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="xvsexj.03m" size="524288" crc="2e1de732" />
-		<rom name="xvsexj.04m" size="524288" crc="1841d050" />
-		<rom name="xvsexj.05a" size="524288" crc="b955087d" />
+		<rom name="xvsexj.03m" size="524288" crc="2509afed" />
+		<rom name="xvsexj.04m" size="524288" crc="afd08700" />
+		<rom name="xvsexj.05a" size="524288" crc="35cb32c8" />
 		<rom name="xvs.06a" merge="xvs.06a" size="524288" crc="e8e2c75c" />
-		<rom name="xvsexj.07" size="524288" crc="ea60b417" />
+		<rom name="xvsexj.07" size="524288" crc="bb141130" />
 		<rom name="xvs.08" merge="xvs.08" size="524288" crc="81929675" />
 		<rom name="xvsex.09" size="524288" crc="0940b4c6" />
-		<rom name="xvsex.13m" size="4194304" crc="cf87c0be" />
-		<rom name="xvsex.15m" size="4194304" crc="3a12cda0" />
-		<rom name="xvsex.17m" size="4194304" crc="763cc53a" />
-		<rom name="xvsex.19m" size="4194304" crc="e3c599b0" />
+		<rom name="xvsex.13m" size="4194304" crc="a8922752" />
+		<rom name="xvsex.15m" size="4194304" crc="0e40675f" />
+		<rom name="xvsex.17m" size="4194304" crc="2a0cc9a6" />
+		<rom name="xvsex.19m" size="4194304" crc="ff411a49" />
 		<rom name="xvs.14m" merge="xvs.14m" size="4194304" crc="bcac2e41" />
 		<rom name="xvs.16m" merge="xvs.16m" size="4194304" crc="ea04a272" />
 		<rom name="xvs.18m" merge="xvs.18m" size="4194304" crc="b0def86a" />
@@ -10763,20 +10763,20 @@
 	</game>
 	<game name="xmvsfex" cloneof="xmvsf" romof="xmvsf" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>X-Men Vs. Street Fighter EX (Hack, USA RC1)</description>
+		<description>X-Men Vs. Street Fighter EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="xvsex.03m" size="524288" crc="1c84f758" />
-		<rom name="xvsex.04m" size="524288" crc="29ba42f3" />
-		<rom name="xvsex.05a" size="524288" crc="1f529c46" />
+		<rom name="xvsex.03m" size="524288" crc="0faabeb1" />
+		<rom name="xvsex.04m" size="524288" crc="f5852a96" />
+		<rom name="xvsex.05a" size="524288" crc="867efedb" />
 		<rom name="xvsex.06a" size="524288" crc="d092a016" />
-		<rom name="xvsex.07" size="524288" crc="3c5a5031" />
+		<rom name="xvsex.07" size="524288" crc="0eb9cc31" />
 		<rom name="xvs.08" merge="xvs.08" size="524288" crc="81929675" />
 		<rom name="xvsex.09" size="524288" crc="0940b4c6" />
-		<rom name="xvsex.13m" size="4194304" crc="cf87c0be" />
-		<rom name="xvsex.15m" size="4194304" crc="3a12cda0" />
-		<rom name="xvsex.17m" size="4194304" crc="763cc53a" />
-		<rom name="xvsex.19m" size="4194304" crc="e3c599b0" />
+		<rom name="xvsex.13m" size="4194304" crc="a8922752" />
+		<rom name="xvsex.15m" size="4194304" crc="0e40675f" />
+		<rom name="xvsex.17m" size="4194304" crc="2a0cc9a6" />
+		<rom name="xvsex.19m" size="4194304" crc="ff411a49" />
 		<rom name="xvs.14m" merge="xvs.14m" size="4194304" crc="bcac2e41" />
 		<rom name="xvs.16m" merge="xvs.16m" size="4194304" crc="ea04a272" />
 		<rom name="xvs.18m" merge="xvs.18m" size="4194304" crc="b0def86a" />
