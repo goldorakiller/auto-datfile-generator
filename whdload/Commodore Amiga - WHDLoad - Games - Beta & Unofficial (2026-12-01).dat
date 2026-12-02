@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</name>
 		<description>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</description>
 		<category>Standard DatFile</category>
-		<version>2026-11-29</version>
-		<date>2026-11-29</date>
+		<version>2026-12-01</version>
+		<date>2026-12-01</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -26,7 +26,8 @@
 		<rom name="AbuSimbelProfanation_v1.0_AGA.lha" size="1325268" crc="ab3139a9" md5="1548ab058f9862362cb4dcf986952ce0" sha1="6341ecdc0e54e0fd120053cb2dbe86bd7a57e31c"/>
 		<rom name="AbuSimbelProfanation_v1.2_AGA_Es.lha" size="2066579" crc="45cb62fc" md5="0afc531e98893fd953a8c21fd0daa001" sha1="8e9c8798e7954d4d4e6a61dc723e5f7449638807"/>
 		<rom name="AddamsFamily_v1.4_BETA_0419.lha" size="685052" crc="4d8d262f" md5="97760e69442c82bfe6a205947c0b636c" sha1="e4134716ac7b84a79917012a3b2eeaa0cc9ee66e"/>
-		<rom name="Alien3_v2.2.lha" size="1553327" crc="627733b8" md5="5e65ba505c97b24588210a9fb95ae68d" sha1="55ecc4dace211178829611e650eda3d162513b5d"/>
+		<rom name="Alien3_v2.2_Earok.lha" size="1553371" crc="5b4c19df" md5="62251159e332dfa04cf08410cacbd62f" sha1="80a928a2ed2440c2acd0669a99771c150d40b40b"/>
+		<rom name="Alien3_v2.2_Hexaae_0261.lha" size="1558482" crc="36e8d913" md5="05024d7ae5325e15524f16940e800064" sha1="fa6d51b4ac270533bf0b721cec4a25b2f1d31b57"/>
 		<rom name="AlienBreed3D_v2.0b_AGA_0624.lha" size="1651118" crc="79431c1b" md5="bf49411fa58d7f085aac7fa3bb8dab14" sha1="4bbf60469b0a689568324fc82ad565efd2dcb4f1"/>
 		<rom name="AlienBreed3D_v2.0b_CD32.lha" size="1655303" crc="4f4f64c7" md5="cc4b03a97523eaab30811667ba53e3d9" sha1="1a4104bf8358c87cea15e4ddb03c08b4bc69f17a"/>
 		<rom name="AlienBreed3D_v2.0b_NoMusic_AGA_0624.lha" size="1542661" crc="305285f5" md5="0bee1353094ebcd46757b36a7e9d0392" sha1="43983c425161af151c4660a6d688bbf2e17b7d60"/>
@@ -241,12 +242,14 @@
 		<rom name="RogueDeclanZero_v1.0.lha" size="281122" crc="9f3408ed" md5="c1c800f379cd8fdbd77c2636a042f6c8" sha1="3d8c7390a56733cfcd0c1342c1aab221b10516a8"/>
 		<rom name="RogueDeclanZeroAmigaAddictEdition_v1.0.2.lha" size="530542" crc="761ccb8c" md5="ee587b9fc93629c7b7f4995b16ad3142" sha1="95e662638e4f84c81f3b28eedec12ecabdf9dc1a"/>
 		<rom name="RollingThunder_v1.0_AGA.lha" size="3520206" crc="110d97b3" md5="f41a915f5c47fcdf083695e8bd3c3421" sha1="2744ddd252ebd6039f167cba533e2177591a70e4"/>
+		<rom name="RuffNTumble_v1.2_ForestJumpFix.lha" size="1546445" crc="d612b2b4" md5="5dcb90b96309a557d8a8f8c702fce385" sha1="74ccddc95e145519556e51ca953cceca24df6ed6"/>
+		<rom name="RuffNTumble_v1.2_ForestJumpFix_512k.lha" size="1546516" crc="5972ace2" md5="47d7f7c90ce47319b9d2178e872f7248" sha1="c7ebd896a7bca9d177de8239ff059d40752c7d28"/>
 	</machine>
 	<machine name="S">
 		<description>S</description>
 		<rom name="Scramble_v1.0.lha" size="161624" crc="d4f7dd08" md5="45cb5be14de1d3051cb99e923aa8e6d5" sha1="7e2041adb2e07ffb7258c9c29ea0f57e1820e334"/>
-		<rom name="SecretWeaponsOfTheLuftwaffe_v1.2.lha" size="2467264" crc="84528dcc" md5="c7563577414e5f3dfe5f4e157c2bc9b4" sha1="b6d641be8026dd6699145bd4cda5427a55b1ac63"/>
-		<rom name="SecretWeaponsOfTheLuftwaffe_v1.2_512k.lha" size="2469464" crc="80cdf64e" md5="b7b7ad3baade62fca2ed1943979487b7" sha1="8af9e3c4327f9b841223172e0ff1a080398cb52b"/>
+		<rom name="SecretWeaponsOfTheLuftwaffe_v1.3.lha" size="2469319" crc="a3efd099" md5="7b0f8aeabeea641ee8122d0a87f62098" sha1="c4125e5cc983f20342bdc663f1e010d113adbfb1"/>
+		<rom name="SecretWeaponsOfTheLuftwaffe_v1.3_512k.lha" size="2471518" crc="f7574cc3" md5="36deb5f5f6bba8b20865ab5b0fef27ac" sha1="0244ff2631013ceabc2ca58c2ba51a7f43e75b30"/>
 		<rom name="SensibleWorldOfSoccer9697Editor_v0.94b.lha" size="1607096" crc="01bd72c0" md5="d148238130407d76f0fb3e399c937243" sha1="fd882f6661a82aa01ea36ff539bd8d04407617ad"/>
 		<rom name="Sentinel_v2.0b_3025.lha" size="86096" crc="bf23b5f6" md5="6536c7348a7590039cd7e456aa7dc896" sha1="4a5c05bf1fae5cbeb78a5166348415a39350942c"/>
 		<rom name="ShadowFighter_v1.0_AGA_No_jump_by_ztronzo.lha" size="3343922" crc="7c2ed7bc" md5="d2243c9e70b531db1f1826852dc50c5d" sha1="dacc1d626ae079b55e649779a9c5f11de51a3280"/>
