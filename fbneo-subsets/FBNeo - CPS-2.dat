@@ -1320,16 +1320,16 @@
 	</game>
 	<game name="vamprest" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Darkstalkers: The Night Warriors (Hack, English Restoration RC1)</description>
+		<description>Darkstalkers: The Night Warriors (Hack, English Restoration RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vamre.03a" size="524288" crc="f36d0886" />
-		<rom name="vamre.04b" size="524288" crc="48f49597" />
+		<rom name="vamre.03a" size="524288" crc="4c87deca" />
+		<rom name="vamre.04b" size="524288" crc="632653b6" />
 		<rom name="vamj.05a" size="524288" crc="6c497e92" />
 		<rom name="vamj.06a" size="524288" crc="f1bbecb6" />
 		<rom name="vamj.07a" size="524288" crc="1067ad84" />
 		<rom name="vamj.08a" size="524288" crc="4b89f41f" />
-		<rom name="vamre.09a" size="524288" crc="744507a9" />
+		<rom name="vamre.09a" size="524288" crc="d43e14af" />
 		<rom name="vamj.10a" size="524288" crc="9270c26b" />
 		<rom name="vamre.13m" size="4194304" crc="2c48a876" />
 		<rom name="vamre.15m" size="4194304" crc="6465e083" />
@@ -5161,25 +5161,25 @@
 	</game>
 	<game name="nwarrre" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors: Darkstalkers' Revenge (Hack, English Restoration RC1)</description>
+		<description>Night Warriors: Darkstalkers' Revenge (Hack, English Restoration RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphre.03f" size="524288" crc="8bb491f7" />
-		<rom name="vphre.04c" size="524288" crc="5a592e49" />
-		<rom name="vphre.05d" size="524288" crc="832ea9f4" />
+		<rom name="vphre.03f" size="524288" crc="6b0dc5c2" />
+		<rom name="vphre.04c" size="524288" crc="949779aa" />
+		<rom name="vphre.05d" size="524288" crc="ca91a84e" />
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5" />
 		<rom name="vphj.07b" size="524288" crc="0761309f" />
 		<rom name="vphj.08b" size="524288" crc="5a5c2bf5" />
-		<rom name="vphj.09b" size="524288" crc="823d6d99" />
-		<rom name="vphre.10b" size="524288" crc="daa98fe2" />
+		<rom name="vphre.09b" size="524288" crc="d39f8352" />
+		<rom name="vphre.10b" size="524288" crc="36e38766" />
 		<rom name="vphre.13m" size="4194304" crc="da6e5f0d" />
 		<rom name="vphre.15m" size="4194304" crc="82fe8661" />
 		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0" />
 		<rom name="vphre.19m" size="4194304" crc="d3789851" />
-		<rom name="vph.14m" merge="vph.14m" size="4194304" crc="7a0e1add" />
-		<rom name="vph.16m" merge="vph.16m" size="4194304" crc="2f41ca75" />
-		<rom name="vph.18m" merge="vph.18m" size="4194304" crc="64498eed" />
-		<rom name="vph.20m" merge="vph.20m" size="4194304" crc="17f2433f" />
+		<rom name="vphre.14m" size="4194304" crc="83f8a6a8" />
+		<rom name="vphre.16m" size="4194304" crc="42c83054" />
+		<rom name="vphre.18m" size="4194304" crc="0fad6420" />
+		<rom name="vphre.20m" size="4194304" crc="05bd7f57" />
 		<rom name="vph.01" merge="vph.01" size="131072" crc="5045dcac" />
 		<rom name="vph.02" merge="vph.02" size="131072" crc="86b60e59" />
 		<rom name="vph.11m" merge="vph.11m" size="2097152" crc="e1837d33" />
@@ -6653,13 +6653,13 @@
 	</game>
 	<game name="sfare" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha: Warriors' Dreams Restoration (Hack, USA RC1)</description>
+		<description>Street Fighter Alpha: Warriors' Dreams Restoration (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzre.03c" size="524288" crc="1cc762a9" />
+		<rom name="sfzre.03c" size="524288" crc="5aad77ab" />
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480" />
-		<rom name="sfzre.05a" size="524288" crc="8cf0a98f" />
-		<rom name="sfzre.06" size="524288" crc="63b58796" />
+		<rom name="sfzre.05a" size="524288" crc="850f4a9e" />
+		<rom name="sfzre.06" size="524288" crc="42f6ab7e" />
 		<rom name="sfzre.14m" size="2097152" crc="abb29988" />
 		<rom name="sfzre.16m" size="2097152" crc="2be26e22" />
 		<rom name="sfzre.18m" size="2097152" crc="c0331453" />
@@ -7781,13 +7781,13 @@
 	</game>
 	<game name="sfzrea" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero Restoration (Hack, Asia RC1)</description>
+		<description>Street Fighter Zero Restoration (Hack, Asia RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzrea.03c" size="524288" crc="c4e79fb7" />
+		<rom name="sfzrea.03c" size="524288" crc="828d8ab5" />
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480" />
-		<rom name="sfzre.05a" size="524288" crc="8cf0a98f" />
-		<rom name="sfzre.06" size="524288" crc="63b58796" />
+		<rom name="sfzre.05a" size="524288" crc="850f4a9e" />
+		<rom name="sfzre.06" size="524288" crc="42f6ab7e" />
 		<rom name="sfzre.14m" size="2097152" crc="abb29988" />
 		<rom name="sfzre.16m" size="2097152" crc="2be26e22" />
 		<rom name="sfzre.18m" size="2097152" crc="c0331453" />
@@ -7802,10 +7802,10 @@
 	</game>
 	<game name="sfzrej" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero Restoration (Hack, Japan RC1)</description>
+		<description>Street Fighter Zero Restoration (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzrej.03c" size="524288" crc="2c69cf4c" />
+		<rom name="sfzrej.03c" size="524288" crc="6a03da4e" />
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480" />
 		<rom name="sfzrej.05a" size="524288" crc="fa9ceda6" />
 		<rom name="sfz.06" merge="sfz.06" size="524288" crc="806e8f38" />
@@ -8885,6 +8885,37 @@
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
+	<game name="ssf2re" cloneof="ssf2" romof="ssf2" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Super Street Fighter II: The New Challengers (Hack, English Restoration RC2)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="ssf2re.03b" size="524288" crc="545d369f" />
+		<rom name="ssf2re.04a" size="524288" crc="3591f644" />
+		<rom name="ssfj.05" size="524288" crc="0918d19a" />
+		<rom name="ssfj.06b" size="524288" crc="014e0c6d" />
+		<rom name="ssf2re.07" size="524288" crc="7eed67ad" />
+		<rom name="ssf2re.13m" size="2097152" crc="75dac0eb" />
+		<rom name="ssf2re.15m" size="2097152" crc="84dcc039" />
+		<rom name="ssf2re.17m" size="2097152" crc="bfcaf206" />
+		<rom name="ssf2re.19m" size="2097152" crc="13a55fd3" />
+		<rom name="ssf2re.14m" size="1048576" crc="98802096" />
+		<rom name="ssf2re.16m" size="1048576" crc="ab2c4a5e" />
+		<rom name="ssf2re.18m" size="1048576" crc="462ac669" />
+		<rom name="ssf2re.20m" size="1048576" crc="1e42a286" />
+		<rom name="ssf.01" size="131072" crc="eb247e8c" />
+		<rom name="ssf.q01" merge="ssf.q01" size="524288" crc="a6f9da5c" />
+		<rom name="ssf.q02" merge="ssf.q02" size="524288" crc="8c66ae26" />
+		<rom name="ssf.q03" merge="ssf.q03" size="524288" crc="695cc2ca" />
+		<rom name="ssf.q04" merge="ssf.q04" size="524288" crc="9d9ebe32" />
+		<rom name="ssf.q05" merge="ssf.q05" size="524288" crc="4770e7b7" />
+		<rom name="ssf.q06" merge="ssf.q06" size="524288" crc="4e79c951" />
+		<rom name="ssf.q07" merge="ssf.q07" size="524288" crc="cdd14313" />
+		<rom name="ssf.q08" merge="ssf.q08" size="524288" crc="6f5a088c" />
+		<rom name="ssf2j.key" size="20" crc="bca45cc2" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
 	<game name="ssf2h" cloneof="ssf2" romof="ssf2" sourcefile="capcom/d_cps2.cpp">
 		<description>Super Street Fighter II: The New Challengers (Hispanic 930911)</description>
 		<year>1993</year>
@@ -9218,6 +9249,37 @@
 		<rom name="ssf.q07" merge="ssf.q07" size="524288" crc="cdd14313" />
 		<rom name="ssf.q08" merge="ssf.q08" size="524288" crc="6f5a088c" />
 		<rom name="ssf2tba.key" size="20" crc="8d2740ed" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
+	<game name="ssf2tbre" cloneof="ssf2" romof="ssf2" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack, Linkup feature not implemented</comment>
+		<description>Super Street Fighter II: The Tournament Battle (Hack, English Restoration RC2)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="ssf2tbre.03b" size="524288" crc="c792848a" />
+		<rom name="ssf2tbre.04t" size="524288" crc="5c135e1d" />
+		<rom name="ssftj.05" size="524288" crc="a7e35fbc" />
+		<rom name="ssfj.06tb" size="524288" crc="0737c30d" />
+		<rom name="ssf2tbre.07t" size="524288" crc="8aa469a3" />
+		<rom name="ssf2re.13m" size="2097152" crc="75dac0eb" />
+		<rom name="ssf2re.15m" size="2097152" crc="84dcc039" />
+		<rom name="ssf2re.17m" size="2097152" crc="bfcaf206" />
+		<rom name="ssf2re.19m" size="2097152" crc="13a55fd3" />
+		<rom name="ssf2re.14m" size="1048576" crc="98802096" />
+		<rom name="ssf2re.16m" size="1048576" crc="ab2c4a5e" />
+		<rom name="ssf2re.18m" size="1048576" crc="462ac669" />
+		<rom name="ssf2re.20m" size="1048576" crc="1e42a286" />
+		<rom name="ssf.01" size="131072" crc="eb247e8c" />
+		<rom name="ssf.q01" merge="ssf.q01" size="524288" crc="a6f9da5c" />
+		<rom name="ssf.q02" merge="ssf.q02" size="524288" crc="8c66ae26" />
+		<rom name="ssf.q03" merge="ssf.q03" size="524288" crc="695cc2ca" />
+		<rom name="ssf.q04" merge="ssf.q04" size="524288" crc="9d9ebe32" />
+		<rom name="ssf.q05" merge="ssf.q05" size="524288" crc="4770e7b7" />
+		<rom name="ssf.q06" merge="ssf.q06" size="524288" crc="4e79c951" />
+		<rom name="ssf.q07" merge="ssf.q07" size="524288" crc="cdd14313" />
+		<rom name="ssf.q08" merge="ssf.q08" size="524288" crc="6f5a088c" />
+		<rom name="ssf2tbj.key" size="20" crc="bcc2e017" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
