@@ -1460,6 +1460,35 @@
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
+	<game name="dstlkex" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Darkstalkers: The Night Warriors EX (Hack, USA RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="vamex.03a" size="524288" crc="4632ccd9" />
+		<rom name="vamex.04b" size="524288" crc="02ff804f" />
+		<rom name="vamex.05a" size="524288" crc="45304bd3" />
+		<rom name="vamex.06a" size="524288" crc="23afa78b" />
+		<rom name="vamex.07a" size="524288" crc="cc6f6d00" />
+		<rom name="vamj.08a" size="524288" crc="4b89f41f" />
+		<rom name="vamex.09a" size="524288" crc="30b930f3" />
+		<rom name="vamex.10a" size="524288" crc="74d3dcc8" />
+		<rom name="vamex.13m" size="4194304" crc="a0d67452" />
+		<rom name="vamex.15m" size="4194304" crc="91ad50c9" />
+		<rom name="vamex.17m" size="4194304" crc="2e9e821a" />
+		<rom name="vamex.19m" size="4194304" crc="00839552" />
+		<rom name="vam.14m" merge="vam.14m" size="1048576" crc="bd87243c" />
+		<rom name="vam.16m" merge="vam.16m" size="1048576" crc="afec855f" />
+		<rom name="vam.18m" merge="vam.18m" size="1048576" crc="3a033625" />
+		<rom name="vam.20m" merge="vam.20m" size="1048576" crc="2bff6a89" />
+		<rom name="vamex.01" size="131072" crc="c6baa602" />
+		<rom name="vam.02" merge="vam.02" size="131072" crc="cf7c97c7" />
+		<rom name="vamex.11m" size="2097152" crc="8b25548d" />
+		<rom name="vamex.12m" size="2097152" crc="816d255d" />
+		<rom name="vampj.key" size="20" crc="8418cc6f" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
 	<game name="dimahoo" sourcefile="capcom/d_cps2.cpp">
 		<description>Dimahoo (Europe 000121)</description>
 		<year>2000</year>
@@ -10219,6 +10248,35 @@
 		<rom name="vam.02" merge="vam.02" size="131072" crc="cf7c97c7" />
 		<rom name="vam.11m" merge="vam.11m" size="2097152" crc="4a39deb2" />
 		<rom name="vam.12m" merge="vam.12m" size="2097152" crc="1a3e5c03" />
+		<rom name="vampj.key" size="20" crc="8418cc6f" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
+	<game name="dstlkexj" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Vampire: The Night Warriors EX (Hack, Japan RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="vamexj.03a" size="524288" crc="390fc7b4" />
+		<rom name="vamexj.04b" size="524288" crc="88689ec0" />
+		<rom name="vamex.05a" size="524288" crc="45304bd3" />
+		<rom name="vamex.06a" size="524288" crc="23afa78b" />
+		<rom name="vamex.07a" size="524288" crc="cc6f6d00" />
+		<rom name="vamj.08a" size="524288" crc="4b89f41f" />
+		<rom name="vamexj.09a" size="524288" crc="188d6ef0" />
+		<rom name="vamexj.10a" size="524288" crc="69246ff0" />
+		<rom name="vamexj.13m" size="4194304" crc="58da88f7" />
+		<rom name="vamexj.15m" size="4194304" crc="804baee1" />
+		<rom name="vamexj.17m" size="4194304" crc="02c74fd2" />
+		<rom name="vamexj.19m" size="4194304" crc="24a01888" />
+		<rom name="vam.14m" merge="vam.14m" size="1048576" crc="bd87243c" />
+		<rom name="vam.16m" merge="vam.16m" size="1048576" crc="afec855f" />
+		<rom name="vam.18m" merge="vam.18m" size="1048576" crc="3a033625" />
+		<rom name="vam.20m" merge="vam.20m" size="1048576" crc="2bff6a89" />
+		<rom name="vamex.01" size="131072" crc="c6baa602" />
+		<rom name="vam.02" merge="vam.02" size="131072" crc="cf7c97c7" />
+		<rom name="vamex.11m" size="2097152" crc="8b25548d" />
+		<rom name="vamex.12m" size="2097152" crc="816d255d" />
 		<rom name="vampj.key" size="20" crc="8418cc6f" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
