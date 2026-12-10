@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - HD Loaders - Games</name>
 		<description>Commodore Amiga - HD Loaders - Games</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-07</version>
-		<date>2026-12-07</date>
+		<version>2026-12-09</version>
+		<date>2026-12-09</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -168,6 +168,7 @@
 	<machine name="W">
 		<description>W</description>
 		<rom name="WarZone_v1.2_HD_JOTD.lha" size="563239" crc="b565cee5" md5="195d47a701f3f89d136d8484ea007705" sha1="c7836cb0acaafd88de8483a75f9c466fd39031b7"/>
+		<rom name="Windjammers_v1.0_AGA.lha" size="31893528" crc="d6b9bb60" md5="24b94c27048f8d47a9a3712b2a87f1b1" sha1="aebf4a91a0054f18743ec60d82fdfd9a0087f878"/>
 		<rom name="WizardOfWor_v1.0_AGA_dlfrsilver.lha" size="1477945" crc="46cf6137" md5="037d1cab4da794e7569e72d3b949ff92" sha1="0e91b6f108ba7e1227a6fd7bb64ca7fab1cab51f"/>
 	</machine>
 	<machine name="Z">

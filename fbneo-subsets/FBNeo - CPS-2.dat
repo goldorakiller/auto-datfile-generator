@@ -5077,11 +5077,11 @@
 	</game>
 	<game name="vhunt2te" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors 2: Darkstalkers Revenge (Hack, English RC3)</description>
+		<description>Night Warriors 2: Darkstalkers Revenge (Hack, English RC4)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vh2jte.03a" size="524288" crc="1d20cdec" />
-		<rom name="vh2jte.04a" size="524288" crc="15206969" />
+		<rom name="vh2jte.03a" size="524288" crc="ab14a9a1" />
+		<rom name="vh2jte.04a" size="524288" crc="767452c0" />
 		<rom name="vh2j.05" merge="vh2j.05" size="524288" crc="de34f624" />
 		<rom name="vh2j.06" merge="vh2j.06" size="524288" crc="6a3b9897" />
 		<rom name="vh2j.07" merge="vh2j.07" size="524288" crc="b021c029" />
@@ -9829,11 +9829,11 @@
 	</game>
 	<game name="vsav2te" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior 2: The Lord of Vampire (Hack, English RC3)</description>
+		<description>Vampire Savior 2: The Lord of Vampire (Hack, English RC4)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vs2jte.03" size="524288" crc="5181d5a3" />
-		<rom name="vs2jte.04" size="524288" crc="5ef14412" />
+		<rom name="vs2jte.03" size="524288" crc="44d0aadf" />
+		<rom name="vs2jte.04" size="524288" crc="b34fe51b" />
 		<rom name="vs2j.05" merge="vs2j.05" size="524288" crc="61979638" />
 		<rom name="vs2j.06" merge="vs2j.06" size="524288" crc="f37c5bc2" />
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809" />
@@ -10028,17 +10028,17 @@
 	</game>
 	<game name="vsavre" cloneof="vsav" romof="vsav" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior: The Lord of Vampire (Hack, English Restoration RC2)</description>
+		<description>Vampire Savior: The Lord of Vampire (Hack, English Restoration RC3)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vm3re.03d" size="524288" crc="87184d16" />
-		<rom name="vm3re.04d" size="524288" crc="c623f797" />
+		<rom name="vm3re.03d" size="524288" crc="c772cfba" />
+		<rom name="vm3re.04d" size="524288" crc="5d6ee266" />
 		<rom name="vm3j.05a" size="524288" crc="95ce88d5" />
 		<rom name="vm3j.06b" size="524288" crc="2c4297e0" />
 		<rom name="vm3re.07b" size="524288" crc="b3cbf9a8" />
 		<rom name="vm3j.08a" size="524288" crc="5773e5c9" />
 		<rom name="vm3j.09b" size="524288" crc="d064f8b9" />
-		<rom name="vm3j.10b" size="524288" crc="434518e9" />
+		<rom name="vm3re.10b" size="524288" crc="4532db22" />
 		<rom name="vm3re.13m" size="4194304" crc="25b89bee" />
 		<rom name="vm3re.15m" size="4194304" crc="7c4ed97c" />
 		<rom name="vm3re.17m" size="4194304" crc="05295327" />
