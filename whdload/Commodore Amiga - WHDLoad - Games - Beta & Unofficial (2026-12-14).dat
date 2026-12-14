@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</name>
 		<description>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-12</version>
-		<date>2026-12-12</date>
+		<version>2026-12-14</version>
+		<date>2026-12-14</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -109,8 +109,8 @@
 		<rom name="GianaSistersSE_v1.2.lha" size="1412870" crc="ff45ed6e" md5="0f5c496ea298e9f6bb9d359f0e219fec" sha1="bc47df0bb506b581dfaa0e4f0f41c618b00a1e66"/>
 		<rom name="Gods_v3.2_0666_ControllableJump.lha" size="1237444" crc="dac66974" md5="562e038f6235413785be02b94de05436" sha1="73a3e5188906a35b824d1dec8965200242529fd9"/>
 		<rom name="GrandPrixCircuit_v2.0b_0008.lha" size="451135" crc="350e1308" md5="a1ef4294517da0234653e5194433c0a0" sha1="6d2d86f4371612e0a503dc4ef72b7089a9ece37f"/>
-		<rom name="Gravitar_v1.0.lha" size="99605" crc="ccbe6fb0" md5="b77ae6226fed6b35a75dc18d0883da7a" sha1="b0f31c0e7f0519da9d9b29d6762d53e0dc25c680"/>
-		<rom name="Gravitar_v1.0_68020.lha" size="99516" crc="0e36452a" md5="7e1a6661484cc2bf06345c6b323c686e" sha1="03219829029b298be0c6d54e68d88f420ebfb66a"/>
+		<rom name="Gravitar_v1.1.lha" size="99758" crc="2f606905" md5="32b63034573931ef6526168cdba527cc" sha1="4be9f33ea567812a3b413d3b0d9e01afaf5e4514"/>
+		<rom name="Gravitar_v1.1_68020.lha" size="99689" crc="a4d0b65b" md5="25f5a52ede1353aa5504ee1a8501816f" sha1="44927068d2be7cf7ca4aee1d4634b4f4b2bd8616"/>
 		<rom name="GreatGianaSisters_v1.7_2945.lha" size="349344" crc="dcbc6d78" md5="f39f996133bb7d566516ffc086c6c66c" sha1="bc13498ee6ca9dcfa59d4a9e36f0a3a461c79067"/>
 		<rom name="Gunship2000_v4.0b_0808.lha" size="1698599" crc="a058822d" md5="90d2cf7f31c15ec4d7c40698f133067c" sha1="6c8e75594c1b7f0b35a818a4ba2eaa82bde1bbc1"/>
 		<rom name="Gunship2000_v4.0b_AGA_0371.lha" size="2328764" crc="363e158f" md5="3c9c1906bfa0ef57cde631ddef7253ae" sha1="4979da23da38bcbd01201502ba1016757048ce3d"/>
@@ -331,6 +331,10 @@
 		<rom name="Xenon2Audio_v0.2b_BETA.lha" size="13050458" crc="58179d83" md5="c43874a53bd25ff1842955ccc61081f0" sha1="196e715f1ba63ac135ff33846348cb58a96ca992"/>
 		<rom name="Xevious_v1.01_AGA.lha" size="307346" crc="92c61b8c" md5="7619ef0f9517280e3ff9ba6dd00ef091" sha1="8cdc3bd572169e179bdefc5c09ec5f655c835a42"/>
 	</machine>
+	<machine name="Y">
+		<description>Y</description>
+		<rom name="YieArKungFu_v1.1.lha" size="223970" crc="e08e1556" md5="96cc6097868bbc52d308861595ba688c" sha1="e5a0bcda9e84f2dfa7d8624b3b7f786290a99e4f"/>
+	</machine>
 	<machine name="Z">
 		<description>Z</description>
 		<rom name="ZanyGolf_v2.0b_NTSC_1482.lha" size="503316" crc="2e6edf20" md5="661b30a03e3cd02beda94a8bb4f2d1c2" sha1="c39cc985bce3929eadd6e6fe1e1557e5dcf4bd68"/>
@@ -338,7 +342,7 @@
 		<rom name="Ziriax_v1.3_UltimateEdition_Ross.lha" size="706571" crc="67113639" md5="db9ae2d779312ee3f65f3a3631b3572e" sha1="5c2a1deffd8d067e7c3c7bdcbb92eb3223aff194"/>
 		<rom name="Zool2_v1.33_AGA_1675.lha" size="1284408" crc="6be791e2" md5="bee475c38f79e2824cedffd8f9a370bd" sha1="1f6574622bbcd794630c0611f9c7799a78323473"/>
 		<rom name="Zool_v3.1_AGA_BETA.lha" size="1421896" crc="58a2fa2e" md5="49d5e163e760cd289c3b3caed2adfb2b" sha1="521f48fa531e449fe8a03a552d640e5082f63769"/>
-		<rom name="Zool_v3.2_AGA.lha" size="1443655" crc="a21b3ee9" md5="13a88a609e8de86dad6aed3900cb0cba" sha1="1fec6b12ff724d7609fc7ff25e18812f8b4e119d"/>
+		<rom name="Zool_v3.2_AGA_Hexaae.lha" size="1444763" crc="8f626ece" md5="169c80a9df0b9ff38a9a94cccbf16b2e" sha1="aab8969fce2735a7d18d8d15f2bbfa5c07de2a62"/>
 		<rom name="Zool_v3.2_BETA.lha" size="1100282" crc="a2e087e5" md5="ce43f4f37837173eb6406dcf56251c81" sha1="d107da9530c433de74a80a4fd81c0eda43896bd3"/>
 	</machine>
 </datafile>

@@ -8229,14 +8229,14 @@
 	</game>
 	<game name="ssf2xucj" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, Japan RC15)</description>
+		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, Japan RC16)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfxucj.03d" size="524288" crc="a2797f83" />
-		<rom name="sfxucj.04a" size="524288" crc="7cf6194b" />
+		<rom name="sfxucj.03d" size="524288" crc="78fb0e53" />
+		<rom name="sfxucj.04a" size="524288" crc="1c25e0ba" />
 		<rom name="sfxuc.05" size="524288" crc="477b0a5e" />
-		<rom name="sfxucj.06b" size="524288" crc="eb206bc6" />
-		<rom name="sfxucj.07a" size="524288" crc="a9301465" />
+		<rom name="sfxucj.06b" size="524288" crc="c7875314" />
+		<rom name="sfxucj.07a" size="524288" crc="a26ea41c" />
 		<rom name="sfxuc.08" size="524288" crc="f7587a54" />
 		<rom name="sfxucj.09" size="524288" crc="e06f41f4" />
 		<rom name="sfxucj.13m" size="2097152" crc="5ee3c4c7" />
@@ -8247,11 +8247,11 @@
 		<rom name="sfxucj.16m" size="1048576" crc="39655598" />
 		<rom name="sfxucj.18m" size="1048576" crc="30e9c369" />
 		<rom name="sfxucj.20m" size="1048576" crc="c1595c87" />
-		<rom name="sfxuc.21m" size="1048576" crc="607d1bfd" />
-		<rom name="sfxuc.23m" size="1048576" crc="84905f31" />
-		<rom name="sfxuc.25m" size="1048576" crc="e88e200d" />
-		<rom name="sfxuc.27m" size="1048576" crc="a2807877" />
-		<rom name="sfxucj.01" size="131072" crc="2e6944e0" />
+		<rom name="sfxuc.21m" size="1048576" crc="325b3cbe" />
+		<rom name="sfxuc.23m" size="1048576" crc="28ef0016" />
+		<rom name="sfxuc.25m" size="1048576" crc="cf4b60d7" />
+		<rom name="sfxuc.27m" size="1048576" crc="194efa52" />
+		<rom name="sfxucj.01" size="131072" crc="dfeb7a6d" />
 		<rom name="sfxuc.02" size="131072" crc="0328f08c" />
 		<rom name="sfxuc.11m" size="2097152" crc="e33ef750" />
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab" />
@@ -8261,14 +8261,14 @@
 	</game>
 	<game name="ssf2tuc" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, USA RC15)</description>
+		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, USA RC16)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfxuc.03d" size="524288" crc="d54cc193" />
-		<rom name="sfxuc.04a" size="524288" crc="559132c5" />
+		<rom name="sfxuc.03d" size="524288" crc="daed2584" />
+		<rom name="sfxuc.04a" size="524288" crc="3542cb34" />
 		<rom name="sfxuc.05" size="524288" crc="477b0a5e" />
-		<rom name="sfxuc.06b" size="524288" crc="f483b814" />
-		<rom name="sfxuc.07a" size="524288" crc="c29228d0" />
+		<rom name="sfxuc.06b" size="524288" crc="d82480c6" />
+		<rom name="sfxuc.07a" size="524288" crc="214661b4" />
 		<rom name="sfxuc.08" size="524288" crc="f7587a54" />
 		<rom name="sfxuc.09" size="524288" crc="acf110a7" />
 		<rom name="sfxuc.13m" size="2097152" crc="e4add659" />
@@ -8279,11 +8279,11 @@
 		<rom name="sfxuc.16m" size="1048576" crc="dbbcfd23" />
 		<rom name="sfxuc.18m" size="1048576" crc="d2306bd2" />
 		<rom name="sfxuc.20m" size="1048576" crc="2380f43c" />
-		<rom name="sfxuc.21m" size="1048576" crc="607d1bfd" />
-		<rom name="sfxuc.23m" size="1048576" crc="84905f31" />
-		<rom name="sfxuc.25m" size="1048576" crc="e88e200d" />
-		<rom name="sfxuc.27m" size="1048576" crc="a2807877" />
-		<rom name="sfxuc.01" size="131072" crc="567b38e8" />
+		<rom name="sfxuc.21m" size="1048576" crc="325b3cbe" />
+		<rom name="sfxuc.23m" size="1048576" crc="28ef0016" />
+		<rom name="sfxuc.25m" size="1048576" crc="cf4b60d7" />
+		<rom name="sfxuc.27m" size="1048576" crc="194efa52" />
+		<rom name="sfxuc.01" size="131072" crc="f5b8c12c" />
 		<rom name="sfxuc.02" size="131072" crc="0328f08c" />
 		<rom name="sfxuc.11m" size="2097152" crc="e33ef750" />
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab" />
@@ -9585,78 +9585,78 @@
 	</game>
 	<game name="usf2j" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Ultra Street Fighter II: The Final Challengers (Japan, Backport RC8)</description>
+		<description>Ultra Street Fighter II: The Final Challengers (Japan, Backport RC9)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="usfxj.03d" size="524288" crc="fb6d9378" />
-		<rom name="usfxj.04a" size="524288" crc="f2e86661" />
+		<rom name="usfxj.03d" size="524288" crc="5f573653" />
+		<rom name="usfxj.04a" size="524288" crc="ac47b1aa" />
 		<rom name="sfxj.05" size="524288" crc="f4ff18f5" />
 		<rom name="sfxj.06b" size="524288" crc="413477c2" />
-		<rom name="usfxj.07a" size="524288" crc="32c849b4" />
+		<rom name="usfxj.07a" size="524288" crc="906ac61c" />
 		<rom name="usfx.08" size="524288" crc="5859ada7" />
-		<rom name="usfx.09" size="524288" crc="e218c32a" />
-		<rom name="usfxj.10" size="524288" crc="c200cd1d" />
+		<rom name="usfx.09" size="524288" crc="419f1593" />
+		<rom name="usfxj.10" size="524288" crc="b8cde0b6" />
 		<rom name="usfxj.13m" size="2097152" crc="503aaf69" />
 		<rom name="usfxj.15m" size="2097152" crc="18411df5" />
 		<rom name="usfxj.17m" size="2097152" crc="172e5175" />
 		<rom name="usfxj.19m" size="2097152" crc="477368e9" />
-		<rom name="usfx.14m" size="1048576" crc="778ea0b2" />
-		<rom name="usfx.16m" size="1048576" crc="564337e3" />
-		<rom name="usfx.18m" size="1048576" crc="92fefae6" />
-		<rom name="usfx.20m" size="1048576" crc="bede6d71" />
-		<rom name="usfxj.21m" size="1048576" crc="8de97b2d" />
-		<rom name="usfxj.23m" size="1048576" crc="a2362ec2" />
-		<rom name="usfxj.25m" size="1048576" crc="2915872f" />
-		<rom name="usfxj.27m" size="1048576" crc="c0a8072b" />
-		<rom name="usfxj.22m" size="4194304" crc="efb2b592" />
-		<rom name="usfxj.24m" size="4194304" crc="93d6b145" />
-		<rom name="usfxj.26m" size="4194304" crc="eb984064" />
-		<rom name="usfxj.28m" size="4194304" crc="439cf35d" />
-		<rom name="usfxj.01" size="131072" crc="52786071" />
-		<rom name="usfxj.02" size="131072" crc="cee8762f" />
-		<rom name="usfxj.11m" size="2097152" crc="61c13a0b" />
-		<rom name="usfxj.12m" size="2097152" crc="8c1b4475" />
-		<rom name="usfxj.q3" size="2097152" crc="51e4ab24" />
-		<rom name="usfxj.q4" size="2097152" crc="28bd8ba5" />
+		<rom name="usfx.14m" size="1048576" crc="6d753307" />
+		<rom name="usfx.16m" size="1048576" crc="b12430c1" />
+		<rom name="usfx.18m" size="1048576" crc="30782f20" />
+		<rom name="usfx.20m" size="1048576" crc="d884f1f4" />
+		<rom name="usfxj.21m" size="1048576" crc="000feaa0" />
+		<rom name="usfxj.23m" size="1048576" crc="b7d45c8a" />
+		<rom name="usfxj.25m" size="1048576" crc="e5f137a8" />
+		<rom name="usfxj.27m" size="1048576" crc="73c7f518" />
+		<rom name="usfxj.22m" size="4194304" crc="df4878c9" />
+		<rom name="usfxj.24m" size="4194304" crc="e65785ab" />
+		<rom name="usfxj.26m" size="4194304" crc="a6b1f2ff" />
+		<rom name="usfxj.28m" size="4194304" crc="db0c8c47" />
+		<rom name="usfxj.01" size="131072" crc="f22edf64" />
+		<rom name="usfxj.02" size="131072" crc="b4e1e182" />
+		<rom name="usfxj.11m" size="2097152" crc="12b4418e" />
+		<rom name="usfxj.12m" size="2097152" crc="445a1c88" />
+		<rom name="usfxj.q3" size="2097152" crc="b81b4e4f" />
+		<rom name="usfxj.q4" size="2097152" crc="d834ec9d" />
 		<rom name="ssf2xj.key" size="20" crc="160d1424" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
 	<game name="usf2u" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Ultra Street Fighter II: The Final Challengers (USA, Backport RC8)</description>
+		<description>Ultra Street Fighter II: The Final Challengers (USA, Backport RC9)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="usfx.03d" size="524288" crc="2ca9acaf" />
-		<rom name="usfx.04a" size="524288" crc="8d459084" />
+		<rom name="usfx.03d" size="524288" crc="0484ebc0" />
+		<rom name="usfx.04a" size="524288" crc="d3ea474f" />
 		<rom name="sfxj.05" size="524288" crc="f4ff18f5" />
 		<rom name="sfxj.06b" size="524288" crc="413477c2" />
-		<rom name="usfx.07a" size="524288" crc="a2d9c979" />
+		<rom name="usfx.07a" size="524288" crc="931ab32b" />
 		<rom name="usfx.08" size="524288" crc="5859ada7" />
-		<rom name="usfx.09" size="524288" crc="e218c32a" />
-		<rom name="usfx.10" size="524288" crc="aebbc847" />
+		<rom name="usfx.09" size="524288" crc="0f9231da" />
+		<rom name="usfx.10" size="524288" crc="b519821c" />
 		<rom name="usfx.13m" size="2097152" crc="ea74bdf7" />
 		<rom name="usfx.15m" size="2097152" crc="c22ade63" />
 		<rom name="usfx.17m" size="2097152" crc="5742ad7c" />
 		<rom name="usfx.19m" size="2097152" crc="603e12ff" />
-		<rom name="usfx.14m" size="1048576" crc="778ea0b2" />
-		<rom name="usfx.16m" size="1048576" crc="564337e3" />
-		<rom name="usfx.18m" size="1048576" crc="92fefae6" />
-		<rom name="usfx.20m" size="1048576" crc="bede6d71" />
-		<rom name="usfx.21m" size="1048576" crc="fcb707d2" />
-		<rom name="usfx.23m" size="1048576" crc="aed5bc4c" />
-		<rom name="usfx.25m" size="1048576" crc="a1e1529a" />
-		<rom name="usfx.27m" size="1048576" crc="fd861a9a" />
-		<rom name="usfx.22m" size="4194304" crc="a2d56d09" />
-		<rom name="usfx.24m" size="4194304" crc="8a284e49" />
-		<rom name="usfx.26m" size="4194304" crc="f838f250" />
-		<rom name="usfx.28m" size="4194304" crc="64e3f674" />
-		<rom name="usfx.01" size="131072" crc="01a00f5c" />
-		<rom name="usfx.02" size="131072" crc="5a093b64" />
-		<rom name="usfx.11m" size="2097152" crc="b8f86e23" />
-		<rom name="usfx.12m" size="2097152" crc="e31f7fe5" />
-		<rom name="usfx.q3" size="2097152" crc="57d70c16" />
-		<rom name="usfx.q4" size="2097152" crc="f9804a9d" />
+		<rom name="usfx.14m" size="1048576" crc="fc0007f3" />
+		<rom name="usfx.16m" size="1048576" crc="6e1484dc" />
+		<rom name="usfx.18m" size="1048576" crc="a10d1bd4" />
+		<rom name="usfx.20m" size="1048576" crc="07b445e9" />
+		<rom name="usfx.21m" size="1048576" crc="35b3fc1c" />
+		<rom name="usfx.23m" size="1048576" crc="b923ba85" />
+		<rom name="usfx.25m" size="1048576" crc="c0b524f2" />
+		<rom name="usfx.27m" size="1048576" crc="05276b2d" />
+		<rom name="usfx.22m" size="4194304" crc="58250b69" />
+		<rom name="usfx.24m" size="4194304" crc="485095f5" />
+		<rom name="usfx.26m" size="4194304" crc="cbae458d" />
+		<rom name="usfx.28m" size="4194304" crc="5627adb7" />
+		<rom name="usfx.01" size="131072" crc="708508f9" />
+		<rom name="usfx.02" size="131072" crc="98507e11" />
+		<rom name="usfx.11m" size="2097152" crc="57d6a63d" />
+		<rom name="usfx.12m" size="2097152" crc="b3bacd29" />
+		<rom name="usfx.q3" size="2097152" crc="2a2c99d2" />
+		<rom name="usfx.q4" size="2097152" crc="a4d5c052" />
 		<rom name="ssf2xj.key" size="20" crc="160d1424" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
