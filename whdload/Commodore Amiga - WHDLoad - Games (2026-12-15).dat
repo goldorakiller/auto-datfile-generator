@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games</name>
 		<description>Commodore Amiga - WHDLoad - Games</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-12</version>
-		<date>2026-12-12</date>
+		<version>2026-12-15</version>
+		<date>2026-12-15</date>
 		<author>Retroplay</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -446,7 +446,7 @@
 		<rom name="BladeWarrior_v2.0_2201.lha" size="437741" crc="56d5c193" md5="e9a4944597720b729dd1e4761cbe2726" sha1="087000bd728545a58517853db36ede0fd5b6a7e2"/>
 		<rom name="BlastaBall_v0.1_Arcadia.lha" size="269913" crc="c3f94bd5" md5="923d0f93d79164e40a148d3f981bb97d" sha1="c873dbc87d9ba5529fe09319f48b97d8da68fa09"/>
 		<rom name="Blastaball_v1.0_1557.lha" size="196400" crc="32a5a597" md5="37a41a0a79b72ed11948744b794f93bf" sha1="205be9ff0a5febf1691cb43eb2d1045d26ad8423"/>
-		<rom name="Blastar_v3.0_2814.lha" size="2451315" crc="9ada5d41" md5="025b48efadbba0219887301f901f5aac" sha1="59dc1861780f60213e40ee10a17d3e006e668f72"/>
+		<rom name="Blastar_v4.0_2814.lha" size="2199837" crc="f231d3bb" md5="8d1bad5464ebe6144554d515a8ac3391" sha1="5aa7150361a4759a70b092cff83920aa4bfd21aa"/>
 		<rom name="Blasteroids_v1.3_0239.lha" size="381439" crc="6c77a2d9" md5="4122458851b519d5f22b4e024278835b" sha1="ebcfbdcb4ab098996a33d7aff57f29515ebc21a9"/>
 		<rom name="BlazingThunder_v1.2_2082.lha" size="603407" crc="ba1ba486" md5="6ce7fe9c8727cdfa643e483796867ac4" sha1="83acc23286093ef254f0124781f2467df0b90433"/>
 		<rom name="BlinkysScarySchool_v1.2_0437.lha" size="290461" crc="0a29133c" md5="d8cda4f38f8f04728667efb1c889b72b" sha1="a88108645b0cdfe88cca42018f36220a6956a403"/>
@@ -2025,6 +2025,7 @@
 		<rom name="LabyrintheDeLexicos_v1.0_Fr_2583.lha" size="282675" crc="76c78749" md5="d7916c2faa4a0fcc46a05853f0f98e45" sha1="b534df2a7aacbe3539ac6b5ffa6554a491ac7e50"/>
 		<rom name="LabyrintheDErrare_v1.0_Fr_2582.lha" size="244579" crc="e0ba427a" md5="24e0ccb8ea566e2f075080687ffcc133" sha1="d458a3d16d6bd0d1c56bcb35976d3ea0eef580b1"/>
 		<rom name="LabyrintheDOrthophus_v1.0_Fr.lha" size="239729" crc="ccae926e" md5="820bc8946da161f1a6c7babb08f32034" sha1="ca416addd6545b1dc247c23d456b795be9b9e0e2"/>
+		<rom name="LaleSavascilari_v1.1_Tr.lha" size="1081211" crc="47bdfce0" md5="4375f6d11c1ad53c9ffd082d79eddec0" sha1="0b770930cab07b1824089300c6dd765e950c05d4"/>
 		<rom name="LAmazoneQueen_v1.0_Fr.lha" size="4437379" crc="cab19145" md5="e42ae34f01f0eabed5108f2c3c970e80" sha1="09be0cd5e162b4b1a0eef9624e7d500a26962686"/>
 		<rom name="LamborghiniAmericanChallenge_v2.10.lha" size="757115" crc="849da8b1" md5="5fee5168cee62274fe6af93c278e54d7" sha1="f39eaa24b0ee3270817df039794a3e36b89ba19d"/>
 		<rom name="Lancaster_v1.0_2885.lha" size="503208" crc="bebced13" md5="7ee3beebd141f60bafde77592f5c0e98" sha1="9da98c918dcc6c16c8aaa4cc3a3f7895565391c2"/>
@@ -3141,10 +3142,10 @@
 		<rom name="SimAnt_v1.01a_LoRes_2221.lha" size="576111" crc="bf3bc50a" md5="07f37feef928b7bb9dd54b96af4a1a94" sha1="2d9e114ec61a7ba0cc7a9b244812dba8cfb44414"/>
 		<rom name="SimAnt_v1.01a_LoRes_De_0084.lha" size="577207" crc="fd78119a" md5="9b113c9339baba07acf598905a493d85" sha1="27d2ca30e982b00226160fd7e58b27dde82beb9a"/>
 		<rom name="SimAnt_v1.01a_LoRes_Fr_2665.lha" size="577120" crc="d7c2295d" md5="68e763a8dc60ec57465c0bea25eaa026" sha1="c1907f8f08fac4f7e1e4aa6cbd390776ee5cd7bb"/>
-		<rom name="SimCity_v2.0_2193.lha" size="375404" crc="c6fd76e0" md5="3a42f5f38730fa7c585c91aa6ad775d1" sha1="105395631c457d10e27bd447184cd4353ba08f0e"/>
-		<rom name="SimCity_v2.0_512KB_0888.lha" size="318322" crc="cca9a2cb" md5="a569c7eff4f4820598910cd208fcbab8" sha1="44fd0bc639f605eb297dcde37341098ed76e658a"/>
-		<rom name="SimCity_v2.0_CDTV.lha" size="130319547" crc="0080f81f" md5="612e6fc2646b155b57c2f4f376097163" sha1="a790e69a42f12ffe93554d5c6278fd5d440bac70"/>
-		<rom name="SimCity_v2.0_NTSC_1953.lha" size="370808" crc="5da87659" md5="179463522eb6898009213b58b7ef6054" sha1="f46ab59f3f7fb06e95033e309af6634cb3acc0b8"/>
+		<rom name="SimCity_v2.1_2193&amp;1954&amp;1987&amp;1993.lha" size="1268801" crc="8a9181f5" md5="d92c17c4c7195c73679f35725c129377" sha1="8f1c53221295732a0ffd6d2c40ef992d9451e270"/>
+		<rom name="SimCity_v2.1_512KB_0888&amp;1954.lha" size="459264" crc="15bf9171" md5="f2fd42f671bd29611b934500ba53642d" sha1="86dc0065a99f767cfb5758be1c7faeeb08f0bc38"/>
+		<rom name="SimCity_v2.1_CDTV.lha" size="130320010" crc="f6b98422" md5="3f9a2fff2eb4690d62cc97c43c56f4cb" sha1="36cd434427fdbd804e2236802cd4360e44df4996"/>
+		<rom name="SimCity_v2.1_NTSC_1953&amp;1954&amp;1987&amp;1993.lha" size="1264366" crc="d3d01c99" md5="ba0aa8f3c07f47eb68bf5bc2bf9c4b90" sha1="cc1637537a5591a91a05d21d7b291e54386ac377"/>
 		<rom name="SimEarth_v1.0_HiRes_1066.lha" size="554014" crc="b3ab6a1f" md5="68d85ed789cc3b9c1f508ad1b038c79b" sha1="2a57d8829d409d99463be0bdf85d5a4ef290ef75"/>
 		<rom name="SimEarth_v1.0_HiRes_De.lha" size="560429" crc="9633fcd6" md5="a87112040ebcdf86d946f725ae832264" sha1="5904f556c6c35598e75bdf9b9fbe09005e10200f"/>
 		<rom name="SimEarth_v1.0_HiRes_Fr_2645.lha" size="558669" crc="67e2b883" md5="c44d623b6ce869a1e8e4b6c5527a4d85" sha1="448223a4f75b15fa060bc3119ece58d4b22f93bd"/>
@@ -3810,6 +3811,7 @@
 		<rom name="UMS&amp;DataDisks_v1.0_0753&amp;1694&amp;1794.lha" size="702820" crc="c7877a47" md5="c1577b5468eb1c7630947bd14068a8e4" sha1="c99d18b0dd746b66828899529a0a3609e1c19a78"/>
 		<rom name="UMS2NationsAtWar_v1.0_2137.lha" size="805423" crc="6ac3b768" md5="e1ed6ce168dabf5ee5bd87f16aaa8817" sha1="cc67d71da0c545e2d2f89de70d1ed944049e3f34"/>
 		<rom name="UMS_v1.0_0753.lha" size="685567" crc="c9d9dac9" md5="d5bceef2e32d0bde67745de0f9ff0551" sha1="a369879cd3dbc8d121228da758677ec7a02f3b4b"/>
+		<rom name="UmutTarlalari_v1.1_Tr.lha" size="870914" crc="3a20d923" md5="83d3aa41f85ffe110760b5cbe8156bde" sha1="dbf7e9bc13628bcb261554a433b59ada7cee98f9"/>
 		<rom name="UnderPressure_v1.0.lha" size="841091" crc="e4f982e0" md5="e4274c2775fdcf835b5b607a68aed734" sha1="ec79817c7280b3f52978e2ce435c5d6e6823817f"/>
 		<rom name="UnendlicheGeschichte2_v1.4_De.lha" size="854472" crc="f15e3ae9" md5="4a54589a51f1819deaad0afa15e946ba" sha1="3729277b37c9b3c2fee70dbf98aab268b88e269b"/>
 		<rom name="Uninvited_v1.1.lha" size="520768" crc="b3aaf64d" md5="bc2f51c05ce044cb7e407751e862203d" sha1="d003dcfac1e4acdc747b33f7d9c2ff58dfc9991f"/>
