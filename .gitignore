@@ -25,3 +25,8 @@ firefox-webdriver.log
 !*/*.xml
 !*/*/*.dat
 !*/*/*.xml
+
+# Mirroirs AntoPISA (antopisa.py) : copies a l'identique des depots
+# MAME_SupportFiles et MAME_Dats, sur trois niveaux et avec des .ini/.txt
+# que les regles ci-dessus ne couvrent pas. Tout le contenu est versionne.
+!AntoPISA/**

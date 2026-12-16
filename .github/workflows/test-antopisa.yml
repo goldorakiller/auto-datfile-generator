@@ -1,0 +1,35 @@
+# Temporaire : teste antopisa.py sur la branche de travail, sans commit ni
+# release. A supprimer avant de fusionner dans master.
+name: Test AntoPISA
+
+on:
+  push:
+    branches:
+      - 'claude/intelligent-archimedes-psskon'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: 'pipenv'
+      - name: Install pipenv
+        run: curl https://raw.githubusercontent.com/pypa/pipenv/master/get-pipenv.py | python
+      - name: Setup pipenv environment
+        run: pipenv install --deploy
+      - name: Run antopisa.py
+        run: pipenv run python3 antopisa.py
+      - name: Result
+        if: ${{ always() }}
+        run: |
+          du -sh AntoPISA/*
+          echo "fichiers : $(find AntoPISA -type f | wc -l)"
+          echo "outils restants : $(find AntoPISA -name '*.exe' -o -name '*.py' -o -name '*.zip' | wc -l)"
+          echo "ignores par .gitignore : $(git status --porcelain --ignored AntoPISA | grep -c '^!!' || true)"
+          echo "a commiter : $(git add -n -A AntoPISA | wc -l)"
+          find AntoPISA -size +50M -exec ls -la {} \;
