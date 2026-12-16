@@ -8,8 +8,8 @@
 		<date>20260805-022641</date>
 		<author>1988reload, bikerspade, Hiccup, rarenight, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] Rameses - Funvision - VZ 2000 (Europe, Asia)">
 		<description>[BIOS] Rameses - Funvision - VZ 2000 (Europe, Asia)</description>
@@ -53,10 +53,6 @@
 		<release name="BASIC (Europe, Asia) (En) (Rev 2)" region="EUR"/>
 		<rom name="BASIC (Europe, Asia) (En) (Rev 2).rom" size="12288" crc="10409a1d" md5="0e43eb5caf9c0128998d04e033016556" sha1="5226bc0fa08f1046179572ed602ce157959bf92f"/>
 	</game>
-	<game name="BASIC (Europe, Asia) (En) (Rev 3)" cloneof="BASIC (Europe, Asia) (En) (Rev 2)">
-		<description>BASIC (Europe, Asia) (En) (Rev 3)</description>
-		<rom name="BASIC (Europe, Asia) (En) (Rev 3).rom" size="12288" crc="b8df3b18" md5="53d0dd22b311ffcdc1956db6033844e6" sha1="d878f23143e3362d5065550c2e1bd80d8f7c25c0"/>
-	</game>
 	<game name="BASIC (Europe, Asia) (En)" cloneof="BASIC (Europe, Asia) (En) (Rev 2)">
 		<description>BASIC (Europe, Asia) (En)</description>
 		<rom name="BASIC (Europe, Asia) (En).rom" size="12288" crc="1849efd0" md5="cd6202910695e39ede1f5e79d0bde186" sha1="96027c0b250e252625143211f3ff6ac4e6e0aeff"/>
@@ -64,6 +60,10 @@
 	<game name="BASIC (Europe, Asia) (En) (Rev 1)" cloneof="BASIC (Europe, Asia) (En) (Rev 2)">
 		<description>BASIC (Europe, Asia) (En) (Rev 1)</description>
 		<rom name="BASIC (Europe, Asia) (En) (Rev 1).rom" size="12288" crc="4aee923e" md5="89c444347fb1df849fba51be877b6f7d" sha1="7523b938d251315ffc54b1cca166790beba8972a"/>
+	</game>
+	<game name="BASIC (Europe, Asia) (En) (Rev 3)" cloneof="BASIC (Europe, Asia) (En) (Rev 2)">
+		<description>BASIC (Europe, Asia) (En) (Rev 3)</description>
+		<rom name="BASIC (Europe, Asia) (En) (Rev 3).rom" size="12288" crc="b8df3b18" md5="53d0dd22b311ffcdc1956db6033844e6" sha1="d878f23143e3362d5065550c2e1bd80d8f7c25c0"/>
 	</game>
 	<game name="Chopper Rescue (Europe, Asia) (En)">
 		<description>Chopper Rescue (Europe, Asia) (En)</description>

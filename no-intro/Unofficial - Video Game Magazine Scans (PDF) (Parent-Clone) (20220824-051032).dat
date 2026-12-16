@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>262</id>
 		<name>Unofficial - Video Game Magazine Scans (PDF) (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20220824-051032</date>
 		<author>Hiccup, proffrink, UnlockerPT, xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Acorn Computing (United Kingdom) (118 - Vol. 10 No. 10, December 1992)">
 		<description>Acorn Computing (United Kingdom) (118 - Vol. 10 No. 10, December 1992)</description>
@@ -1312,9 +1314,13 @@
 		<description>Bi-Weekly Famitsu (Japan) (No. 39, December 25th 1987)</description>
 		<rom name="Bi-Weekly Famitsu (Japan) (No. 39, December 25th 1987) (Compressed).pdf" size="290532627" crc="a232a06c" md5="cd4279028a6f72b559da0789eb20d168" sha1="5c8782dc8553498d43ba9be697163c5db8240342"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 83, September 15th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 83, September 15th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 83, September 15th 1989) (Compressed).pdf" size="279506707" crc="e51dd0ac" md5="21b42ae9e368f5890812f34852bd4e60" sha1="6274a352381b272580094145436cbd8d42a354f9"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 65-66, January 6th-20th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 65-66, January 6th-20th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 65-66, January 6th-20th 1989) (Compressed).pdf" size="317501780" crc="004da88e" md5="b904d419e2e4a834fac2984554169489" sha1="936f9fe96f012009bda9f9adb040938409dfcb6a"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 67, February 3rd 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 67, February 3rd 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 67, February 3rd 1989) (Compressed).pdf" size="321606919" crc="e8583de3" md5="644bc01a5d77ddc316bf55eb601ecc80" sha1="98f0e8bbbd4913ec89fae950c31da0bd1f1f8e73"/>
 	</game>
 	<game name="Bi-Weekly Famitsu (Japan) (No. 68, February 17th 1989)">
 		<description>Bi-Weekly Famitsu (Japan) (No. 68, February 17th 1989)</description>
@@ -1360,37 +1366,53 @@
 		<description>Bi-Weekly Famitsu (Japan) (No. 79, July 21st 1989)</description>
 		<rom name="Bi-Weekly Famitsu (Japan) (No. 79, July 21st 1989) (Compressed).pdf" size="285345195" crc="2b6cfcd1" md5="d4832fe4c10d0da35b87dcd7e4584493" sha1="5b380d3a2ef738b5c8bbe8746e30da0d4a71ad64"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 89, December 8th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 89, December 8th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 89, December 8th 1989) (Compressed).pdf" size="344434723" crc="d8e27b5c" md5="c36cecdfe17a3426badcc08c5e73edcd" sha1="6a6ee364b662d34dcf249cb47d6ed2d9035cf412"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 88, November 24th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 88, November 24th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 88, November 24th 1989) (Compressed).pdf" size="326847119" crc="04c184dd" md5="785bd1297fd54bb1814d4c692bb5bdcd" sha1="75f0f262f48c5fd2990a09379cca05c0ad1f0343"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 86, October 27th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 86, October 27th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 86, October 27th 1989) (Compressed).pdf" size="277024953" crc="965bc2d8" md5="1248041013da39ad23298561f93937ad" sha1="45f106f9c5a82b0d3a94ea65829fb552e4b194af"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 85, October 13th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 85, October 13th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 85, October 13th 1989) (Compressed).pdf" size="275874303" crc="8ba94ffc" md5="ac4c48cf7d580073ffffffab978c1f95" sha1="44d8d9dbca602e175a5d283450165574b28d306b"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 80-81, August 4th-18th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 80-81, August 4th-18th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 80-81, August 4th-18th 1989) (Compressed).pdf" size="322930259" crc="a3eb0445" md5="912663731d3c0480df9ac58f273a9997" sha1="ced69bb2e048a52f76701be62bb466c46b3bd821"/>
 	</game>
 	<game name="Bi-Weekly Famitsu (Japan) (No. 82, September 1st 1989)">
 		<description>Bi-Weekly Famitsu (Japan) (No. 82, September 1st 1989)</description>
 		<rom name="Bi-Weekly Famitsu (Japan) (No. 82, September 1st 1989) (Compressed).pdf" size="279521573" crc="95d37135" md5="c9d72a77c0786a70acc390a8b2d04f6e" sha1="119c5079dc048e468a1eef79e242457f344e3a7a"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 67, February 3rd 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 67, February 3rd 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 67, February 3rd 1989) (Compressed).pdf" size="321606919" crc="e8583de3" md5="644bc01a5d77ddc316bf55eb601ecc80" sha1="98f0e8bbbd4913ec89fae950c31da0bd1f1f8e73"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 83, September 15th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 83, September 15th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 83, September 15th 1989) (Compressed).pdf" size="279506707" crc="e51dd0ac" md5="21b42ae9e368f5890812f34852bd4e60" sha1="6274a352381b272580094145436cbd8d42a354f9"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 97, March 30th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 97, March 30th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 97, March 30th 1990) (Compressed).pdf" size="339329708" crc="fdc5bbf9" md5="556df3f9cb62b89d124c6ede22330fdf" sha1="498a2528a2ab6c8c86753d91b5b5a761d51dd8f9"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 84, September 29th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 84, September 29th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 84, September 29th 1989) (Compressed).pdf" size="277320208" crc="c9369063" md5="afb93e5b44064b66fd8f3f660c2a90e1" sha1="b04b0c4288045dc88c6b92a2bc0157f337b3fa25"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 94, February 16th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 94, February 16th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 94, February 16th 1990) (Compressed).pdf" size="295540394" crc="3f9596e4" md5="39b405b9520211ae50fabd5c825034e6" sha1="f7a06b2266fa9285e84bc22bff067bfad68cf3a3"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 85, October 13th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 85, October 13th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 85, October 13th 1989) (Compressed).pdf" size="275874303" crc="8ba94ffc" md5="ac4c48cf7d580073ffffffab978c1f95" sha1="44d8d9dbca602e175a5d283450165574b28d306b"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 86, October 27th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 86, October 27th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 86, October 27th 1989) (Compressed).pdf" size="277024953" crc="965bc2d8" md5="1248041013da39ad23298561f93937ad" sha1="45f106f9c5a82b0d3a94ea65829fb552e4b194af"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 87, November 10th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 87, November 10th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 87, November 10th 1989) (Compressed).pdf" size="279306894" crc="ea23deec" md5="0bf8a0bfc3e17ddb28fe3a03a0e6b0f2" sha1="b94af47e62f23ad1608a186d618186006247f174"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 88, November 24th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 88, November 24th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 88, November 24th 1989) (Compressed).pdf" size="326847119" crc="04c184dd" md5="785bd1297fd54bb1814d4c692bb5bdcd" sha1="75f0f262f48c5fd2990a09379cca05c0ad1f0343"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 89, December 8th 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 89, December 8th 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 89, December 8th 1989) (Compressed).pdf" size="344434723" crc="d8e27b5c" md5="c36cecdfe17a3426badcc08c5e73edcd" sha1="6a6ee364b662d34dcf249cb47d6ed2d9035cf412"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 90, December 22nd 1989)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 90, December 22nd 1989)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 90, December 22nd 1989) (Compressed).pdf" size="344838090" crc="852e3cb0" md5="22b22c5e1ecb12d66bb9450cdaffa44c" sha1="e4904b0268a8ee21f01508f8a76e9810cfe91587"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 100-101, May 11th-25th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 100-101, May 11th-25th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 100-101, May 11th-25th 1990) (Compressed).pdf" size="464730489" crc="73014a29" md5="399bd546f2b6550946552f4e6d3f76b2" sha1="ea9c189cb43c282e3bf4438d44dc19448314e478"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 102, June 8th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 102, June 8th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 102, June 8th 1990) (Compressed).pdf" size="399306800" crc="2d74ed23" md5="52377fa0e57230188b0d5e60a36fc9be" sha1="5847c36b3c641f10727e9fb866a080b7183cfea3"/>
 	</game>
 	<game name="Bi-Weekly Famitsu (Japan) (No. 103, June 22nd 1990)">
 		<description>Bi-Weekly Famitsu (Japan) (No. 103, June 22nd 1990)</description>
@@ -1452,57 +1474,45 @@
 		<description>Bi-Weekly Famitsu (Japan) (No. 118, December 21st 1990)</description>
 		<rom name="Bi-Weekly Famitsu (Japan) (No. 118, December 21st 1990) (Compressed).pdf" size="285460491" crc="ecc8a8dd" md5="ca7bf2c52d975b6abe8d430a86475d35" sha1="ca938b3c5bfb9d40411f11cdd79327f72564a53f"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 99, April 27th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 99, April 27th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 99, April 27th 1990) (Compressed).pdf" size="387416149" crc="77542dfe" md5="0848ad42b718c41c834e181ad9170ed9" sha1="18f28dd4c6a2445cb4c4e7cac284741cbb0c827f"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 96, March 16th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 96, March 16th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 96, March 16th 1990) (Compressed).pdf" size="380401913" crc="0bc79406" md5="9c13c8eb6d912ffd10523334ba7b5459" sha1="9949b3187c3a631f513d2e06f845840e23a5c872"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 91-92, January 5th-19th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 91-92, January 5th-19th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 91-92, January 5th-19th 1990) (Compressed).pdf" size="360194295" crc="b11c942f" md5="e78505539606b91fd6a6a05b7a3c4b8f" sha1="12a13f7ade1da3d6314bfc291c153a223f15134f"/>
 	</game>
 	<game name="Bi-Weekly Famitsu (Japan) (No. 93, February 2nd 1990)">
 		<description>Bi-Weekly Famitsu (Japan) (No. 93, February 2nd 1990)</description>
 		<rom name="Bi-Weekly Famitsu (Japan) (No. 93, February 2nd 1990) (Compressed).pdf" size="302225769" crc="c643e795" md5="bc319d35fa83b1b8746fcef8e7db4564" sha1="ce88c31a08b3f7f2ec3d83a8f5b027b6c04f4e4f"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 102, June 8th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 102, June 8th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 102, June 8th 1990) (Compressed).pdf" size="399306800" crc="2d74ed23" md5="52377fa0e57230188b0d5e60a36fc9be" sha1="5847c36b3c641f10727e9fb866a080b7183cfea3"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 90, December 22nd 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 90, December 22nd 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 90, December 22nd 1989) (Compressed).pdf" size="344838090" crc="852e3cb0" md5="22b22c5e1ecb12d66bb9450cdaffa44c" sha1="e4904b0268a8ee21f01508f8a76e9810cfe91587"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 87, November 10th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 87, November 10th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 87, November 10th 1989) (Compressed).pdf" size="279306894" crc="ea23deec" md5="0bf8a0bfc3e17ddb28fe3a03a0e6b0f2" sha1="b94af47e62f23ad1608a186d618186006247f174"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 84, September 29th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 84, September 29th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 84, September 29th 1989) (Compressed).pdf" size="277320208" crc="c9369063" md5="afb93e5b44064b66fd8f3f660c2a90e1" sha1="b04b0c4288045dc88c6b92a2bc0157f337b3fa25"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 80-81, August 4th-18th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 80-81, August 4th-18th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 80-81, August 4th-18th 1989) (Compressed).pdf" size="322930259" crc="a3eb0445" md5="912663731d3c0480df9ac58f273a9997" sha1="ced69bb2e048a52f76701be62bb466c46b3bd821"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 65-66, January 6th-20th 1989)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 65-66, January 6th-20th 1989)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 65-66, January 6th-20th 1989) (Compressed).pdf" size="317501780" crc="004da88e" md5="b904d419e2e4a834fac2984554169489" sha1="936f9fe96f012009bda9f9adb040938409dfcb6a"/>
-	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 98, April 13th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 98, April 13th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 98, April 13th 1990) (Compressed).pdf" size="386562500" crc="9bc63d95" md5="b3211631bb18a63cdf5024ea8f9e053d" sha1="1e692dbb27d95a57a55c22c1e86cec5b7773860d"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 94, February 16th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 94, February 16th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 94, February 16th 1990) (Compressed).pdf" size="295540394" crc="3f9596e4" md5="39b405b9520211ae50fabd5c825034e6" sha1="f7a06b2266fa9285e84bc22bff067bfad68cf3a3"/>
 	</game>
 	<game name="Bi-Weekly Famitsu (Japan) (No. 95, March 2nd 1990)">
 		<description>Bi-Weekly Famitsu (Japan) (No. 95, March 2nd 1990)</description>
 		<rom name="Bi-Weekly Famitsu (Japan) (No. 95, March 2nd 1990) (Compressed).pdf" size="308261614" crc="44e73ca3" md5="3fd49a8a4973bc0c32d746980db41c9b" sha1="774d2340d984452eca346936aaabebd408ded50f"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 91-92, January 5th-19th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 91-92, January 5th-19th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 91-92, January 5th-19th 1990) (Compressed).pdf" size="360194295" crc="b11c942f" md5="e78505539606b91fd6a6a05b7a3c4b8f" sha1="12a13f7ade1da3d6314bfc291c153a223f15134f"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 96, March 16th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 96, March 16th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 96, March 16th 1990) (Compressed).pdf" size="380401913" crc="0bc79406" md5="9c13c8eb6d912ffd10523334ba7b5459" sha1="9949b3187c3a631f513d2e06f845840e23a5c872"/>
 	</game>
-	<game name="Bi-Weekly Famitsu (Japan) (No. 100-101, May 11th-25th 1990)">
-		<description>Bi-Weekly Famitsu (Japan) (No. 100-101, May 11th-25th 1990)</description>
-		<rom name="Bi-Weekly Famitsu (Japan) (No. 100-101, May 11th-25th 1990) (Compressed).pdf" size="464730489" crc="73014a29" md5="399bd546f2b6550946552f4e6d3f76b2" sha1="ea9c189cb43c282e3bf4438d44dc19448314e478"/>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 97, March 30th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 97, March 30th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 97, March 30th 1990) (Compressed).pdf" size="339329708" crc="fdc5bbf9" md5="556df3f9cb62b89d124c6ede22330fdf" sha1="498a2528a2ab6c8c86753d91b5b5a761d51dd8f9"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 98, April 13th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 98, April 13th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 98, April 13th 1990) (Compressed).pdf" size="386562500" crc="9bc63d95" md5="b3211631bb18a63cdf5024ea8f9e053d" sha1="1e692dbb27d95a57a55c22c1e86cec5b7773860d"/>
+	</game>
+	<game name="Bi-Weekly Famitsu (Japan) (No. 99, April 27th 1990)">
+		<description>Bi-Weekly Famitsu (Japan) (No. 99, April 27th 1990)</description>
+		<rom name="Bi-Weekly Famitsu (Japan) (No. 99, April 27th 1990) (Compressed).pdf" size="387416149" crc="77542dfe" md5="0848ad42b718c41c834e181ad9170ed9" sha1="18f28dd4c6a2445cb4c4e7cac284741cbb0c827f"/>
+	</game>
+	<game name="RePlay (USA) (Volume 16, Issue No. 10 - July 1991)">
+		<description>RePlay (USA) (Volume 16, Issue No. 10 - July 1991)</description>
+		<rom name="RePlay (USA) (Volume 16, Issue No. 10 - July 1991) (Compressed).pdf" size="311712192" crc="d7ecb695" md5="f0cc1c23b2158243f9b729029ae4347c" sha1="e66ac6da3c8692d26cba70a7325e5b7a6d036e2c"/>
+	</game>
+	<game name="RePlay (USA) (Volume 16, Issue No. 11 - August 1991)">
+		<description>RePlay (USA) (Volume 16, Issue No. 11 - August 1991)</description>
+		<rom name="RePlay (USA) (Volume 16, Issue No. 11 - August 1991) (Compressed).pdf" size="237609426" crc="2298ef53" md5="84ba03494ef6f2e69333c25d4c8d6f1b" sha1="fb078446994921a3e84b81f05d0391e966382d6c"/>
 	</game>
 	<game name="RePlay (USA) (Volume 16, Issue No. 12 - September 1991)">
 		<description>RePlay (USA) (Volume 16, Issue No. 12 - September 1991)</description>
@@ -1543,14 +1553,6 @@
 	<game name="RePlay (USA) (Volume 17, Issue No. 3 - December 1991)">
 		<description>RePlay (USA) (Volume 17, Issue No. 3 - December 1991)</description>
 		<rom name="RePlay (USA) (Volume 17, Issue No. 3 - December 1991) (Compressed).pdf" size="382848681" crc="38af4af8" md5="34a7f322e8dcbcfbe082dc3bcb263636" sha1="16d5a084b949fbd7c72dd68ed596d144decb4798"/>
-	</game>
-	<game name="RePlay (USA) (Volume 16, Issue No. 11 - August 1991)">
-		<description>RePlay (USA) (Volume 16, Issue No. 11 - August 1991)</description>
-		<rom name="RePlay (USA) (Volume 16, Issue No. 11 - August 1991) (Compressed).pdf" size="237609426" crc="2298ef53" md5="84ba03494ef6f2e69333c25d4c8d6f1b" sha1="fb078446994921a3e84b81f05d0391e966382d6c"/>
-	</game>
-	<game name="RePlay (USA) (Volume 16, Issue No. 10 - July 1991)">
-		<description>RePlay (USA) (Volume 16, Issue No. 10 - July 1991)</description>
-		<rom name="RePlay (USA) (Volume 16, Issue No. 10 - July 1991) (Compressed).pdf" size="311712192" crc="d7ecb695" md5="f0cc1c23b2158243f9b729029ae4347c" sha1="e66ac6da3c8692d26cba70a7325e5b7a6d036e2c"/>
 	</game>
 	<game name="The Micro User (United Kingdom) (004 - Vol. 1 No. 4, June 1983)">
 		<description>The Micro User (United Kingdom) (004 - Vol. 1 No. 4, June 1983)</description>
@@ -2017,6 +2019,14 @@
 		<description>The Micro User (United Kingdom) (Games Special)</description>
 		<rom name="The Micro User (United Kingdom) (Games Special).pdf" size="47663633" crc="0458c5b4" md5="350daa190f21ba5db32752809eb6d700" sha1="a9e2f2151033071b27ea3935a093569f0a1471ae"/>
 	</game>
+	<game name="Weekly Famitsu (Japan) (No. 159, January 3rd 1992)">
+		<description>Weekly Famitsu (Japan) (No. 159, January 3rd 1992)</description>
+		<rom name="Weekly Famitsu (Japan) (No. 159, January 3rd 1992) (Compressed).pdf" size="377545413" crc="fcebb0cf" md5="3faefc98b1d4d82e3cb110e87ade635c" sha1="732107b5299a7562f20106b6bac807068abbb329"/>
+	</game>
+	<game name="Weekly Famitsu (Japan) (No. 160-161, January 10th-17th 1992)">
+		<description>Weekly Famitsu (Japan) (No. 160-161, January 10th-17th 1992)</description>
+		<rom name="Weekly Famitsu (Japan) (No. 160-161, January 10th-17th 1992) (Compressed).pdf" size="357761871" crc="60b14d87" md5="8f9e041e7c6bf5ef86829998ae921d43" sha1="8b650f8d5691511c21e9dc43fcb894345d3f502b"/>
+	</game>
 	<game name="Weekly Famitsu (Japan) (No. 162, January 24th 1992)">
 		<description>Weekly Famitsu (Japan) (No. 162, January 24th 1992)</description>
 		<rom name="Weekly Famitsu (Japan) (No. 162, January 24th 1992) (Compressed).pdf" size="338985532" crc="9b480cdb" md5="b97402ffaa0e88e424dc3888667a8b4b" sha1="f40493a860cb1f0f08c7b50c71c5f7b16980cc7b"/>
@@ -2201,13 +2211,13 @@
 		<description>Weekly Famitsu (Japan) (No. 210, December 25th 1992)</description>
 		<rom name="Weekly Famitsu (Japan) (No. 210, December 25th 1992) (Compressed).pdf" size="402088040" crc="115ad1f6" md5="35f8cdd30a76be2c592f477ac39e209e" sha1="9e84e5c3e03efa1750850aa6b3bb22e31b229e41"/>
 	</game>
-	<game name="Weekly Famitsu (Japan) (No. 159, January 3rd 1992)">
-		<description>Weekly Famitsu (Japan) (No. 159, January 3rd 1992)</description>
-		<rom name="Weekly Famitsu (Japan) (No. 159, January 3rd 1992) (Compressed).pdf" size="377545413" crc="fcebb0cf" md5="3faefc98b1d4d82e3cb110e87ade635c" sha1="732107b5299a7562f20106b6bac807068abbb329"/>
+	<game name="Weekly Famitsu (Japan) (No. 211, January 1st 1993)">
+		<description>Weekly Famitsu (Japan) (No. 211, January 1st 1993)</description>
+		<rom name="Weekly Famitsu (Japan) (No. 211, January 1st 1993) (Compressed).pdf" size="423799554" crc="869bbb4e" md5="48ddd3cdb275869f5389ef4fb09a7e21" sha1="02a66a4a4549ed49892db64e66259d4c384c064c"/>
 	</game>
-	<game name="Weekly Famitsu (Japan) (No. 160-161, January 10th-17th 1992)">
-		<description>Weekly Famitsu (Japan) (No. 160-161, January 10th-17th 1992)</description>
-		<rom name="Weekly Famitsu (Japan) (No. 160-161, January 10th-17th 1992) (Compressed).pdf" size="357761871" crc="60b14d87" md5="8f9e041e7c6bf5ef86829998ae921d43" sha1="8b650f8d5691511c21e9dc43fcb894345d3f502b"/>
+	<game name="Weekly Famitsu (Japan) (No. 212-213, January 8th-15th 1993)">
+		<description>Weekly Famitsu (Japan) (No. 212-213, January 8th-15th 1993)</description>
+		<rom name="Weekly Famitsu (Japan) (No. 212-213, January 8th-15th 1993) (Compressed).pdf" size="474147533" crc="9abbed44" md5="0aec4d90a65c36762330f9050bb6880c" sha1="9ac01a85ccc0a16436db4d66a8d9c87c6050cff9"/>
 	</game>
 	<game name="Weekly Famitsu (Japan) (No. 214, January 22nd 1993)">
 		<description>Weekly Famitsu (Japan) (No. 214, January 22nd 1993)</description>
@@ -2396,13 +2406,5 @@
 	<game name="Weekly Famitsu (Japan) (No. 263, December 31st 1993)">
 		<description>Weekly Famitsu (Japan) (No. 263, December 31st 1993)</description>
 		<rom name="Weekly Famitsu (Japan) (No. 263, December 31st 1993) (Compressed).pdf" size="443700974" crc="8d6e5285" md5="7b26c95931f5ee6c7a8fa26399ab072e" sha1="0383db1f53691e31faed0f20e7fe31b0197745ce"/>
-	</game>
-	<game name="Weekly Famitsu (Japan) (No. 211, January 1st 1993)">
-		<description>Weekly Famitsu (Japan) (No. 211, January 1st 1993)</description>
-		<rom name="Weekly Famitsu (Japan) (No. 211, January 1st 1993) (Compressed).pdf" size="423799554" crc="869bbb4e" md5="48ddd3cdb275869f5389ef4fb09a7e21" sha1="02a66a4a4549ed49892db64e66259d4c384c064c"/>
-	</game>
-	<game name="Weekly Famitsu (Japan) (No. 212-213, January 8th-15th 1993)">
-		<description>Weekly Famitsu (Japan) (No. 212-213, January 8th-15th 1993)</description>
-		<rom name="Weekly Famitsu (Japan) (No. 212-213, January 8th-15th 1993) (Compressed).pdf" size="474147533" crc="9abbed44" md5="0aec4d90a65c36762330f9050bb6880c" sha1="9ac01a85ccc0a16436db4d66a8d9c87c6050cff9"/>
 	</game>
 </datafile>

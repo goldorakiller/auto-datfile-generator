@@ -1,0 +1,819 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>80</id>
+		<name>LeapFrog - Leapster (Parent-Clone)</name>
+		<description>LeapFrog - Leapster (Parent-Clone)</description>
+		<version>20261205-204713</version>
+		<date>20261205-204713</date>
+		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+	</header>
+	<game name="[BIOS] Leapster - UK (United Kingdom) (v2.1)">
+		<description>[BIOS] Leapster - UK (United Kingdom) (v2.1)</description>
+		<release name="[BIOS] Leapster - UK (United Kingdom) (v2.1)" region="GBR"/>
+		<rom name="[BIOS] Leapster - UK (United Kingdom) (v2.1).bin" size="8388608" crc="b466e14d" md5="182686687284cc3fa93dd56830b60597" sha1="910c234f03e76b7de55b8aa0a0c62fd1daae4910"/>
+	</game>
+	<game name="[BIOS] Leapster - Germany (Germany) (v2.1) [b]" cloneof="[BIOS] Leapster - UK (United Kingdom) (v2.1)">
+		<description>[BIOS] Leapster - Germany (Germany) (v2.1) [b]</description>
+		<release name="[BIOS] Leapster - Germany (Germany) (v2.1) [b]" region="DEU"/>
+		<rom name="[BIOS] Leapster - Germany (Germany) (v2.1) [b].bin" size="8388608" crc="a69ed8ca" md5="0cf62ed5fc2df4cfdd20fe683e5d0356" sha1="e6aacba0c39b1465f344c2b07ff1cbd8a395adac" status="baddump"/>
+	</game>
+	<game name="[BIOS] Leapster - SP (Spain)" cloneof="[BIOS] Leapster - UK (United Kingdom) (v2.1)">
+		<description>[BIOS] Leapster - SP (Spain)</description>
+		<release name="[BIOS] Leapster - SP (Spain)" region="ESP"/>
+		<rom name="[BIOS] Leapster - SP (Spain).bin" size="8388608" crc="b43345e7" md5="8d68e6b6b8e1b3d71649c651802a1c13" sha1="31c27e79568115bf36e5ef668f528e3005054152"/>
+	</game>
+	<game name="[BIOS] Leapster - Universal (World) (v1.5)" cloneof="[BIOS] Leapster - UK (United Kingdom) (v2.1)">
+		<description>[BIOS] Leapster - Universal (World) (v1.5)</description>
+		<release name="[BIOS] Leapster - Universal (World) (v1.5)" region="EUR"/>
+		<release name="[BIOS] Leapster - Universal (World) (v1.5)" region="USA"/>
+		<rom name="[BIOS] Leapster - Universal (World) (v1.5).bin" size="2097152" crc="af05e5a0" md5="2f74bccc291bb45c3b89d0fa75b81efb" sha1="d4468d060543ba7e44785041093bc98bcd9afa07"/>
+	</game>
+	<game name="[BIOS] Leapster - US (USA) (v2.1)" cloneof="[BIOS] Leapster - UK (United Kingdom) (v2.1)">
+		<description>[BIOS] Leapster - US (USA) (v2.1)</description>
+		<release name="[BIOS] Leapster - US (USA) (v2.1)" region="USA"/>
+		<rom name="[BIOS] Leapster - US (USA) (v2.1).bin" size="8388608" crc="9639b3ae" md5="7f3ac4307ea9c1e22450d20157ea9a6f" sha1="002873b782e823c7a8159deed16c78c149f2afab"/>
+	</game>
+	<game name="[BIOS] Leapster L-MAX (World) (v2.2)">
+		<description>[BIOS] Leapster L-MAX (World) (v2.2)</description>
+		<release name="[BIOS] Leapster L-MAX (World) (v2.2)" region="EUR"/>
+		<release name="[BIOS] Leapster L-MAX (World) (v2.2)" region="USA"/>
+		<rom name="[BIOS] Leapster L-MAX (World) (v2.2).bin" size="8388608" crc="e1140475" md5="1007e490ceb212b6f7e37fdaa5d51783" sha1="42089165db67005b6a0180e894ff8f36b97a081e"/>
+	</game>
+	<game name="[BIOS] Leapster L-MAX - US (USA) (v2.1)" cloneof="[BIOS] Leapster L-MAX (World) (v2.2)">
+		<description>[BIOS] Leapster L-MAX - US (USA) (v2.1)</description>
+		<rom name="[BIOS] Leapster L-MAX - US (USA) (v2.1).bin" size="8388608" crc="80bb4e58" md5="24c0515c8a862142363ff6b03cc9594b" sha1="7d8b1c23d08ce76a89cff1112957377c6a1d4b63"/>
+	</game>
+	<game name="[BIOS] Leapster TV - Universal (World) (v2.1.11)">
+		<description>[BIOS] Leapster TV - Universal (World) (v2.1.11)</description>
+		<release name="[BIOS] Leapster TV - Universal (World) (v2.1.11)" region="EUR"/>
+		<release name="[BIOS] Leapster TV - Universal (World) (v2.1.11)" region="USA"/>
+		<rom name="[BIOS] Leapster TV - Universal (World) (v2.1.11).bin" size="2097152" crc="194cc724" md5="5f99459515f13395e04aa2316446d131" sha1="000a79d75c19f2e43532ce0b31f0dca0bed49eab"/>
+	</game>
+	<game name="[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9)">
+		<description>[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9)</description>
+		<release name="[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9)" region="EUR"/>
+		<release name="[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9)" region="USA"/>
+		<rom name="[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9).bin" size="8388608" crc="57bde604" md5="5d777000f84167d84f1d068af71016e0" sha1="4b5eaac1e40bc605eb4cf6d4ad212343334762fd"/>
+	</game>
+	<game name="[BIOS] Leapster2 (USA, Europe) (Connected B5)" cloneof="[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9)">
+		<description>[BIOS] Leapster2 (USA, Europe) (Connected B5)</description>
+		<rom name="[BIOS] Leapster2 (USA, Europe) (Connected B5).bin" size="8388608" crc="4d223022" md5="f0b1f87433bcea87b357a3b770b73cfb" sha1="bdc10ad70aa7641716e16fbea16bd0ef35f6e85e"/>
+	</game>
+	<game name="[BIOS] Leapster2 (USA, Europe) (2x 0.6)" cloneof="[BIOS] Leapster2 (USA, Europe) (2x CIP3 m9)">
+		<description>[BIOS] Leapster2 (USA, Europe) (2x 0.6)</description>
+		<rom name="[BIOS] Leapster2 (USA, Europe) (2x 0.6).bin" size="8388608" crc="fa94d9a7" md5="b4599347ec2b1e41f981f3ca6eef372b" sha1="c5bd84146701dc4a7635b0e37adedb90747adf32"/>
+	</game>
+	<game name="1st Grade (USA)">
+		<description>1st Grade (USA)</description>
+		<release name="1st Grade (USA)" region="USA"/>
+		<rom name="1st Grade (USA).bin" size="8388608" crc="db36283f" md5="1ef7c7c886a9d83a93116b51e9ebdb54" sha1="9f9509313a0ebdac84c2dc02566fedf04ea0eee7"/>
+	</game>
+	<game name="Grundschule 1 (Germany)" cloneof="1st Grade (USA)">
+		<description>Grundschule 1 (Germany)</description>
+		<release name="Grundschule 1 (Germany)" region="DEU"/>
+		<rom name="Grundschule 1 (Germany).bin" size="8388608" crc="6fd44f1a" md5="afb0dec67ae889042ec2200b298e9e70" sha1="fe6e8e1aaf72901820ee99d22dcc40a01d627fac"/>
+	</game>
+	<game name="2nd Grade (USA)">
+		<description>2nd Grade (USA)</description>
+		<release name="2nd Grade (USA)" region="USA"/>
+		<rom name="2nd Grade (USA).bin" size="8388608" crc="597418d4" md5="709c2965fd7a12bc7faf2501f6bd17d2" sha1="b3933dca626e930fa89001fb256b5765e4d0a1f6"/>
+	</game>
+	<game name="Grundschule 2 - Musik in Gefahr (Germany)" cloneof="2nd Grade (USA)">
+		<description>Grundschule 2 - Musik in Gefahr (Germany)</description>
+		<release name="Grundschule 2 - Musik in Gefahr (Germany)" region="DEU"/>
+		<rom name="Grundschule 2 - Musik in Gefahr (Germany).bin" size="8388608" crc="96d30f93" md5="f5f464ac8fac322bf8b47cf9fc43385c" sha1="61dd156ae456a370a021061da9b3a4e33bda371e"/>
+	</game>
+	<game name="Adibou - A la Recherche de Robitoc (France)">
+		<description>Adibou - A la Recherche de Robitoc (France)</description>
+		<release name="Adibou - A la Recherche de Robitoc (France)" region="FRA"/>
+		<rom name="Adibou - A la Recherche de Robitoc (France).bin" size="8388608" crc="b0ba6d76" md5="1ea2903a327963e0dbf99a7f59572dd9" sha1="d5bf632b9c2a7850f9a6e1ce855ac48af366f859" status="verified"/>
+	</game>
+	<game name="America Rock - School House Rock! (USA)">
+		<description>America Rock - School House Rock! (USA)</description>
+		<release name="America Rock - School House Rock! (USA)" region="USA"/>
+		<rom name="America Rock - School House Rock! (USA).bin" size="16777216" crc="f3c31faf" md5="9fc587eaf70edc39c1f8a507891101de" sha1="46479498b98289d947463fda0ea79a434eb96d05"/>
+	</game>
+	<game name="Animal Genius (USA)">
+		<description>Animal Genius (USA)</description>
+		<rom name="Animal Genius (USA).bin" size="8388608" crc="af063ba4" md5="980cede87737b573f146bd672c97920a" sha1="af22fdbb0466e1a078e68fe26752e606b529fcca"/>
+	</game>
+	<game name="Backyardigans, The (USA) (Leapster2 Enhanced)">
+		<description>Backyardigans, The (USA) (Leapster2 Enhanced)</description>
+		<release name="Backyardigans, The (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Backyardigans, The (USA) (Leapster2 Enhanced).bin" size="8388608" crc="de5fb26e" md5="854c1885afd75e4c4dc5b4f7c36dd3aa" sha1="2a1df737ec907d1f1b837f9b58323ee908cb45a9"/>
+	</game>
+	<game name="Backyardigans, The (USA) (Beta) (2005-11-15)" cloneof="Backyardigans, The (USA) (Leapster2 Enhanced)">
+		<description>Backyardigans, The (USA) (Beta) (2005-11-15)</description>
+		<rom name="Backyardigans, The (USA) (Beta) (2005-11-15).bin" size="8388608" crc="7a65fa2b" md5="e21cb013efae633213607c03afe313ed" sha1="7677d8a4d1f493c2aecbdc0fcb6aa1a9ac0736a2"/>
+	</game>
+	<game name="Batman, The - Strength in Numbers (USA, Europe)">
+		<description>Batman, The - Strength in Numbers (USA, Europe)</description>
+		<release name="Batman, The - Strength in Numbers (USA, Europe)" region="EUR"/>
+		<release name="Batman, The - Strength in Numbers (USA, Europe)" region="USA"/>
+		<rom name="Batman, The - Strength in Numbers (USA, Europe).bin" size="8388608" crc="7c934681" md5="a14d052e9174de119454f207318aea24" sha1="8db48ba9caa2f87922cb289520acd97d9931a178"/>
+	</game>
+	<game name="Batman, The - El poder de los numeros (Spain)" cloneof="Batman, The - Strength in Numbers (USA, Europe)">
+		<description>Batman, The - El poder de los numeros (Spain)</description>
+		<release name="Batman, The - El poder de los numeros (Spain)" region="ESP"/>
+		<rom name="Batman, The - El poder de los numeros (Spain).bin" size="8388608" crc="6a7afd1c" md5="add1591747bd97581135309312bde7d6" sha1="3ae1372253b852b2cef8bfd549050b324375bda9"/>
+	</game>
+	<game name="Batman, The - Multipliziere, dividiere und regiere (Germany)" cloneof="Batman, The - Strength in Numbers (USA, Europe)">
+		<description>Batman, The - Multipliziere, dividiere und regiere (Germany)</description>
+		<release name="Batman, The - Multipliziere, dividiere und regiere (Germany)" region="DEU"/>
+		<rom name="Batman, The - Multipliziere, dividiere und regiere (Germany).bin" size="8388608" crc="a0a362aa" md5="c8c3dd43e6280fbda171369142f218e6" sha1="442455a0bf2c3ca4c1084a1e8761eb80a4cd71e2"/>
+	</game>
+	<game name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)" cloneof="Batman, The - Strength in Numbers (USA, Europe)">
+		<description>Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)</description>
+		<rom name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28).bin" size="8388608" crc="7d55d8d4" md5="d9d8a97657551f0c1f3f619000d6db3c" sha1="98162d04baf5fbd30ab88873ad56952eb7067e61"/>
+	</game>
+	<game name="Bratz World - The Jet Set (USA, Europe)">
+		<description>Bratz World - The Jet Set (USA, Europe)</description>
+		<release name="Bratz World - The Jet Set (USA, Europe)" region="EUR"/>
+		<release name="Bratz World - The Jet Set (USA, Europe)" region="USA"/>
+		<rom name="Bratz World - The Jet Set (USA, Europe).bin" size="8388608" crc="5d4f7cd0" md5="b626e79df2ba131110dca921d63f9f80" sha1="7af7c31ed911918f4ceab8394696cb76c42ad2fc"/>
+	</game>
+	<game name="Bratz World - The Jet Set (USA) (Proto) (2003-12-24)" cloneof="Bratz World - The Jet Set (USA, Europe)">
+		<description>Bratz World - The Jet Set (USA) (Proto) (2003-12-24)</description>
+		<rom name="Bratz World - The Jet Set (USA) (Proto) (2003-12-24).bin" size="8388608" crc="abcce1bb" md5="1b08a6c26e477452be32d6e88a1db8e3" sha1="c69a4b5af60c80407325d43c1a66c20f6c1996d6"/>
+	</game>
+	<game name="Cars (USA, Europe)">
+		<description>Cars (USA, Europe)</description>
+		<release name="Cars (USA, Europe)" region="EUR"/>
+		<release name="Cars (USA, Europe)" region="USA"/>
+		<rom name="Cars (USA, Europe).bin" size="8388608" crc="d4a7e5d4" md5="49fdb04f42432a4314b5f6617edca9b9" sha1="c831db237e73e61e863e4f477dcc0298488b3d69"/>
+	</game>
+	<game name="Cars (Germany)" cloneof="Cars (USA, Europe)">
+		<description>Cars (Germany)</description>
+		<release name="Cars (Germany)" region="DEU"/>
+		<rom name="Cars (Germany).bin" size="8388608" crc="c7b62602" md5="a4482a450202da927dda1b6b42ff3c8f" sha1="bbc2b70e588710b2096741046ae3e08095397ee9"/>
+	</game>
+	<game name="Cars (Spain)" cloneof="Cars (USA, Europe)">
+		<description>Cars (Spain)</description>
+		<release name="Cars (Spain)" region="ESP"/>
+		<rom name="Cars (Spain).bin" size="8388608" crc="2a704606" md5="1ff57d46844f6dcc26425c3ab1f50cb5" sha1="069f0e139231a3786472ab139e3d28bb2f2e098e"/>
+	</game>
+	<game name="Cars (France)" cloneof="Cars (USA, Europe)">
+		<description>Cars (France)</description>
+		<release name="Cars (France)" region="FRA"/>
+		<rom name="Cars (France).bin" size="8388608" crc="b6aabb7b" md5="ff1dfccc895528fcfe58129225252b4f" sha1="82cc91536be8c18c10089c4ad85b9a82e63b824b" status="verified"/>
+	</game>
+	<game name="Cars - Supercharged (USA)">
+		<description>Cars - Supercharged (USA)</description>
+		<release name="Cars - Supercharged (USA)" region="USA"/>
+		<rom name="Cars - Supercharged (USA).bin" size="8388608" crc="beca3909" md5="e4a580cb87293282dd5665a52f54919a" sha1="8cda80251d6e45427dba6acbae5dff306eb84d34"/>
+	</game>
+	<game name="Cars - Supercharged (USA) (Beta) (2007-01-10)" cloneof="Cars - Supercharged (USA)">
+		<description>Cars - Supercharged (USA) (Beta) (2007-01-10)</description>
+		<rom name="Cars - Supercharged (USA) (Beta) (2007-01-10).bin" size="8388608" crc="85cace4b" md5="56348e9a87250053898bbc2799c11c6f" sha1="6dd4b18bfbdee230bb7e5dad9fabd532f952b2d6"/>
+	</game>
+	<game name="Cars 2 (USA)">
+		<description>Cars 2 (USA)</description>
+		<rom name="Cars 2 (USA).bin" size="8388608" crc="29af42ba" md5="e15774c0b767079f6b64714c7a3eb92d" sha1="01263c4b6b178599eca818a514f9a668bdf9081d"/>
+	</game>
+	<game name="Clifford - The Big Red Dog - Reading (USA)">
+		<description>Clifford - The Big Red Dog - Reading (USA)</description>
+		<release name="Clifford - The Big Red Dog - Reading (USA)" region="USA"/>
+		<rom name="Clifford - The Big Red Dog - Reading (USA).bin" size="8388608" crc="0134af49" md5="19a127380133e0df5d4c7674c9340436" sha1="29c3e2e9d56aeee09c752776bfd8c096e02b75c5"/>
+	</game>
+	<game name="Cosmic Math (USA)">
+		<description>Cosmic Math (USA)</description>
+		<release name="Cosmic Math (USA)" region="USA"/>
+		<rom name="Cosmic Math (USA).bin" size="4194304" crc="979346d5" md5="80e66f2dae00c05591f2d66fc7e7271a" sha1="ecd8d3f7bae4fea1710ee99c5637224180021dd6" status="verified"/>
+	</game>
+	<game name="Weltraum-Mathe (Germany)" cloneof="Cosmic Math (USA)">
+		<description>Weltraum-Mathe (Germany)</description>
+		<release name="Weltraum-Mathe (Germany)" region="DEU"/>
+		<rom name="Weltraum-Mathe (Germany).bin" size="4194304" crc="75164c8e" md5="4b2d8259be86f94e24962a1c20f214b0" sha1="6bebaef0d3b6f8a1a4b2bb957a00a0cce4ed65a2"/>
+	</game>
+	<game name="Cosmic Math (USA) (v1.1)">
+		<description>Cosmic Math (USA) (v1.1)</description>
+		<release name="Cosmic Math (USA) (v1.1)" region="USA"/>
+		<rom name="Cosmic Math (USA) (v1.1).bin" size="4194304" crc="3531ad05" md5="40bc52a45b349d36b6f5e7f928893aaf" sha1="83a499eec2146a3e8fc796abcda8ab92f8a45eac" status="verified"/>
+	</game>
+	<game name="Crayola Art Adventure (USA)">
+		<description>Crayola Art Adventure (USA)</description>
+		<release name="Crayola Art Adventure (USA)" region="USA"/>
+		<rom name="Crayola Art Adventure (USA).bin" size="8388608" crc="0eec61a7" md5="e051da79d6451d74a98f235ef4cff6a7" sha1="fee48855b67de532f64848dabaf41b6390841060"/>
+	</game>
+	<game name="Creature Create (USA)">
+		<description>Creature Create (USA)</description>
+		<rom name="Creature Create (USA).bin" size="8388608" crc="9f08d02a" md5="bf0e9c00406f1d17e2cf6349d51d336c" sha1="82a408b87ff5df6f17d314af17cd20ff4847b30f"/>
+	</game>
+	<game name="Demo - Herbst 2004 II (Germany)">
+		<description>Demo - Herbst 2004 II (Germany)</description>
+		<release name="Demo - Herbst 2004 II (Germany)" region="DEU"/>
+		<rom name="Demo - Herbst 2004 II (Germany).bin" size="8388608" crc="71062cd7" md5="707a056024348a835d8c915a8fe8788e" sha1="eaf0656d29f61d89b97c6d66e73a2fa7021a92e3"/>
+	</game>
+	<game name="Didou - Dessine-Moi une Aventure ! (France)">
+		<description>Didou - Dessine-Moi une Aventure ! (France)</description>
+		<rom name="Didou - Dessine-Moi une Aventure ! (France).bin" size="8388608" crc="5a66a307" md5="9a80bf94273b9e0848a9292d1d7bafe9" sha1="ac880e02c5ef164a9de918bdd76bc74886b35daf"/>
+	</game>
+	<game name="Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced)">
+		<description>Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="822ca3da" md5="2c8433b2feed80376a8394652524e2df" sha1="ff0ac7f5fded346553e1a4697b45c27fc04ee3fe"/>
+	</game>
+	<game name="Dis pourquoi Kirikou (France)">
+		<description>Dis pourquoi Kirikou (France)</description>
+		<release name="Dis pourquoi Kirikou (France)" region="FRA"/>
+		<rom name="Dis pourquoi Kirikou (France).bin" size="8388608" crc="fdcd1321" md5="fdcd19992dc6f04a07c256667ad2b5da" sha1="fbe422df83608a75f96168f83b32f45b700dacd5"/>
+	</game>
+	<game name="Disney Fairies (USA, Europe) (Leapster2 Enhanced)">
+		<description>Disney Fairies (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Disney Fairies (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Disney Fairies (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Disney Fairies (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="8a605512" md5="9a01faaf2ce3a3809e561130774e04a0" sha1="5f22ab2fd695795267fba88bba19ddea3a2bf9f5"/>
+	</game>
+	<game name="Disney Fairies (Spain)" cloneof="Disney Fairies (USA, Europe) (Leapster2 Enhanced)">
+		<description>Disney Fairies (Spain)</description>
+		<release name="Disney Fairies (Spain)" region="ESP"/>
+		<rom name="Disney Fairies (Spain).bin" size="8388608" crc="d2f560c7" md5="848f8ab2f76caef69a3b89337c395c5a" sha1="7a9a8f78eb245c3b8600b0658f1d1b1fa99e6a5c"/>
+	</game>
+	<game name="Disney Princess (USA) (Leapster2 Enhanced)">
+		<description>Disney Princess (USA) (Leapster2 Enhanced)</description>
+		<release name="Disney Princess (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Disney Princess (USA) (Leapster2 Enhanced).bin" size="8388608" crc="5ccb2ad3" md5="daa80daa4f5e1421acd86781377f459a" sha1="42740f6597f4a2eb878a54ddbf75452a2cca301d"/>
+	</game>
+	<game name="Disney Princesa - La magia de aprender (Spain)" cloneof="Disney Princess (USA) (Leapster2 Enhanced)">
+		<description>Disney Princesa - La magia de aprender (Spain)</description>
+		<release name="Disney Princesa - La magia de aprender (Spain)" region="ESP"/>
+		<rom name="Disney Princesa - La magia de aprender (Spain).bin" size="8388608" crc="5a52d3f0" md5="a96275ecc860141346c141180a41077b" sha1="072353a79c124855c5904137f15e8a84ad622914"/>
+	</game>
+	<game name="Disney Princess (USA)" cloneof="Disney Princess (USA) (Leapster2 Enhanced)">
+		<description>Disney Princess (USA)</description>
+		<rom name="Disney Princess (USA).bin" size="8388608" crc="88e25b03" md5="640879df171e916d6a070a70394c3c84" sha1="45a955f9e0d8cf37d1c4dc500f708bb7aa82320b"/>
+	</game>
+	<game name="Disney Princesse - La magie d'apprendre (France)" cloneof="Disney Princess (USA) (Leapster2 Enhanced)">
+		<description>Disney Princesse - La magie d'apprendre (France)</description>
+		<rom name="Disney Princesse - La magie d'apprendre (France).bin" size="8388608" crc="69eaa1ea" md5="e52909939b7dafd2884616aa851726df" sha1="a7072e5fe5d143ad65fb16ad13bf738b1b43552f" status="verified"/>
+	</game>
+	<game name="Disney Prinzessinnen - Zauberhaftes Lernen (Germany)" cloneof="Disney Princess (USA) (Leapster2 Enhanced)">
+		<description>Disney Prinzessinnen - Zauberhaftes Lernen (Germany)</description>
+		<release name="Disney Prinzessinnen - Zauberhaftes Lernen (Germany)" region="DEU"/>
+		<rom name="Disney Prinzessinnen - Zauberhaftes Lernen (Germany).bin" size="8388608" crc="bb6d5375" md5="0ce1648f2dbbc09660fc8ad7da29f2b9" sha1="743d07ee756b54e2c72bf94da56dd8d18c4cd106"/>
+	</game>
+	<game name="Disney Princess - Enchanted Learning (USA) (Proto) (2004-06-22)">
+		<description>Disney Princess - Enchanted Learning (USA) (Proto) (2004-06-22)</description>
+		<release name="Disney Princess - Enchanted Learning (USA) (Proto) (2004-06-22)" region="USA"/>
+		<rom name="Disney Princess - Enchanted Learning (USA) (Proto) (2004-06-22).bin" size="8388608" crc="8c2fe2e8" md5="dd112e9c0d79e7b339e43ec3946871bc" sha1="e4400ec8d505ff1e8def76757ed3d9251086f176"/>
+	</game>
+	<game name="Disney Princess - Enchanted Learning (USA) (Proto) (2004-05-17)" cloneof="Disney Princess - Enchanted Learning (USA) (Proto) (2004-06-22)">
+		<description>Disney Princess - Enchanted Learning (USA) (Proto) (2004-05-17)</description>
+		<rom name="Disney Princess - Enchanted Learning (USA) (Proto) (2004-05-17).bin" size="8388608" crc="704c4891" md5="b966ea83fa4cebb1c712c576ceb7f748" sha1="1f4ad21809603a6d74573b497850cbfbc8e8e271"/>
+	</game>
+	<game name="Disney Princess - Worlds of Enchantment (USA, Europe) (Leapster2 Enhanced)">
+		<description>Disney Princess - Worlds of Enchantment (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Disney Princess - Worlds of Enchantment (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Disney Princess - Worlds of Enchantment (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Disney Princess - Worlds of Enchantment (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="2465f01d" md5="b7ac2ddec54ecc8ed017488703104237" sha1="d37d7ea21cf8ed01ecf497c3c99185529aee59af"/>
+	</game>
+	<game name="Disney Tangled (USA, Europe)">
+		<description>Disney Tangled (USA, Europe)</description>
+		<release name="Disney Tangled (USA, Europe)" region="EUR"/>
+		<release name="Disney Tangled (USA, Europe)" region="USA"/>
+		<rom name="Disney Tangled (USA, Europe).bin" size="8388608" crc="ce9ce136" md5="9d7e7bdf6154b7318234f1c18afe951c" sha1="c13e3928456323935925a427dd74b55999582f28"/>
+	</game>
+	<game name="Disney-Pixar Collection, The (USA)">
+		<description>Disney-Pixar Collection, The (USA)</description>
+		<release name="Disney-Pixar Collection, The (USA)" region="USA"/>
+		<rom name="Disney-Pixar Collection, The (USA).bin" size="8388608" crc="d8ac1a09" md5="adb89a57d04ab6095d78008a8ea472d9" sha1="bb6ae8a09a69133a116bd6ffc2b2bf23724b6da5"/>
+	</game>
+	<game name="Dora the Explorer - Camping Adventure (USA, Europe) (Leapster2 Enhanced)">
+		<description>Dora the Explorer - Camping Adventure (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Dora the Explorer - Camping Adventure (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Dora the Explorer - Camping Adventure (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Dora the Explorer - Camping Adventure (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="71778536" md5="88abcd634ea6ea6099ad1045bd066626" sha1="9f8c5e02519def049078614dacc76b990e911add" status="verified"/>
+	</game>
+	<game name="Dora the Explorer - Pinata Party! (USA)">
+		<description>Dora the Explorer - Pinata Party! (USA)</description>
+		<release name="Dora the Explorer - Pinata Party! (USA)" region="USA"/>
+		<rom name="Dora the Explorer - Pinata Party! (USA).bin" size="4194304" crc="ea544030" md5="d95be180e093a782d0f87fc32b6e1200" sha1="a9aaf73e5259db303f8bfc39bd6d7b40bddb127f"/>
+	</game>
+	<game name="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)">
+		<description>Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)</description>
+		<release name="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced).bin" size="8388608" crc="74af5d57" md5="e39eb41d8ae8c3025edd46174a5b1cc7" sha1="0436c64cc08089e9ca96b006d54bf00120685e6e" status="verified"/>
+	</game>
+	<game name="Dora - Retter der Wildnis (Germany)" cloneof="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)">
+		<description>Dora - Retter der Wildnis (Germany)</description>
+		<release name="Dora - Retter der Wildnis (Germany)" region="DEU"/>
+		<rom name="Dora - Retter der Wildnis (Germany).bin" size="8388608" crc="242907d4" md5="08bb765ded25461cdad5c87f1254dff6" sha1="262ee3e208fff0fc362bc879416cbdf31bf38304"/>
+	</game>
+	<game name="Dora l'Exploratrice - Au secours des animaux (France)" cloneof="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)">
+		<description>Dora l'Exploratrice - Au secours des animaux (France)</description>
+		<release name="Dora l'Exploratrice - Au secours des animaux (France)" region="FRA"/>
+		<rom name="Dora l'Exploratrice - Au secours des animaux (France).bin" size="8388608" crc="e557c760" md5="aff456f04a8ee5ca09391c7e8e50c7cf" sha1="964150dfd525188a0e8d6bcbc715f9a40e4c6779"/>
+	</game>
+	<game name="Dora l'Exploratrice - Le pont casse (France)" cloneof="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)">
+		<description>Dora l'Exploratrice - Le pont casse (France)</description>
+		<release name="Dora l'Exploratrice - Le pont casse (France)" region="FRA"/>
+		<rom name="Dora l'Exploratrice - Le pont casse (France).bin" size="4194304" crc="b6607eee" md5="452522d167bda0c3aea056f239448dab" sha1="278e89cdc99bdd9284447f31a1fd23de36eb8dca" status="verified"/>
+	</game>
+	<game name="Dora the Explorer - Wildlife Rescue (USA) (Proto) (2003-10-23)" cloneof="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)">
+		<description>Dora the Explorer - Wildlife Rescue (USA) (Proto) (2003-10-23)</description>
+		<rom name="Dora the Explorer - Wildlife Rescue (USA) (Proto) (2003-10-23).bin" size="8388608" crc="2a20cbbb" md5="d4a1c2fe0b957fc1f98d63d42faf1837" sha1="0ba77d84b84db63035688626dd3df6b10a676e17"/>
+	</game>
+	<game name="Dora the Explorer - Wildlife Rescue (USA) (Beta) (L-MAX Enhanced) (2005-02-11) [b]" cloneof="Dora the Explorer - Wildlife Rescue (USA) (L-MAX Enhanced)">
+		<description>Dora the Explorer - Wildlife Rescue (USA) (Beta) (L-MAX Enhanced) (2005-02-11) [b]</description>
+		<rom name="Dora the Explorer - Wildlife Rescue (USA) (Beta) (L-MAX Enhanced) (2005-02-11) [b].bin" size="8218736" crc="dfea2647" md5="0c7c81cbda64026d36c51aac0830e207" sha1="c6e4a704d529e8f5e58b401ddd7a23833d22162f" status="baddump"/>
+	</game>
+	<game name="Finding Nemo (USA, Europe)">
+		<description>Finding Nemo (USA, Europe)</description>
+		<release name="Finding Nemo (USA, Europe)" region="EUR"/>
+		<release name="Finding Nemo (USA, Europe)" region="USA"/>
+		<rom name="Finding Nemo (USA, Europe).bin" size="8388608" crc="1895f946" md5="0ad8e826a2a035bbafd5df091ef06116" sha1="8baf4f44f64d17333a82ce29e59c62e51e45c0c0"/>
+	</game>
+	<game name="Findet Nemo (Germany)" cloneof="Finding Nemo (USA, Europe)">
+		<description>Findet Nemo (Germany)</description>
+		<release name="Findet Nemo (Germany)" region="DEU"/>
+		<rom name="Findet Nemo (Germany).bin" size="8388608" crc="6a5e20ba" md5="87a9a8d635eb2abed1e0e99f050057a9" sha1="984638e1d9b869611de8900d8f5a6a760cd40539"/>
+	</game>
+	<game name="Foster's Home for Imaginary Friends (USA, Europe)">
+		<description>Foster's Home for Imaginary Friends (USA, Europe)</description>
+		<release name="Foster's Home for Imaginary Friends (USA, Europe)" region="EUR"/>
+		<release name="Foster's Home for Imaginary Friends (USA, Europe)" region="USA"/>
+		<rom name="Foster's Home for Imaginary Friends (USA, Europe).bin" size="8388608" crc="e62d1684" md5="0d432a67f354a2ab32c64d194dde1b77" sha1="e43820efe9dbd8dddf6312493a7967c75a29431a"/>
+	</game>
+	<game name="Foster's Home for Imaginary Friends (USA) (Beta) (2007-03-20)" cloneof="Foster's Home for Imaginary Friends (USA, Europe)">
+		<description>Foster's Home for Imaginary Friends (USA) (Beta) (2007-03-20)</description>
+		<rom name="Foster's Home for Imaginary Friends (USA) (Beta) (2007-03-20).bin" size="8388608" crc="7a6813c0" md5="98a1ff78455e784a318261df6960f17c" sha1="5d85114bc0ee58770fe0820ac48c4160a7d82f1d"/>
+	</game>
+	<game name="Get Puzzled! (USA, Europe) (Leapster2 Enhanced)">
+		<description>Get Puzzled! (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Get Puzzled! (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Get Puzzled! (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Get Puzzled! (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="05b608f0" md5="b3cd0c00b0d3b2013f8695379849b121" sha1="04b3181f39e88b6cd47e39a7efb50fa14618ff2c"/>
+	</game>
+	<game name="Go Diego Go! - Animal Rescuer (USA, Europe) (Leapster2 Enhanced)">
+		<description>Go Diego Go! - Animal Rescuer (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Go Diego Go! - Animal Rescuer (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Go Diego Go! - Animal Rescuer (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Go Diego Go! - Animal Rescuer (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="ebbf83a0" md5="77b9f592b47073ce287ae6a0cb5a2587" sha1="2412607b40f8e46881368607b4fe15ecf2f2e9eb"/>
+	</game>
+	<game name="Go Diego Go! - Animal Rescuer (USA, Europe)" cloneof="Go Diego Go! - Animal Rescuer (USA, Europe) (Leapster2 Enhanced)">
+		<description>Go Diego Go! - Animal Rescuer (USA, Europe)</description>
+		<rom name="Go Diego Go! - Animal Rescuer (USA, Europe).bin" size="8388608" crc="dcdd48bd" md5="d656aa9878eb61231282ce0bc4441005" sha1="bf4f0eda3245664094e53f085a831a769e495042"/>
+	</game>
+	<game name="Grammar Rock - School House Rock! (USA)">
+		<description>Grammar Rock - School House Rock! (USA)</description>
+		<release name="Grammar Rock - School House Rock! (USA)" region="USA"/>
+		<rom name="Grammar Rock - School House Rock! (USA).bin" size="16777216" crc="53c9d9b2" md5="fd07b243e0f798e33715be0d452f70f9" sha1="3dc06fcb257cb8a6e7e14c4b1fce078dd41a0bb5"/>
+	</game>
+	<game name="I Spy - Challenger (USA)">
+		<description>I Spy - Challenger (USA)</description>
+		<rom name="I Spy - Challenger (USA).bin" size="8388608" crc="da56181c" md5="5302dacd1849b580c06dab9dc80fb104" sha1="952a3135131b6543b7e6b4f784c7a239cfd6e75a" status="verified"/>
+	</game>
+	<game name="I Spy - Treasure Hunt (USA) (Leapster2 Enhanced)">
+		<description>I Spy - Treasure Hunt (USA) (Leapster2 Enhanced)</description>
+		<release name="I Spy - Treasure Hunt (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="I Spy - Treasure Hunt (USA) (Leapster2 Enhanced).bin" size="8388608" crc="7c716016" md5="9cbf3c15ec62b47be8fabe74691dc7f3" sha1="35512ea5c267f5540cbfa64a4d35ebc54464fd31"/>
+	</game>
+	<game name="Incredibles, The (USA, Europe)">
+		<description>Incredibles, The (USA, Europe)</description>
+		<release name="Incredibles, The (USA, Europe)" region="EUR"/>
+		<release name="Incredibles, The (USA, Europe)" region="USA"/>
+		<rom name="Incredibles, The (USA, Europe).bin" size="8388608" crc="f1d6db36" md5="1699905d010bc5fa1014977a5b88bf70" sha1="ecb356d64b386b8f5a1aa8145995ef5ab0818b31"/>
+	</game>
+	<game name="Incredibles, The (USA) (Proto) (2004-03-22)" cloneof="Incredibles, The (USA, Europe)">
+		<description>Incredibles, The (USA) (Proto) (2004-03-22)</description>
+		<rom name="Incredibles, The (USA) (Proto) (2004-03-22).bin" size="8388608" crc="748faa1d" md5="6337405a1d1efd4c6bd335e628065193" sha1="54df5cd1fbfc28cdc81183e0f73f81d11d02bfd3"/>
+	</game>
+	<game name="Incredibles, The (USA) (Proto) (2004-04-13)" cloneof="Incredibles, The (USA, Europe)">
+		<description>Incredibles, The (USA) (Proto) (2004-04-13)</description>
+		<rom name="Incredibles, The (USA) (Proto) (2004-04-13).bin" size="8388608" crc="ff6f07f1" md5="8c6f51338348ada4172ad8a7d514d06b" sha1="81f13d34b58987a048e0c14d90413887349a208d"/>
+	</game>
+	<game name="Kindergarten (USA)">
+		<description>Kindergarten (USA)</description>
+		<rom name="Kindergarten (USA).bin" size="8388608" crc="db262164" md5="644b433172c8c29ef6ea7bc3d1eec67c" sha1="2ece5050d65d020cce70e220af3c11c9827029ac"/>
+	</game>
+	<game name="Kindergarten (USA) (Beta) (2003-09-09)" cloneof="Kindergarten (USA)">
+		<description>Kindergarten (USA) (Beta) (2003-09-09)</description>
+		<rom name="Kindergarten (USA) (Beta) (2003-09-09).bin" size="8388608" crc="8551c3dd" md5="1c15b205dce5a67f35581997accde8af" sha1="8e91af6e45625734db7ce40fab290469b831cd49"/>
+	</game>
+	<game name="Vorschule (Germany)" cloneof="Kindergarten (USA)">
+		<description>Vorschule (Germany)</description>
+		<release name="Vorschule (Germany)" region="DEU"/>
+		<rom name="Vorschule (Germany).bin" size="8388608" crc="4c5e775e" md5="98cb09fd310a652be3cb436241cfbdf4" sha1="87819e1a95f0d435fc94697423fcfca13f463a34"/>
+	</game>
+	<game name="La riviere des lapins + L'atelier de peinture (France)">
+		<description>La riviere des lapins + L'atelier de peinture (France)</description>
+		<rom name="La riviere des lapins + L'atelier de peinture (France).bin" size="4194304" crc="e8c84241" md5="28b6da8f607d1f82347d148fc8f5701a" sha1="dfdf21c90ce5807459c90d515f28f838effacde6"/>
+	</game>
+	<game name="Lapin Malin - Danse avec les mots (France)">
+		<description>Lapin Malin - Danse avec les mots (France)</description>
+		<release name="Lapin Malin - Danse avec les mots (France)" region="FRA"/>
+		<rom name="Lapin Malin - Danse avec les mots (France).bin" size="8388608" crc="680f3323" md5="ab153f8ff16c06c2caecbb56b28642df" sha1="fc28a2b4e86cbdbf5f3218bd36fb7b72d9bd44d3"/>
+	</game>
+	<game name="Leapster 2 Cartridge 2010 Gaming POP (USA)">
+		<description>Leapster 2 Cartridge 2010 Gaming POP (USA)</description>
+		<release name="Leapster 2 Cartridge 2010 Gaming POP (USA)" region="USA"/>
+		<rom name="Leapster 2 Cartridge 2010 Gaming POP (USA).bin" size="8388608" crc="4a0321b6" md5="974b0e5e64a282024d9034d5a43902e9" sha1="7cc9b9080c54c7789d3df7d3b681e867411a805a"/>
+	</game>
+	<game name="Learning with Leap (USA)">
+		<description>Learning with Leap (USA)</description>
+		<rom name="Learning with Leap (USA).bin" size="8388608" crc="2c1fcf40" md5="33983143ecfb58da16dbd98125fd04c4" sha1="ee9dbfa8aabda493cc2a34dc82b253122fa96c91"/>
+	</game>
+	<game name="Learning with Leap (USA) (Beta) (2003-08-24)" cloneof="Learning with Leap (USA)">
+		<description>Learning with Leap (USA) (Beta) (2003-08-24)</description>
+		<rom name="Learning with Leap (USA) (Beta) (2003-08-24).bin" size="8388608" crc="9c03adb6" md5="1c52bac0806ce3b0af41ab4c49ce646b" sha1="2faf5055b2a198eabc01eb7f2ecaa7ee0ff6e953"/>
+	</game>
+	<game name="Lernen mit Leap (Germany)" cloneof="Learning with Leap (USA)">
+		<description>Lernen mit Leap (Germany)</description>
+		<release name="Lernen mit Leap (Germany)" region="DEU"/>
+		<rom name="Lernen mit Leap (Germany).bin" size="8388608" crc="e1f505e7" md5="881a1af313061cf9da7f55fba42d77ad" sha1="935eb17d3b6f9df2115a12445b3c8c977005481a"/>
+	</game>
+	<game name="Letter Factory (USA)">
+		<description>Letter Factory (USA)</description>
+		<release name="Letter Factory (USA)" region="USA"/>
+		<rom name="Letter Factory (USA).bin" size="16777216" crc="9d1c2f35" md5="6520e5b5214294f7d04d6898f06f471e" sha1="9623c50017499e52458fc23887b24db3649d1d75"/>
+	</game>
+	<game name="Letterpillar (USA)">
+		<description>Letterpillar (USA)</description>
+		<release name="Letterpillar (USA)" region="USA"/>
+		<rom name="Letterpillar (USA).bin" size="4194304" crc="9b86a0fb" md5="d4a7ea99448e6cbef505e60a15fa2f79" sha1="c7d5381205340f85b302342cbe518f20c959a193"/>
+	</game>
+	<game name="Letters on the Loose (USA) (L-MAX Enhanced)">
+		<description>Letters on the Loose (USA) (L-MAX Enhanced)</description>
+		<release name="Letters on the Loose (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Letters on the Loose (USA) (L-MAX Enhanced).bin" size="8388608" crc="b186a3bf" md5="b0c711a699e34c98693f14e615b75105" sha1="10bfa48a7627905bd9ba6af8399f70d35f814ded" status="verified"/>
+	</game>
+	<game name="Madagascar (USA) (L-MAX Enhanced)">
+		<description>Madagascar (USA) (L-MAX Enhanced)</description>
+		<release name="Madagascar (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Madagascar (USA) (L-MAX Enhanced).bin" size="8388608" crc="a9c75d90" md5="ea4f5db8f2a49f1ceba547dd22f3b95e" sha1="3509eb76178a20037fb277d2d0cf062dedbaba47"/>
+	</game>
+	<game name="Math Baseball (USA)">
+		<description>Math Baseball (USA)</description>
+		<release name="Math Baseball (USA)" region="USA"/>
+		<rom name="Math Baseball (USA).bin" size="8388608" crc="fe8bd3fd" md5="966a2dbe2f9f322d31d6c5a5ef22b93f" sha1="83c2cbc82826ba4aa8320463060b203641c86940"/>
+	</game>
+	<game name="Math Missions (USA)">
+		<description>Math Missions (USA)</description>
+		<release name="Math Missions (USA)" region="USA"/>
+		<rom name="Math Missions (USA).bin" size="8388608" crc="7d7fc192" md5="7cfdd15b2fbbfc6d7ccb92fdac46c3c0" sha1="9f94565215d793ab569253949555a0dd7e06b759"/>
+	</game>
+	<game name="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)">
+		<description>Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)</description>
+		<release name="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)" region="EUR"/>
+		<release name="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)" region="USA"/>
+		<rom name="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe).bin" size="8388608" crc="dbb767cc" md5="0c1d266867916e0f85e767d4ec85a5c1" sha1="280b18a8cdf3ae09c5c7b32b8e592a8e2890302c" status="verified"/>
+	</game>
+	<game name="Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany)" cloneof="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)">
+		<description>Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany)</description>
+		<release name="Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany)" region="DEU"/>
+		<rom name="Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany).bin" size="8388608" crc="e58eac06" md5="b24f4d91b9c6cdffc99bc02ceeb28440" sha1="a2f8c6df81fd5f72f6894b153306fd871fd20aac"/>
+	</game>
+	<game name="My Amusement Park (USA) (Leapster2 Enhanced)">
+		<description>My Amusement Park (USA) (Leapster2 Enhanced)</description>
+		<release name="My Amusement Park (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="My Amusement Park (USA) (Leapster2 Enhanced).bin" size="8388608" crc="2fc77c9d" md5="0dd2bcf20b8714d39e3ad82b8a7fa1e2" sha1="266e08439be2c91fbc9942c3620f49459c157fcc"/>
+	</game>
+	<game name="NASCAR (USA) (L-MAX Enhanced)">
+		<description>NASCAR (USA) (L-MAX Enhanced)</description>
+		<release name="NASCAR (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="NASCAR (USA) (L-MAX Enhanced).bin" size="8388608" crc="95c78f34" md5="975df98b12e51354edf44804c5073740" sha1="91619b2f1297b8d07c6122b92b8ff33f6f6c1629" status="verified"/>
+	</game>
+	<game name="Ni Hao, Kai-Lan - Beach Day (USA) (Leapster2 Enhanced)">
+		<description>Ni Hao, Kai-Lan - Beach Day (USA) (Leapster2 Enhanced)</description>
+		<release name="Ni Hao, Kai-Lan - Beach Day (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Ni Hao, Kai-Lan - Beach Day (USA) (Leapster2 Enhanced).bin" size="8388608" crc="365b09bc" md5="3996efda352c02120ed6dc4f42a94cf2" sha1="dae6108eec5498635332113aeccbfa4edfa86dac"/>
+	</game>
+	<game name="Number Raiders (USA) (v1.1)">
+		<description>Number Raiders (USA) (v1.1)</description>
+		<release name="Number Raiders (USA) (v1.1)" region="USA"/>
+		<rom name="Number Raiders (USA) (v1.1).bin" size="4194304" crc="c7ac16a6" md5="45521a868c2fe791cf98bead9225a511" sha1="ad28c2751b4909ddb56abc4a16f71518a383cff1"/>
+	</game>
+	<game name="A la conquete des nombres (France)" cloneof="Number Raiders (USA) (v1.1)">
+		<description>A la conquete des nombres (France)</description>
+		<release name="A la conquete des nombres (France)" region="FRA"/>
+		<rom name="A la conquete des nombres (France).bin" size="4194304" crc="c12334cf" md5="e85d38918b3d4236051dad2242ab7b21" sha1="b601d42a0cca30e3a4595cdd7f4ad24e89b82e41"/>
+	</game>
+	<game name="Number Raiders (USA)" cloneof="Number Raiders (USA) (v1.1)">
+		<description>Number Raiders (USA)</description>
+		<rom name="Number Raiders (USA).bin" size="4194304" crc="0f6d55cf" md5="29b16d22af27f0b6610cd8cddd3da844" sha1="f30e7d55c5222e85aca08819ff613343b91138a4"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)</description>
+		<release name="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced).bin" size="8388608" crc="01f12ce7" md5="208b249718fa89bc74fda25f84ff35ab" sha1="6e468f68b57d93777347d6a2e8ce15b79ccefb7f" status="verified"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.15) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.15) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.15) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="ac5b5c67" md5="fc84da2a2fcac507f2b6bdec5c4a168b" sha1="fa0b636f3270f8d137d7ae0c229b65096a27cde6"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.14) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.14) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.14) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="ff3365d6" md5="891996b9113647a56e36283dfe98c292" sha1="59fd98770dddfd4e015dc62c0c0624523eead980"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.13) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.13) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.13) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="824ebdaf" md5="d337a08a202ff613fa1970177515cd5c" sha1="3fb71911ada51911501a26f70625efc27789c5e4"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.12) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.12) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.12) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="c2ace2dc" md5="c7c993104d004189985f0078c049b2c9" sha1="fa7609b9cfcde9a6bed48ebebbbc9d56394c3fbc"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.11) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.11) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.11) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="38a54c95" md5="094e4bb5e630c850a6e21add22e8628d" sha1="427abdd6cd0318b96ad82950f36bd516330a06d8"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.10) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.10) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.10) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="7b266e03" md5="c587208121b3663960595757883c413b" sha1="16e46a1fdb9a0b01777721d4580c3023a096448d"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.9) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.9) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.9) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="80248fad" md5="3e16388d14250fd9a02f2b8255006f21" sha1="aba07020e29a27cd0e6a708b03498a6b5fb18bdd"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.8) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.8) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.8) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="743ef522" md5="ac614cf3c428323f3d62187f96c3b274" sha1="b869912ddf86f030fd927df21b2d2feaacc63f96"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.7) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.7) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.7) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="5a190d24" md5="90dcca70410eecfeba16427d54a3c25f" sha1="6499280cc5b4ce9c3c48d87e18f39ba887f577da"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.6) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.6) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.6) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="53b187a9" md5="fa382eacc50619281bde8e8ebe166107" sha1="778a456820ed0f056be5ccfe32fade04b79dc5b4"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.5) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.5) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.5) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="885d05e9" md5="6f7bf89cfcfd780119842a866051ce88" sha1="54d632b16bb741038e68fde71faa6b9cf481ee11"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.4) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.4) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.4) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="56153519" md5="3f1acda78525fad562dcf1acff4cdaac" sha1="6afb8287eea7a7281d80f9129184a0319d3d1319"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.3) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.3) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.3) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="a5be41d3" md5="9f91584241400617a86f9f214dfbe53d" sha1="6ea891b9c8f02a5e63edb633147ac1f9d6fa14fd"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.2) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.2) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.2) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="eca07f51" md5="45992887f3b0e30c15b669a1cee48b33" sha1="6f376ad5c3af92b7524cda43d45629ed3f449433"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.1) (Beta) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.1) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.1) (Beta) (L-MAX Enhanced).bin" size="8388608" crc="f1c3b0ed" md5="ae6ede6c3bdc92130fd15b0f4ebf75bc" sha1="ac2eaa7ba52ea779009a48db1c71a67676ab548e"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v2.9) (Alpha) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
+		<description>Numbers on the Run - Counting on Zero (USA) (v2.9) (Alpha) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.9) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="7698b42f" md5="e0dbb791096fc751a94777d6f9ec7a2c" sha1="93bd2ea0b4b197a75ae6959d89c6246650be383c"/>
+	</game>
+	<game name="Oui-Oui - Aventures au Pays des Jouets (France)">
+		<description>Oui-Oui - Aventures au Pays des Jouets (France)</description>
+		<release name="Oui-Oui - Aventures au Pays des Jouets (France)" region="FRA"/>
+		<rom name="Oui-Oui - Aventures au Pays des Jouets (France).bin" size="8388608" crc="24c28bcd" md5="9b701955bf1585474047b19363463397" sha1="f6af3d9629d66d71fcb0acf731bd0295e1142135"/>
+	</game>
+	<game name="OutWit! (USA) (Leapster2 Enhanced)">
+		<description>OutWit! (USA) (Leapster2 Enhanced)</description>
+		<release name="OutWit! (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="OutWit! (USA) (Leapster2 Enhanced).bin" size="8388608" crc="9e69c26a" md5="3545af3111184bd59cb9ebef09b38d33" sha1="395de47ca1e89eb63f4ff316d15da9b0425488d1"/>
+	</game>
+	<game name="Penguins of Madagascar, The - Race for 1st Place (USA, Europe)">
+		<description>Penguins of Madagascar, The - Race for 1st Place (USA, Europe)</description>
+		<release name="Penguins of Madagascar, The - Race for 1st Place (USA, Europe)" region="EUR"/>
+		<release name="Penguins of Madagascar, The - Race for 1st Place (USA, Europe)" region="USA"/>
+		<rom name="Penguins of Madagascar, The - Race for 1st Place (USA, Europe).bin" size="8388608" crc="076ad299" md5="925ce5b316ec99633314739408c66b8b" sha1="bcab8dc869c8e90bb54257fe0a030f4a8599a1b6"/>
+	</game>
+	<game name="Pet Pals (USA) (Leapster2 Enhanced)">
+		<description>Pet Pals (USA) (Leapster2 Enhanced)</description>
+		<release name="Pet Pals (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Pet Pals (USA) (Leapster2 Enhanced).bin" size="8388608" crc="3c428a13" md5="3e1c43b01d55cd7a084f712d33065490" sha1="b90cdd518178849efabf7e3e17bf99072d964fad"/>
+	</game>
+	<game name="Perrito Club - Adopta un nuevo amiguito y aprende! (Spain)" cloneof="Pet Pals (USA) (Leapster2 Enhanced)">
+		<description>Perrito Club - Adopta un nuevo amiguito y aprende! (Spain)</description>
+		<release name="Perrito Club - Adopta un nuevo amiguito y aprende! (Spain)" region="ESP"/>
+		<rom name="Perrito Club - Adopta un nuevo amiguito y aprende! (Spain).bin" size="8388608" crc="b6d630e0" md5="b3d12d091e08692880315a14668fc782" sha1="680508d157425523b8b0da3d99408e68c241acd0"/>
+	</game>
+	<game name="Pet Pals (USA) (Beta) (2006-11-30)" cloneof="Pet Pals (USA) (Leapster2 Enhanced)">
+		<description>Pet Pals (USA) (Beta) (2006-11-30)</description>
+		<rom name="Pet Pals (USA) (Beta) (2006-11-30).bin" size="8388608" crc="21753990" md5="5387d9217dbe75f46701ba66bab59590" sha1="31075e5ff307fb3f23a6590e04e3ad1a7cdfefed"/>
+	</game>
+	<game name="Pet Pals (USA) (Beta) (2006-12-13)" cloneof="Pet Pals (USA) (Leapster2 Enhanced)">
+		<description>Pet Pals (USA) (Beta) (2006-12-13)</description>
+		<rom name="Pet Pals (USA) (Beta) (2006-12-13).bin" size="8388608" crc="1501fe3c" md5="2dc2f09951fe4539c2b4090454184ede" sha1="374df31ef05c0979fc3a97d56a14ffa329ca8174"/>
+	</game>
+	<game name="Phonics - Lesson One (USA)">
+		<description>Phonics - Lesson One (USA)</description>
+		<release name="Phonics - Lesson One (USA)" region="USA"/>
+		<rom name="Phonics - Lesson One (USA).bin" size="8388608" crc="0b83b8fa" md5="77b610875b402e96515e784b22c6634e" sha1="45031621eb42fabd4e8e4f89f76869d7b2214b6d"/>
+	</game>
+	<game name="Ratatouille (USA, Europe) (Leapster2 Enhanced)">
+		<description>Ratatouille (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Ratatouille (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Ratatouille (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Ratatouille (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="d0c4de47" md5="5aefa78627095b536c22cca704e7ff5e" sha1="372c61285eee5c8ce2670d12bedb09150fdaaa45"/>
+	</game>
+	<game name="Ratatouille (Germany)" cloneof="Ratatouille (USA, Europe) (Leapster2 Enhanced)">
+		<description>Ratatouille (Germany)</description>
+		<release name="Ratatouille (Germany)" region="DEU"/>
+		<rom name="Ratatouille (Germany).bin" size="8388608" crc="df729fe7" md5="cdc1d37dd5d4b2eec9899134b1feebf8" sha1="af3c6b80d075f469388395cb065efa8bd6aeeab1"/>
+	</game>
+	<game name="Ratatouille (France)" cloneof="Ratatouille (USA, Europe) (Leapster2 Enhanced)">
+		<description>Ratatouille (France)</description>
+		<release name="Ratatouille (France)" region="FRA"/>
+		<rom name="Ratatouille (France).bin" size="8388608" crc="8f835af7" md5="51a3d6b228a4acaa9774fd54dc5a5004" sha1="f3a67125ac50ce793a80ac2978e4e656b6696642"/>
+	</game>
+	<game name="Reading with Phonics - Mole's Huge Nose (USA, Europe)">
+		<description>Reading with Phonics - Mole's Huge Nose (USA, Europe)</description>
+		<release name="Reading with Phonics - Mole's Huge Nose (USA, Europe)" region="EUR"/>
+		<release name="Reading with Phonics - Mole's Huge Nose (USA, Europe)" region="USA"/>
+		<rom name="Reading with Phonics - Mole's Huge Nose (USA, Europe).bin" size="8388608" crc="2c6e623e" md5="53ea373b21b286de3dd31d535da36afe" sha1="c298181f00109b7f863fdb12b5bd462085c4ff4f"/>
+	</game>
+	<game name="Rock the World (USA) (L-MAX Enhanced)">
+		<description>Rock the World (USA) (L-MAX Enhanced)</description>
+		<release name="Rock the World (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Rock the World (USA) (L-MAX Enhanced).bin" size="8388608" crc="49aab0fe" md5="1447b7dbe204f170b8cf2d3f2e9f44cb" sha1="3310e6cf275edb4ffc7e4cd23e697484439c3e1a" status="verified"/>
+	</game>
+	<game name="ROX (USA) (Proto) (2004-06-17)">
+		<description>ROX (USA) (Proto) (2004-06-17)</description>
+		<release name="ROX (USA) (Proto) (2004-06-17)" region="USA"/>
+		<rom name="ROX (USA) (Proto) (2004-06-17).bin" size="8388608" crc="95da07f0" md5="c05b4820885411e9891eab4940c3525e" sha1="361beb9a6252953d0c55b53081244da60373948b"/>
+	</game>
+	<game name="ROX (USA) (Proto) (2004-06-15)" cloneof="ROX (USA) (Proto) (2004-06-17)">
+		<description>ROX (USA) (Proto) (2004-06-15)</description>
+		<rom name="ROX (USA) (Proto) (2004-06-15).bin" size="8388608" crc="f558b045" md5="a188418c7db1abd7185c7e673b8464cf" sha1="245da42723ef948cc8342dc12044fee39e5c3342"/>
+	</game>
+	<game name="Scooby-Doo! - Maths Times Two! (USA, Europe) (Leapster2 Enhanced)">
+		<description>Scooby-Doo! - Maths Times Two! (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Scooby-Doo! - Maths Times Two! (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Scooby-Doo! - Maths Times Two! (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Scooby-Doo! - Maths Times Two! (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="4cd2c497" md5="369e564d58ff6906592973c6c8a0ab6c" sha1="9f06cb4aba2399464a799910be9df1d5678bb23a"/>
+	</game>
+	<game name="Scooby-Doo! - Spooky Snacks! (USA)">
+		<description>Scooby-Doo! - Spooky Snacks! (USA)</description>
+		<rom name="Scooby-Doo! - Spooky Snacks! (USA).bin" size="4194304" crc="19da3dd8" md5="620bf020a2ec75945914552000f01ea9" sha1="8966d8d1e65ea0f778c9b435de94da793a874efe"/>
+	</game>
+	<game name="Scooby-Doo! - Et les nombres fous ! (France)" cloneof="Scooby-Doo! - Spooky Snacks! (USA)">
+		<description>Scooby-Doo! - Et les nombres fous ! (France)</description>
+		<release name="Scooby-Doo! - Et les nombres fous ! (France)" region="FRA"/>
+		<rom name="Scooby-Doo! - Et les nombres fous ! (France).bin" size="4194304" crc="648e3ee5" md5="3911238eeecb524b275c3a3186e96c13" sha1="b483b8e04a287f3b6c2a80deabfd5812963b413b" status="verified"/>
+	</game>
+	<game name="Sonic X (USA, Europe) (Leapster2 Enhanced)">
+		<description>Sonic X (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Sonic X (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Sonic X (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Sonic X (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="44000e5c" md5="65b358081260ea0edcc216288023a17d" sha1="e37c5a562dac8675553879a96ec86f0b422a47a4"/>
+	</game>
+	<game name="Sonic X (USA)" cloneof="Sonic X (USA, Europe) (Leapster2 Enhanced)">
+		<description>Sonic X (USA)</description>
+		<rom name="Sonic X (USA).bin" size="8388608" crc="a9d2cdbd" md5="21e2227b23062c5f524b02d8e789362e" sha1="e239b209239252f0f6cd2a4c71d2a46a3abfd5eb"/>
+	</game>
+	<game name="Spider-Man - L'affaire des mots mysteres (France)">
+		<description>Spider-Man - L'affaire des mots mysteres (France)</description>
+		<rom name="Spider-Man - L'affaire des mots mysteres (France).bin" size="8388608" crc="cbe0de6f" md5="034a831fb93bf77c6ba9337dc94998e6" sha1="12245cfacd1b67fb4cb0cc176789a5b7c1de698a"/>
+	</game>
+	<game name="Spider-Man - The Case of the Sinister Speller (USA) (L-MAX Enhanced)">
+		<description>Spider-Man - The Case of the Sinister Speller (USA) (L-MAX Enhanced)</description>
+		<release name="Spider-Man - The Case of the Sinister Speller (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Spider-Man - The Case of the Sinister Speller (USA) (L-MAX Enhanced).bin" size="8388608" crc="2eee5925" md5="7fe4524997f87dc232b2e4b81fc1e646" sha1="e5cd4a48d027fef14bbfc1c1304ebe9138353110"/>
+	</game>
+	<game name="Spider-Man - The Case of the Sinister Speller (USA)" cloneof="Spider-Man - The Case of the Sinister Speller (USA) (L-MAX Enhanced)">
+		<description>Spider-Man - The Case of the Sinister Speller (USA)</description>
+		<rom name="Spider-Man - The Case of the Sinister Speller (USA).bin" size="8388608" crc="0ef61cbb" md5="d7a40a84a1427c001787350ec3d969ac" sha1="ff00b91ca8bcd2a5d1ead2c353d6d1c048994d69"/>
+	</game>
+	<game name="Spider-Man - The Case of the Sinister Speller (USA) (Beta) (2004-05-18)" cloneof="Spider-Man - The Case of the Sinister Speller (USA) (L-MAX Enhanced)">
+		<description>Spider-Man - The Case of the Sinister Speller (USA) (Beta) (2004-05-18)</description>
+		<rom name="Spider-Man - The Case of the Sinister Speller (USA) (Beta) (2004-05-18).bin" size="8388608" crc="e792cd2b" md5="38c4f2a7fc21e4452683daa821f871d0" sha1="e305304c8f8ee5bc1b7272a2ad6028fea02f5ba3"/>
+	</game>
+	<game name="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)">
+		<description>SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)</description>
+		<release name="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced).bin" size="8388608" crc="4d893b32" md5="6c01ea794cf327c7679fcc0fa5d801aa" sha1="b108972cbd1408aa395af64ef0760e99cb956d28"/>
+	</game>
+	<game name="Bob L'eponge - Heros d'un jour (France)" cloneof="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)">
+		<description>Bob L'eponge - Heros d'un jour (France)</description>
+		<release name="Bob L'eponge - Heros d'un jour (France)" region="FRA"/>
+		<rom name="Bob L'eponge - Heros d'un jour (France).bin" size="8388608" crc="7ccf1715" md5="bcf5c49c4442cafc428f2799004324b7" sha1="000a2658a787fb56a7b4597b8170a1ee4459bb1d"/>
+	</game>
+	<game name="Spongebob Schwammkopf - Hat alles im Griff (Germany)" cloneof="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)">
+		<description>Spongebob Schwammkopf - Hat alles im Griff (Germany)</description>
+		<release name="Spongebob Schwammkopf - Hat alles im Griff (Germany)" region="DEU"/>
+		<rom name="Spongebob Schwammkopf - Hat alles im Griff (Germany).bin" size="8388608" crc="d11e7c30" md5="5d4ecf0ea13ef52fc7e13238d5f40d56" sha1="71a844d9f38f7bc915e716d3d5485f558e9bffe9"/>
+	</game>
+	<game name="SpongeBob SquarePants - Saves the Day (USA)" cloneof="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)">
+		<description>SpongeBob SquarePants - Saves the Day (USA)</description>
+		<rom name="SpongeBob SquarePants - Saves the Day (USA).bin" size="8388608" crc="0f2ad725" md5="2f17bdf282cc780ba0b424b8387b7943" sha1="258e5b006086a7fd4cfa4460f3008604a5d87e1d" status="verified"/>
+	</game>
+	<game name="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced) (Alt)" cloneof="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)">
+		<description>SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced) (Alt)</description>
+		<rom name="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced) (Alt).bin" size="8388608" crc="e94ae85d" md5="e54ab7535b4ad931d68a9d377f66b6fe" sha1="c22b170fa14cea8398e8ba54f4b63030c77020f6"/>
+	</game>
+	<game name="SpongeBob SquarePants - Saves the Day (Spain) (Proto) (L-MAX) (2006-04-28)" cloneof="SpongeBob SquarePants - Saves the Day (USA) (L-MAX Enhanced)">
+		<description>SpongeBob SquarePants - Saves the Day (Spain) (Proto) (L-MAX) (2006-04-28)</description>
+		<rom name="SpongeBob SquarePants - Saves the Day (Spain) (Proto) (L-MAX) (2006-04-28).bin" size="8247888" crc="a43697bf" md5="ab05368489bd80287f6f1e8a82f8d9d8" sha1="4f620df9df9deab7b8a9cf1377814f3ab9168d80"/>
+	</game>
+	<game name="SpongeBob SquarePants - Through the Wormhole (USA)">
+		<description>SpongeBob SquarePants - Through the Wormhole (USA)</description>
+		<release name="SpongeBob SquarePants - Through the Wormhole (USA)" region="USA"/>
+		<rom name="SpongeBob SquarePants - Through the Wormhole (USA).bin" size="4194304" crc="6b24a3ef" md5="0868871a41b3c62f0a7c82e3dcdf853d" sha1="34dfb9ddef02731440085f3a1dad80654ad29c76"/>
+	</game>
+	<game name="Spongebob Schwammkopf - Zeitreise durch das Wurmloch (Germany)" cloneof="SpongeBob SquarePants - Through the Wormhole (USA)">
+		<description>Spongebob Schwammkopf - Zeitreise durch das Wurmloch (Germany)</description>
+		<release name="Spongebob Schwammkopf - Zeitreise durch das Wurmloch (Germany)" region="DEU"/>
+		<rom name="Spongebob Schwammkopf - Zeitreise durch das Wurmloch (Germany).bin" size="4194304" crc="8761fc61" md5="1e57f52f4d10c8c2c16328671972505d" sha1="90b0e1faf6964ec74643a45b46f0b064ebf9ea8a"/>
+	</game>
+	<game name="SpongeBob SquarePants - Through the Wormhole (USA) (Proto) (2006-11-30)" cloneof="SpongeBob SquarePants - Through the Wormhole (USA)">
+		<description>SpongeBob SquarePants - Through the Wormhole (USA) (Proto) (2006-11-30)</description>
+		<rom name="SpongeBob SquarePants - Through the Wormhole (USA) (Proto) (2006-11-30).bin" size="2097152" crc="c950058f" md5="dd7eb84cfd234f151962cab4fff8e05d" sha1="42c8baaf11d8d7603f0479548576f439a8e78a35"/>
+	</game>
+	<game name="Star Wars - Jedi Math (USA, Europe) (Leapster2 Enhanced)">
+		<description>Star Wars - Jedi Math (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Star Wars - Jedi Math (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Star Wars - Jedi Math (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Star Wars - Jedi Math (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="27000674" md5="2a6dffb610ae6675f54d913ed8b36bdc" sha1="a7e8e63ab74931ad9546aba20755714df572badb"/>
+	</game>
+	<game name="Star Wars - Matematicas Jedi (Spain)" cloneof="Star Wars - Jedi Math (USA, Europe) (Leapster2 Enhanced)">
+		<description>Star Wars - Matematicas Jedi (Spain)</description>
+		<release name="Star Wars - Matematicas Jedi (Spain)" region="ESP"/>
+		<rom name="Star Wars - Matematicas Jedi (Spain).bin" size="8388608" crc="cf835b84" md5="5e6f94dc6dcf3072c5fb85421db09780" sha1="31ab97019d5e1fafa05cdb3a359e3c512a089b01"/>
+	</game>
+	<game name="Star Wars - Jedi Reading (USA, Europe) (Leapster2 Enhanced)">
+		<description>Star Wars - Jedi Reading (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Star Wars - Jedi Reading (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Star Wars - Jedi Reading (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Star Wars - Jedi Reading (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="6239a178" md5="691623a2ff59dcd480cad3027a6c57ab" sha1="55c09dbeaabfd21a12369aefa8eae6b7a8d7c1f3"/>
+	</game>
+	<game name="Story Explorers (USA)">
+		<description>Story Explorers (USA)</description>
+		<release name="Story Explorers (USA)" region="USA"/>
+		<rom name="Story Explorers (USA).bin" size="16777216" crc="9a3bed14" md5="8de6f4b6921a87299c6836aeb49d3efe" sha1="3f7e57d1c0dd8e569df37e1ec197242a13817591"/>
+	</game>
+	<game name="Talking Words Factory (USA) [b]">
+		<description>Talking Words Factory (USA) [b]</description>
+		<rom name="Talking Words Factory (USA) [b].bin" size="16777216" crc="58d08f36" md5="29b8ba5b40b2f926869e52023ee02609" sha1="14932442f9970ff0352e50a72c7e0cb18a64948d" status="baddump"/>
+	</game>
+	<game name="Thomas &amp; Friends - Calling All Engines! (USA)">
+		<description>Thomas &amp; Friends - Calling All Engines! (USA)</description>
+		<rom name="Thomas &amp; Friends - Calling All Engines! (USA).bin" size="8388608" crc="5303d366" md5="5df6c5ec641fb5cda621419945f4664e" sha1="a7a65b5027d742634dd0860d3db44981c2351a05"/>
+	</game>
+	<game name="Top-Secret - Personal Beeswax - Share a Journal with Junie B (USA)">
+		<description>Top-Secret - Personal Beeswax - Share a Journal with Junie B (USA)</description>
+		<release name="Top-Secret - Personal Beeswax - Share a Journal with Junie B (USA)" region="USA"/>
+		<rom name="Top-Secret - Personal Beeswax - Share a Journal with Junie B (USA).bin" size="8388608" crc="78fce75a" md5="895f6ebad935df0430b5f7a5ec80b9f2" sha1="7551e6e68daef057a2170d4dc9500af137ab4821"/>
+	</game>
+	<game name="Toy Story 3 (France)">
+		<description>Toy Story 3 (France)</description>
+		<release name="Toy Story 3 (France)" region="FRA"/>
+		<rom name="Toy Story 3 (France).bin" size="8388608" crc="db3522eb" md5="e49cb0278f2af5ebff45cc1f275e3a7a" sha1="5d546ab6d1f576d917d2d637aca877b8ddd131bd"/>
+	</game>
+	<game name="Toy Story 3 (USA, Europe)" cloneof="Toy Story 3 (France)">
+		<description>Toy Story 3 (USA, Europe)</description>
+		<release name="Toy Story 3 (USA, Europe)" region="EUR"/>
+		<release name="Toy Story 3 (USA, Europe)" region="USA"/>
+		<rom name="Toy Story 3 (USA, Europe).bin" size="8388608" crc="a72c61fd" md5="c492183634bb119a3d07b888b1badea0" sha1="3524a9167e6139101a27fccef4a97ef30dd928fe"/>
+	</game>
+	<game name="Up (USA) (Leapster2 Enhanced)">
+		<description>Up (USA) (Leapster2 Enhanced)</description>
+		<release name="Up (USA) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Up (USA) (Leapster2 Enhanced).bin" size="8388608" crc="1e2a5031" md5="bde80e41be220cf565ae67b4303b9a14" sha1="ab74239918208cc7dfa7377549086b59e6c40818"/>
+	</game>
+	<game name="Up (Spain)" cloneof="Up (USA) (Leapster2 Enhanced)">
+		<description>Up (Spain)</description>
+		<release name="Up (Spain)" region="ESP"/>
+		<rom name="Up (Spain).bin" size="8388608" crc="975a0a85" md5="d996731c6b66112f05e76844ce8ea185" sha1="d89e05c3afb2377efcdddf3099819541c28ee640"/>
+	</game>
+	<game name="Wall-E (USA, Europe) (Leapster2 Enhanced)">
+		<description>Wall-E (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Wall-E (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Wall-E (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Wall-E (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="c71cff35" md5="f8efe217ea86f13cdb4875a324024f10" sha1="ac31af80cf3dedf13ddb94595e2914377f85f819"/>
+	</game>
+	<game name="Wall-E (Germany)" cloneof="Wall-E (USA, Europe) (Leapster2 Enhanced)">
+		<description>Wall-E (Germany)</description>
+		<release name="Wall-E (Germany)" region="DEU"/>
+		<rom name="Wall-E (Germany).bin" size="8388608" crc="ee2c39ea" md5="54817bc68af6dea51e2153071c6f1414" sha1="3606a63fb783ba1e16d0466766dd456eb84b4116"/>
+	</game>
+	<game name="Wall-E (Spain)" cloneof="Wall-E (USA, Europe) (Leapster2 Enhanced)">
+		<description>Wall-E (Spain)</description>
+		<release name="Wall-E (Spain)" region="ESP"/>
+		<rom name="Wall-E (Spain).bin" size="8388608" crc="c10ab3dd" md5="eb9d3fc279af0238185c7907092a510e" sha1="001d00815e42cd01c650d4cce81ea2a9de6d422c"/>
+	</game>
+	<game name="Wall-E (USA) (Proto) (2007-12-20)" cloneof="Wall-E (USA, Europe) (Leapster2 Enhanced)">
+		<description>Wall-E (USA) (Proto) (2007-12-20)</description>
+		<rom name="Wall-E (USA) (Proto) (2007-12-20).bin" size="8388608" crc="2c247582" md5="0a121654f293a476afaf0e9b1a225ab9" sha1="018f2d6e49feea808520514ec10c41375d0fbc22"/>
+	</game>
+	<game name="Wolverine and the X-Men (USA, Europe) (Leapster2 Enhanced)">
+		<description>Wolverine and the X-Men (USA, Europe) (Leapster2 Enhanced)</description>
+		<release name="Wolverine and the X-Men (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
+		<release name="Wolverine and the X-Men (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
+		<rom name="Wolverine and the X-Men (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="67bd4a6a" md5="5379b81c2a76b800198149210d5add6a" sha1="70c35a12e368e19956ff43101f7125f9c5679cb2"/>
+	</game>
+	<game name="Word Chasers (USA)">
+		<description>Word Chasers (USA)</description>
+		<release name="Word Chasers (USA)" region="USA"/>
+		<rom name="Word Chasers (USA).bin" size="4194304" crc="f5a3052a" md5="f7bd76f25baa9affc1f2bbf202df55b4" sha1="9fbc15da1fbec24c8d37aeaf759619cb129d542a"/>
+	</game>
+	<game name="Woerterjaeger (Germany)" cloneof="Word Chasers (USA)">
+		<description>Woerterjaeger (Germany)</description>
+		<release name="Woerterjaeger (Germany)" region="DEU"/>
+		<rom name="Woerterjaeger (Germany).bin" size="4194304" crc="a707de61" md5="e873d6243f82e5df9843f923af5bdf29" sha1="76689979f08d8c585576a138579fcfb147449db5"/>
+	</game>
+</datafile>

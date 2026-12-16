@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>73</id>
 		<name>Sinclair - ZX Spectrum +3 (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20260516-213859</date>
 		<author>1988reload, C. V. Reynolds, Connie</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Action Force - International Heroes (Europe)">
 		<description>Action Force - International Heroes (Europe)</description>
@@ -227,7 +229,7 @@
 	</game>
 	<game name="LED Storm - Lazer Enhanced Destruction (Europe)">
 		<description>LED Storm - Lazer Enhanced Destruction (Europe)</description>
-		<rom name="LED Storm - Lazer Enhanced Destruction (Europe).ipf" size="266892" crc="a861168e" md5="" sha1=""/>
+		<rom name="LED Storm - Lazer Enhanced Destruction (Europe).ipf" size="266892" crc="a861168e"/>
 	</game>
 	<game name="Light Corridor, The (Europe)">
 		<description>Light Corridor, The (Europe)</description>
@@ -367,7 +369,7 @@
 	</game>
 	<game name="Rock Star Ate My Hamster (Europe)">
 		<description>Rock Star Ate My Hamster (Europe)</description>
-		<rom name="Rock Star Ate My Hamster (Europe).ipf" size="234180" crc="7cbd3549" md5="" sha1=""/>
+		<rom name="Rock Star Ate My Hamster (Europe).ipf" size="234180" crc="7cbd3549"/>
 	</game>
 	<game name="Rolling Thunder (Europe)">
 		<description>Rolling Thunder (Europe)</description>
@@ -487,7 +489,7 @@
 	</game>
 	<game name="Tiger Road (Europe)">
 		<description>Tiger Road (Europe)</description>
-		<rom name="Tiger Road (Europe).ipf" size="266892" crc="f47981e2" md5="" sha1=""/>
+		<rom name="Tiger Road (Europe).ipf" size="266892" crc="f47981e2"/>
 	</game>
 	<game name="Total Recall (Europe) (Guild Home Video Advert)">
 		<description>Total Recall (Europe) (Guild Home Video Advert)</description>

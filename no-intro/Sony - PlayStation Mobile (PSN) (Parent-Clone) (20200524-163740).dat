@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>141</id>
 		<name>Sony - PlayStation Mobile (PSN) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20200524-163740</date>
 		<author>Landcross, norkmetnoil577</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="0War (Japan) (En,Ja) (v1.00)">
 		<description>0War (Japan) (En,Ja) (v1.00)</description>
@@ -1229,13 +1231,13 @@
 		<description>Dong (USA) (v1.03)</description>
 		<rom name="NPNA00170_00.pkg" size="3237136" crc="75df828a" md5="489567d124c929a41bb4fc467cfe9919" sha1="d72d72900f0b9f7767490dbf0f1ec90bda9848fa"/>
 	</game>
-	<game name="DOOXDOO (Europe) (v1.00)">
-		<description>DOOXDOO (Europe) (v1.00)</description>
-		<rom name="NPOA00108_00.pkg" size="10243584" crc="850b83f7" md5="580082d733ec2180a21b382c34c63498" sha1="dfdb848f875535a5ecad4e3c1de3db62ad82168a"/>
-	</game>
 	<game name="DOOXDOO (Europe) (v1.24)">
 		<description>DOOXDOO (Europe) (v1.24)</description>
 		<rom name="NPOA00108_00.pkg" size="38992800" crc="affe3804" md5="387c7ba82a6e85be008e7bbda532aec6" sha1="3444cc94155441fa44dbca12dad3cd818ae03ffc"/>
+	</game>
+	<game name="DOOXDOO (Europe) (v1.00)">
+		<description>DOOXDOO (Europe) (v1.00)</description>
+		<rom name="NPOA00108_00.pkg" size="10243584" crc="850b83f7" md5="580082d733ec2180a21b382c34c63498" sha1="dfdb848f875535a5ecad4e3c1de3db62ad82168a"/>
 	</game>
 	<game name="Dot Maker (Japan) (v1.01)">
 		<description>Dot Maker (Japan) (v1.01)</description>
@@ -2021,10 +2023,6 @@
 		<description>Haunt the House - Terrortown (Europe) (v1.07)</description>
 		<rom name="NPOA00031_00.pkg" size="49934128" crc="6f6bf25c" md5="35549c35523074f78fed0f27a36ce3cf" sha1="ceb74a74b97a621dac3f663fd2e413d763b770e6"/>
 	</game>
-	<game name="Healer Only Lives Twice, A (Japan) (v1.00)">
-		<description>Healer Only Lives Twice, A (Japan) (v1.00)</description>
-		<rom name="NPPA00272_00.pkg" size="28035904" crc="46d64475" md5="9d3062fd5ff0e0f27993ee92c4beb7cd" sha1="73f8f24c17bacdc42d6cacffd02829d4bf2da1e9"/>
-	</game>
 	<game name="Healer Only Lives Twice, A (Japan) (v1.10)">
 		<description>Healer Only Lives Twice, A (Japan) (v1.10)</description>
 		<rom name="NPPA00272_00.pkg" size="28038848" crc="c152828e" md5="c86fcb722ec1c8fe587c7e551db5b7d5" sha1="d732b7158ad821277b9f3b674f1ebed23d5f2557"/>
@@ -2036,6 +2034,10 @@
 	<game name="Healer Only Lives Twice, A (Japan) (v1.21)">
 		<description>Healer Only Lives Twice, A (Japan) (v1.21)</description>
 		<rom name="NPPA00272_00.pkg" size="35221344" crc="c373b7df" md5="9227d67abd7d05a3e7091a4951fe3edd" sha1="83d4e393acf00e5b192e63b6aea55831fb87b341"/>
+	</game>
+	<game name="Healer Only Lives Twice, A (Japan) (v1.00)">
+		<description>Healer Only Lives Twice, A (Japan) (v1.00)</description>
+		<rom name="NPPA00272_00.pkg" size="28035904" crc="46d64475" md5="9d3062fd5ff0e0f27993ee92c4beb7cd" sha1="73f8f24c17bacdc42d6cacffd02829d4bf2da1e9"/>
 	</game>
 	<game name="Heavy Truck Speed Racing (Europe) (v1.00) (Unity)">
 		<description>Heavy Truck Speed Racing (Europe) (v1.00) (Unity)</description>
@@ -2409,10 +2411,6 @@
 		<description>Lead Robits (Japan) (v1.00) (Unity)</description>
 		<rom name="NPPA00291_00.pkg" size="145916656" crc="fc140770" md5="0197125bace767a481ec78688a966732" sha1="06c17173bc3f8391b78760541449754555c21e8c"/>
 	</game>
-	<game name="Lemmings (Europe) (En,Fr,De,Es,It) (v1.00)">
-		<description>Lemmings (Europe) (En,Fr,De,Es,It) (v1.00)</description>
-		<rom name="NPOA00025_00.pkg" size="142437584" crc="81751e9f" md5="9664f70d04cf3faa3752717a90c5c8ae" sha1="aa5bc3ad94602cbc5ff422b077189a657091660d"/>
-	</game>
 	<game name="Lemmings (Europe) (En,Fr,De,Es,It) (v1.50)">
 		<description>Lemmings (Europe) (En,Fr,De,Es,It) (v1.50)</description>
 		<rom name="NPOA00025_00.pkg" size="142581360" crc="5983ddfd" md5="cc4a583117b8d65b34f5080ce60c79cb" sha1="91199ef2894742768e260c865e43769baa94720b"/>
@@ -2424,6 +2422,10 @@
 	<game name="Lemmings (Europe) (En,Fr,De,Es,It) (v1.70)">
 		<description>Lemmings (Europe) (En,Fr,De,Es,It) (v1.70)</description>
 		<rom name="NPOA00025_00.pkg" size="143595632" crc="e9a7b73f" md5="7c228add125387c3cdf477d94ff300bc" sha1="08b20e2cca1268ad1420f9679986b62db5940279"/>
+	</game>
+	<game name="Lemmings (Europe) (En,Fr,De,Es,It) (v1.00)">
+		<description>Lemmings (Europe) (En,Fr,De,Es,It) (v1.00)</description>
+		<rom name="NPOA00025_00.pkg" size="142437584" crc="81751e9f" md5="9664f70d04cf3faa3752717a90c5c8ae" sha1="aa5bc3ad94602cbc5ff422b077189a657091660d"/>
 	</game>
 	<game name="Life Born (Japan) (v1.00)">
 		<description>Life Born (Japan) (v1.00)</description>
@@ -2905,13 +2907,13 @@
 		<description>Night Riders, 3D Arcade Racing (Europe) (v1.03)</description>
 		<rom name="NPOA00138_00.pkg" size="7537408" crc="e427163c" md5="ae6fe5fd925084ad6ad2a76589397aec" sha1="14881879818692922eb9e1cd728c460debd26c14"/>
 	</game>
-	<game name="Ninja Insect (Japan) (En,Ja) (v1.00)">
-		<description>Ninja Insect (Japan) (En,Ja) (v1.00)</description>
-		<rom name="NPPA00166_00.pkg" size="10646576" crc="705d11b6" md5="64070a86385d6bf35d2f9b45a4e2dd69" sha1="79e34c51e387bb0a778e29f3314811375112ed5d"/>
-	</game>
 	<game name="Ninja Insect (Japan) (En,Ja) (v2.00)">
 		<description>Ninja Insect (Japan) (En,Ja) (v2.00)</description>
 		<rom name="NPPA00166_00.pkg" size="10646576" crc="597a634e" md5="f0cba25fc2ceb7f13f0e27f24c4ded00" sha1="82a6045b14575178f36a333fc2b3ba8fff3eb994"/>
+	</game>
+	<game name="Ninja Insect (Japan) (En,Ja) (v1.00)">
+		<description>Ninja Insect (Japan) (En,Ja) (v1.00)</description>
+		<rom name="NPPA00166_00.pkg" size="10646576" crc="705d11b6" md5="64070a86385d6bf35d2f9b45a4e2dd69" sha1="79e34c51e387bb0a778e29f3314811375112ed5d"/>
 	</game>
 	<game name="NotepadDX (Japan) (En,Ja,De) (v1.00)">
 		<description>NotepadDX (Japan) (En,Ja,De) (v1.00)</description>
@@ -3029,13 +3031,13 @@
 		<description>On Call (Europe) (v1.05) (Unity)</description>
 		<rom name="NPOA00184_00.pkg" size="165514288" crc="c9335a11" md5="d5adaeb147cb6e8d3532ee485188dff0" sha1="c81f502d25611d97a2413729219bf2b8df53a705"/>
 	</game>
-	<game name="One Image Viewer (Japan) (v1.00)">
-		<description>One Image Viewer (Japan) (v1.00)</description>
-		<rom name="NPPA00205_00.pkg" size="14863888" crc="4dd31647" md5="3f2b3a6191779ce55e2457ef4c4e2765" sha1="b049dce55c06f050d667b055f25439e875d15996"/>
-	</game>
 	<game name="One Image Viewer (Japan) (v2.00)">
 		<description>One Image Viewer (Japan) (v2.00)</description>
 		<rom name="NPPA00205_00.pkg" size="3228064" crc="5f6f995b" md5="5c7821f59bedbced1135e8ae070e7e72" sha1="74f50415cd8abcbe97f65dffcd9d759f334a1a44"/>
+	</game>
+	<game name="One Image Viewer (Japan) (v1.00)">
+		<description>One Image Viewer (Japan) (v1.00)</description>
+		<rom name="NPPA00205_00.pkg" size="14863888" crc="4dd31647" md5="3f2b3a6191779ce55e2457ef4c4e2765" sha1="b049dce55c06f050d667b055f25439e875d15996"/>
 	</game>
 	<game name="Orc Slayer Portable (Europe) (v1.00) (Unity)">
 		<description>Orc Slayer Portable (Europe) (v1.00) (Unity)</description>
@@ -3181,10 +3183,6 @@
 		<description>Pocket Farm (USA) (v1.01)</description>
 		<rom name="NPNA00107_00.pkg" size="23042832" crc="d09652cd" md5="9e58c0badcd8dfe1c28c5764e2f6607d" sha1="6557ba6ec0c13ef06cb18f61537ef2c2ad867d4e"/>
 	</game>
-	<game name="PocketDefense (Japan) (v1.00) (Unity)">
-		<description>PocketDefense (Japan) (v1.00) (Unity)</description>
-		<rom name="NPPA00193_00.pkg" size="47896096" crc="f73a3aa5" md5="a6bbfbb23181ad1cd7c7ac42fe05ea01" sha1="bec2ecd32166a6ce37dcd64c7e9d55f914616b2f"/>
-	</game>
 	<game name="PocketDefense (Japan) (v1.01) (Unity)">
 		<description>PocketDefense (Japan) (v1.01) (Unity)</description>
 		<rom name="NPPA00193_00.pkg" size="61232320" crc="de83256f" md5="62a4d2adef8dbc7cbc491e8befaec079" sha1="88f37bb8f43732bf43d62523b8f5489f32355aa8"/>
@@ -3208,6 +3206,10 @@
 	<game name="PocketDefense (Japan) (v2.03) (Unity)">
 		<description>PocketDefense (Japan) (v2.03) (Unity)</description>
 		<rom name="NPPA00193_00.pkg" size="80126720" crc="7934c844" md5="910b012d8d69699d5554c4b404b9e19e" sha1="cbb68c4fdd844780b6ba4b4ba18b83e5982d0235"/>
+	</game>
+	<game name="PocketDefense (Japan) (v1.00) (Unity)">
+		<description>PocketDefense (Japan) (v1.00) (Unity)</description>
+		<rom name="NPPA00193_00.pkg" size="47896096" crc="f73a3aa5" md5="a6bbfbb23181ad1cd7c7ac42fe05ea01" sha1="bec2ecd32166a6ce37dcd64c7e9d55f914616b2f"/>
 	</game>
 	<game name="PocketDefense2 (Japan) (v1.00) (Unity)">
 		<description>PocketDefense2 (Japan) (v1.00) (Unity)</description>
@@ -3345,10 +3347,6 @@
 		<description>Racing Line (Europe) (v1.00) (Unity)</description>
 		<rom name="NPOA00249_00.pkg" size="350792112" crc="af591b17" md5="27478bb48aea3ba9dfd4741ed84cfa84" sha1="e1bfbef2bd42d414ddd8c66d35f69085656acbd0"/>
 	</game>
-	<game name="Radiant Flux (Europe) (v1.00)">
-		<description>Radiant Flux (Europe) (v1.00)</description>
-		<rom name="NPOA00102_00.pkg" size="9594288" crc="d0b63e71" md5="798e4a65fea44bda1d2fe7001a771ec1" sha1="51b975429652d60c7298a8ef7bd1c93a852d0c83"/>
-	</game>
 	<game name="Radiant Flux (Europe) (v1.50)">
 		<description>Radiant Flux (Europe) (v1.50)</description>
 		<rom name="NPOA00102_00.pkg" size="9603888" crc="0bdd86a7" md5="65e9731ef68455181814d653cdcce5be" sha1="17dbceb0693e107487b9b866e6eae23488a3da51"/>
@@ -3360,6 +3358,10 @@
 	<game name="Radiant Flux (Europe) (v1.81)">
 		<description>Radiant Flux (Europe) (v1.81)</description>
 		<rom name="NPOA00102_00.pkg" size="9613760" crc="a21e862f" md5="ca7792da257458783a3811487d2ebe78" sha1="7fc7acdec6a060b4ce10094a0634b446fdd309d3"/>
+	</game>
+	<game name="Radiant Flux (Europe) (v1.00)">
+		<description>Radiant Flux (Europe) (v1.00)</description>
+		<rom name="NPOA00102_00.pkg" size="9594288" crc="d0b63e71" md5="798e4a65fea44bda1d2fe7001a771ec1" sha1="51b975429652d60c7298a8ef7bd1c93a852d0c83"/>
 	</game>
 	<game name="Raina (Japan) (v1.00)">
 		<description>Raina (Japan) (v1.00)</description>
@@ -3609,13 +3611,13 @@
 		<description>Selfish Angel Said, Save the World (Japan) (v1.00) (Unity)</description>
 		<rom name="NPPA00287_00.pkg" size="784767920" crc="dab23ddd" md5="af80a4c9ab95d145ee73026418ffa8c6" sha1="20731afddade90d55075bc198b2cc0b1c624ad8a"/>
 	</game>
-	<game name="Seraphim (USA) (v1.00) (Unity)">
-		<description>Seraphim (USA) (v1.00) (Unity)</description>
-		<rom name="NPNA00182_00.pkg" size="41877744" crc="2da3e11c" md5="9cf75262522e3c96b75bdf97bbfa5459" sha1="2a0158530ce421e0ac520c884c533d56384bacd7"/>
-	</game>
 	<game name="Seraphim (USA) (v2.00) (Unity)">
 		<description>Seraphim (USA) (v2.00) (Unity)</description>
 		<rom name="NPNA00182_00.pkg" size="40797536" crc="5911a24c" md5="252d6b7d27cc5cf0ec0207a13b42da4e" sha1="50916f14440bbb2003e7bb4f88db0b8087efc5bb"/>
+	</game>
+	<game name="Seraphim (USA) (v1.00) (Unity)">
+		<description>Seraphim (USA) (v1.00) (Unity)</description>
+		<rom name="NPNA00182_00.pkg" size="41877744" crc="2da3e11c" md5="9cf75262522e3c96b75bdf97bbfa5459" sha1="2a0158530ce421e0ac520c884c533d56384bacd7"/>
 	</game>
 	<game name="Setp Seq (Japan) (v1.00) (Unity)">
 		<description>Setp Seq (Japan) (v1.00) (Unity)</description>

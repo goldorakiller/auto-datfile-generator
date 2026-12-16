@@ -8,20 +8,20 @@
 		<date>20261012-143535</date>
 		<author>Arctic Circle System, C. V. Reynolds, chillerecke, DeriLoko3, Hiccup, hking0036, niemand, norkmetnoil577, NovaAurora, relax</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="8MDACS Test Program (World) (Program)">
 		<description>8MDACS Test Program (World) (Program)</description>
 		<rom name="8MDACS Test Program (World) (Program).gba" size="16696" crc="32784806" md5="0a7dd6097cfa8a4eca2d8045b7475f7e" sha1="e395b06d3becba887b76d900cc02dd135c6cf00d"/>
 	</game>
-	<game name="Animal Crossing - Balloon Fight (Japan) (En)">
-		<description>Animal Crossing - Balloon Fight (Japan) (En)</description>
-		<rom name="Animal Crossing - Balloon Fight (Japan) (En).gba" size="34952" crc="2f5f2cfa" md5="de5fca896b4330100abeb04bc55c6eb9" sha1="647c9ae66e33ab63bf29b63da4a4e0e32c65c173" status="verified"/>
-	</game>
 	<game name="Animal Crossing - Balloon Fight (USA, Europe)">
 		<description>Animal Crossing - Balloon Fight (USA, Europe)</description>
 		<rom name="Animal Crossing - Balloon Fight (USA, Europe).gba" size="34764" crc="aecd98cd" md5="62c26ddf7579b5179b2a67073bc7e4a4" sha1="35a417a1a8443f85013e56b7bff9dce30797307a" status="verified"/>
+	</game>
+	<game name="Animal Crossing - Balloon Fight (Japan) (En)">
+		<description>Animal Crossing - Balloon Fight (Japan) (En)</description>
+		<rom name="Animal Crossing - Balloon Fight (Japan) (En).gba" size="34952" crc="2f5f2cfa" md5="de5fca896b4330100abeb04bc55c6eb9" sha1="647c9ae66e33ab63bf29b63da4a4e0e32c65c173" status="verified"/>
 	</game>
 	<game name="Animal Crossing - Baseball (USA, Europe)">
 		<description>Animal Crossing - Baseball (USA, Europe)</description>
@@ -31,37 +31,37 @@
 		<description>Animal Crossing - Baseball (Japan) (En)</description>
 		<rom name="Animal Crossing - Baseball (Japan) (En).gba" size="35944" crc="beb85708" md5="071f67b9021fff63ecac133c8c5b850b" sha1="a7b4cc200ce02e2a7f54458ae28bfd36fadf01ae" status="verified"/>
 	</game>
-	<game name="Animal Crossing - Clu Clu Land (Japan) (En)">
-		<description>Animal Crossing - Clu Clu Land (Japan) (En)</description>
-		<rom name="Animal Crossing - Clu Clu Land (Japan) (En).gba" size="35160" crc="b2cfd55e" md5="4844ef31d108f6bc780e6799035848f0" sha1="c7f54a6ababcf19a97c48a5f63396c71bb7e0e1a" status="verified"/>
-	</game>
 	<game name="Animal Crossing - Clu Clu Land (USA, Europe)">
 		<description>Animal Crossing - Clu Clu Land (USA, Europe)</description>
 		<rom name="Animal Crossing - Clu Clu Land (USA, Europe).gba" size="34972" crc="cb7e10af" md5="594b8e60e9406a570c9990e9bbc4340f" sha1="36e11bc92fcbf426bf2f0eef62e884c36ae9d8c8" status="verified"/>
 	</game>
-	<game name="Animal Crossing - Donkey Kong (Japan) (En)">
-		<description>Animal Crossing - Donkey Kong (Japan) (En)</description>
-		<rom name="Animal Crossing - Donkey Kong (Japan) (En).gba" size="35096" crc="07eae8cd" md5="cc9266b9cc4c743582ff42fae7ca70a7" sha1="488a28e5ae27e348a9177d3e79e0d0f790c09333" status="verified"/>
+	<game name="Animal Crossing - Clu Clu Land (Japan) (En)">
+		<description>Animal Crossing - Clu Clu Land (Japan) (En)</description>
+		<rom name="Animal Crossing - Clu Clu Land (Japan) (En).gba" size="35160" crc="b2cfd55e" md5="4844ef31d108f6bc780e6799035848f0" sha1="c7f54a6ababcf19a97c48a5f63396c71bb7e0e1a" status="verified"/>
 	</game>
 	<game name="Animal Crossing - Donkey Kong (USA, Europe)">
 		<description>Animal Crossing - Donkey Kong (USA, Europe)</description>
 		<rom name="Animal Crossing - Donkey Kong (USA, Europe).gba" size="34908" crc="4b31dce1" md5="aa6bdfc4fce58b19d1a8a9f2f11042d9" sha1="b6ff00168e929b3f61e95f5464ead21cf0d985db" status="verified"/>
 	</game>
-	<game name="Animal Crossing - Donkey Kong 3 (Japan) (En)">
-		<description>Animal Crossing - Donkey Kong 3 (Japan) (En)</description>
-		<rom name="Animal Crossing - Donkey Kong 3 (Japan) (En).gba" size="35640" crc="915d8f9f" md5="b72ba1a4ec58532cbf8ad4253d38b629" sha1="1d608f779fa7403c880121245c2a749667de4d5e" status="verified"/>
+	<game name="Animal Crossing - Donkey Kong (Japan) (En)">
+		<description>Animal Crossing - Donkey Kong (Japan) (En)</description>
+		<rom name="Animal Crossing - Donkey Kong (Japan) (En).gba" size="35096" crc="07eae8cd" md5="cc9266b9cc4c743582ff42fae7ca70a7" sha1="488a28e5ae27e348a9177d3e79e0d0f790c09333" status="verified"/>
 	</game>
 	<game name="Animal Crossing - Donkey Kong 3 (USA, Europe)">
 		<description>Animal Crossing - Donkey Kong 3 (USA, Europe)</description>
 		<rom name="Animal Crossing - Donkey Kong 3 (USA, Europe).gba" size="35452" crc="060ce560" md5="a7b95f64a01e7cc18968b1c501741414" sha1="eb6dd9ce3ea488b8c3eca602369d4d648d0052d2" status="verified"/>
 	</game>
-	<game name="Animal Crossing - Donkey Kong Jr. (Japan) (En)">
-		<description>Animal Crossing - Donkey Kong Jr. (Japan) (En)</description>
-		<rom name="Animal Crossing - Donkey Kong Jr. (Japan) (En).gba" size="35832" crc="4074cc86" md5="0408d697135af9dc1fc3fa4ba6a3214f" sha1="e651aa1d48680488cca00ce3716b5d3ab3fc7deb" status="verified"/>
+	<game name="Animal Crossing - Donkey Kong 3 (Japan) (En)">
+		<description>Animal Crossing - Donkey Kong 3 (Japan) (En)</description>
+		<rom name="Animal Crossing - Donkey Kong 3 (Japan) (En).gba" size="35640" crc="915d8f9f" md5="b72ba1a4ec58532cbf8ad4253d38b629" sha1="1d608f779fa7403c880121245c2a749667de4d5e" status="verified"/>
 	</game>
 	<game name="Animal Crossing - Donkey Kong Jr. (USA, Europe)">
 		<description>Animal Crossing - Donkey Kong Jr. (USA, Europe)</description>
 		<rom name="Animal Crossing - Donkey Kong Jr. (USA, Europe).gba" size="35644" crc="66035612" md5="ee8a23328607687b50a6706c7fdfc2e1" sha1="4f24678f518f6a4fe21ab99087b55c941f2412be" status="verified"/>
+	</game>
+	<game name="Animal Crossing - Donkey Kong Jr. (Japan) (En)">
+		<description>Animal Crossing - Donkey Kong Jr. (Japan) (En)</description>
+		<rom name="Animal Crossing - Donkey Kong Jr. (Japan) (En).gba" size="35832" crc="4074cc86" md5="0408d697135af9dc1fc3fa4ba6a3214f" sha1="e651aa1d48680488cca00ce3716b5d3ab3fc7deb" status="verified"/>
 	</game>
 	<game name="Animal Crossing - Donkey Kong Jr. Math (USA, Europe)">
 		<description>Animal Crossing - Donkey Kong Jr. Math (USA, Europe)</description>
@@ -79,13 +79,13 @@
 		<description>Animal Crossing - Excitebike (Japan) (En)</description>
 		<rom name="Animal Crossing - Excitebike (Japan) (En).gba" size="36632" crc="724a3929" md5="32906861e6ec9bd38012adf7ce38cc05" sha1="b2625f02b5951db918a428076867e36230f7f471" status="verified"/>
 	</game>
-	<game name="Animal Crossing - Golf (Japan) (En)">
-		<description>Animal Crossing - Golf (Japan) (En)</description>
-		<rom name="Animal Crossing - Golf (Japan) (En).gba" size="35288" crc="ef00f27b" md5="ee576f6e1aa0a75536db8577d408f3af" sha1="c4d96d8f1d232f4922f1838ea94f88f3fe707363" status="verified"/>
-	</game>
 	<game name="Animal Crossing - Golf (USA, Europe)">
 		<description>Animal Crossing - Golf (USA, Europe)</description>
 		<rom name="Animal Crossing - Golf (USA, Europe).gba" size="35100" crc="c83c01ce" md5="f92aeb4bc274cb08c2eabe9dd3aadcb4" sha1="5df38015ca8f3a6a6e9878e0323a08ab0b12b31b" status="verified"/>
+	</game>
+	<game name="Animal Crossing - Golf (Japan) (En)">
+		<description>Animal Crossing - Golf (Japan) (En)</description>
+		<rom name="Animal Crossing - Golf (Japan) (En).gba" size="35288" crc="ef00f27b" md5="ee576f6e1aa0a75536db8577d408f3af" sha1="c4d96d8f1d232f4922f1838ea94f88f3fe707363" status="verified"/>
 	</game>
 	<game name="Animal Crossing - Ice Climber (USA, Europe)">
 		<description>Animal Crossing - Ice Climber (USA, Europe)</description>
@@ -183,21 +183,21 @@
 		<description>Bomberman Land 2 - Tokubetsu Furoku - Puzzle de Bomb! (Japan)</description>
 		<rom name="Bomberman Land 2 - Tokubetsu Furoku - Puzzle de Bomb! (Japan).gba" size="164224" crc="fcebd71b" md5="b45c442cde0098f4d38d6fbd96964663" sha1="bd9d52df424496b1673b0d761a5489974e20b349"/>
 	</game>
-	<game name="Chao no Puchigaden (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)">
-		<description>Chao no Puchigaden (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)</description>
-		<rom name="Chao no Puchigaden (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition).gba" size="37156" crc="b12a36b8" md5="71e29c8cae1665ede37bcac41381ed9e" sha1="abbd9e0b3ea06f4c05973ae88ed56cdacaf3e3a0"/>
-	</game>
-	<game name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Sonic Adventure DX - Director's Cut)">
-		<description>Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Sonic Adventure DX - Director's Cut)</description>
-		<rom name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Sonic Adventure DX - Director's Cut).gba" size="217032" crc="28a6baea" md5="2fd1658783cd1c6bf5e1b19a1462a42a" sha1="97ffbc9a4b0216af2983ce2e8d78b5693f47e673"/>
+	<game name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es)">
+		<description>Chao no Puchigaden (World) (En,Ja,Fr,De,Es)</description>
+		<rom name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es).gba" size="218108" crc="dfe887a9" md5="994e827673b6daab9838153e4436f8e8" sha1="606159aec12e8feda1e3dbbbf8c754484a67199c"/>
 	</game>
 	<game name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Phantasy Star Online Episode I &amp; II)">
 		<description>Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Phantasy Star Online Episode I &amp; II)</description>
 		<rom name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Phantasy Star Online Episode I &amp; II).gba" size="182840" crc="c523504f" md5="2fc01f93093666ebc8f88a26c5b2786e" sha1="55c9812e2164a618575c6dcd669fd993b60585f5"/>
 	</game>
-	<game name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es)">
-		<description>Chao no Puchigaden (World) (En,Ja,Fr,De,Es)</description>
-		<rom name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es).gba" size="218108" crc="dfe887a9" md5="994e827673b6daab9838153e4436f8e8" sha1="606159aec12e8feda1e3dbbbf8c754484a67199c"/>
+	<game name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Sonic Adventure DX - Director's Cut)">
+		<description>Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Sonic Adventure DX - Director's Cut)</description>
+		<rom name="Chao no Puchigaden (World) (En,Ja,Fr,De,Es) (Sonic Adventure DX - Director's Cut).gba" size="217032" crc="28a6baea" md5="2fd1658783cd1c6bf5e1b19a1462a42a" sha1="97ffbc9a4b0216af2983ce2e8d78b5693f47e673"/>
+	</game>
+	<game name="Chao no Puchigaden (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)">
+		<description>Chao no Puchigaden (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)</description>
+		<rom name="Chao no Puchigaden (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition).gba" size="37156" crc="b12a36b8" md5="71e29c8cae1665ede37bcac41381ed9e" sha1="abbd9e0b3ea06f4c05973ae88ed56cdacaf3e3a0"/>
 	</game>
 	<game name="ChuChu Rocket! Challenge (World) (Ja) [b]">
 		<description>ChuChu Rocket! Challenge (World) (Ja) [b]</description>
@@ -211,13 +211,13 @@
 		<description>Crash Bandicoot - Ringo Bazooka de Ooabare (Japan)</description>
 		<rom name="Crash Bandicoot - Ringo Bazooka de Ooabare (Japan).gba" size="96232" crc="de10c534" md5="7c6c9dcf9050ff306ef9a67b6cac2c6a" sha1="5499502e87969177327f9d14e449517418f04310"/>
 	</game>
-	<game name="Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)">
-		<description>Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)</description>
-		<rom name="Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl).gba" size="94512" crc="d9de8bd8" md5="d7a9ec35339bb4d26f3296c3ed851645" sha1="30ba9e987d909f6f497c472b266d8bcb70069b68"/>
-	</game>
 	<game name="Crash Bandicoot Blast! (Europe) (En,Fr,De,Es,It,Nl)">
 		<description>Crash Bandicoot Blast! (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<rom name="Crash Bandicoot Blast! (Europe) (En,Fr,De,Es,It,Nl).gba" size="95120" crc="918b3405" md5="0538ea9f0d8775ac355606d5240661b5" sha1="0a05775c90ee7ea71dbdf5b89cd6ad842793b7d9"/>
+	</game>
+	<game name="Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)">
+		<description>Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)</description>
+		<rom name="Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl).gba" size="94512" crc="d9de8bd8" md5="d7a9ec35339bb4d26f3296c3ed851645" sha1="30ba9e987d909f6f497c472b266d8bcb70069b68"/>
 	</game>
 	<game name="Crash Party (Europe) (En,Fr,De,Es,It,Nl)">
 		<description>Crash Party (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -287,33 +287,33 @@
 		<description>Dr. Mario (USA) (Kiosk, GameCube)</description>
 		<rom name="Dr. Mario (USA) (Kiosk, GameCube).gba" size="49404" crc="5e81043e" md5="c36a37f4dab0cde8e666dcafe54892e3" sha1="0eb2c5b584d072f7cd1d837ceb2b1222fcec441b"/>
 	</game>
-	<game name="Joy Boot Sample (USA) (Hot Wheels - Velocity X)">
-		<description>Joy Boot Sample (USA) (Hot Wheels - Velocity X)</description>
-		<rom name="Joy Boot Sample (USA) (Hot Wheels - Velocity X).gba" size="4948" crc="8a934795" md5="1f909ba5c4fd8ee77481870d0c4ec71d" sha1="7206d516a959e3c74113d8dbd1b8667fb2ff8fe7"/>
-	</game>
 	<game name="Joy Boot Sample (Japan) (En) (Animal Crossing)">
 		<description>Joy Boot Sample (Japan) (En) (Animal Crossing)</description>
 		<rom name="Joy Boot Sample (Japan) (En) (Animal Crossing).gba" size="4944" crc="7a0441ae" md5="78668018524c984054db4d4f29a88dcd" sha1="0a4ebdf897c4180d4c0abe7b0c397a4a169a922b"/>
-	</game>
-	<game name="Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (B)">
-		<description>Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (B)</description>
-		<rom name="Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (B).gba" size="4944" crc="6479fc27" md5="77ab314c59a6b1f4ccf341823f78405c" sha1="e81301ecaf64f5a5013a0803b1a05b222c80037e"/>
 	</game>
 	<game name="Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (A)">
 		<description>Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (A)</description>
 		<rom name="Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (A).gba" size="4216" crc="f69e2622" md5="4bbf14f55e88aaeae01d7fb2c9c84e29" sha1="a1ae80097695e9c92699b3727e90e91b508abd9e"/>
 	</game>
+	<game name="Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (B)">
+		<description>Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (B)</description>
+		<rom name="Joy Boot Sample (USA) (Mario Golf - Toadstool Tour) (B).gba" size="4944" crc="6479fc27" md5="77ab314c59a6b1f4ccf341823f78405c" sha1="e81301ecaf64f5a5013a0803b1a05b222c80037e"/>
+	</game>
+	<game name="Joy Boot Sample (USA) (Hot Wheels - Velocity X)">
+		<description>Joy Boot Sample (USA) (Hot Wheels - Velocity X)</description>
+		<rom name="Joy Boot Sample (USA) (Hot Wheels - Velocity X).gba" size="4948" crc="8a934795" md5="1f909ba5c4fd8ee77481870d0c4ec71d" sha1="7206d516a959e3c74113d8dbd1b8667fb2ff8fe7"/>
+	</game>
 	<game name="Minna de Puyo Puyo - Toko Puyo Genteiban (World) (Ja)">
 		<description>Minna de Puyo Puyo - Toko Puyo Genteiban (World) (Ja)</description>
 		<rom name="Minna de Puyo Puyo - Toko Puyo Genteiban (World) (Ja).gba" size="228984" crc="14965573" md5="13f57e428c160262e73401f12c24b204" sha1="d69cba10e14ffc8ab7401c42bcf0661ef0e2cbe3" status="verified"/>
 	</game>
-	<game name="NiGHTS into Dreams - Score Attack (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)">
-		<description>NiGHTS into Dreams - Score Attack (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)</description>
-		<rom name="NiGHTS into Dreams - Score Attack (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition).gba" size="253528" crc="f320a1e1" md5="2ba292659cd64bde962b0c2c1efdf953" sha1="1683145ca47cfd0b47af7c26fc9c4c676761c74e"/>
-	</game>
 	<game name="NiGHTS into Dreams - Score Attack (World)">
 		<description>NiGHTS into Dreams - Score Attack (World)</description>
 		<rom name="NiGHTS into Dreams - Score Attack (World).gba" size="255552" crc="7bba269b" md5="e4d4a68c43e58e1b583f89a416e16f48" sha1="3dfa93104696a4c75fb4f337e86d2dd9a9404357" status="verified"/>
+	</game>
+	<game name="NiGHTS into Dreams - Score Attack (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)">
+		<description>NiGHTS into Dreams - Score Attack (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition)</description>
+		<rom name="NiGHTS into Dreams - Score Attack (Japan) (Phantasy Star Online Episode III - C.A.R.D. Revolution - Trial Edition).gba" size="253528" crc="f320a1e1" md5="2ba292659cd64bde962b0c2c1efdf953" sha1="1683145ca47cfd0b47af7c26fc9c4c676761c74e"/>
 	</game>
 	<game name="Nintendo Puzzle Collection - Dr. Mario (Japan) (En)">
 		<description>Nintendo Puzzle Collection - Dr. Mario (Japan) (En)</description>

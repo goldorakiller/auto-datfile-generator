@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>271</id>
 		<name>IBM - PC and Compatibles (Digital) (Groupees) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20220803-071205</date>
 		<author>ajshell1, FakeShemp, Hiccup, norkmetnoil577, proffrink, SonGoku</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="12 Labours of Hercules (World) (v2014-06-17) (Windows)">
 		<description>12 Labours of Hercules (World) (v2014-06-17) (Windows)</description>
@@ -365,10 +367,6 @@
 		<description>Arcana Kira (World)</description>
 		<rom name="arcana_kira_alpha_test_4.2.0_setup.exe" size="796452974" crc="98fa0a9b" md5="149741b29b1c48cee670b9e6da4fa7d6" sha1="0e7d7d5356121fda0bdad48041a00df91d7de9f6"/>
 	</game>
-	<game name="ARCANE SORCERY (Unknown)">
-		<description>ARCANE SORCERY (Unknown)</description>
-		<rom name="Arcane_Sorcery_GreenLight.apk" size="56317493" crc="4de2dbe6" md5="08b7a8a6b2bb931c241a9991910d9b6b" sha1="033d22bab0191292fe9d5f107f2bac4afe24ea85"/>
-	</game>
 	<game name="Arcane Sorcery (World) (Mac)">
 		<description>Arcane Sorcery (World) (Mac)</description>
 		<rom name="Arcane_Sorcery_GreenLight.app.zip" size="74858596" crc="bb7b11d7" md5="5565ef30a22783dbcf7d079bc8f0d5a6" sha1="aa2ea38889e911930346871ce1a1acf0d7ba30e2"/>
@@ -376,6 +374,10 @@
 	<game name="Arcane Sorcery (World) (Windows)">
 		<description>Arcane Sorcery (World) (Windows)</description>
 		<rom name="Arcane_Sorcery_GreenLight.exe" size="56571221" crc="1047f68f" md5="baa6c26d531e07d8f41b62795b19937e" sha1="7b69a68d013cec5083bb6b34f627612b47b31155"/>
+	</game>
+	<game name="ARCANE SORCERY (Unknown)">
+		<description>ARCANE SORCERY (Unknown)</description>
+		<rom name="Arcane_Sorcery_GreenLight.apk" size="56317493" crc="4de2dbe6" md5="08b7a8a6b2bb931c241a9991910d9b6b" sha1="033d22bab0191292fe9d5f107f2bac4afe24ea85"/>
 	</game>
 	<game name="Arcane Worlds (World)">
 		<description>Arcane Worlds (World)</description>
@@ -401,10 +403,6 @@
 		<description>ASTRO DROP (Unknown)</description>
 		<rom name="AstroDrop-captive-runtime.apk" size="18654231" crc="e8e43a33" md5="e2984d05d4fd1d4cc49d812e57a9d3d3" sha1="f60f0702e921028192a338876345923d548fca65"/>
 	</game>
-	<game name="ASTRO EMPORIA (Unknown)">
-		<description>ASTRO EMPORIA (Unknown)</description>
-		<rom name="Astro_Emporia.1.apk" size="37134962" crc="651bcc7e" md5="91c7c1058fac6e850417525c5e9ef77f" sha1="bb79289c941c214d1e84afffd06657a3900663f8"/>
-	</game>
 	<game name="Astro Emporia (World) (Linux)">
 		<description>Astro Emporia (World) (Linux)</description>
 		<rom name="Astro_Emporia_Linux.zip" size="99074273" crc="87fc8253" md5="717dd8e51f97c40531d095fd34347a30" sha1="b5f38e4defb71e3ef39955c2f8d6c2d1028d1012"/>
@@ -428,6 +426,10 @@
 	<game name="Astro Emporia (World) (v1.3.1) (Windows) (32-bit)">
 		<description>Astro Emporia (World) (v1.3.1) (Windows) (32-bit)</description>
 		<rom name="Astro_Emporia_Windows_32Bit_1_3_1.zip" size="47781080" crc="2b56aa8a" md5="6b4735b40a2adb8abfaeb4072f5b5a42" sha1="7d9cb8f3724a58597164ec8636c4a1ed6bd8768b"/>
+	</game>
+	<game name="ASTRO EMPORIA (Unknown)">
+		<description>ASTRO EMPORIA (Unknown)</description>
+		<rom name="Astro_Emporia.1.apk" size="37134962" crc="651bcc7e" md5="91c7c1058fac6e850417525c5e9ef77f" sha1="bb79289c941c214d1e84afffd06657a3900663f8"/>
 	</game>
 	<game name="Astroslugs (World) (v1.01) (Mac)">
 		<description>Astroslugs (World) (v1.01) (Mac)</description>
@@ -2838,13 +2840,13 @@
 		<description>HANDS ON DECK (Unknown)</description>
 		<rom name="handsondeck.apk" size="279359520" crc="7cb20da5" md5="094e215a268f962a3a91c5f315ef64d4" sha1="3cea5522aad7e1188bb801203c8b0cc3f3e1a990"/>
 	</game>
-	<game name="HANG-OUT (Unknown)">
-		<description>HANG-OUT (Unknown)</description>
-		<rom name="Hang-Out_65A_022.apk" size="2262249" crc="8b38be06" md5="925d91beecbf9ef396c4c09d84263e2c" sha1="f703b8d73869ff5873c81f6dccd20eda08cd85a7"/>
-	</game>
 	<game name="Hang-Out (World)">
 		<description>Hang-Out (World)</description>
 		<rom name="Hang-Out_65A_022_Setup.exe" size="8001695" crc="7ea59f86" md5="cb68b31c1605bf58c1caa6ffd93de0a9" sha1="6ac985487ab256df98ada3e92d53c0894f735fa1"/>
+	</game>
+	<game name="HANG-OUT (Unknown)">
+		<description>HANG-OUT (Unknown)</description>
+		<rom name="Hang-Out_65A_022.apk" size="2262249" crc="8b38be06" md5="925d91beecbf9ef396c4c09d84263e2c" sha1="f703b8d73869ff5873c81f6dccd20eda08cd85a7"/>
 	</game>
 	<game name="Hare in the Hat (World)">
 		<description>Hare in the Hat (World)</description>
@@ -3174,14 +3176,6 @@
 		<description>ISAAC THE ADVENTURER (Unknown)</description>
 		<rom name="biab8_IsaacTheAdventurer_Win.zip" size="215272199" crc="45ba5455" md5="88db1667e718d703ba09c4176c185295" sha1="a9a959159160006faf727c7130056bb1379ba7ba"/>
 	</game>
-	<game name="ISLABOMBA (Unknown) (Later) (Mac)">
-		<description>ISLABOMBA (Unknown) (Later) (Mac)</description>
-		<rom name="IslaBomba.dmg" size="103391745" crc="259d1902" md5="d3ed8bcdf29c30a365c4886fd5e161a3" sha1="c8803cb8ec80e3cb45fd8470320b7fcc1f3bdfe3"/>
-	</game>
-	<game name="ISLABOMBA (Unknown)">
-		<description>ISLABOMBA (Unknown)</description>
-		<rom name="IslaBomba.exe" size="71733796" crc="ab0d52a2" md5="d8f8c35bb882845aee005a0774473f9e" sha1="7ed5db587c96f7e4149793cde092ee28445d704b"/>
-	</game>
 	<game name="IslaBomba (Unknown) (Windows)">
 		<description>IslaBomba (Unknown) (Windows)</description>
 		<rom name="IslaBomba.exe" size="116127316" crc="d31a23c7" md5="566def86838ff076c85a0e06e363589f" sha1="18b750afd48de25184e1174fe97cdc1b68493db3"/>
@@ -3197,6 +3191,14 @@
 	<game name="IslaBomba (Unknown) (Linux) (64-bit)">
 		<description>IslaBomba (Unknown) (Linux) (64-bit)</description>
 		<rom name="IslaBomba64.tar.gz" size="147611526" crc="100a8445" md5="e323221cdd355e503632c0fbfa114fde" sha1="695f4f94d6ec65022158133c03c72a1511f73264"/>
+	</game>
+	<game name="ISLABOMBA (Unknown) (Later) (Mac)">
+		<description>ISLABOMBA (Unknown) (Later) (Mac)</description>
+		<rom name="IslaBomba.dmg" size="103391745" crc="259d1902" md5="d3ed8bcdf29c30a365c4886fd5e161a3" sha1="c8803cb8ec80e3cb45fd8470320b7fcc1f3bdfe3"/>
+	</game>
+	<game name="ISLABOMBA (Unknown)">
+		<description>ISLABOMBA (Unknown)</description>
+		<rom name="IslaBomba.exe" size="71733796" crc="ab0d52a2" md5="d8f8c35bb882845aee005a0774473f9e" sha1="7ed5db587c96f7e4149793cde092ee28445d704b"/>
 	</game>
 	<game name="Island Castaway, The (World)">
 		<description>Island Castaway, The (World)</description>
@@ -3298,6 +3300,10 @@
 		<description>Jim Slim (World)</description>
 		<rom name="Jim Slim.zip" size="366729" crc="f74cea05" md5="325d72d754f1b63a19159c0ea87ce37a" sha1="0d52859c2ec1392f93e914b839230ba3cf72d361"/>
 	</game>
+	<game name="Jisei (World)">
+		<description>Jisei (World)</description>
+		<rom name="Jisei.zip" size="140045760" crc="65c26388" md5="c30ed66d49b2b76555207747e152b4b8" sha1="8dc55c79508733363989e16e93a5376deb57517e"/>
+	</game>
 	<game name="Jisei (World) (Linux)">
 		<description>Jisei (World) (Linux)</description>
 		<rom name="jisei-linux-x86.tar.bz2" size="67940648" crc="e662cd5d" md5="512243a0fee91e63d220fee92b96a5fa" sha1="7ecc081014d2bf10360021bae4b1a1bf270847ba" status="verified"/>
@@ -3312,10 +3318,6 @@
 		<description>Jisei (World) (Windows)</description>
 		<rom name="jisei_installer.exe" size="66284806" crc="6fa38772" md5="924e6d8d6b1e2bc1605d99bfc13201cf" sha1="cba6113b8b59b3f8308f875ed205fb3398f74638" status="verified"/>
 		<rom name="jisei_installer.exe" size="66284806" crc="6fa38772" md5="924e6d8d6b1e2bc1605d99bfc13201cf" sha1="cba6113b8b59b3f8308f875ed205fb3398f74638" status="verified"/>
-	</game>
-	<game name="Jisei (World)">
-		<description>Jisei (World)</description>
-		<rom name="Jisei.zip" size="140045760" crc="65c26388" md5="c30ed66d49b2b76555207747e152b4b8" sha1="8dc55c79508733363989e16e93a5376deb57517e"/>
 	</game>
 	<game name="Job the Leprechaun (World)">
 		<description>Job the Leprechaun (World)</description>
@@ -4963,13 +4965,13 @@
 		<description>Project APT (World)</description>
 		<rom name="APT.exe" size="14119936" crc="e054a8b7" md5="bc723956e55013473b70bc3da861e13e" sha1="5f96c9bdf46d8df445e4411691510d04ccb7bbe9"/>
 	</game>
-	<game name="PROJECT DRUID (Unknown)">
-		<description>PROJECT DRUID (Unknown)</description>
-		<rom name="Project_Druid_Android.apk" size="45761129" crc="f3fa6617" md5="c66c7676578a0e1f2c8215ac86b3da53" sha1="42e23990de3e40ea6618c0e125c69e25fe44d542"/>
-	</game>
 	<game name="Project Druid (World)">
 		<description>Project Druid (World)</description>
 		<rom name="Project_Druid_retail_v1.0.exe" size="48196191" crc="3b618079" md5="3eeb2d7a2f367f13408cf4ee34fda221" sha1="8ab7689320d6ab761cfda549b0235e58b71a556b"/>
+	</game>
+	<game name="PROJECT DRUID (Unknown)">
+		<description>PROJECT DRUID (Unknown)</description>
+		<rom name="Project_Druid_Android.apk" size="45761129" crc="f3fa6617" md5="c66c7676578a0e1f2c8215ac86b3da53" sha1="42e23990de3e40ea6618c0e125c69e25fe44d542"/>
 	</game>
 	<game name="Project Graviton (World)">
 		<description>Project Graviton (World)</description>
@@ -5335,13 +5337,13 @@
 		<description>Rollingball's Melody, The (World)</description>
 		<rom name="TRBMsetup1_15.rar" size="23486741" crc="811e06a0" md5="5ee7276cc1aded70ec90ddf82c739b01" sha1="9597f0b9f36c13a7a4f3872861cf3c0f9c5a7e18"/>
 	</game>
-	<game name="ROOKS KEEP (Unknown)">
-		<description>ROOKS KEEP (Unknown)</description>
-		<rom name="biab8_RooksKeep_Win.zip" size="221" crc="ad561dc1" md5="51995e70995f26cc733fb80f5a4fc7aa" sha1="5a5dcccb45b5a3dc0565a85e19101d34b49d95e7"/>
-	</game>
 	<game name="Rooks Keep (Unknown) (Windows)">
 		<description>Rooks Keep (Unknown) (Windows)</description>
 		<rom name="rookskeep_v1.0.exe" size="1107347814" crc="9baf62f4" md5="e85247dfcdaa9a42553705606f1e710a" sha1="d7987ac04a2210d5983832b673aab8a787f255fd"/>
+	</game>
+	<game name="ROOKS KEEP (Unknown)">
+		<description>ROOKS KEEP (Unknown)</description>
+		<rom name="biab8_RooksKeep_Win.zip" size="221" crc="ad561dc1" md5="51995e70995f26cc733fb80f5a4fc7aa" sha1="5a5dcccb45b5a3dc0565a85e19101d34b49d95e7"/>
 	</game>
 	<game name="Rooms The Unsolvable Puzzle (World) (Mac)">
 		<description>Rooms The Unsolvable Puzzle (World) (Mac)</description>
@@ -5455,13 +5457,13 @@
 		<description>Saturday Morning RPG (World)</description>
 		<rom name="SMRPG_TuxRacer.1.zip" size="123431906" crc="e68da7bd" md5="74464948c203e38ed4fab9d0adf18476" sha1="ae62cbb23f5da07c657cd96306be92e5704a40fb"/>
 	</game>
-	<game name="Savage - The Shard of Gosen (World) (Windows)">
-		<description>Savage - The Shard of Gosen (World) (Windows)</description>
-		<rom name="SAVAGE_The_Shard_of_Gosen-a8_0_1.exe" size="32762368" crc="0661c336" md5="da2686b5cd1a27ae4ab69d30d89abf2e" sha1="5b56f6d9cb89425083aa0111de4cd3dc1e95d160"/>
-	</game>
 	<game name="Savage - The Shard of Gosen (World) (Alpha)">
 		<description>Savage - The Shard of Gosen (World) (Alpha)</description>
 		<rom name="SAVAGE_The_Shard_of_Gosen-a9_0.exe" size="33751552" crc="ea79ae49" md5="8b3ccb9895db27dc2f0cb66ce8432bc1" sha1="ec1ef240133fd515bb1b705fb428e667631b6dc4"/>
+	</game>
+	<game name="Savage - The Shard of Gosen (World) (Windows)">
+		<description>Savage - The Shard of Gosen (World) (Windows)</description>
+		<rom name="SAVAGE_The_Shard_of_Gosen-a8_0_1.exe" size="32762368" crc="0661c336" md5="da2686b5cd1a27ae4ab69d30d89abf2e" sha1="5b56f6d9cb89425083aa0111de4cd3dc1e95d160"/>
 	</game>
 	<game name="Save the Furries (World)">
 		<description>Save the Furries (World)</description>
@@ -5727,13 +5729,13 @@
 		<description>SIMPLEPLANES (Unknown)</description>
 		<rom name="SimplePlanesSetup.exe" size="85134752" crc="b45a2f64" md5="af6bdb2c2791aba537fe6091b2c321b1" sha1="179f6168a313e4bc80f8266b753ca3962cd34ad2"/>
 	</game>
-	<game name="Sinking Island (World)">
-		<description>Sinking Island (World)</description>
-		<rom name="20141209_Sinking_Island_PC_EN_Flat.rar" size="2082592124" crc="7a6324df" md5="d1f2ea03fc5c0911887b7bc43010c464" sha1="d795960435255b317359a1348655066b9133b949"/>
-	</game>
 	<game name="Sinking Island (World) (Windows)">
 		<description>Sinking Island (World) (Windows)</description>
 		<rom name="Sinking_Island_3233E_w8_32_64_setup.zip" size="2267385711" crc="252dbd6e" md5="245f3a7d67e2cc066340cb8bcb6d9231" sha1="b114e67f5e7e2f583360546d9b2879046cbcbb75"/>
+	</game>
+	<game name="Sinking Island (World)">
+		<description>Sinking Island (World)</description>
+		<rom name="20141209_Sinking_Island_PC_EN_Flat.rar" size="2082592124" crc="7a6324df" md5="d1f2ea03fc5c0911887b7bc43010c464" sha1="d795960435255b317359a1348655066b9133b949"/>
 	</game>
 	<game name="Siralim (World)">
 		<description>Siralim (World)</description>
@@ -6027,10 +6029,6 @@
 		<description>Stalin Subway, The (World)</description>
 		<rom name="SS.rar" size="1560807223" crc="1c90984b" md5="160a943e2e4014466641bbe28f4c0301" sha1="bc8d5f639e1ab21a821cb70f878beb2bfc337e50"/>
 	</game>
-	<game name="STAR CHRONICLES DELTA QUADRANT (Unknown)">
-		<description>STAR CHRONICLES DELTA QUADRANT (Unknown)</description>
-		<rom name="DQ_Android_Ver1.10.zip" size="39067195" crc="e19d766c" md5="1400559331459a75297471a522cc9689" sha1="f13f2d569c6abf5c49048022da44494454f7f1fd"/>
-	</game>
 	<game name="Star Chronicles Delta Quadrant (World) (Linux)">
 		<description>Star Chronicles Delta Quadrant (World) (Linux)</description>
 		<rom name="DQ_Linux_Ver1.10.zip" size="19859584" crc="14d5c8e9" md5="e706295c815fdef492cf23bb2e860584" sha1="e976b3e89b21b3ffeb650ab7c0c5c0dd0fa93942"/>
@@ -6038,6 +6036,10 @@
 	<game name="Star Chronicles Delta Quadrant (World) (Windows)">
 		<description>Star Chronicles Delta Quadrant (World) (Windows)</description>
 		<rom name="DQ_Windows_Ver1.10.zip" size="33608108" crc="580a400f" md5="56da2a6d7373ed1e5dc866bf4f07933e" sha1="e09ead41920d00e6b2b9d227f5369aa247361ff0"/>
+	</game>
+	<game name="STAR CHRONICLES DELTA QUADRANT (Unknown)">
+		<description>STAR CHRONICLES DELTA QUADRANT (Unknown)</description>
+		<rom name="DQ_Android_Ver1.10.zip" size="39067195" crc="e19d766c" md5="1400559331459a75297471a522cc9689" sha1="f13f2d569c6abf5c49048022da44494454f7f1fd"/>
 	</game>
 	<game name="Startag (World)">
 		<description>Startag (World)</description>

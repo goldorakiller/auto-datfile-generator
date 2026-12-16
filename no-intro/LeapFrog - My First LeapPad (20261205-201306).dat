@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>116</id>
+		<name>LeapFrog - My First LeapPad</name>
+		<description>LeapFrog - My First LeapPad</description>
+		<version>20261205-201306</version>
+		<author>1988reload</author>
+		<homepage>No-Intro</homepage>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+		<clrmamepro forcenodump="required"/>
+	</header>
+	<game name="[BIOS] My First LeapPad - US (USA)" id="xB01">
+		<category>Miscellaneous</category>
+		<description>[BIOS] My First LeapPad - US (USA)</description>
+		<rom name="[BIOS] My First LeapPad - US (USA)." size="4194304" crc="19174c16" md5="ce3bd8ab588ffec93b56e86dff957550" sha1="e0ba644fdf38fd5f91ab8c4b673c4a658cc3e612" sha256="a1a269b3abde7f9aa49eb57f9ed85b849d2c774e4cc17fd5b5640e6b16cf054a" date="2004-02-13 10:58:53" serial="152-10573"/>
+	</game>
+	<game name="Cars (Spain)" id="0003">
+		<category>Games</category>
+		<description>Cars (Spain)</description>
+		<rom name="Cars (Spain)." size="4194304" crc="6ace95ff" md5="3e449c31d6e815128e74a9ce132094ab" sha1="d272646c0a06876a3e39907e6e6e65b45339f53a" sha256="941d95f1c4fcb26ac6b59fb4458562cdad097f58c9583a3683c7dbd020571ebe" date="2006-03-20 21:06:02" serial="152-11493"/>
+	</game>
+	<game name="Foot Book, The (USA, Europe)" id="0002">
+		<category>Games</category>
+		<description>Foot Book, The (USA, Europe)</description>
+		<rom name="Foot Book, The (USA, Europe)." size="2097152" crc="3708694c" md5="e4367660b7fd7d7f9338d27196a46c6c" sha1="359b118bbb795763e65da0434dc6ddb2e8284388" sha256="bdd450c2fa7e4071432976dd89359fe8f3fc1d127043aef9bd1a78f227b8f639" date="2004-03-16 12:26:54" serial="152-10359"/>
+	</game>
+	<game name="Gran Dia de Croki, El (Spain)" id="0004" cloneofid="0008">
+		<category>Games</category>
+		<description>Gran Dia de Croki, El (Spain)</description>
+		<rom name="Gran Dia de Croki, El (Spain)." size="2097152" crc="7939e721" md5="63044835e7fd32fc67fc23678049e7f9" sha1="886e85bdfc56587ef48c94f7bfed055c931b4d3e" sha256="221a400053b5327908e4ecd9d6473669c4962e74c88f029503c7b356c2eb5d3b" date="2004-12-22 19:10:14" serial="152-10781"/>
+	</game>
+	<game name="I Know My ABC's (USA, Europe) (2002-12-18)" id="0006">
+		<category>Games</category>
+		<description>I Know My ABC's (USA, Europe) (2002-12-18)</description>
+		<rom name="I Know My ABC's (USA, Europe) (2002-12-18)." size="2097152" crc="017d6820" md5="f0bfa9fb40d9ef1157b2814730394ce0" sha1="6f30e0731b82c931759b07151a03b5a91e412e58" sha256="996a2d5397c1356464a3b1e0776c157dd0deadd95c7e51f0890046a9b7e3cfd8" date="2002-12-18 15:44:34" serial="600-00841"/>
+	</game>
+	<game name="I Know My ABC's (USA, Europe) (2002-02-12)" id="0007" cloneofid="0006">
+		<category>Games</category>
+		<description>I Know My ABC's (USA, Europe) (2002-02-12)</description>
+		<rom name="I Know My ABC's (USA, Europe) (2002-02-12)." size="2097152" crc="1f265010" md5="d681391a43a2375f9674e2ffbee1c184" sha1="a5fa878f5bcf92e80cb606d5f869d166d3805e05" sha256="415ea29e204f2571903b5225d4b920d85c5a39fb774a8a6b5c12977456a1f890" date="2002-02-12 16:40:12" serial="600-00841"/>
+	</game>
+	<game name="Leap's Big Day (United Kingdom)" id="0008">
+		<category>Games</category>
+		<description>Leap's Big Day (United Kingdom)</description>
+		<rom name="Leap's Big Day (United Kingdom)." size="2097152" crc="ecab224a" md5="a6cefcb415a38047e9714685ec420939" sha1="2f5155eb4017c91d3129b722201b3d05cf2454b6" sha256="356748378a066f686f2f659b9bc7c45c6b52ec7c63108cd4f09e8e3efdd9b2e2" date="2002-05-10 13:14:50" serial="152-00847"/>
+	</game>
+	<game name="Mi Primer Dia de Escuela (Spain)" id="0005">
+		<category>Games</category>
+		<description>Mi Primer Dia de Escuela (Spain)</description>
+		<rom name="Mi Primer Dia de Escuela (Spain)." size="4194304" crc="878e3d34" md5="55b36d8679c7b1cd1057dd7f43c37834" sha1="b5893b2c852e472312a3f49320cec765fd1e4045" sha256="b9be38f8d275e9f811df09f7eb42680249ec7c64ad98eaad0883ecc1781ca5a2" date="2006-01-06 14:46:06" serial="152-11428"/>
+	</game>
+	<game name="Vroom Vroom - On the Go (United Kingdom)" id="0001">
+		<category>Games</category>
+		<description>Vroom Vroom - On the Go (United Kingdom)</description>
+		<rom name="Vroom Vroom - On the Go (United Kingdom).bin" size="4194304" crc="88c24bd7" md5="d35e85abb9cd71c6a826d41f397c4826" sha1="723a4c6d10d1a5205330c7401594cdc3217a137d" sha256="847409b49fce45aded2841364310f548e860520b6f178b4f85d076c64d1dee2c" date="2004-09-07 12:29:55" serial="152-10885"/>
+	</game>
+</datafile>

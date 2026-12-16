@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>164</id>
 		<name>Non-Redump - Philips - CD-i (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20260429-044928</date>
 		<author>bikerspade, Hiccup, MeguCocoa, norkmetnoil577, NovaAurora, rarenight, Schrodinger, Seventy7, UnlockerPT</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="4 Maeisterwerken 4 Masterpieces (Netherlands)">
 		<description>4 Maeisterwerken 4 Masterpieces (Netherlands)</description>
@@ -264,9 +266,9 @@
 		<rom name="Kingdom Shadoan (Europe) (Beta).bin" size="764522304" crc="c22f4426" md5="8bf9e25d8e8681b483ffc8158f4bf908" sha1="8fcaa1152e1116d139d2dfff5cb87b54612d1aec"/>
 		<rom name="Kingdom Shadoan (Europe) (Beta).cue" size="372" crc="70158eca" md5="f9945b22c1b9102ec21929744fcfc6cb" sha1="f867b931410c03c82b8b9b57b1bd9e528f90313e"/>
 	</game>
-	<game name="Knowlogy (Saudia Arabia)">
-		<description>Knowlogy (Saudia Arabia)</description>
-		<rom name="Knowlogy (Saudia Arabia).bin" size="340579008" crc="c78daeb2" md5="b67e895fe169d85ca0cd989f7a468e15" sha1="dcc72022aff36f3c28b6c571c7346cd548d6306d"/>
+	<game name="Knowlogy (Saudi Arabia)">
+		<description>Knowlogy (Saudi Arabia)</description>
+		<rom name="Knowlogy (Saudi Arabia).bin" size="340579008" crc="c78daeb2" md5="b67e895fe169d85ca0cd989f7a468e15" sha1="dcc72022aff36f3c28b6c571c7346cd548d6306d"/>
 	</game>
 	<game name="Les Guignols de l'info (France) (Beta)">
 		<description>Les Guignols de l'info (France) (Beta)</description>

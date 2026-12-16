@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>263</id>
 		<name>IBM - PC and Compatibles (Digital) (JAST USA) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20220607-112544</date>
 		<author>ajshell1, FakeShemp, norkmetnoil577</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Aokana - Four Rhythms Across the Blue (World) (En,Ja) (Windows)">
 		<description>Aokana - Four Rhythms Across the Blue (World) (En,Ja) (Windows)</description>
@@ -135,13 +137,13 @@
 		<description>Moero Downhill Night Blaze (World) (Windows)</description>
 		<rom name="moero_download_night_blaze.zip" size="1384902267" crc="76d24266" md5="6ea9faa723d3127f83deb5d3156a4f19" sha1="993c493d933de3901c3bf3ece6cf806f4b267388"/>
 	</game>
-	<game name="My Girlfriend Is the President (World) (Windows)">
-		<description>My Girlfriend Is the President (World) (Windows)</description>
-		<rom name="President_DL.zip" size="1892695948" crc="33579dd5" md5="ba94284790edb83983a5f95b1f57a68b" sha1="c3b1fddd1895171f8cff64829a8439cd0e084667" status="verified"/>
-	</game>
 	<game name="My Girlfriend Is the President (World) (Windows) (Patch)">
 		<description>My Girlfriend Is the President (World) (Windows) (Patch)</description>
 		<rom name="president_win8_patch.zip" size="76687" crc="e0b564d7" md5="5f1e5f7106fe98c3f5a01cb9e462345b" sha1="834bbfaf3e72efdff9a1cd56c1fcc865951e9384" status="verified"/>
+	</game>
+	<game name="My Girlfriend Is the President (World) (Windows)">
+		<description>My Girlfriend Is the President (World) (Windows)</description>
+		<rom name="President_DL.zip" size="1892695948" crc="33579dd5" md5="ba94284790edb83983a5f95b1f57a68b" sha1="c3b1fddd1895171f8cff64829a8439cd0e084667" status="verified"/>
 	</game>
 	<game name="My Girlfriend Is the President Fandisc (World) (Windows)">
 		<description>My Girlfriend Is the President Fandisc (World) (Windows)</description>
@@ -206,13 +208,13 @@
 		<description>Snow Sakura (World) (Windows)</description>
 		<rom name="snow-install-0.1.exe.zip" size="567689304" crc="1fa5cb63" md5="3f3092deb30c28cd5c2fee67d0199983" sha1="e88b4936e6b2d7883e27cfd200ff4538b43a3a36"/>
 	</game>
-	<game name="Starless - Nymphomaniacs' Paradise (World) (Windows)">
-		<description>Starless - Nymphomaniacs' Paradise (World) (Windows)</description>
-		<rom name="starless_1.0.0.zip" size="2877423294" crc="6990ffc7" md5="78d516b36bc7411fdd9804ce996e2666" sha1="cff4ab4f3e481f1300ff35a4028f153e03ed7c3d"/>
-	</game>
 	<game name="Starless - Nymphomaniacs' Paradise (World) (v1.2) (Windows) (Patch)">
 		<description>Starless - Nymphomaniacs' Paradise (World) (v1.2) (Windows) (Patch)</description>
 		<rom name="starless-patch-1.2.exe.zip" size="76122271" crc="8663f479" md5="c8db165db4b6172b78cc4529a85a96a4" sha1="5cc765b350c1f5b3549dcf3d7e142edfbfa0b67f"/>
+	</game>
+	<game name="Starless - Nymphomaniacs' Paradise (World) (Windows)">
+		<description>Starless - Nymphomaniacs' Paradise (World) (Windows)</description>
+		<rom name="starless_1.0.0.zip" size="2877423294" crc="6990ffc7" md5="78d516b36bc7411fdd9804ce996e2666" sha1="cff4ab4f3e481f1300ff35a4028f153e03ed7c3d"/>
 	</game>
 	<game name="Steins-Gate (World) (Windows)">
 		<description>Steins-Gate (World) (Windows)</description>

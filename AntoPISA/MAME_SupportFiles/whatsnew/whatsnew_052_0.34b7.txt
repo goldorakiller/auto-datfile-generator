@@ -1,0 +1,88 @@
+﻿0.34b7 1998/11/10 [#052 - Nicola Salmoria]
+------------------------------------------
+
+
+New Games Added
+---------------
+(cawing)      Carrier Air Wing / U.S. Navy (World) [Nicola Salmoria]
+(champbb2)    Champion Baseball 2 [Nicola Salmoria]
+(exctsccr)    Exciting Soccer [Ernesto Corvi, Jarek Parchanski]
+(gururin)     Gururin [Santeri Saarimaa]
+(hiimpact)    High Impact Football [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)
+(lastblad)    Last Blade / Gekka No Kenshi [Santeri Saarimaa]
+(magdrop2)    Magical Drop 2 [Santeri Saarimaa]
+(mercs)       Mercs / Senjo no Ohkami II (World) [Paul Leaman]
+(miexchng)    Money Puzzle Exchanger [Santeri Saarimaa]
+(narc)        Narc [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)
+(pickin)      Pickin' [Nicola Salmoria]
+(shimpact)    Super High Impact [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)
+(smashtv)     Smash TV [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)
+(strkforc)    Strike Force [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)
+(sucasino)    Super Casino [Thierry Lescot]
+(totcarn)     Total Carnage [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)
+(trog)        Trog [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan]  (8)
+
+New Clones Added
+----------------
+(billiard)    The Billiards [Nicola Salmoria] (6)
+(defence)     Defence Command [Nicola Salmoria]
+(exctsccb)    Exciting Soccer (bootleg) [Ernesto Corvi, Jarek Parchanski]
+(goldstbl)    Golden Star (Blue version) [Mirko Buffoni]
+(gundeala)    Gun Dealer (set 2) [Gerald Vanderick]
+(jacka)       Jack the Giantkiller (set 2) [Thierry Lescot]
+(kungfub2)    Kung Fu Master (bootleg set 2) [Nicola Salmoria]
+(kungfud)     Kung Fu Master (Data East) [Nicola Salmoria]
+(maniach2)    Mania Challenge (set 2) [Nicola Salmoria] (3)
+(mercsj)      Mercs / Senjo no Ohkami II (Japan) [Paul Leaman]
+(mercsu)      Mercs / Senjo no Ohkami II (US) [Paul Leaman]
+(roadf2)      Road Fighter (set 2) [Nicola Salmoria]
+(scionc)      Scion [Thierry Lescot]
+(sidearmr)    Sidearms (US) [Nicola Salmoria]
+(timepltc)    Time Pilot (Centuri) [Nicola Salmoria]
+(tp84a)       Time Pilot 84 (set 2) [Nicola Salmoria]
+(trackflc)    Track & Field (Centuri) [Nicola Salmoria]
+(trogp)       Trog (original prototype) [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)(8)
+(vastar2)     Vastar (set 2) [Nicola Salmoria] (3)
+(wexpress)    Western Express [Nicola Salmoria] (9)
+
+New Games Marked Not Working
+----------------------------
+(jumpshot)    Jump Shot [Nicola Salmoria] (2)
+(mk)          Mortal Kombat [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)(4)
+(mk2)         MK 2 [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)(4)
+(nbajam)      NBA Jam [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)(4)
+(term2)       Terminator 2 [Alex Pasadyn, Zsolt Vasvari, Kurt Mahan] (1)(5)
+(treahunt)    Treasure Hunt [Brad Oliver, Mike Balfour] (7)
+
+Notes:
+------
+(1): WARNING: These are VERY slow. You'll need a powerful machine to run them at a decent speed.
+(2): Not working due to encryption.
+(3): Merged; also contains the color PROMs.
+(4): Not working.
+(5): Not playable.
+(6): Merged with Video Hustler.
+(7): Not working due to encryption.
+(8): Prototype and release versions.
+(9): Merged with Express Raider.
+
+
+These drivers have improved GRAPHICS:
+-------------------------------------
+- Accurate colors in Qwak [Mike Balfour].
+- Fixed bad graphics in Champion Baseball [Nicola Salmoria].
+
+
+These drivers have new or improved SOUND:
+-----------------------------------------
+- Added some more sound effects to Juno First. The shoot sound is still missing [Nicola Salmoria].
+
+
+These drivers have HIGH SCORE support:
+--------------------------------------
+- Tiger Heli [Juan Carlos Lorente].
+
+
+Source changes:
+--------------
+- [DOS] Now using a beta version of the SEAL audio library which will improve the dynamic range. This change isn't complete yet [Nicola Salmoria].

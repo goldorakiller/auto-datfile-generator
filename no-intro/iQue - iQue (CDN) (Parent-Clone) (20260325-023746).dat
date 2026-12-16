@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>109</id>
 		<name>iQue - iQue (CDN) (Parent-Clone)</name>
@@ -8,10 +8,16 @@
 		<date>20260325-023746</date>
 		<author>chillerecke, Hiccup, Jhynjhiruu</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Dongwu Senlin (China) (v8)">
 		<description>Dongwu Senlin (China) (v8)</description>
 		<rom name="2104108" size="16138240" crc="0f86effe" md5="abb27076a1ca5632cbf2442f2fd761a0" sha1="8d009e1266fdbabcab307dfca39c8eb2ce2fe047"/>
+	</game>
+	<game name="F-Zero X Weilai Saiche (China) (v3)">
+		<description>F-Zero X Weilai Saiche (China) (v3)</description>
+		<rom name="5202103" size="16334848" crc="909367b3" md5="f8aeaabebca1b0d228a5fe3c77740381" sha1="2920132524aa877792f03fab3e2957385aae41e7"/>
 	</game>
 	<game name="F-Zero X Weilai Saiche (China) (v2) (Manual)">
 		<description>F-Zero X Weilai Saiche (China) (v2) (Manual)</description>
@@ -21,17 +27,9 @@
 		<description>F-Zero X Weilai Saiche (China) (v4) (Manual)</description>
 		<rom name="5202904" size="294912" crc="6737c794" md5="b2c723a6f625fb99f08db09fc4f9dc60" sha1="a01cd9da8beeac44f44f08fa98cec603232d7ea4"/>
 	</game>
-	<game name="F-Zero X Weilai Saiche (China) (v3)">
-		<description>F-Zero X Weilai Saiche (China) (v3)</description>
-		<rom name="5202103" size="16334848" crc="909367b3" md5="f8aeaabebca1b0d228a5fe3c77740381" sha1="2920132524aa877792f03fab3e2957385aae41e7"/>
-	</game>
 	<game name="F-Zero X Weilai Saiche (China) (Trailer)">
 		<description>F-Zero X Weilai Saiche (China) (Trailer)</description>
 		<rom name="26000001" size="12891544" crc="02d1cc96" md5="6cab8c08c6001ba046b21c1fa08095eb" sha1="e5e8b362ae873e5c3cd5d7c553ee1a601009411c"/>
-	</game>
-	<game name="iQue Club (China)">
-		<description>iQue Club (China)</description>
-		<rom name="10000001" size="557056" crc="15da7cec" md5="99bf5e73bde973481df31da37e0323c1" sha1="11e8bed976037bc4ccf77998cbd24f9b2d4db9c7"/>
 	</game>
 	<game name="iQue Club (China) (v2)">
 		<description>iQue Club (China) (v2)</description>
@@ -41,9 +39,9 @@
 		<description>iQue Club (China) (v3)</description>
 		<rom name="10000003" size="573440" crc="638fd248" md5="a872e4b02a6e878b0182078cd3ca7a54" sha1="0eed6b76f3ee7015b309a0e2db51642599b7df3f"/>
 	</game>
-	<game name="Maliou Kadingche (China) (Trailer)">
-		<description>Maliou Kadingche (China) (Trailer)</description>
-		<rom name="25000001" size="14887542" crc="a4982815" md5="856ccc7073c9f9908a0ffb08474daf95" sha1="55b1def947aaef82268903548e77d827503657c2"/>
+	<game name="iQue Club (China) (v1)">
+		<description>iQue Club (China) (v1)</description>
+		<rom name="10000001" size="557056" crc="15da7cec" md5="99bf5e73bde973481df31da37e0323c1" sha1="11e8bed976037bc4ccf77998cbd24f9b2d4db9c7"/>
 	</game>
 	<game name="Maliou Kadingche (China) (v2) (Manual)">
 		<description>Maliou Kadingche (China) (v2) (Manual)</description>
@@ -61,6 +59,18 @@
 		<description>Maliou Kadingche (China) (v6) (Manual)</description>
 		<rom name="5201906" size="425984" crc="b6696482" md5="072f79b24af22b6363094630a9ed3c3d" sha1="65f930785b9ff5be19ca37eed0c042dee60fd951"/>
 	</game>
+	<game name="Maliou Kadingche (China) (Trailer)">
+		<description>Maliou Kadingche (China) (Trailer)</description>
+		<rom name="25000001" size="14887542" crc="a4982815" md5="856ccc7073c9f9908a0ffb08474daf95" sha1="55b1def947aaef82268903548e77d827503657c2"/>
+	</game>
+	<game name="Maliou Yisheng (China) (v4)">
+		<description>Maliou Yisheng (China) (v4)</description>
+		<rom name="6101104" size="3358720" crc="e5a3741e" md5="514dcf24c3b6e777157d3f19febb253f" sha1="964fe2891d3351499e5f2d9ee117d87330ae7412"/>
+	</game>
+	<game name="Maliou Yisheng (China) (v2) (Manual)">
+		<description>Maliou Yisheng (China) (v2) (Manual)</description>
+		<rom name="6101902" size="294912" crc="7ce72e9b" md5="0b98abaf20f473d4bee8e22f18920748" sha1="36fb571c18d73472a89e02f26cdaea6cde937afb"/>
+	</game>
 	<game name="Maliou Yisheng (China) (v4) (Manual)">
 		<description>Maliou Yisheng (China) (v4) (Manual)</description>
 		<rom name="6101904" size="393216" crc="107ba311" md5="e7d1148be9ac6149a35f0c22ddfe234e" sha1="828ea9a8b7666f2d8eae950359812fd5c3e4f276"/>
@@ -68,14 +78,6 @@
 	<game name="Maliou Yisheng (China) (Trailer)">
 		<description>Maliou Yisheng (China) (Trailer)</description>
 		<rom name="22000001" size="13374918" crc="a5f929f2" md5="e19f4bfac77c82d949565ffea33b2be6" sha1="ff0024156a32f628c569e4d614c4102c49bdda19"/>
-	</game>
-	<game name="Maliou Yisheng (China) (v2) (Manual)">
-		<description>Maliou Yisheng (China) (v2) (Manual)</description>
-		<rom name="6101902" size="294912" crc="7ce72e9b" md5="0b98abaf20f473d4bee8e22f18920748" sha1="36fb571c18d73472a89e02f26cdaea6cde937afb"/>
-	</game>
-	<game name="Maliou Yisheng (China) (v4)">
-		<description>Maliou Yisheng (China) (v4)</description>
-		<rom name="6101104" size="3358720" crc="e5a3741e" md5="514dcf24c3b6e777157d3f19febb253f" sha1="964fe2891d3351499e5f2d9ee117d87330ae7412"/>
 	</game>
 	<game name="Rentiantang Mingxing Daluan Dou (China) (v5)">
 		<description>Rentiantang Mingxing Daluan Dou (China) (v5)</description>
@@ -85,25 +87,33 @@
 		<description>Rentiantang Mingxing Daluan Dou (China) (Manual)</description>
 		<rom name="1201901" size="294912" crc="2bd85517" md5="c9bde191187eec7cc8c9b3e693427443" sha1="aca3ddc7f1b939337cc73f9eefee6c5268c41d4d"/>
 	</game>
-	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (v2) (Manual)">
-		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (v2) (Manual)</description>
-		<rom name="2101902" size="278528" crc="e1e4940d" md5="a5b9c4286d63a47311cdae8ca52cc849" sha1="d2c97bf8ed7e30c5112c5c0e1e585052562ad4b3"/>
-	</game>
 	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (v4)">
 		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (v4)</description>
 		<rom name="2101104" size="29868032" crc="45baa341" md5="5ad50ba0418fede5975d8c5a9479026a" sha1="47bad44eb197b619fa7eb534f763267cf4437b08"/>
+	</game>
+	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (v2) (Manual)">
+		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (v2) (Manual)</description>
+		<rom name="2101902" size="278528" crc="e1e4940d" md5="a5b9c4286d63a47311cdae8ca52cc849" sha1="d2c97bf8ed7e30c5112c5c0e1e585052562ad4b3"/>
 	</game>
 	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (v4) (Manual)">
 		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (v4) (Manual)</description>
 		<rom name="2101904" size="425984" crc="e50a4c5c" md5="262992b226c0c70a96613dfb4760804d" sha1="d13c93a6cea784304a2bd148040deb4a65c92cf6"/>
 	</game>
+	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (Proto)">
+		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (Proto)</description>
+		<rom name="2106101" size="29868032" crc="955079bb" md5="627df063f2c7363b62104af8136d1398" sha1="770e21955d043ac7f277eb0ba67a8e1b462800b3"/>
+	</game>
 	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (Trailer)">
 		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (Trailer)</description>
 		<rom name="24000001" size="11813196" crc="66e55dde" md5="c1739e4f016f6ea1ea11a3b39ad80d5c" sha1="84d12d53676dfb7bd7783148b802331017093863"/>
 	</game>
-	<game name="Saierda Chuanshuo - Shiguang zhi Di (China) (Proto)">
-		<description>Saierda Chuanshuo - Shiguang zhi Di (China) (Proto)</description>
-		<rom name="2106101" size="29868032" crc="955079bb" md5="627df063f2c7363b62104af8136d1398" sha1="770e21955d043ac7f277eb0ba67a8e1b462800b3"/>
+	<game name="Shenyou Maliou (China) (v4)">
+		<description>Shenyou Maliou (China) (v4)</description>
+		<rom name="1101104" size="8060928" crc="47dbf0d2" md5="c459ba45f0b0071ecf6b62da70f3d0a2" sha1="0891c8118466413ab0130a4e6a2c79cd5c684e64"/>
+	</game>
+	<game name="Shenyou Maliou (China) (v6) (Manual)">
+		<description>Shenyou Maliou (China) (v6) (Manual)</description>
+		<rom name="1101906" size="409600" crc="12e05e8f" md5="216ad927dd016582efd548ac0b71d97f" sha1="d784cefd9ebebe005625d405a643d0efa5322d57"/>
 	</game>
 	<game name="Shenyou Maliou (China) (v2) (Manual)">
 		<description>Shenyou Maliou (China) (v2) (Manual)</description>
@@ -117,33 +127,69 @@
 		<description>Shenyou Maliou (China) (Trailer) (Alt)</description>
 		<rom name="20000002" size="12466444" crc="81174c45" md5="18a57a172ae9a554c767a07a8552134d" sha1="73768135f786e295975dc22283d642754151c201"/>
 	</game>
-	<game name="Shenyou Maliou (China) (v6) (Manual)">
-		<description>Shenyou Maliou (China) (v6) (Manual)</description>
-		<rom name="1101906" size="409600" crc="12e05e8f" md5="216ad927dd016582efd548ac0b71d97f" sha1="d784cefd9ebebe005625d405a643d0efa5322d57"/>
-	</game>
-	<game name="Shenyou Maliou (China) (v4)">
-		<description>Shenyou Maliou (China) (v4)</description>
-		<rom name="1101104" size="8060928" crc="47dbf0d2" md5="c459ba45f0b0071ecf6b62da70f3d0a2" sha1="0891c8118466413ab0130a4e6a2c79cd5c684e64"/>
-	</game>
-	<game name="Shuishang Motuo (China) (Trailer)">
-		<description>Shuishang Motuo (China) (Trailer)</description>
-		<rom name="21000001" size="10017052" crc="cfbbce90" md5="241fecc57e627c495d57819786e94d8f" sha1="4bbe3e42cd1edb332c7517ce4600b28820ad5a8f"/>
-	</game>
-	<game name="Shuishang Motuo (China) (v4) (Manual)">
-		<description>Shuishang Motuo (China) (v4) (Manual)</description>
-		<rom name="5101904" size="491520" crc="2d1444e6" md5="ff0f984e3868ad89c3d7a212054a9b7e" sha1="7c484eddac6c935089f15d19becb9d37fe97632d"/>
+	<game name="Shuishang Motuo (China) (v4)">
+		<description>Shuishang Motuo (China) (v4)</description>
+		<rom name="5101104" size="8159232" crc="4b4963bb" md5="bfff6c33fb58657d7ea4479c10f92c26" sha1="c77dd1c861fe335eb8d72bcb1a3eec1bf227b5fc"/>
 	</game>
 	<game name="Shuishang Motuo (China) (v2) (Manual)">
 		<description>Shuishang Motuo (China) (v2) (Manual)</description>
 		<rom name="5101902" size="311296" crc="4e3a7574" md5="6684f2014489afd87d40753cc3d0d44f" sha1="c731962c2989d082e016f2ddb194a01ebc084692"/>
 	</game>
+	<game name="Shuishang Motuo (China) (v4) (Manual)">
+		<description>Shuishang Motuo (China) (v4) (Manual)</description>
+		<rom name="5101904" size="491520" crc="2d1444e6" md5="ff0f984e3868ad89c3d7a212054a9b7e" sha1="7c484eddac6c935089f15d19becb9d37fe97632d"/>
+	</game>
+	<game name="Shuishang Motuo (China) (Trailer)">
+		<description>Shuishang Motuo (China) (Trailer)</description>
+		<rom name="21000001" size="10017052" crc="cfbbce90" md5="241fecc57e627c495d57819786e94d8f" sha1="4bbe3e42cd1edb332c7517ce4600b28820ad5a8f"/>
+	</game>
 	<game name="Shuishang Motuo (China) (Trailer) (Alt)">
 		<description>Shuishang Motuo (China) (Trailer) (Alt)</description>
 		<rom name="21000002" size="12198546" crc="95f1990b" md5="e9130e742eef912d686cc00c4480c635" sha1="0758ad464197138f37e236fb76ee6d2b0d7943c8"/>
 	</game>
-	<game name="Shuishang Motuo (China) (v4)">
-		<description>Shuishang Motuo (China) (v4)</description>
-		<rom name="5101104" size="8159232" crc="4b4963bb" md5="bfff6c33fb58657d7ea4479c10f92c26" sha1="c77dd1c861fe335eb8d72bcb1a3eec1bf227b5fc"/>
+	<game name="SKSA (China) (1009) (Firmware)">
+		<description>SKSA (China) (1009) (Firmware)</description>
+		<rom name="1009" size="999424" crc="147644c5" md5="d458b4189de60947aaa44abc5c4235a3" sha1="16628a5b485e39ab52b3fa452ffca2d02fb6dd81"/>
+	</game>
+	<game name="SKSA (China) (1010) (Firmware)">
+		<description>SKSA (China) (1010) (Firmware)</description>
+		<rom name="1010" size="229376" crc="7567534c" md5="d6e171fc693f61b0456b1a6c187717b7" sha1="80159a8e05c5f6efebada3a235a1a99358e145fc"/>
+	</game>
+	<game name="SKSA (China) (1011) (Firmware)">
+		<description>SKSA (China) (1011) (Firmware)</description>
+		<rom name="1011" size="3751936" crc="1956b73e" md5="c233d6c6972de294b6b59d99ffd48695" sha1="56a401b9273b19875b95f7ce85c8bc670861cd3e"/>
+	</game>
+	<game name="SKSA (China) (1012) (Firmware)">
+		<description>SKSA (China) (1012) (Firmware)</description>
+		<rom name="1012" size="229376" crc="1b63c9fe" md5="c520aaaed20b4371b2ed7bb1063aba7a" sha1="cb3066399e32cd912e664e797f78bcc91546ba0d"/>
+	</game>
+	<game name="SKSA (China) (1013) (Firmware)">
+		<description>SKSA (China) (1013) (Firmware)</description>
+		<rom name="1013" size="3817472" crc="e466b345" md5="134b0ab9afd980e11b5ca983ce597699" sha1="2fc391660336a01a9dec78b407823af94d13b5ff"/>
+	</game>
+	<game name="SKSA (China) (1041) (Firmware)">
+		<description>SKSA (China) (1041) (Firmware)</description>
+		<rom name="1041" size="229376" crc="725ccd8e" md5="66caf8045d0ec67ce8aeb559ab1b4d66" sha1="e71353ce3b8733f62d5e7f1d2829f544a8a78850"/>
+	</game>
+	<game name="SKSA (China) (1042) (Firmware)">
+		<description>SKSA (China) (1042) (Firmware)</description>
+		<rom name="1042" size="3817472" crc="cd05ba4f" md5="311434390d3e73d5ff71e369ad6bed75" sha1="cdfc92b23fae811dd75e2cc13493ba00f1071150"/>
+	</game>
+	<game name="SKSA (China) (1043) (Firmware)">
+		<description>SKSA (China) (1043) (Firmware)</description>
+		<rom name="1043" size="229376" crc="3fb7794d" md5="7c9a5c955f4769b5727afc9cd1265b60" sha1="4e580b43ba48305721fca34b43be8be329908dc7"/>
+	</game>
+	<game name="SKSA (China) (1044) (Firmware)">
+		<description>SKSA (China) (1044) (Firmware)</description>
+		<rom name="1044" size="3817472" crc="78e23e47" md5="3a4115a028916fca5a80fad3acd4c986" sha1="81738a22ba406cdf337b322c9bdd724efe950cf0"/>
+	</game>
+	<game name="SKSA (China) (1045) (Firmware)">
+		<description>SKSA (China) (1045) (Firmware)</description>
+		<rom name="1045" size="229376" crc="76c735bf" md5="6ef1f93926c9ebd419715d164369cd23" sha1="45b5b2e5509132e27fe722cf3ff1b6e820e612dd"/>
+	</game>
+	<game name="SKSA (China) (1046) (Firmware)">
+		<description>SKSA (China) (1046) (Firmware)</description>
+		<rom name="1046" size="81920" crc="14e50ca8" md5="ba9f85064673be235c8ad207c281c835" sha1="cebc8bf6e5da7ddf405b5964a51c6863784543f7"/>
 	</game>
 	<game name="SKSA (China) (1047) (Firmware)">
 		<description>SKSA (China) (1047) (Firmware)</description>
@@ -189,10 +235,6 @@
 		<description>SKSA (China) (1072) (Firmware)</description>
 		<rom name="1072" size="81920" crc="daf55aa5" md5="7119414c90b66c35240524b38566c410" sha1="6f37fb34b9d3f1c84154c18de2638b36c4b10fea"/>
 	</game>
-	<game name="SKSA (China) (1010) (Firmware)">
-		<description>SKSA (China) (1010) (Firmware)</description>
-		<rom name="1010" size="229376" crc="7567534c" md5="d6e171fc693f61b0456b1a6c187717b7" sha1="80159a8e05c5f6efebada3a235a1a99358e145fc"/>
-	</game>
 	<game name="SKSA (China) (1082) (Firmware)">
 		<description>SKSA (China) (1082) (Firmware)</description>
 		<rom name="1082" size="983040" crc="1d293ccc" md5="5b71f99021e92ed96ee5aa791b1f5ba0" sha1="e1fcd2dd85753d7b08a0269406f978a5be5dd1eb"/>
@@ -217,53 +259,17 @@
 		<description>SKSA (China) (1106) (Firmware)</description>
 		<rom name="1106" size="966656" crc="901bf64a" md5="1422b1601f1dcf3053f1d5c175667418" sha1="0059deb22f85bc1c7bfcdb16feba6dd057548053"/>
 	</game>
-	<game name="SKSA (China) (1045) (Firmware)">
-		<description>SKSA (China) (1045) (Firmware)</description>
-		<rom name="1045" size="229376" crc="76c735bf" md5="6ef1f93926c9ebd419715d164369cd23" sha1="45b5b2e5509132e27fe722cf3ff1b6e820e612dd"/>
-	</game>
-	<game name="SKSA (China) (1042) (Firmware)">
-		<description>SKSA (China) (1042) (Firmware)</description>
-		<rom name="1042" size="3817472" crc="cd05ba4f" md5="311434390d3e73d5ff71e369ad6bed75" sha1="cdfc92b23fae811dd75e2cc13493ba00f1071150"/>
-	</game>
-	<game name="SKSA (China) (1011) (Firmware)">
-		<description>SKSA (China) (1011) (Firmware)</description>
-		<rom name="1011" size="3751936" crc="1956b73e" md5="c233d6c6972de294b6b59d99ffd48695" sha1="56a401b9273b19875b95f7ce85c8bc670861cd3e"/>
-	</game>
-	<game name="SKSA (China) (1009) (Firmware)">
-		<description>SKSA (China) (1009) (Firmware)</description>
-		<rom name="1009" size="999424" crc="147644c5" md5="d458b4189de60947aaa44abc5c4235a3" sha1="16628a5b485e39ab52b3fa452ffca2d02fb6dd81"/>
-	</game>
-	<game name="SKSA (China) (1012) (Firmware)">
-		<description>SKSA (China) (1012) (Firmware)</description>
-		<rom name="1012" size="229376" crc="1b63c9fe" md5="c520aaaed20b4371b2ed7bb1063aba7a" sha1="cb3066399e32cd912e664e797f78bcc91546ba0d"/>
-	</game>
-	<game name="SKSA (China) (1013) (Firmware)">
-		<description>SKSA (China) (1013) (Firmware)</description>
-		<rom name="1013" size="3817472" crc="e466b345" md5="134b0ab9afd980e11b5ca983ce597699" sha1="2fc391660336a01a9dec78b407823af94d13b5ff"/>
-	</game>
-	<game name="SKSA (China) (1041) (Firmware)">
-		<description>SKSA (China) (1041) (Firmware)</description>
-		<rom name="1041" size="229376" crc="725ccd8e" md5="66caf8045d0ec67ce8aeb559ab1b4d66" sha1="e71353ce3b8733f62d5e7f1d2829f544a8a78850"/>
-	</game>
-	<game name="SKSA (China) (1046) (Firmware)">
-		<description>SKSA (China) (1046) (Firmware)</description>
-		<rom name="1046" size="81920" crc="14e50ca8" md5="ba9f85064673be235c8ad207c281c835" sha1="cebc8bf6e5da7ddf405b5964a51c6863784543f7"/>
-	</game>
-	<game name="SKSA (China) (1044) (Firmware)">
-		<description>SKSA (China) (1044) (Firmware)</description>
-		<rom name="1044" size="3817472" crc="78e23e47" md5="3a4115a028916fca5a80fad3acd4c986" sha1="81738a22ba406cdf337b322c9bdd724efe950cf0"/>
-	</game>
-	<game name="SKSA (China) (1043) (Firmware)">
-		<description>SKSA (China) (1043) (Firmware)</description>
-		<rom name="1043" size="229376" crc="3fb7794d" md5="7c9a5c955f4769b5727afc9cd1265b60" sha1="4e580b43ba48305721fca34b43be8be329908dc7"/>
+	<game name="Xingji Huohu (China) (v4)">
+		<description>Xingji Huohu (China) (v4)</description>
+		<rom name="4101104" size="11829248" crc="c36b446c" md5="a35f74bbd3402bddd5d9de80b2dfe8d0" sha1="2f2a1b2124bfea7e6fcbaf7a638575016086d551"/>
 	</game>
 	<game name="Xingji Huohu (China) (v4) (Manual)">
 		<description>Xingji Huohu (China) (v4) (Manual)</description>
 		<rom name="4101904" size="229376" crc="e39afeeb" md5="87480cdbc96ee223a59ffc586615f7d3" sha1="a5b65a0aaa782e97ba7cf3208190a446e4fd80df"/>
 	</game>
-	<game name="Xingji Huohu (China) (v4)">
-		<description>Xingji Huohu (China) (v4)</description>
-		<rom name="4101104" size="11829248" crc="c36b446c" md5="a35f74bbd3402bddd5d9de80b2dfe8d0" sha1="2f2a1b2124bfea7e6fcbaf7a638575016086d551"/>
+	<game name="Xingji Huohu (China) (v5)">
+		<description>Xingji Huohu (China) (v5)</description>
+		<rom name="4101105" size="11829248" crc="9fc9f1fe" md5="1daf559e7fb63e2066c7ca8358b83ee9" sha1="d7305c12282f16f0bc3deb288b9f7857ee318e36"/>
 	</game>
 	<game name="Xingji Huohu (China) (v2) (Manual)">
 		<description>Xingji Huohu (China) (v2) (Manual)</description>
@@ -272,14 +278,6 @@
 	<game name="Xingji Huohu (China) (Trailer)">
 		<description>Xingji Huohu (China) (Trailer)</description>
 		<rom name="23000001" size="11565172" crc="490e5206" md5="b98893020ab867494e9b9239ddac14d9" sha1="8027bf01a36dd0d73be50f5d9e75a738adfa73c7"/>
-	</game>
-	<game name="Xingji Huohu (China) (v5)">
-		<description>Xingji Huohu (China) (v5)</description>
-		<rom name="4101105" size="11829248" crc="9fc9f1fe" md5="1daf559e7fb63e2066c7ca8358b83ee9" sha1="d7305c12282f16f0bc3deb288b9f7857ee318e36"/>
-	</game>
-	<game name="Yaoxi Gushi (China) (v6) (Manual)">
-		<description>Yaoxi Gushi (China) (v6) (Manual)</description>
-		<rom name="1102906" size="425984" crc="27d32937" md5="9affe75a1208be881cb959f27af51ee5" sha1="1b6c7e077b24cda4bc9575a52c7a56407e1c5c31"/>
 	</game>
 	<game name="Yaoxi Gushi (China)">
 		<description>Yaoxi Gushi (China)</description>
@@ -292,6 +290,10 @@
 	<game name="Yaoxi Gushi (China) (v4) (Manual)">
 		<description>Yaoxi Gushi (China) (v4) (Manual)</description>
 		<rom name="1102904" size="245760" crc="18586305" md5="cef3131727fd1acc4cf02a87a46c1154" sha1="0afa05166714ef8477482bd1840522861ac50144"/>
+	</game>
+	<game name="Yaoxi Gushi (China) (v6) (Manual)">
+		<description>Yaoxi Gushi (China) (v6) (Manual)</description>
+		<rom name="1102906" size="425984" crc="27d32937" md5="9affe75a1208be881cb959f27af51ee5" sha1="1b6c7e077b24cda4bc9575a52c7a56407e1c5c31"/>
 	</game>
 	<game name="Yueye Motuo (China) (v8)">
 		<description>Yueye Motuo (China) (v8)</description>

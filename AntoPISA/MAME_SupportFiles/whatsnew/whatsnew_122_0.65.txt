@@ -1,0 +1,78 @@
+﻿0.65 2003/02/10 [#122 - Nicola Salmoria]
+----------------------------------------
+
+
+New Games Added
+---------------
+(hayaosi1) Hayaoshi Quiz Ouza Ketteisen [Malice]
+(idhimitu) Idol no Himitsu [BET] (Japan 890304) [Nicola Salmoria]
+(kanatuen) Kanatsuen no Onna [BET] (Japan 880905) [Nicola Salmoria]
+(kirarast) Ryuusei Janshi Kirara Star [Malice]
+(korinai)  Mahjong-zukino Korinai Menmen (Japan 880425) [Nicola Salmoria]
+(mmatrix)  Mars Matrix: Hyper Solid Shooting (US 000412) [Razoola, willpower, Mito]
+(mouser)   Mouser [Frank Palazzolo]
+(orangec)  Orange Club - Maruhi Kagai Jugyou (Japan 880213) [Nicola Salmoria]
+(pairsten) Pairs (System Ten) (Japan 890826) [MooglyGuy]
+(perestro) Perestroika Girls [David Haywood]
+(ribbit)   Ribbit! [David Haywood]
+(taotaido) Tao Taido (set 1) [David Haywood]
+
+New Clones Added
+----------------
+(joyman)   Joyman [Nicola Salmoria]
+(mmatrixj) Mars Matrix: Hyper Solid Shooting (Japan 000412) [Razoola, willpower, Mito]
+(mmcamera) (Medal) Mahjong Camera Kozou [BET] (Japan 890509) [Takahiro Nogi]
+(mouserc)  Mouser (Cosmos) [Frank Palazzolo]
+(msgunda1) Mobile Suit Gundam (set 2) [Nicola Salmoria]
+(taotaida) Tao Taido (set 2) [David Haywood]
+(tp2m32)   Tetris Plus 2 (MegaSystem 32 Version) [David Haywood]
+(vipclub)  Vip Club [BET] (Japan 880310) [Nicola Salmoria]
+
+
+MAME Testers Bugs Fixed (17):
+-----------------------------
+turtship37b5yel (Acho A. Tang)
+sidearms060red (Acho A. Tang)
+sidearms055gre (Acho A. Tang)
+roadblst35b10yel (Aaron Giles)
+powj36rc2gre (Acho A. Tang)
+pow37b5yel (only the first part) (Acho A. Tang)
+oisipuzl061gre (Nicola Salmoria)
+mitchellc063gre (Smitdogg)
+lwingsc37b7gre (Acho A. Tang)
+kinst063red (Aaron Giles)
+galpanic064gre (Nicola Salmoria)
+downtown062gre (Nicola Salmoria)
+calibr50062gre (Nicola Salmoria)
+avengers37b16gre (Acho A. Tang)
+avengers061gre (Acho A. Tang)
+arbalest37b1gre (Nicola Salmoria) (please verify)
+arbalest060gre (Nicola Salmoria)
+
+
+MAME Testers bugs to check:
+---------------------------
+avengers061gre2 (can this be verified on a real US board? Might be a bug in the original)
+krzybowl058gre (does this still apply? please check)
+myangel056gre (this was probably fixed a couple of releases ago, please check)
+seta2c060yel (does this still apply? please check)
+
+
+These drivers have improved GRAPHICS:
+-------------------------------------
+- Bijokko Yume Monogatari [Nicola Salmoria].
+- Cleaned up some Nichibutsu mahjong games, added LCD support to House Mannequin and fixes to CPS2 raster effects [Shiriru].
+- Major improvements to the Jaleco Mega System 32 games [Nicola Salmoria].
+- Preliminary starfield emulation in 'Sidearms' [Acho A. Tang].
+
+
+These drivers have improved SOUND:
+----------------------------------
+- Fixed some issues with uPD7759 (TMNT, 88 Games, P.O.W.) [Acho A. Tang].
+- Fixed sound in 'Fire Truck', 'Super Bug', 'Monte Carlo' [Derrick Renaud].
+
+
+Source changes:
+---------------
+- Added stereo support to the X1-010 emulator and made it a proper sound core [Nicola Salmoria].
+- Optimized V60/V70 memory access [Aaron Giles].

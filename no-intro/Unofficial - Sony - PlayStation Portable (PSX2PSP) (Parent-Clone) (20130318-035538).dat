@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>72</id>
 		<name>Unofficial - Sony - PlayStation Portable (PSX2PSP) (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20130318-035538</date>
 		<author>Gefflon, xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="007 - The World is not Enough (USA) (Unl)">
 		<description>007 - The World is not Enough (USA) (Unl)</description>
@@ -321,16 +323,16 @@
 		<rom name="EBOOT.PBP" size="349697280" crc="84df07b2" md5="e8f17626d6ce74af73c1c04ce41c3275" sha1="009078ca21574022582f63e64f446f891e4447b3"/>
 		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
 	</game>
+	<game name="Cardinal Syn (USA) (Unl)">
+		<description>Cardinal Syn (USA) (Unl)</description>
+		<rom name="EBOOT.PBP" size="625858209" crc="f1fc3f29" md5="032800fedca2b5837e301b11b13523ca" sha1="d70c49bc5dd718d950df1fb1f507f27873dfcb23"/>
+		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
+	</game>
 	<game name="Cardinal Syn (Europe) (Unl)">
 		<description>Cardinal Syn (Europe) (Unl)</description>
 		<rom name="EBOOT.PBP" size="625331361" crc="0d8621fe" md5="e5cf53b98eed397cb31da0e06fd8fbd2" sha1="497e6a64ba481986512ce48bb1c471eae2b8c549"/>
 		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
 		<rom name="DOCUMENT.DAT" size="7" crc="51b97052" md5="59f1f0d6c7ded99fb0ba3c7414fdd8c9" sha1="6b591f92f63b16ece73cf3fec1b87dc283948bb2"/>
-	</game>
-	<game name="Cardinal Syn (USA) (Unl)">
-		<description>Cardinal Syn (USA) (Unl)</description>
-		<rom name="EBOOT.PBP" size="625858209" crc="f1fc3f29" md5="032800fedca2b5837e301b11b13523ca" sha1="d70c49bc5dd718d950df1fb1f507f27873dfcb23"/>
-		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
 	</game>
 	<game name="Carnage Heart (Europe) (Unl)">
 		<description>Carnage Heart (Europe) (Unl)</description>
@@ -676,6 +678,12 @@
 		<description>Final Fantasy Origins - Collectors Edition (USA) (Unl)</description>
 		<rom name="EBOOT.PBP" size="590973345" crc="dc2167b6" md5="4b973267ca1aecc139de0daa03b0771f" sha1="c0efdd8a139dafac83612a2453d01d5baa885270"/>
 		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
+	</game>
+	<game name="Final Fantasy Tactics (USA) (Unl)">
+		<description>Final Fantasy Tactics (USA) (Unl)</description>
+		<rom name="EBOOT.PBP" size="542729121" crc="142bbbe0" md5="79b8a04dd992444ca5f9b98a13c130f7" sha1="8e59752a51ca5ba1e062013f719479f8abe08edd"/>
+		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
+		<rom name="DOCUMENT.DAT" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
 	</game>
 	<game name="Final Fantasy VI (USA) (Unl)">
 		<description>Final Fantasy VI (USA) (Unl)</description>
@@ -1036,6 +1044,12 @@
 		<description>Mission Impossible (World) (Unl)</description>
 		<rom name="EBOOT.PBP" size="699090081" crc="75fe9c8b" md5="1370a269d09a2b1982db546fb0fb334a" sha1="48fc90294de24a177cbde8408951c4c77b45f456"/>
 		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
+	</game>
+	<game name="Monopoly (Europe) (En,Fr,De,Es,It) (Unl)">
+		<description>Monopoly (Europe) (En,Fr,De,Es,It) (Unl)</description>
+		<rom name="DOCUMENT.DAT" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
+		<rom name="EBOOT.PBP" size="422117825" crc="e4e3947a" md5="c9f0884fdf1e180afdd95fdfb8fd78f6" sha1="0eb8935a4c7f184c778b1b5af7821e4d1ffe4e82"/>
+		<rom name="KEYS.BIN" size="16" crc="98a08ad3" md5="d9c2283061b86afa82df261cc3e8e2d9" sha1="75026754bbeac9ba4ff4de57cc3f45c2f8184605"/>
 	</game>
 	<game name="Monster Rancher (USA) (Unl)">
 		<description>Monster Rancher (USA) (Unl)</description>
@@ -1671,6 +1685,12 @@
 		<description>Vagrant Story (USA) (Unl)</description>
 		<rom name="EBOOT.PBP" size="759941025" crc="fa9ccb6f" md5="7da34e2f44090b1ab19b236dd4da2af0" sha1="be2a425834239994800f8ca71b18371571d9d971"/>
 		<rom name="KEYS.BIN" size="16" crc="5b5c0d1f" md5="c70f02d602c2c289e8cdc342ec362c16" sha1="45154041cb6703a3cea839a7b5048ed6d42b0a03"/>
+	</game>
+	<game name="Vagrant Story (Europe) (Unl)">
+		<description>Vagrant Story (Europe) (Unl)</description>
+		<rom name="EBOOT.PBP" size="751947975" crc="66e198d6" md5="ff38b51e8466a716bbefb558f34b7be3" sha1="17b9a0d17f52b995b32d6ed51d5157f460ed9e97"/>
+		<rom name="KEYS.BIN" size="16" crc="98a08ad3" md5="d9c2283061b86afa82df261cc3e8e2d9" sha1="75026754bbeac9ba4ff4de57cc3f45c2f8184605"/>
+		<rom name="DOCUMENT.DAT" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
 	</game>
 	<game name="Vagrant Story (France) (Unl)">
 		<description>Vagrant Story (France) (Unl)</description>

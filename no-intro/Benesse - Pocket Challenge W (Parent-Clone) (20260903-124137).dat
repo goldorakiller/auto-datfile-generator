@@ -8,8 +8,8 @@
 		<date>20260903-124137</date>
 		<author>1988reload, Gefflon, Hiccup, Icyelut, psykopat, rarenight, relax, SonGoku, UnlockerPT, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Eiken Jun 2-kyuu + 3-kyuu (Japan) (2BK922)">
 		<description>Eiken Jun 2-kyuu + 3-kyuu (Japan) (2BK922)</description>
@@ -28,10 +28,6 @@
 		<release name="Shinkenzemi 'Chuugaku Kouza' - Chuu 1 Eigo (Japan) (5BB113NC)" region="JPN"/>
 		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuu 1 Eigo (Japan) (5BB113NC).pcw" size="4194304" crc="1a3716ec" md5="9e76838b06b14a1441bfce94bbd29848" sha1="4d16127802a199df695dca30759a0b5a6258bc62" status="verified"/>
 	</game>
-	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB215OW)">
-		<description>Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB215OW)</description>
-		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB215OW).pcw" size="4194304" crc="e07172bd" md5="74f1362df47dcb6abf48458e9eecfa34" sha1="e4644d3f561ac88c4424f2b62f5a2e4292512b38"/>
-	</game>
 	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB212SS)">
 		<description>Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB212SS)</description>
 		<release name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB212SS)" region="JPN"/>
@@ -42,14 +38,13 @@
 		<release name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB211NH)" region="JPN"/>
 		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB211NH).pcw" size="4194304" crc="505f954e" md5="6e0a21375f5906d2be3f84a9ceca1094" sha1="f1f07ee474b47f847d36005e9c6216874c5755f0" status="verified"/>
 	</game>
+	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB215OW)">
+		<description>Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB215OW)</description>
+		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuu 2 Eigo (Japan) (5BB215OW).pcw" size="4194304" crc="e07172bd" md5="74f1362df47dcb6abf48458e9eecfa34" sha1="e4644d3f561ac88c4424f2b62f5a2e4292512b38"/>
+	</game>
 	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuu 3 Eigo (Japan) (6BB311NH)">
 		<description>Shinkenzemi 'Chuugaku Kouza' - Chuu 3 Eigo (Japan) (6BB311NH)</description>
 		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuu 3 Eigo (Japan) (6BB311NH).pcw" size="4194304" crc="3ce2760d" md5="21a46ea8c0e851f4e0c7446b0c295839" sha1="f4153b03311b0aebb4349c295cc23ca95fe38db3"/>
-	</game>
-	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2)">
-		<description>Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2)</description>
-		<release name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2)" region="JPN"/>
-		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2).pcw" size="4194304" crc="f8bb9d68" md5="c6ec34dbe4cf019059ebba586ad90da1" sha1="229b8fcf8cd627d8124da790969291bf7e6437ba"/>
 	</game>
 	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410)">
 		<description>Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410)</description>
@@ -59,6 +54,11 @@
 	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt)" cloneof="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410)">
 		<description>Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt)</description>
 		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt).pcw" size="2097152" crc="32a902b8" md5="3239284914b2270d209c8782fd4072a0" sha1="1519b4dbac58adf3dcd5736d8a38740b59bfea65"/>
+	</game>
+	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2)">
+		<description>Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2)</description>
+		<release name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2)" region="JPN"/>
+		<rom name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Chiri (Japan) (6BD410) (Alt 2).pcw" size="4194304" crc="f8bb9d68" md5="c6ec34dbe4cf019059ebba586ad90da1" sha1="229b8fcf8cd627d8124da790969291bf7e6437ba"/>
 	</game>
 	<game name="Shinkenzemi 'Chuugaku Kouza' - Chuugaku Koumin (Japan) (6BE310)">
 		<description>Shinkenzemi 'Chuugaku Kouza' - Chuugaku Koumin (Japan) (6BE310)</description>
@@ -87,20 +87,20 @@
 		<release name="Shinkenzemi 'Chuugaku Kouza' - Koukou Juken (Koku - Suu) (Japan) (6BI712)" region="JPN"/>
 		<rom name="Shinkenzemi 'Chuugaku Kouza' - Koukou Juken (Koku - Suu) (Japan) (6BI712).pcw" size="2097152" crc="aeec5776" md5="568412ad7987dce79120a2dc20c541f4" sha1="1d840862b9b9e8de35e03398fc8986c9b3c19e0d"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH).pcw" size="4194304" crc="be0cfa07" md5="71d0ce10377654db516cfaffbeec3f5e" sha1="8b0e25662b6189fa6a1ca359cb0f181a1bf82683" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC).pcw" size="4194304" crc="775e1a65" md5="67946c2f71069a7f3e1f4e54a2a3487c" sha1="b49b16956bd786fb8ea5b7f103feeb203b654b6b" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB112SS - 7BB112SS)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB112SS - 7BB112SS)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB112SS - 7BB112SS)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB112SS - 7BB112SS).pcw" size="4194304" crc="742c17c3" md5="365c860a34c40308dab1f2b1b0c53d16" sha1="44b4ea165b038962ed345ba4e785cc949b6db7c8" status="verified"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB113NC - 7BB113NC).pcw" size="4194304" crc="775e1a65" md5="67946c2f71069a7f3e1f4e54a2a3487c" sha1="b49b16956bd786fb8ea5b7f103feeb203b654b6b" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (0BB111NH - 7BB111NH).pcw" size="4194304" crc="be0cfa07" md5="71d0ce10377654db516cfaffbeec3f5e" sha1="8b0e25662b6189fa6a1ca359cb0f181a1bf82683" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (7BB115OW)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 1 Eigo (Japan) (7BB115OW)</description>
@@ -111,25 +111,25 @@
 		<release name="Shinkenzemi Chuugaku Kouza - Chuu 1 Suugaku (Japan) (1BM111)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 1 Suugaku (Japan) (1BM111).pcw" size="2097152" crc="5db9b999" md5="6cf2cbe32d5409c802b91ed59a63c069" sha1="57545c3fd0533fced5a2c371d0dc957452695a67" status="verified"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC).pcw" size="4194304" crc="9c279b5a" md5="8fe25357923fa99d15305e3fa8b3db68" sha1="f72e0b7b2a4322b4f5da688e2fb07c9fe877afde" status="verified"/>
-	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE).pcw" size="4194304" crc="3c08e0da" md5="fe071a049134a7b5c913f13d4e247c83" sha1="005c6eda7d01e4c4dac22421b1eb5c0a808d7ce0"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH).pcw" size="4194304" crc="5138519c" md5="7423837a76db0e97febf9b3d8a4dede2" sha1="969019294b091f16c106e815b2f82555e5287ecd" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB212SS)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB212SS)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB212SS)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB212SS).pcw" size="4194304" crc="31e9e8cc" md5="43cc4359e5818816d94c0607abe25453" sha1="749f183d27576e597446e730027c94e4596a7c77"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB211NH - 7BB211NH).pcw" size="4194304" crc="5138519c" md5="7423837a76db0e97febf9b3d8a4dede2" sha1="969019294b091f16c106e815b2f82555e5287ecd" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB214TE).pcw" size="4194304" crc="3c08e0da" md5="fe071a049134a7b5c913f13d4e247c83" sha1="005c6eda7d01e4c4dac22421b1eb5c0a808d7ce0"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (7BB213NC).pcw" size="4194304" crc="9c279b5a" md5="8fe25357923fa99d15305e3fa8b3db68" sha1="f72e0b7b2a4322b4f5da688e2fb07c9fe877afde" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB215OW - 7BB215OW)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (Japan) (0BB215OW - 7BB215OW)</description>
@@ -139,34 +139,34 @@
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (New Horizon, Columbus 21) (Japan) (2BB211)</description>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 2 Eigo (New Horizon, Columbus 21) (Japan) (2BB211).pcw" size="4194304" crc="0b20b2d4" md5="ab8ff466b7bddb044075e9994d4e3778" sha1="661da3d8aad5e60ead205f2244006881138a63e6"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB314TE)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB314TE)</description>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB314TE).pcw" size="4194304" crc="d87a661f" md5="4f9065a4a20aaa1ed633471004b78c9e" sha1="2def7ff93595a667314522e6ee125dd0b24783f4"/>
-	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB).pcw" size="4194304" crc="149501fb" md5="efe3fe6abd98a89764a8e9d243ae4416" sha1="cb6788d99c0955a097ecf8b95aad27f9241cf532"/>
-	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW).pcw" size="4194304" crc="ae06430d" md5="262302dc1e38145d6a3dbbe445cfef0d" sha1="8f46ac185c6db2b470ff37760ade79c659502434" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH).pcw" size="4194304" crc="a18685a5" md5="86b6c5489537b10131d33902c958eb0c" sha1="00b9b776ea5c6759f469ead648a0f76c476c27e0" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB312SS)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB312SS)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB312SS)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB312SS).pcw" size="4194304" crc="c4676fc9" md5="d08f0c7fd13fc7f28d19a019eb0e5dd3" sha1="22ce96259e77f949246feec1cb99523fd2713c85"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB311NH - 7BB311NH).pcw" size="4194304" crc="a18685a5" md5="86b6c5489537b10131d33902c958eb0c" sha1="00b9b776ea5c6759f469ead648a0f76c476c27e0" status="verified"/>
-	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB313NC - 7BB313NC)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB313NC - 7BB313NC)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB313NC - 7BB313NC)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB313NC - 7BB313NC).pcw" size="4194304" crc="dde96468" md5="be7b7d927790deb7ecaba7420d0d9fa1" sha1="6f97e2e3f1d7007cdbcaddbec67994fbdc3ac339" status="verified"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB315OW - 7BB315OW).pcw" size="4194304" crc="ae06430d" md5="262302dc1e38145d6a3dbbe445cfef0d" sha1="8f46ac185c6db2b470ff37760ade79c659502434" status="verified"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (7BB317CB).pcw" size="4194304" crc="149501fb" md5="efe3fe6abd98a89764a8e9d243ae4416" sha1="cb6788d99c0955a097ecf8b95aad27f9241cf532"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB314TE)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB314TE)</description>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Japan) (0BB314TE).pcw" size="4194304" crc="d87a661f" md5="4f9065a4a20aaa1ed633471004b78c9e" sha1="2def7ff93595a667314522e6ee125dd0b24783f4"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (New Horizon, Columbus 21) (Japan) (2BB311)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (New Horizon, Columbus 21) (Japan) (2BB311)</description>
@@ -177,10 +177,6 @@
 		<release name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Sunshine, One World) (Japan) (2BB312)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuu 3 Eigo (Sunshine, One World) (Japan) (2BB312).pcw" size="4194304" crc="9f05cfe4" md5="55826603648109dcb8614bad443fea45" sha1="7ef2b344bf7570a9cef7021d21f4928afca05575"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (0BD410)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (0BD410)</description>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (0BD410).pcw" size="2097152" crc="ac87b035" md5="1ea6f4f778ac861cb414cda8920f5920" sha1="5efb079a54e81df1e6d15d1221d98ff575863b11"/>
-	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (9BD410 - 9BD411)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (9BD410 - 9BD411)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (9BD410 - 9BD411)" region="JPN"/>
@@ -190,6 +186,10 @@
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (7BD410)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (7BD410)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (7BD410).pcw" size="2097152" crc="8de1ed5a" md5="ba5ad15d658198e54da406dacbb2198b" sha1="c04bb0bed7c747663ad268d9bb6d82c9f442ebfd" status="verified"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (0BD410)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (0BD410)</description>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (0BD410).pcw" size="2097152" crc="ac87b035" md5="1ea6f4f778ac861cb414cda8920f5920" sha1="5efb079a54e81df1e6d15d1221d98ff575863b11"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (1BD411)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Chiri (Japan) (1BD411)</description>
@@ -219,32 +219,28 @@
 		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (0BE311)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (0BE311).pcw" size="1048576" crc="bf9da3ea" md5="98a018cf8749cdbf419d81ab926ecb7b" sha1="423266d16f6fecc367223c45658e3802176f1f7a" status="verified"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (2BE310)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (2BE310)</description>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (2BE310).pcw" size="1048576" crc="48a3b1b7" md5="3298959243575885b3437d5a5f39b175" sha1="e039789ebd98484526b24e4fb428b63b8e2692bc" status="verified"/>
-	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (0BE310 - 7BE310)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (0BE310 - 7BE310)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (0BE310 - 7BE310)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (0BE310 - 7BE310).pcw" size="1048576" crc="efef730e" md5="9e20e7139f5b230461a7ae7394a7bcf0" sha1="6f4906d36fc751cf2c52bf9ff4a388fd19ae51d2" status="verified"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410).pcw" size="1048576" crc="d0fd58ee" md5="59d6191015e46cedebbcb57061c08ab4" sha1="e021ca60e0fd1bcd2833928b62cc75dec358ac24" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (2BE310)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (2BE310)</description>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Koumin (Japan) (2BE310).pcw" size="1048576" crc="48a3b1b7" md5="3298959243575885b3437d5a5f39b175" sha1="e039789ebd98484526b24e4fb428b63b8e2692bc" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (7BC410)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (7BC410)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (7BC410)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (7BC410).pcw" size="1048576" crc="2eb6506e" md5="bb2b483d60204530cc6dfd488b69eb9f" sha1="e826ef39819ad4155c228766723c6921e1c11e01" status="verified"/>
 	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rekishi (Japan) (0BC410).pcw" size="1048576" crc="d0fd58ee" md5="59d6191015e46cedebbcb57061c08ab4" sha1="e021ca60e0fd1bcd2833928b62cc75dec358ac24" status="verified"/>
+	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (Japan) (0BF411)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (Japan) (0BF411)</description>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (Japan) (0BF411).pcw" size="2097152" crc="83883cb6" md5="0684320e9e8ace78a10a47d417b8fdbb" sha1="eaf588280ec05ba93d0911c8ab5e5da5796bb863"/>
-	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (1BF411)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (1BF411)</description>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (1BF411).pcw" size="2097152" crc="1b2b5622" md5="16c361e2f23c3abd6c80f18d7551cac1" sha1="ebfca4452190aa58f8eac97cfa56f7ce00408f2e"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (Rev 1) (7BF411)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (Rev 1) (7BF411)</description>
@@ -255,9 +251,9 @@
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (7BF411)</description>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (7BF411).pcw" size="2097152" crc="bdc7847d" md5="a982d3eac497d33612a2e24f8d5169b2" sha1="c4fd4e0c3f3cee47a22eb8d0c72d9869c9c27c6e" status="verified"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (0BF412)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (0BF412)</description>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (0BF412).pcw" size="2097152" crc="b820f013" md5="f3c2112c87b6b176d67fac83827fe327" sha1="da8299463acec5e376b236582383eeabd60cb29e" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (1BF411)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (1BF411)</description>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (1-bunya) (Japan) (1BF411).pcw" size="2097152" crc="1b2b5622" md5="16c361e2f23c3abd6c80f18d7551cac1" sha1="ebfca4452190aa58f8eac97cfa56f7ce00408f2e"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (Rev 1) (7BF412)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (Rev 1) (7BF412)</description>
@@ -272,15 +268,19 @@
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (1BF412)</description>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (1BF412).pcw" size="2097152" crc="cad91342" md5="25898aeaa329404e0ce0653ed2611e2d" sha1="4d4069991d96c71196d45df5abfc8076855929a1"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400)">
-		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400).pcw" size="4194304" crc="50016928" md5="3d44b9dd833b5c97438524722791ba4a" sha1="16287268d138b99ca90421d6c1aff737b4273451" status="verified"/>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (0BF412)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (0BF412)</description>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika (2-bunya) (Japan) (0BF412).pcw" size="2097152" crc="b820f013" md5="f3c2112c87b6b176d67fac83827fe327" sha1="da8299463acec5e376b236582383eeabd60cb29e" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (1BF400)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (1BF400)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (1BF400)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (1BF400).pcw" size="4194304" crc="6205144b" md5="fffd09272f2e0d48d9459749d2963146" sha1="7735df6916a098eb4d988642214e204f59e78d61" status="verified"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400)">
+		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (Japan) (0BF400).pcw" size="4194304" crc="50016928" md5="3d44b9dd833b5c97438524722791ba4a" sha1="16287268d138b99ca90421d6c1aff737b4273451" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (1-bunya - Soft 2-bunya Soft Kanzen Taiou Ban) (Japan) (8BF400 - 9BF400)">
 		<description>Shinkenzemi Chuugaku Kouza - Chuugaku Rika Pack (1-bunya - Soft 2-bunya Soft Kanzen Taiou Ban) (Japan) (8BF400 - 9BF400)</description>
@@ -302,6 +302,11 @@
 		<release name="Shinkenzemi Chuugaku Kouza - Jitsugi 4-kyouka (Gijutsu Katei, Hoken Taiiku, Ongaku, Bijutsu) (Japan) (9BG410)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Jitsugi 4-kyouka (Gijutsu Katei, Hoken Taiiku, Ongaku, Bijutsu) (Japan) (9BG410).pcw" size="4194304" crc="e34787bb" md5="18024b2c136c5ecfeb26fd99451421ca" sha1="047702d12370185477f36d2bd9a499285ae53d52" status="verified"/>
 	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711)">
+		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711).pcw" size="4194304" crc="61f2a31b" md5="ad115e429019ce318df4104d6b7ebcba" sha1="8dc5cd801dcf751b3db2ac1c7a5dc262fa8ba690" status="verified"/>
+	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (7BI711)">
 		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (7BI711)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (7BI711)" region="JPN"/>
@@ -312,20 +317,10 @@
 		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (0BI711)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (0BI711).pcw" size="4194304" crc="7f23d0d6" md5="c621b460bdf73dc17283d3ad19d8bcf7" sha1="370512c1487975b3fb0eafeacfbb19d0895c5859"/>
 	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711)">
-		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (9BI711).pcw" size="4194304" crc="61f2a31b" md5="ad115e429019ce318df4104d6b7ebcba" sha1="8dc5cd801dcf751b3db2ac1c7a5dc262fa8ba690" status="verified"/>
-	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (1BI711)">
 		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (1BI711)</description>
 		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (1BI711)" region="JPN"/>
 		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Ei - Sha - Ri) (Japan) (1BI711).pcw" size="4194304" crc="cadea841" md5="c9e21e67905fd931ff60461158c8d46f" sha1="47d5e4cf5774a3eee8fdca6ab2c9cfcb70e9706b" status="verified"/>
-	</game>
-	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712)">
-		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712)</description>
-		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712)" region="JPN"/>
-		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712).pcw" size="2097152" crc="410bac94" md5="4695c40f2d4754d4da0970a6d729d89a" sha1="69dd86e456e5d69de9d7823897e0fb408b3905d5" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (9BI712)">
 		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (9BI712)</description>
@@ -335,6 +330,11 @@
 	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (9BI712) (Alt)" cloneof="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (9BI712)">
 		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (9BI712) (Alt)</description>
 		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (9BI712) (Alt).pcw" size="4194304" crc="c35a53a4" md5="ee4d2ca8daf351796efb9e3e9222e45c" sha1="6ae13ee2237c51627d7bde0028c80c64eb0ae50e"/>
+	</game>
+	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712)">
+		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712)</description>
+		<release name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712)" region="JPN"/>
+		<rom name="Shinkenzemi Chuugaku Kouza - Koukou Juken (Koku - Suu) (Japan) (7BI712).pcw" size="2097152" crc="410bac94" md5="4695c40f2d4754d4da0970a6d729d89a" sha1="69dd86e456e5d69de9d7823897e0fb408b3905d5" status="verified"/>
 	</game>
 	<game name="Shinkenzemi Chuugaku Kouza - Koukou Juken EX (Yuugou - Shiryou Mondai Kouryaku) Rika Shakai (Japan) (3BI710)">
 		<description>Shinkenzemi Chuugaku Kouza - Koukou Juken EX (Yuugou - Shiryou Mondai Kouryaku) Rika Shakai (Japan) (3BI710)</description>
@@ -365,14 +365,14 @@
 		<release name="Shinkenzemi Koukou Kouza - Hinshutsu Sekaishi Kouryaku (Japan) (9BCD01)" region="JPN"/>
 		<rom name="Shinkenzemi Koukou Kouza - Hinshutsu Sekaishi Kouryaku (Japan) (9BCD01).pcw" size="4194304" crc="9e274ac9" md5="e3e1fc49a16838de72ce440ed8cd793e" sha1="abbd8f9aadf4f5a118aa51c639703c86d086c02c" status="verified"/>
 	</game>
-	<game name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01)">
-		<description>Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01)</description>
-		<release name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01)" region="JPN"/>
-		<rom name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01).pcw" size="4194304" crc="f5df48f5" md5="d52a62cc344c950eff2c4ee0339b6c3b" sha1="870ee10ecd3cff631d5a3559b7b7b3f504684cfd" status="verified"/>
-	</game>
 	<game name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (0BKD01)">
 		<description>Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (0BKD01)</description>
 		<release name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (0BKD01)" region="JPN"/>
 		<rom name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (0BKD01).pcw" size="4194304" crc="c6157409" md5="69b1ff24fae4464ca339cd3de270d62f" sha1="3f0bd5aaa7cee3fab0d7434943805d2c35ef220f" status="verified"/>
+	</game>
+	<game name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01)">
+		<description>Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01)</description>
+		<release name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01)" region="JPN"/>
+		<rom name="Shinkenzemi Koukou Kouza - Juuyou Kobun Kouryaku (Japan) (8BKD01).pcw" size="4194304" crc="f5df48f5" md5="d52a62cc344c950eff2c4ee0339b6c3b" sha1="870ee10ecd3cff631d5a3559b7b7b3f504684cfd" status="verified"/>
 	</game>
 </datafile>

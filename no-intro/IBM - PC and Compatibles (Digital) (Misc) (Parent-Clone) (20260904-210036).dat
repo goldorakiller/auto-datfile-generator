@@ -8,8 +8,8 @@
 		<date>20260904-210036</date>
 		<author>1988reload, ajshell1, Arctic Circle System, FakeShemp, Gefflon, Hiccup, MeguCocoa, niemand, norkmetnoil577, NovaAurora, proffrink, rarenight, sCZther, SonGoku, UnlockerPT, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="_____ (Japan) (Otameshiban)">
 		<description>_____ (Japan) (Otameshiban)</description>
@@ -71,13 +71,13 @@
 		<description>5 Days a Stranger - Special Edition (World)</description>
 		<rom name="5daysse.zip" size="2212211" crc="7e74105b" md5="e83a8881b97914db9fd0a842eb9f4261" sha1="0be5bd3d6d48364b78d49156af64442d6f052944"/>
 	</game>
-	<game name="5 Days a Stranger (World) (De,It,Fi,Tr,Hu)" cloneof="5 Days a Stranger - Special Edition (World)">
-		<description>5 Days a Stranger (World) (De,It,Fi,Tr,Hu)</description>
-		<rom name="5daystran.zip" size="1954917" crc="eab3f0b0" md5="cd5ba1d95a5fea2877e5c3895eb61dd5" sha1="7944e4a843ab147a8ca5ec6ea3f13b7f657b64d7"/>
-	</game>
 	<game name="5 Days a Stranger (World) (v1.3)" cloneof="5 Days a Stranger - Special Edition (World)">
 		<description>5 Days a Stranger (World) (v1.3)</description>
 		<rom name="5days13.zip" size="1286583" crc="9d7d02ae" md5="24eede73d4e76b2ad9eaa33578dd083b" sha1="f9fbfbe9e6c6c1d99e829dec9780ed4d424810f0"/>
+	</game>
+	<game name="5 Days a Stranger (World) (De,It,Fi,Tr,Hu)" cloneof="5 Days a Stranger - Special Edition (World)">
+		<description>5 Days a Stranger (World) (De,It,Fi,Tr,Hu)</description>
+		<rom name="5daystran.zip" size="1954917" crc="eab3f0b0" md5="cd5ba1d95a5fea2877e5c3895eb61dd5" sha1="7944e4a843ab147a8ca5ec6ea3f13b7f657b64d7"/>
 	</game>
 	<game name="6 Days a Sacrifice - Special Edition (World)">
 		<description>6 Days a Sacrifice - Special Edition (World)</description>
@@ -622,10 +622,6 @@
 		<description>Binkan Kyonyuu Bishoujo Tsun-Fuwa Iya-Rashi Massage (World) (Trial)</description>
 		<rom name="Tsunfuwa_trial.zip" size="1190794789" crc="094bc86a" md5="fa5af451a9467f2080dafcd9ecb45ee5" sha1="3e3354d0bfbf409b2f86aaa3bc47ff52050bc16f"/>
 	</game>
-	<game name="Bio Menace (World) (v1.1) (DOS) (3D Realms)">
-		<description>Bio Menace (World) (v1.1) (DOS) (3D Realms)</description>
-		<rom name="bmfreew.zip" size="1624021" crc="15a15c95" md5="fc58d1ec7786aeeb15d12e001b1fb5bf" sha1="f8a61d3a61eefdf5a567b4e7c6ccd8127c55dc15"/>
-	</game>
 	<game name="Bio Menace (World) (Mac) (ZOOM)">
 		<description>Bio Menace (World) (Mac) (ZOOM)</description>
 		<rom name="Bio Menace.dmg" size="15392768" crc="2d347f3b" md5="794cd0b5fe1398b7ba27d0ea909ba2d3" sha1="dbc5c37e14a30f3d568e3ae37c5bb420c1c875c3"/>
@@ -637,6 +633,10 @@
 	<game name="Bio Menace (World) (v1.1)">
 		<description>Bio Menace (World) (v1.1)</description>
 		<rom name="Bio_Menace-1.1.exe" size="6161620" crc="65051d39" md5="b73f631dbf4246e79bb7de9ec4082a5a" sha1="d6d81162a868f0febfce7d44d537457613a7258f"/>
+	</game>
+	<game name="Bio Menace (World) (v1.1) (DOS) (3D Realms)">
+		<description>Bio Menace (World) (v1.1) (DOS) (3D Realms)</description>
+		<rom name="bmfreew.zip" size="1624021" crc="15a15c95" md5="fc58d1ec7786aeeb15d12e001b1fb5bf" sha1="f8a61d3a61eefdf5a567b4e7c6ccd8127c55dc15"/>
 	</game>
 	<game name="Bird Hunter 2003 (USA) (Demo)">
 		<description>Bird Hunter 2003 (USA) (Demo)</description>
@@ -1413,29 +1413,29 @@
 		<description>Donald Dowell and the Ghost of Barker Manor (World)</description>
 		<rom name="Donald_Dowell_ENG.zip" size="112565985" crc="626673b4" md5="bad526b5e22353b2d1e385e3b3199266" sha1="45c9f0a5424f73a4281037422deaa9454d5fd1c6"/>
 	</game>
-	<game name="Doom (World) (v1.4beta) (Shareware)">
-		<description>Doom (World) (v1.4beta) (Shareware)</description>
-		<rom name="doom14bt.zip" size="2300408" crc="7df56e43" md5="d8442a111ddeea4e47328f6445634c81" sha1="e8f5b52700a62415f744371d3259eee0027771c5"/>
-	</game>
-	<game name="Doom (World) (v1.5beta) (Shareware)">
-		<description>Doom (World) (v1.5beta) (Shareware)</description>
-		<rom name="doom15bt.zip" size="2316335" crc="8cd99a5b" md5="ff2311089eeb06f1a2dbe9e5a8db1307" sha1="2160ea7623fe11ebc82c78a4ec1a483952e05ccd"/>
-	</game>
-	<game name="Doom (World) (v1.6beta) (Shareware)">
-		<description>Doom (World) (v1.6beta) (Shareware)</description>
-		<rom name="doom16bt.zip" size="2287953" crc="b9b0719d" md5="1a75f38ea70fc1377490426dde1a489b" sha1="6f623779b857a48579ec998b4fe5a09c0fc141ad"/>
-	</game>
-	<game name="Doom (World) (v1.666) (Shareware)">
-		<description>Doom (World) (v1.666) (Shareware)</description>
-		<rom name="dm1666sw.zip" size="2442984" crc="069a7f73" md5="875863fd76a18eb1c9834141401a5715" sha1="893b689be841c16667284ffdd7905ec923e6f055"/>
+	<game name="Doom (World) (v1.9) (Shareware)">
+		<description>Doom (World) (v1.9) (Shareware)</description>
+		<rom name="doom19s.zip" size="2450688" crc="e692e533" md5="244d181457c9be5f28b91b488e67e042" sha1="8d0fbbbeba5ecb692a99f97e55dfb5365cfe5b77"/>
 	</game>
 	<game name="Doom (World) (v1.8) (Shareware)">
 		<description>Doom (World) (v1.8) (Shareware)</description>
 		<rom name="doom_v18.zip" size="2481633" crc="4602ab64" md5="c289ff25d7f9eb80967054d59fbcbe1d" sha1="7c9f37b50d75127f681a7f1bf7dbe4ee74663516"/>
 	</game>
-	<game name="Doom (World) (v1.9) (Shareware)">
-		<description>Doom (World) (v1.9) (Shareware)</description>
-		<rom name="doom19s.zip" size="2450688" crc="e692e533" md5="244d181457c9be5f28b91b488e67e042" sha1="8d0fbbbeba5ecb692a99f97e55dfb5365cfe5b77"/>
+	<game name="Doom (World) (v1.666) (Shareware)">
+		<description>Doom (World) (v1.666) (Shareware)</description>
+		<rom name="dm1666sw.zip" size="2442984" crc="069a7f73" md5="875863fd76a18eb1c9834141401a5715" sha1="893b689be841c16667284ffdd7905ec923e6f055"/>
+	</game>
+	<game name="Doom (World) (v1.6beta) (Shareware)">
+		<description>Doom (World) (v1.6beta) (Shareware)</description>
+		<rom name="doom16bt.zip" size="2287953" crc="b9b0719d" md5="1a75f38ea70fc1377490426dde1a489b" sha1="6f623779b857a48579ec998b4fe5a09c0fc141ad"/>
+	</game>
+	<game name="Doom (World) (v1.5beta) (Shareware)">
+		<description>Doom (World) (v1.5beta) (Shareware)</description>
+		<rom name="doom15bt.zip" size="2316335" crc="8cd99a5b" md5="ff2311089eeb06f1a2dbe9e5a8db1307" sha1="2160ea7623fe11ebc82c78a4ec1a483952e05ccd"/>
+	</game>
+	<game name="Doom (World) (v1.4beta) (Shareware)">
+		<description>Doom (World) (v1.4beta) (Shareware)</description>
+		<rom name="doom14bt.zip" size="2300408" crc="7df56e43" md5="d8442a111ddeea4e47328f6445634c81" sha1="e8f5b52700a62415f744371d3259eee0027771c5"/>
 	</game>
 	<game name="Doom (World) (Windows 95)">
 		<description>Doom (World) (Windows 95)</description>
@@ -1457,6 +1457,22 @@
 		<description>Doukutsu Monogatari (World) (Ja) (v1.0.0.6)</description>
 		<rom name="dou_1006.lzh" size="990645" crc="4b1194d0" md5="f7e8a1c9525339db6101a29c17132e17" sha1="9cef0f74495216c02016893e38d889915569256b"/>
 	</game>
+	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.5)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
+		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.5)</description>
+		<rom name="dou_0915.lzh" size="979943" crc="2b973d1f" md5="18ce0b9ed3829ace0e1fc80514d3fadd" sha1="2cc79a1841d5425e286c39fd9b3a149c661437fa"/>
+	</game>
+	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.4)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
+		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.4)</description>
+		<rom name="dou_0914.lzh" size="979837" crc="ee8556a0" md5="6df27825923cf1982b311266cc74bf4e" sha1="acca0afa6dbac78910aa75d115df570bc93d19de"/>
+	</game>
+	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.2)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
+		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.2)</description>
+		<rom name="dou_0912.lzh" size="978738" crc="bbf23412" md5="3bd64fe32083a5dc50f07f7a96003762" sha1="ff9c9d7c88f6b0af0019a1a46377a53a8c1176eb"/>
+	</game>
+	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.1)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
+		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.1)</description>
+		<rom name="dou_0911.lzh" size="978698" crc="b7b3faf0" md5="d21108e0c08ba2bf960969a102f80808" sha1="73c6f08754f8a5570a03f188936ca59b92cdaa4a"/>
+	</game>
 	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.0.9)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
 		<description>Doukutsu Monogatari (World) (Ja) (v0.9.0.9)</description>
 		<rom name="dou_0909.lzh" size="974623" crc="8d15f925" md5="cf4ee73a2ccffcedd32099ea60ada9df" sha1="b99ea9a943d73bc5540d14f6adec14c60428843a"/>
@@ -1464,22 +1480,6 @@
 	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.0.8)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
 		<description>Doukutsu Monogatari (World) (Ja) (v0.9.0.8)</description>
 		<rom name="dou_0908.lzh" size="976165" crc="87ffa047" md5="9dc58e2b7aff5ad4028205b151b24c37" sha1="5c63aace2d4589d6dc754105d7b5cc026c547ac9"/>
-	</game>
-	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.1)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
-		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.1)</description>
-		<rom name="dou_0911.lzh" size="978698" crc="b7b3faf0" md5="d21108e0c08ba2bf960969a102f80808" sha1="73c6f08754f8a5570a03f188936ca59b92cdaa4a"/>
-	</game>
-	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.2)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
-		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.2)</description>
-		<rom name="dou_0912.lzh" size="978738" crc="bbf23412" md5="3bd64fe32083a5dc50f07f7a96003762" sha1="ff9c9d7c88f6b0af0019a1a46377a53a8c1176eb"/>
-	</game>
-	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.4)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
-		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.4)</description>
-		<rom name="dou_0914.lzh" size="979837" crc="ee8556a0" md5="6df27825923cf1982b311266cc74bf4e" sha1="acca0afa6dbac78910aa75d115df570bc93d19de"/>
-	</game>
-	<game name="Doukutsu Monogatari (World) (Ja) (v0.9.1.5)" cloneof="Doukutsu Monogatari (World) (Ja) (v1.0.0.0)">
-		<description>Doukutsu Monogatari (World) (Ja) (v0.9.1.5)</description>
-		<rom name="dou_0915.lzh" size="979943" crc="2b973d1f" md5="18ce0b9ed3829ace0e1fc80514d3fadd" sha1="2cc79a1841d5425e286c39fd9b3a149c661437fa"/>
 	</game>
 	<game name="Doushite, Sonna ni Kuroi Kami ga Suki na no (World) (Trial)">
 		<description>Doushite, Sonna ni Kuroi Kami ga Suki na no (World) (Trial)</description>
@@ -2350,13 +2350,13 @@
 		<description>Heroes Chronicles - The World Tree (USA) (3DO.com)</description>
 		<rom name="wrldtree.exe" size="13767451" crc="f3a7fa4f" md5="a02fbb4275b1395a0cd0c8fe7e35e56e" sha1="b7995d48d0584d180c38de9cdaebccfc0eef780b"/>
 	</game>
-	<game name="Heroine's Quest - The Herald of Ragnarok (World) (Linux) (GameJolt)">
-		<description>Heroine's Quest - The Herald of Ragnarok (World) (Linux) (GameJolt)</description>
-		<rom name="hqlinux.zip" size="442489628" crc="95d2e90b" md5="201ce9536ee051e3f0b9dd10dce26364" sha1="209a756567f5367ff38a2a7416c99be208d0acc8"/>
-	</game>
 	<game name="Heroine's Quest - The Herald of Ragnarok (World) (Windows) (GameJolt)">
 		<description>Heroine's Quest - The Herald of Ragnarok (World) (Windows) (GameJolt)</description>
 		<rom name="heroinesquestsetup.exe" size="422067510" crc="97b0513d" md5="b1ee5d89be9c82c2651ae4dcfeda3701" sha1="3d597ca8c0607ec7b324292e4aea3267bb8b91ee"/>
+	</game>
+	<game name="Heroine's Quest - The Herald of Ragnarok (World) (Linux) (GameJolt)">
+		<description>Heroine's Quest - The Herald of Ragnarok (World) (Linux) (GameJolt)</description>
+		<rom name="hqlinux.zip" size="442489628" crc="95d2e90b" md5="201ce9536ee051e3f0b9dd10dce26364" sha1="209a756567f5367ff38a2a7416c99be208d0acc8"/>
 	</game>
 	<game name="Hi-Res Adventure 1 - Mystery House (Unknown)">
 		<description>Hi-Res Adventure 1 - Mystery House (Unknown)</description>
@@ -3011,13 +3011,13 @@
 		<description>King of Bali (World) (Nutaku)</description>
 		<rom name="king-of-bali_Windows_2_1_1_1.zip" size="71472920" crc="910e1c84" md5="b55a66068c29b46cc3c6e652cfdb4b87" sha1="5e004521578d99a4ac2dcf04eac5232db8805311"/>
 	</game>
-	<game name="King's Quest I Quest for the Crown Remake (World) (Windows)">
-		<description>King's Quest I Quest for the Crown Remake (World) (Windows)</description>
-		<rom name="Kq1vga41c.exe" size="106905727" crc="98019dd2" md5="c025ccce5d1cf817140a520e7806bb62" sha1="d36bd00951e72ae5c345c0dd3c28c2c3de07cd7f"/>
-	</game>
 	<game name="King's Quest I Quest for the Crown Remake (World) (Mac)">
 		<description>King's Quest I Quest for the Crown Remake (World) (Mac)</description>
 		<rom name="Kq1vga41c.dmg" size="512933888" crc="35e37297" md5="84b09c26ef2d31aa54011f4016efdc29" sha1="c71efddaf03ddaed101cf8f784cc78c999ab7a32"/>
+	</game>
+	<game name="King's Quest I Quest for the Crown Remake (World) (Windows)">
+		<description>King's Quest I Quest for the Crown Remake (World) (Windows)</description>
+		<rom name="Kq1vga41c.exe" size="106905727" crc="98019dd2" md5="c025ccce5d1cf817140a520e7806bb62" sha1="d36bd00951e72ae5c345c0dd3c28c2c3de07cd7f"/>
 	</game>
 	<game name="Kingpin - Life of Crime (World) (v1.20) (Linux) (32-bit)">
 		<description>Kingpin - Life of Crime (World) (v1.20) (Linux) (32-bit)</description>
@@ -3648,10 +3648,6 @@
 		<description>Minecraft (World)</description>
 		<rom name="Minecraft (World).jar" size="2362837" crc="ed4ce716" md5="3820d222b95d0b8c520d9596a756a6e6" sha1="b679fea27f2284836202e9365e13a82552092e5d"/>
 	</game>
-	<game name="Minecraft (World) (rd-160052) (Minecraft Launcher)" cloneof="Minecraft (World)">
-		<description>Minecraft (World) (rd-160052) (Minecraft Launcher)</description>
-		<rom name="Minecraft (World) (rd-160052) (Minecraft Launcher).jar" size="49076" crc="e5645066" md5="24c5cc99a2a612697ed2f7d5d04242fe" sha1="b100be8097195b6c9112046dc6a80d326c8df839"/>
-	</game>
 	<game name="Minecraft (World) (Demo) (PC Gamer)" cloneof="Minecraft (World)">
 		<description>Minecraft (World) (Demo) (PC Gamer)</description>
 		<rom name="minecraft_pcgdemo.exe" size="4186549" crc="b2d6d03d" md5="55eceea9390c26610d904ba4ce22e7b0" sha1="e6cb8b964e3caf2a136b413950552327c862e70b"/>
@@ -3663,6 +3659,10 @@
 	<game name="Minecraft (World) (rd-132328) (Minecraft Launcher)" cloneof="Minecraft (World)">
 		<description>Minecraft (World) (rd-132328) (Minecraft Launcher)</description>
 		<rom name="Minecraft (World) (rd-132328) (Minecraft Launcher).jar" size="35435" crc="2241c584" md5="70e33a81c541b13a477e68c1207124eb" sha1="12dace5a458617d3f90337a7ebde86c0593a6899"/>
+	</game>
+	<game name="Minecraft (World) (rd-160052) (Minecraft Launcher)" cloneof="Minecraft (World)">
+		<description>Minecraft (World) (rd-160052) (Minecraft Launcher)</description>
+		<rom name="Minecraft (World) (rd-160052) (Minecraft Launcher).jar" size="49076" crc="e5645066" md5="24c5cc99a2a612697ed2f7d5d04242fe" sha1="b100be8097195b6c9112046dc6a80d326c8df839"/>
 	</game>
 	<game name="Minecraft (World) (rd-161348) (Minecraft Launcher)" cloneof="Minecraft (World)">
 		<description>Minecraft (World) (rd-161348) (Minecraft Launcher)</description>
@@ -4682,13 +4682,13 @@
 		<description>Playdate SDK (World) (v1.9.0) (Windows)</description>
 		<rom name="PlaydateSDK-1.9.0.exe" size="29660840" crc="101d8e62" md5="4cd440fcc6df0c9a20d076d43ca2429c" sha1="eeecd312edd70e3353e2eec03ceef7b0aa75635a"/>
 	</game>
-	<game name="Playdate SDK (World) (v1.9.0) (Linux)" cloneof="Playdate SDK (World) (v1.9.0) (Windows)">
-		<description>Playdate SDK (World) (v1.9.0) (Linux)</description>
-		<rom name="PlaydateSDK-1.9.0.tar.gz" size="25539836" crc="737ad29b" md5="ada35baf9381dd7f7da7c564b75a9a69" sha1="68c6d400530292da0e957aaa38cc5d3d5615aebf"/>
-	</game>
 	<game name="Playdate SDK (World) (v1.9.0) (Mac)" cloneof="Playdate SDK (World) (v1.9.0) (Windows)">
 		<description>Playdate SDK (World) (v1.9.0) (Mac)</description>
 		<rom name="PlaydateSDK-1.9.0.pkg" size="29748886" crc="d3eac16c" md5="81b458511f72b793ed252846a3f84b32" sha1="819ccd5046fd8ab200ab9ebbafa0b9a87afb2588"/>
+	</game>
+	<game name="Playdate SDK (World) (v1.9.0) (Linux)" cloneof="Playdate SDK (World) (v1.9.0) (Windows)">
+		<description>Playdate SDK (World) (v1.9.0) (Linux)</description>
+		<rom name="PlaydateSDK-1.9.0.tar.gz" size="25539836" crc="737ad29b" md5="ada35baf9381dd7f7da7c564b75a9a69" sha1="68c6d400530292da0e957aaa38cc5d3d5615aebf"/>
 	</game>
 	<game name="Poacher (World) (v1.1)">
 		<description>Poacher (World) (v1.1)</description>
@@ -5350,10 +5350,6 @@
 		<description>Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.04)</description>
 		<rom name="mgtnsynchro_1.04.zip" size="74871586" crc="85d85dff" md5="0573a708b7220bea3c8b50af857c13ae" sha1="4aaf96259b6e835b86c63460193af1c8c9893cb4"/>
 	</game>
-	<game name="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.03)" cloneof="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.04)">
-		<description>Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.03)</description>
-		<rom name="mgtnsynchro_1.03.zip" size="74871565" crc="6baa3bd2" md5="82a0204ae9edf1f1523b15406643f2c5" sha1="48edb68142be4f7378aaa68f9de255b83ad7a0dd"/>
-	</game>
 	<game name="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.00)" cloneof="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.04)">
 		<description>Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.00)</description>
 		<rom name="mgtnsynchro_1.00.zip" size="74383351" crc="e5499fa3" md5="7aeb08c106d0a7557a168f21a3a84002" sha1="06b6e84f2d44bea3768a8b97a1f28b05d2bb2189"/>
@@ -5365,6 +5361,10 @@
 	<game name="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.02)" cloneof="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.04)">
 		<description>Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.02)</description>
 		<rom name="mgtnsynchro_1.02.zip" size="74871469" crc="89e84e26" md5="9a0a87583ba3543225407508f0833224" sha1="0c4ce4901df406ab92347fdfabd8c9f4a8392296"/>
+	</game>
+	<game name="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.03)" cloneof="Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.04)">
+		<description>Shin Megami Tensei - Synchronicity Prologue (World) (Ja) (v1.03)</description>
+		<rom name="mgtnsynchro_1.03.zip" size="74871565" crc="6baa3bd2" md5="82a0204ae9edf1f1523b15406643f2c5" sha1="48edb68142be4f7378aaa68f9de255b83ad7a0dd"/>
 	</game>
 	<game name="Shin'yaku In'youchuu (World) (Trial)">
 		<description>Shin'yaku In'youchuu (World) (Trial)</description>
@@ -5498,25 +5498,25 @@
 		<description>Sigil (World) (v1.21) (Registered)</description>
 		<rom name="SIGIL_REGISTERED_V1_21.zip" size="326790468" crc="ce51d75e" md5="a32769323f32e7bd5ca49c5bf26ab3a8" sha1="3912b8551b10fd2190e09888183c96c9ff58ebac"/>
 	</game>
-	<game name="Sigil (World) (v1.21)" cloneof="Sigil (World) (v1.21) (Registered)">
-		<description>Sigil (World) (v1.21)</description>
-		<rom name="SIGIL_v1_21.zip" size="3251831" crc="649a043b" md5="7c65b3de2c3f705bec55843be005fa31" sha1="0bc3df9ffde079892f3ff41d677b0ba3cd06e233"/>
+	<game name="Sigil (World)" cloneof="Sigil (World) (v1.21) (Registered)">
+		<description>Sigil (World)</description>
+		<rom name="SIGIL_V1_0.zip" size="3092041" crc="d8f4690b" md5="23f64f00a815b6017807e1558c926699" sha1="bd019b48bfa6143c0cd28fbdcb903229f8b444ee"/>
 	</game>
 	<game name="Sigil (World) (Registered)" cloneof="Sigil (World) (v1.21) (Registered)">
 		<description>Sigil (World) (Registered)</description>
 		<rom name="sigil-registered-version.zip" size="326614998" crc="1f82ebc1" md5="bdcc5d540676eec9f25f85ec0a5caead" sha1="1558299d6fe9298ca0456211b204bf656918aad9"/>
 	</game>
+	<game name="Sigil (World) (v1.1)" cloneof="Sigil (World) (v1.21) (Registered)">
+		<description>Sigil (World) (v1.1)</description>
+		<rom name="SIGIL_V1_1.zip" size="3115604" crc="3bbd753c" md5="709b28f58bd3a1e4af30f4570fe1e941" sha1="dc56535f7bb46c3c2b3143d68a7014f4e52dcfea"/>
+	</game>
 	<game name="Sigil (World) (v1.2)" cloneof="Sigil (World) (v1.21) (Registered)">
 		<description>Sigil (World) (v1.2)</description>
 		<rom name="SIGIL_V1_2.zip" size="3250142" crc="dcaca519" md5="917c30b9b569b16f792018001c7cfdf0" sha1="1ff11072304e2e8c3fa15826e3fc028318023272"/>
 	</game>
-	<game name="Sigil (World)" cloneof="Sigil (World) (v1.21) (Registered)">
-		<description>Sigil (World)</description>
-		<rom name="SIGIL_V1_0.zip" size="3092041" crc="d8f4690b" md5="23f64f00a815b6017807e1558c926699" sha1="bd019b48bfa6143c0cd28fbdcb903229f8b444ee"/>
-	</game>
-	<game name="Sigil (World) (v1.1)" cloneof="Sigil (World) (v1.21) (Registered)">
-		<description>Sigil (World) (v1.1)</description>
-		<rom name="SIGIL_V1_1.zip" size="3115604" crc="3bbd753c" md5="709b28f58bd3a1e4af30f4570fe1e941" sha1="dc56535f7bb46c3c2b3143d68a7014f4e52dcfea"/>
+	<game name="Sigil (World) (v1.21)" cloneof="Sigil (World) (v1.21) (Registered)">
+		<description>Sigil (World) (v1.21)</description>
+		<rom name="SIGIL_v1_21.zip" size="3251831" crc="649a043b" md5="7c65b3de2c3f705bec55843be005fa31" sha1="0bc3df9ffde079892f3ff41d677b0ba3cd06e233"/>
 	</game>
 	<game name="Sigil II (World) (Registered)">
 		<description>Sigil II (World) (Registered)</description>

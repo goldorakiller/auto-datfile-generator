@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>70</id>
 		<name>Unofficial - Sony - PlayStation Portable (UMD Music) (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20231230-080356</date>
 		<author>einstein95, Gefflon, Hiccup, jimmsu, norkmetnoil577, SonGoku, UnlockerPT, xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="50 Cent - The Massacre (Special Edition) (World)">
 		<description>50 Cent - The Massacre (Special Edition) (World)</description>
@@ -115,13 +117,13 @@
 		<description>INXS - Live Baby Live (Europe)</description>
 		<rom name="INXS - Live Baby Live (Europe).iso" size="1669136384" crc="65a4be80" md5="c020a2a92c79db8f6ef086c833877a2e" sha1="6dc6f14eb255aac7121521c3e927f1b3ca090922"/>
 	</game>
-	<game name="Iron Maiden - Rock in Rio (Europe) (Preview)">
-		<description>Iron Maiden - Rock in Rio (Europe) (Preview)</description>
-		<rom name="Iron Maiden - Rock in Rio (Europe) (Preview).iso" size="1621458944" crc="c6c9dab2" md5="7e669516e2a74f008c64afb47f13f6a1" sha1="8e1786d38759de4f583cf51ccfe4df58bddab53d"/>
-	</game>
 	<game name="Iron Maiden - Rock in Rio (Europe)">
 		<description>Iron Maiden - Rock in Rio (Europe)</description>
 		<rom name="Iron Maiden - Rock in Rio (Europe).iso" size="1621622784" crc="608822e2" md5="be53e6a722f4c5104322e8b10c1a2d16" sha1="7a30116fb4b7174bea04c4c5684e78e26b04e530"/>
+	</game>
+	<game name="Iron Maiden - Rock in Rio (Europe) (Preview)">
+		<description>Iron Maiden - Rock in Rio (Europe) (Preview)</description>
+		<rom name="Iron Maiden - Rock in Rio (Europe) (Preview).iso" size="1621458944" crc="c6c9dab2" md5="7e669516e2a74f008c64afb47f13f6a1" sha1="8e1786d38759de4f583cf51ccfe4df58bddab53d"/>
 	</game>
 	<game name="Iron Maiden - The Number of the Beast (World) (En,Fr,De,Es,It,Nl,Pt) (Classic Albums)">
 		<description>Iron Maiden - The Number of the Beast (World) (En,Fr,De,Es,It,Nl,Pt) (Classic Albums)</description>
@@ -168,13 +170,13 @@
 		<description>Morrissey - Who Put The 'M' in Manchester (World)</description>
 		<rom name="Morrissey - Who Put The 'M' in Manchester (World).iso" size="1757216768" crc="3cf92182" md5="252d3e9a81c3ab19d20bb28f95d96115" sha1="346933c6640385bf077d7c009103392bc6592f4d"/>
 	</game>
-	<game name="Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (USA Version) (Classic Albums)">
-		<description>Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (USA Version) (Classic Albums)</description>
-		<rom name="Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (USA Version) (Classic Albums).iso" size="1656473600" crc="c9ec10a1" md5="025d4905a28553db08d013f2d250c42c" sha1="51e5166e309fe7d29d54a1fe66450f6c18d6841f"/>
-	</game>
 	<game name="Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (Classic Albums)">
 		<description>Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (Classic Albums)</description>
 		<rom name="Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (Classic Albums).iso" size="1656946688" crc="339a463d" md5="44f80716ef7865c9c4957f1b8a7968a6" sha1="b563d37d60881c4f19b1663f2acdd295609cc11c" status="verified"/>
+	</game>
+	<game name="Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (USA Version) (Classic Albums)">
+		<description>Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (USA Version) (Classic Albums)</description>
+		<rom name="Nirvana - Nevermind (World) (En,Fr,De,Es,It,Nl,Pt) (USA Version) (Classic Albums).iso" size="1656473600" crc="c9ec10a1" md5="025d4905a28553db08d013f2d250c42c" sha1="51e5166e309fe7d29d54a1fe66450f6c18d6841f"/>
 	</game>
 	<game name="Nobody Knows + Mebae (Japan, Europe) (Ja)">
 		<description>Nobody Knows + Mebae (Japan, Europe) (Ja)</description>
@@ -256,13 +258,13 @@
 		<description>Tupac - Live at the House of Blues (World)</description>
 		<rom name="Tupac - Live at the House of Blues (World).iso" size="1679097856" crc="f88847ce" md5="95afd8f35fe22837c0c7dcb566778b3d" sha1="70831d2df3adc8d86e26c2204cbdf04bdc8af403" status="verified"/>
 	</game>
-	<game name="Up in Smoke Tour, The (World) (USA Version)">
-		<description>Up in Smoke Tour, The (World) (USA Version)</description>
-		<rom name="Up in Smoke Tour, The (World) (USA Version).iso" size="1659699200" crc="afcab1d0" md5="69014e56d04cdf419dedeb63c0168467" sha1="24e011edf3393e5c9dc0622b3f77f197dd4c4aee"/>
-	</game>
 	<game name="Up in Smoke Tour, The (World)">
 		<description>Up in Smoke Tour, The (World)</description>
 		<rom name="Up in Smoke Tour, The (World).iso" size="1659699200" crc="1f1162e7" md5="916d16bbdc75d79f46fee3f0e86bbd71" sha1="967971fc215a037b7adaef0ce741785c1039bf93"/>
+	</game>
+	<game name="Up in Smoke Tour, The (World) (USA Version)">
+		<description>Up in Smoke Tour, The (World) (USA Version)</description>
+		<rom name="Up in Smoke Tour, The (World) (USA Version).iso" size="1659699200" crc="afcab1d0" md5="69014e56d04cdf419dedeb63c0168467" sha1="24e011edf3393e5c9dc0622b3f77f197dd4c4aee"/>
 	</game>
 	<game name="Usher - Rhythm City Volume One - Caught Up (World)">
 		<description>Usher - Rhythm City Volume One - Caught Up (World)</description>

@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>497</id>
+		<name>Timetop - Gameking 3</name>
+		<description>Timetop - Gameking 3</description>
+		<version>20261204-134143</version>
+		<author>1988reload</author>
+		<homepage>No-Intro</homepage>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+		<clrmamepro forcenodump="required"/>
+	</header>
+	<game name="[BIOS] Timetop Gameking 3 (Europe, Asia) (En)" id="xB01">
+		<description>[BIOS] Timetop Gameking 3 (Europe, Asia) (En)</description>
+		<game_id>GM-220</game_id>
+		<rom name="[BIOS] Timetop Gameking 3 (Europe, Asia) (En).bin" size="524288" crc="1dc43bd5" md5="8a9dffb2baf0ee72fc53e1669bb84386" sha1="f9dcd3cb76bb7cb10565a1acb070ab375c082b4c" sha256="c9c5dc3141c9461717aa147adb4d0dda13c5ca0390b17e79bf7361c91fc4e230"/>
+	</game>
+	<game name="Adventure (Europe, Asia) (En)" id="0003">
+		<category>Games</category>
+		<description>Adventure (Europe, Asia) (En)</description>
+		<rom name="Adventure (Europe, Asia) (En).bin" size="524288" crc="70082274" md5="92c99c184a66048b31a0ad025583b249" sha1="83b164719b2c2d5c133ca05c9fac0102b0d88e4c" sha256="0d1d8715d043ecd358ac559241398de76a590c1e20e5ad461aeb43fb275bc762"/>
+	</game>
+	<game name="Fly Cab (Europe, Asia) (En)" id="0002">
+		<category>Games</category>
+		<description>Fly Cab (Europe, Asia) (En)</description>
+		<rom name="Fly Cab (Europe, Asia) (En).bin" size="524288" crc="da314211" md5="4f6d20fb8f7afb21cc8be24801f9991d" sha1="ea901fe7a7aea203afe6fe0d33e374163cec0262" sha256="f566e7a8ee4c5c67c642b34c940a47ddb5ee7289b31b12913c93f8422d8b412f"/>
+	</game>
+	<game name="Urgent Action (Europe, Asia) (En)" id="0001">
+		<category>Games</category>
+		<description>Urgent Action (Europe, Asia) (En)</description>
+		<rom name="Urgent Action (Europe, Asia) (En).bin" size="524288" crc="dcf935f8" md5="2c55aef0e3ce76cc4ffc3864f8489b16" sha1="9c1375c622caab9e328ee66434087a18a16ea036" sha256="d5a7cb98a740dafd646e81f595b868fadb907ac64f3e39daaed3d04862b909e4"/>
+	</game>
+</datafile>

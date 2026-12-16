@@ -8,8 +8,8 @@
 		<date>20261013-004448</date>
 		<author>1988reload, Arctic Circle System, baldjared, Gefflon, Hiccup, Larsenv, Lesserkuma, rarenight, root, SonGoku, xNo, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="100 Classic Book Collection - Alice's Adventures in Wonderland (Europe) (Demo) (DS Broadcast)">
 		<description>100 Classic Book Collection - Alice's Adventures in Wonderland (Europe) (Demo) (DS Broadcast)</description>
@@ -215,6 +215,10 @@
 		<rom name="Arkanoid DS (USA) (Demo).nds" size="1065160" crc="42bbe415" md5="26e42b75bebd713dd0bbeee95b4d36cf" sha1="64095d01783a4076d791825d45a98c6c22953a28" status="verified"/>
 		<rom name="Arkanoid DS (USA) (Demo).bcn" size="856" crc="2715e718" md5="216849c50c69947e6dae6981c7aca88c" sha1="98732997f2dfb55eef69e42d2857dab2f41559d9" status="verified"/>
 	</game>
+	<game name="Art Academy - Demo Lesson (USA) (En,Fr,Es) (Demo)">
+		<description>Art Academy - Demo Lesson (USA) (En,Fr,Es) (Demo)</description>
+		<rom name="Art Academy - Demo Lesson (USA) (En,Fr,Es) (Demo).nds" size="1585864" crc="8e6ecfa5" md5="add5ee33fe5ea145d1e706a26604a8c4" sha1="473506791453211a831dc082e0c835e3af56e579" status="verified"/>
+	</game>
 	<game name="Art Academy - Demo Lesson (Europe, Australia) (En,Fr,De,Es,It) (Demo)">
 		<description>Art Academy - Demo Lesson (Europe, Australia) (En,Fr,De,Es,It) (Demo)</description>
 		<rom name="Art Academy - Demo Lesson (Europe, Australia) (En,Fr,De,Es,It) (Demo).nds" size="1602248" crc="9a365521" md5="554a6742fbe8fcd3b75e00afe707295d" sha1="30470492cca311ea114147fe08d912cec8b6f38d" status="verified"/>
@@ -231,10 +235,6 @@
 		<rom name="Art Academy - Demo Lesson (Europe, Australia) (En,Fr,De,Es,It) (Demo) (Netherlands).bcn" size="856" crc="ee5d9610" md5="8c37bd005fdf213a2015233abdf53eaa" sha1="9fbdb6bf515c2312f827e48a777e779fad4a47cd" status="verified"/>
 		<rom name="Art Academy - Demo Lesson (Europe, Australia) (En,Fr,De,Es,It) (Demo) (Netherlands).bin" size="1602580" crc="4946eaf1" md5="180b9d607b91001cca43c3e9a0096ba8" sha1="ddcafb593470ac8cf7ec90c804eb1cde35690bf2" status="verified"/>
 		<rom name="Art Academy - Demo Lesson (Europe, Australia) (En,Fr,De,Es,It) (Demo) (Australia).bin" size="1602580" crc="b4b41f77" md5="d31f7e418c2add63688f705f8cff7084" sha1="3ac9f7826071f812226b379cb117afa778121dbb" status="verified"/>
-	</game>
-	<game name="Art Academy - Demo Lesson (USA) (En,Fr,Es) (Demo)">
-		<description>Art Academy - Demo Lesson (USA) (En,Fr,Es) (Demo)</description>
-		<rom name="Art Academy - Demo Lesson (USA) (En,Fr,Es) (Demo).nds" size="1585864" crc="8e6ecfa5" md5="add5ee33fe5ea145d1e706a26604a8c4" sha1="473506791453211a831dc082e0c835e3af56e579" status="verified"/>
 	</game>
 	<game name="Augen-Training - Trainieren und entspannen Sie Ihre Augen! (Germany) (Demo)">
 		<description>Augen-Training - Trainieren und entspannen Sie Ihre Augen! (Germany) (Demo)</description>
@@ -928,15 +928,15 @@
 		<release name="DS Bungaku Zenshuu Taikenban - Dazai Osamu no Ningen Shikkaku (Japan) (Demo) (DS Station)" region="JPN"/>
 		<rom name="DS Bungaku Zenshuu Taikenban - Dazai Osamu no Ningen Shikkaku (Japan) (Demo) (DS Station).nds" size="2164424" crc="8023aee9" md5="2dad3e29e9dff97593e936a0f5ddfce4" sha1="7cf7b410920329cf7f14013d512c692292b82bf0"/>
 	</game>
-	<game name="DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu)">
-		<description>DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu)</description>
-		<rom name="DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu).nds" size="337544" crc="29a343fc" md5="40033b9a4eb7f991c5f7b35d1fb80cb8" sha1="c554067b06bd650bcef9dc5ccc83c784b9f894c3"/>
-		<rom name="DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu).bcn" size="856" crc="04a4a61b" md5="3447521cf3df784b997ffd9950c8a610" sha1="bd790b7c59f256c43d63f7ff8b31d1d1f7f1dde8"/>
-	</game>
 	<game name="DS Download Station Vol. 1 (USA) (Menu)">
 		<description>DS Download Station Vol. 1 (USA) (Menu)</description>
 		<rom name="DS Download Station Vol. 1 (USA) (Menu).nds" size="306824" crc="76f3c9f4" md5="82b729ddd40d4fe13f78846d31d3ae3c" sha1="67e48c1eae60ae4b82fb08fbc261bf7e4ce1e722"/>
 		<rom name="DS Download Station Vol. 1 (USA) (Menu).bcn" size="856" crc="35063a28" md5="d2c528acfa93cbc7c5c693fcfedb00e1" sha1="59462aa2a48073cd927b6a9d12b9129c55b2d01d"/>
+	</game>
+	<game name="DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu)">
+		<description>DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu)</description>
+		<rom name="DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu).nds" size="337544" crc="29a343fc" md5="40033b9a4eb7f991c5f7b35d1fb80cb8" sha1="c554067b06bd650bcef9dc5ccc83c784b9f894c3"/>
+		<rom name="DS Download Station Vol. 1 (Europe) (En,Fr,De,Es,It) (Menu).bcn" size="856" crc="04a4a61b" md5="3447521cf3df784b997ffd9950c8a610" sha1="bd790b7c59f256c43d63f7ff8b31d1d1f7f1dde8"/>
 	</game>
 	<game name="DS Download Station Vol. 10 + 11 + 12 + 13 + 14 (USA) (En,Fr,De,Es,It) (Menu)">
 		<description>DS Download Station Vol. 10 + 11 + 12 + 13 + 14 (USA) (En,Fr,De,Es,It) (Menu)</description>
@@ -964,15 +964,15 @@
 		<rom name="DS Download Station Vol. 17 + 18 + 19 (USA) (En,Fr,De,Es,It) (Menu) (Vol. 18).bcn" size="856" crc="b58e07d6" md5="afdb9109c9ca431aa11ddc22ffe099ec" sha1="2f1da9c2272e8bb613a317e41cf3a80c7259bb80" status="verified"/>
 		<rom name="DS Download Station Vol. 17 + 18 + 19 (USA) (En,Fr,De,Es,It) (Menu) (Vol. 19).bcn" size="856" crc="b3c0cf6b" md5="13d0032749fdd2a9676a1eb8e26bb736" sha1="0ae9c33bfadd137a4a8ada3dde28e37d0339517f" status="verified"/>
 	</game>
-	<game name="DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu)">
-		<description>DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu)</description>
-		<rom name="DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu).nds" size="337544" crc="41767483" md5="3b04c93b40d69a0af134cccce2b37d79" sha1="cd6c9ab1285cf395fa37c84fe6bb182abf691c79"/>
-		<rom name="DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu).bcn" size="856" crc="0e77ffdc" md5="2830bfbd588f196a57196a5d0f578b2d" sha1="b7aab5ff958f7508515a61ae971ec1182c33a67b"/>
-	</game>
 	<game name="DS Download Station Vol. 2 (USA) (En,Fr,De,Es,It) (Menu)">
 		<description>DS Download Station Vol. 2 (USA) (En,Fr,De,Es,It) (Menu)</description>
 		<rom name="DS Download Station Vol. 2 (USA) (En,Fr,De,Es,It) (Menu).nds" size="316552" crc="973bb9e4" md5="e510043e55fe020bd99206657fbb0f87" sha1="3d3ba176dfad504ecd0dc9836aabe92de9690c4c"/>
 		<rom name="DS Download Station Vol. 2 (USA) (En,Fr,De,Es,It) (Menu).bcn" size="856" crc="bcc17c44" md5="6c5b98c5765572a713d456d1fba68d46" sha1="59bc1c89725114021a6417e11f28dee68f0956f6"/>
+	</game>
+	<game name="DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu)">
+		<description>DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu)</description>
+		<rom name="DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu).nds" size="337544" crc="41767483" md5="3b04c93b40d69a0af134cccce2b37d79" sha1="cd6c9ab1285cf395fa37c84fe6bb182abf691c79"/>
+		<rom name="DS Download Station Vol. 2 (Europe) (En,Fr,De,Es,It) (Menu).bcn" size="856" crc="0e77ffdc" md5="2830bfbd588f196a57196a5d0f578b2d" sha1="b7aab5ff958f7508515a61ae971ec1182c33a67b"/>
 	</game>
 	<game name="DS Download Station Vol. 3 (USA) (En,Fr,De,Es,It) (Menu)">
 		<description>DS Download Station Vol. 3 (USA) (En,Fr,De,Es,It) (Menu)</description>
@@ -1709,13 +1709,13 @@
 		<rom name="Legendary Starfy, The (USA) (Multiplayer) (DS Broadcast).bcn" size="856" crc="e541ad31" md5="7eeda9c3b2ce061e94cc7958c171f44f" sha1="50aa140e9cab98feb39792c93c98d9d2075f14a7"/>
 		<rom name="Legendary Starfy, The (USA) (Multiplayer) (DS Broadcast).nds" size="1266344" crc="4287ef0b" md5="609fcfa1e70b9cac83b9e3489ff869b6" sha1="76ab2a3cdc4f40c3425e9f3154ea6afe5ebeb8fe"/>
 	</game>
-	<game name="Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 14 + 15)">
-		<description>Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 14 + 15)</description>
-		<rom name="Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 14 + 15).nds" size="2417352" crc="b782f09a" md5="a8e12b24a3b189012d532910c6cd6723" sha1="83d4a1ebb8b0dc24be8ceeb1a6f79300be334a2f" status="verified"/>
-	</game>
 	<game name="Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 13)">
 		<description>Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 13)</description>
 		<rom name="Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 13).nds" size="2642632" crc="2dd89c37" md5="d609c77df5f2986bd21c2b3306c6ab39" sha1="7abbc200ed3cf51f15d7a542ccb97ac06fb32b8c"/>
+	</game>
+	<game name="Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 14 + 15)">
+		<description>Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 14 + 15)</description>
+		<rom name="Legendary Starfy, The (USA) (Video) (DS Download Station Vol. 14 + 15).nds" size="2417352" crc="b782f09a" md5="a8e12b24a3b189012d532910c6cd6723" sha1="83d4a1ebb8b0dc24be8ceeb1a6f79300be334a2f" status="verified"/>
 	</game>
 	<game name="Legendary Starfy, The - Minigames (USA) (Multiplayer) (DS Broadcast)">
 		<description>Legendary Starfy, The - Minigames (USA) (Multiplayer) (DS Broadcast)</description>
@@ -2266,11 +2266,6 @@
 		<rom name="Nihon Keizai Shinbunsha Kanshuu - Shiranai Mama dewa Son wo Suru - 'Mono ya Okane no Shikumi' DS (Japan) (Demo).nds" size="1702088" crc="0a1417ba" md5="2ba2573d765df5e84124e8a8f63de11d" sha1="34e7dce01874cd5be60c6fb3750f835c10b51d13" status="verified"/>
 		<rom name="Nihon Keizai Shinbunsha Kanshuu - Shiranai Mama dewa Son wo Suru - 'Mono ya Okane no Shikumi' DS (Japan) (Demo).bcn" size="856" crc="ec11e1cb" md5="242e90304f38d1ee6fdba8cec4fc1857" sha1="79c2d5f0852c7578a7ac20aeb6ddb27e0a810d36" status="verified"/>
 	</game>
-	<game name="Ninja Gaiden - Dragon Sword (Japan) (Demo)">
-		<description>Ninja Gaiden - Dragon Sword (Japan) (Demo)</description>
-		<rom name="Ninja Gaiden - Dragon Sword (Japan) (Demo).nds" size="2735816" crc="5f7f8a7d" md5="94f85253bd77e40086941e686bd9d5d8" sha1="608ccde4f1c98142ffcb6fd1fa6e9f08d8acf0af"/>
-		<rom name="Ninja Gaiden - Dragon Sword (Japan) (Demo).bcn" size="856" crc="273a9d99" md5="cc88358c7545a813d66e937497324a70" sha1="8ab81e9d87614b0609ec6633da81066251079b4d"/>
-	</game>
 	<game name="Ninja Gaiden - Dragon Sword (USA) (Demo) (DS Download Station Vol. 7)">
 		<description>Ninja Gaiden - Dragon Sword (USA) (Demo) (DS Download Station Vol. 7)</description>
 		<rom name="Ninja Gaiden - Dragon Sword (USA) (Demo) (DS Download Station Vol. 7).nds" size="2646216" crc="3c84dc80" md5="11df215ab2f55e8c1ed66256ab8539c7" sha1="d3966a96f7f19591bb436e9a75ded3ce224fab37"/>
@@ -2288,6 +2283,11 @@
 		<rom name="Ninja Gaiden - Dragon Sword (Europe, Australia) (Demo) (Germany).bcn" size="856" crc="9646444d" md5="5c02110cd229d17421be2a7589052d2c" sha1="8123efdf8a26a726336e7fcb69b965a1288337e4" status="verified"/>
 		<rom name="Ninja Gaiden - Dragon Sword (Europe, Australia) (Demo) (Spain).bcn" size="856" crc="5f113feb" md5="821d3c603d07b3ab4039674d8a17a60a" sha1="9be42c0686af7fe1e72ddc502449e6bfbcaa9819" status="verified"/>
 		<rom name="Ninja Gaiden - Dragon Sword (Europe, Australia) (Demo) (Netherlands).bcn" size="856" crc="f84c0119" md5="de3adae5ec4c4556c982a2d4f533dc7f" sha1="5124f56bf04adcd3383506d3d0ac39df115ad963" status="verified"/>
+	</game>
+	<game name="Ninja Gaiden - Dragon Sword (Japan) (Demo)">
+		<description>Ninja Gaiden - Dragon Sword (Japan) (Demo)</description>
+		<rom name="Ninja Gaiden - Dragon Sword (Japan) (Demo).nds" size="2735816" crc="5f7f8a7d" md5="94f85253bd77e40086941e686bd9d5d8" sha1="608ccde4f1c98142ffcb6fd1fa6e9f08d8acf0af"/>
+		<rom name="Ninja Gaiden - Dragon Sword (Japan) (Demo).bcn" size="856" crc="273a9d99" md5="cc88358c7545a813d66e937497324a70" sha1="8ab81e9d87614b0609ec6633da81066251079b4d"/>
 	</game>
 	<game name="Nintendo DS Title Recommendation Program (USA) (Nintendo Channel)">
 		<description>Nintendo DS Title Recommendation Program (USA) (Nintendo Channel)</description>
@@ -2355,15 +2355,15 @@
 		<rom name="Okamiden - Trial Version (Europe) (Rev 1) (Demo) (Netherlands).bcn" size="856" crc="966a738a" md5="e10800089df0c070568269384a4c25ed" sha1="814af9c33ee3d94bd232550a200fd32614369615" status="verified"/>
 		<rom name="Okamiden - Trial Version (Europe) (Rev 1) (Demo) (Netherlands).bin" size="2565140" crc="789d04f2" md5="439aa6f6bab8a6227a4507bd535feb1d" sha1="c9f7303e59cb52ac1e7fc7ad7edba5065c79b359" status="verified"/>
 	</game>
-	<game name="Okamiden - Trial Version (USA) (Rev 1) (Demo) (DS Download Station)">
-		<description>Okamiden - Trial Version (USA) (Rev 1) (Demo) (DS Download Station)</description>
-		<rom name="Okamiden - Trial Version (USA) (Rev 1) (Demo) (DS Download Station).nds" size="2565832" crc="8644e652" md5="9e16497ca454660f014467a7eaeca93b" sha1="09e6dda96e08b27ac335902226a86c112404c0ba" status="verified"/>
-	</game>
 	<game name="Okamiden - Trial Version (USA) (Rev 2) (Demo) (Nintendo Channel)">
 		<description>Okamiden - Trial Version (USA) (Rev 2) (Demo) (Nintendo Channel)</description>
 		<rom name="Okamiden - Trial Version (USA) (Rev 2) (Demo) (Nintendo Channel).nds" size="2564808" crc="3a21ff29" md5="ec2345b667370ff974a990c6bb997d33" sha1="a85721b90d67035776246a17f7abb05cf33fada0"/>
 		<rom name="Okamiden - Trial Version (USA) (Rev 2) (Demo) (Nintendo Channel).bcn" size="856" crc="ecaba791" md5="0a997bd6808eceea0be8aaf7ecba3d4e" sha1="e9a0004701ac6f336ca28cc19a1cb870c06b4b96"/>
 		<rom name="Okamiden - Trial Version (USA) (Rev 2) (Demo) (Nintendo Channel).bin" size="2565140" crc="4b51decd" md5="04d75cfa1c72350f686800e1affb0e25" sha1="6e8dd5adbcbccc5da3b67f8f19a0adb8b3ac17f6"/>
+	</game>
+	<game name="Okamiden - Trial Version (USA) (Rev 1) (Demo) (DS Download Station)">
+		<description>Okamiden - Trial Version (USA) (Rev 1) (Demo) (DS Download Station)</description>
+		<rom name="Okamiden - Trial Version (USA) (Rev 1) (Demo) (DS Download Station).nds" size="2565832" crc="8644e652" md5="9e16497ca454660f014467a7eaeca93b" sha1="09e6dda96e08b27ac335902226a86c112404c0ba" status="verified"/>
 	</game>
 	<game name="One Piece - Gigant Battle! (Japan) (Rev 1) (Demo)">
 		<description>One Piece - Gigant Battle! (Japan) (Rev 1) (Demo)</description>
@@ -2577,15 +2577,15 @@
 		<description>Pokemon Battle Revolution (USA) (Video)</description>
 		<rom name="Pokemon Battle Revolution (USA) (Video).nds" size="2617032" crc="4101152d" md5="84d98953b6cf44aa9eb8a6c2946af7f9" sha1="7a5b5d26876d827c45fc8870252c2a59ed2a59fa" status="verified"/>
 	</game>
-	<game name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel)">
-		<description>Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel)</description>
-		<rom name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel).nds" size="1856712" crc="2a762220" md5="51abeb5d17a9e6b82f1daada8269e081" sha1="3bc9deb4c3a87a813be47847e2221c1e336c899f"/>
-		<rom name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel).bcn" size="856" crc="92bcb973" md5="679b8369c831d9797d6114d8cfc96cae" sha1="31e5b444b640e2b62ed206ca319e2522a404b63c"/>
-	</game>
 	<game name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (DS Broadcast)">
 		<description>Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (DS Broadcast)</description>
 		<rom name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (DS Broadcast).nds" size="3286920" crc="c4b56f3a" md5="c068fcb60e353c394a7897f49664ed0b" sha1="7b93393d954538e463b2ac9236fbb87ab9112f85"/>
 		<rom name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (DS Broadcast).bcn" size="856" crc="335c27e4" md5="1e732a9d2a328142059c8c0b64afeaa1" sha1="c152418f12d421b24908659116b4def8380ae6c3"/>
+	</game>
+	<game name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel)">
+		<description>Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel)</description>
+		<rom name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel).nds" size="1856712" crc="2a762220" md5="51abeb5d17a9e6b82f1daada8269e081" sha1="3bc9deb4c3a87a813be47847e2221c1e336c899f"/>
+		<rom name="Pokemon Card Game - Asobikata DS - Download-ban (Japan) (Demo) (Nintendo Channel).bcn" size="856" crc="92bcb973" md5="679b8369c831d9797d6114d8cfc96cae" sha1="31e5b444b640e2b62ed206ca319e2522a404b63c"/>
 	</game>
 	<game name="Pokemon Donjon Mystere - Explorateurs du Ciel - Foret de l'Epreuve (France) (Demo)">
 		<description>Pokemon Donjon Mystere - Explorateurs du Ciel - Foret de l'Epreuve (France) (Demo)</description>
@@ -2732,16 +2732,16 @@
 		<rom name="Polarium (USA, Australia) (Demo) (DS Broadcast).nds" size="1328328" crc="22adda6b" md5="96015eeca667bee14afeb4eb6ca6fd4a" sha1="05b44ff0dac6922a397fbdc7bbf7929b54b39910"/>
 		<rom name="Polarium (USA, Australia) (Demo) (DS Broadcast).bcn" size="856" crc="d1126d24" md5="6ad16b7cd17bbb7b9c98963c9734975f" sha1="cfa392302cba1b609e5ceeb7ce564a2997db008e"/>
 	</game>
-	<game name="Polarium (Europe) (En,Fr,De,Es,It) (Demo)">
-		<description>Polarium (Europe) (En,Fr,De,Es,It) (Demo)</description>
-		<rom name="Polarium (Europe) (En,Fr,De,Es,It) (Demo).nds" size="1328328" crc="de35db47" md5="f643f191c5f9e8b955006c2bbff8f9d8" sha1="a7cff2a68830e8d8df2bc44eff72b81361a04e2d"/>
-		<rom name="Polarium (Europe) (En,Fr,De,Es,It) (Demo).bcn" size="856" crc="b20d6814" md5="da0e165f82cf54cfc6273edcd0efa5b9" sha1="d59c0102c4447abd06ddaa331e6c7c3fc3194f75"/>
-	</game>
 	<game name="Polarium (USA) (Demo) (Kiosk) (E3 2005) [b]">
 		<description>Polarium (USA) (Demo) (Kiosk) (E3 2005) [b]</description>
 		<release name="Polarium (USA) (Demo) (Kiosk) (E3 2005) [b]" region="USA"/>
 		<rom name="Polarium (USA) (Demo) (Kiosk) (E3 2005) [b].nds" size="1328328" crc="d171ad20" md5="693bebcb048b5e7dc01642a691735291" sha1="c1820eeb418b9de57fdd7a4f83b5a89cb0dc6d65" status="baddump"/>
 		<rom name="Polarium (USA) (Demo) (Kiosk) (E3 2005).bcn" size="856" crc="6311b9cb" md5="3781eb3af0c6d1116d0ae3262e58c06c" sha1="a88905d735a906a432a4383dfbb2b282c4f26031" status="baddump"/>
+	</game>
+	<game name="Polarium (Europe) (En,Fr,De,Es,It) (Demo)">
+		<description>Polarium (Europe) (En,Fr,De,Es,It) (Demo)</description>
+		<rom name="Polarium (Europe) (En,Fr,De,Es,It) (Demo).nds" size="1328328" crc="de35db47" md5="f643f191c5f9e8b955006c2bbff8f9d8" sha1="a7cff2a68830e8d8df2bc44eff72b81361a04e2d"/>
+		<rom name="Polarium (Europe) (En,Fr,De,Es,It) (Demo).bcn" size="856" crc="b20d6814" md5="da0e165f82cf54cfc6273edcd0efa5b9" sha1="d59c0102c4447abd06ddaa331e6c7c3fc3194f75"/>
 	</game>
 	<game name="Pony Friends (Europe) (En,Fr,De,Es,It) (Demo)">
 		<description>Pony Friends (Europe) (En,Fr,De,Es,It) (Demo)</description>
@@ -2933,13 +2933,13 @@
 		<rom name="Quiz! Hexagon II - Taikenban (Japan) (Demo).nds" size="2239688" crc="3648b7d8" md5="0678b61afd8ff6edb1ba97e958b83e5f" sha1="c5365a9f5ede443ab71d81e0c3c1db4300cfd77e" status="verified"/>
 		<rom name="Quiz! Hexagon II - Taikenban (Japan) (Demo).bcn" size="856" crc="2f2b1c91" md5="4bc109c8dbde5b24f668787686cf940c" sha1="3753e151fea9d439e61df4acc4635a0bb3ec54b0" status="verified"/>
 	</game>
-	<game name="Rayman - Raving Rabbids 2 (USA) (Demo)">
-		<description>Rayman - Raving Rabbids 2 (USA) (Demo)</description>
-		<rom name="Rayman - Raving Rabbids 2 (USA) (Demo).nds" size="1636552" crc="43af137a" md5="c436aea276003d42a23c36766d5e1b2c" sha1="48072f4ff087932bf99720ac7a404cb7b06a63aa" status="verified"/>
-	</game>
 	<game name="Rayman - Raving Rabbids 2 (Europe) (Demo)">
 		<description>Rayman - Raving Rabbids 2 (Europe) (Demo)</description>
 		<rom name="Rayman - Raving Rabbids 2 (Europe) (Demo).nds" size="1632456" crc="57a4acb8" md5="a523b93341545aceb1e791ff3d998098" sha1="9b7c9d758577ae79200a39496a380cf2d5dd1ddf"/>
+	</game>
+	<game name="Rayman - Raving Rabbids 2 (USA) (Demo)">
+		<description>Rayman - Raving Rabbids 2 (USA) (Demo)</description>
+		<rom name="Rayman - Raving Rabbids 2 (USA) (Demo).nds" size="1636552" crc="43af137a" md5="c436aea276003d42a23c36766d5e1b2c" sha1="48072f4ff087932bf99720ac7a404cb7b06a63aa" status="verified"/>
 	</game>
 	<game name="Rhythm Heaven (USA, Europe, Australia) (Demo)">
 		<description>Rhythm Heaven (USA, Europe, Australia) (Demo)</description>
@@ -3084,17 +3084,17 @@
 		<rom name="Sight Training - Enjoy Exercising And Relaxing Your Eyes (Europe) (Demo).bcn" size="856" crc="c7b434d4" md5="5a54da32e96e1095bd2647000e82bfc2" sha1="7ace5cd21662e096c999ec94e7a127cabd88183b" status="verified"/>
 		<rom name="Sight Training - Enjoy Exercising And Relaxing Your Eyes (Europe) (Demo) (Netherlands).bcn" size="856" crc="27ef8717" md5="98d0c7362e4f1eef21b4c5bcf6f92f13" sha1="1c1a9b17b615cc8943da1afe27ad103bcfc05157" status="verified"/>
 	</game>
-	<game name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Es) (Demo) (DS Broadcast)">
-		<description>Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Es) (Demo) (DS Broadcast)</description>
-		<rom name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Es) (Demo) (DS Broadcast).nds" size="1512136" crc="c4b368ba" md5="f5ebba1d45545b7c8a3c1e94083d7e5c" sha1="b1a2bdc3e797c3e3d179f72b27421044a6e0b170"/>
+	<game name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Demo) (DS Broadcast)">
+		<description>Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Demo) (DS Broadcast)</description>
+		<rom name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Demo) (DS Broadcast).nds" size="1508552" crc="1df5b095" md5="574496ecd8aca3d56907d6fa648142d2" sha1="61ad708f4df82058f95f466e5e4ae4e91362c792"/>
 	</game>
 	<game name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (De) (Demo) (DS Broadcast)">
 		<description>Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (De) (Demo) (DS Broadcast)</description>
 		<rom name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (De) (Demo) (DS Broadcast).nds" size="1513160" crc="a41f5ba9" md5="a430708dcb005c9f07ce1eab23785530" sha1="6ce64aca2a73f702d707c93b65c5f4b04308a48b"/>
 	</game>
-	<game name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Demo) (DS Broadcast)">
-		<description>Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Demo) (DS Broadcast)</description>
-		<rom name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Demo) (DS Broadcast).nds" size="1508552" crc="1df5b095" md5="574496ecd8aca3d56907d6fa648142d2" sha1="61ad708f4df82058f95f466e5e4ae4e91362c792"/>
+	<game name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Es) (Demo) (DS Broadcast)">
+		<description>Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Es) (Demo) (DS Broadcast)</description>
+		<rom name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (Es) (Demo) (DS Broadcast).nds" size="1512136" crc="c4b368ba" md5="f5ebba1d45545b7c8a3c1e94083d7e5c" sha1="b1a2bdc3e797c3e3d179f72b27421044a6e0b170"/>
 	</game>
 	<game name="Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (It) (Demo) (DS Broadcast)">
 		<description>Sight Training - Enjoy Exercising and Relaxing Your Eyes (Europe) (It) (Demo) (DS Broadcast)</description>
@@ -3454,6 +3454,14 @@
 		<description>Tetris DS - Push (USA) (Demo)</description>
 		<rom name="Tetris DS - Push (USA) (Demo).nds" size="797832" crc="2ec20033" md5="7be8d2b92515274cf8edcb5ae456dd7d" sha1="dfbe74ff5576d3a5f2e3468159b10145084fb0f2" status="verified"/>
 	</game>
+	<game name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Demo) (DS Download Station)">
+		<description>Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Demo) (DS Download Station)</description>
+		<rom name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Demo) (DS Download Station).nds" size="1043080" crc="1be46eec" md5="66f8b386753f4d64c2fc1d5db78b3b32" sha1="6a98f3fbe938f0090232ccfa534b6bc8baf05d6a" status="verified"/>
+	</game>
+	<game name="Tetris DS - Standard (USA) (Demo)">
+		<description>Tetris DS - Standard (USA) (Demo)</description>
+		<rom name="Tetris DS - Standard (USA) (Demo).nds" size="929480" crc="4a084c75" md5="2ede36ffdca1358f42385d44a727f4ad" sha1="eca0c4de88c92e9defd4bbfd8400176983b8d353" status="verified"/>
+	</game>
 	<game name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Rev 1) (Demo) (Nintendo Channel)">
 		<description>Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Rev 1) (Demo) (Nintendo Channel)</description>
 		<rom name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Rev 1) (Demo) (Nintendo Channel).nds" size="1045192" crc="002c4da6" md5="e58b02bd22bd03cb9c9c197c20665bb1" sha1="b85ecf8450248bee24156cbe08649b2674be038b" status="verified"/>
@@ -3463,14 +3471,6 @@
 		<rom name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Rev 1) (Demo) (Nintendo Channel) (Germany).bcn" size="856" crc="1596f727" md5="7bd486aebc6e8f33797d39e65b6f0fa8" sha1="6173690ad3ecf82899517099af02e8b588b377c8" status="verified"/>
 		<rom name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Rev 1) (Demo) (Nintendo Channel) (Spain).bcn" size="856" crc="b5e6827f" md5="2097194d44cc23d5f2fdbc959c780520" sha1="e7f766ae69644f2715d18fbae1e30ee2f91d6036" status="verified"/>
 		<rom name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Rev 1) (Demo) (Nintendo Channel) (Netherlands).bcn" size="856" crc="a92f89d3" md5="00ad6b4bc37c58f07b3447f071b7d174" sha1="b4fa2b512c3943f85fc94ba24cbf125bbe5186aa" status="verified"/>
-	</game>
-	<game name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Demo) (DS Download Station)">
-		<description>Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Demo) (DS Download Station)</description>
-		<rom name="Tetris DS - Standard (Europe) (En,Fr,De,Es,It) (Demo) (DS Download Station).nds" size="1043080" crc="1be46eec" md5="66f8b386753f4d64c2fc1d5db78b3b32" sha1="6a98f3fbe938f0090232ccfa534b6bc8baf05d6a" status="verified"/>
-	</game>
-	<game name="Tetris DS - Standard (USA) (Demo)">
-		<description>Tetris DS - Standard (USA) (Demo)</description>
-		<rom name="Tetris DS - Standard (USA) (Demo).nds" size="929480" crc="4a084c75" md5="2ede36ffdca1358f42385d44a727f4ad" sha1="eca0c4de88c92e9defd4bbfd8400176983b8d353" status="verified"/>
 	</game>
 	<game name="Tetris Party Deluxe - Multiplayer (Europe) (DS Broadcast)">
 		<description>Tetris Party Deluxe - Multiplayer (Europe) (DS Broadcast)</description>

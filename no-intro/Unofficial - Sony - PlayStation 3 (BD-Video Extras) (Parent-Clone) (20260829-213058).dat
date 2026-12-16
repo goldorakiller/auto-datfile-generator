@@ -9,9 +9,18 @@
 		<date>20260829-213058</date>
 		<author>Deterous</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
+	<game name="Battle - Los Angeles (Australia)">
+		<description>Battle - Los Angeles (Australia)</description>
+		<rom name="BATTLE_LA\PS3_DISC.SFB" size="1536" crc="d4da6bc2" md5="b3c8225d61aa2d67e3a69b697ad2bb62" sha1="787b520ec561419bbc999f22ac79a6d6d958ffac"/>
+		<rom name="BATTLE_LA\PS3_CONTENT\THEMEDIR\PARAM.SFO" size="376" crc="c70cd65d" md5="493ee99d6e917dcddd02302cc32b01dd" sha1="7a330f3829d9763b27366bb7caa5d9b4319cbf67"/>
+		<rom name="BATTLE_LA\PS3_CONTENT\THEMEDIR\D000\DATA000.P3T" size="2142432" crc="98dd9551" md5="f519b749da892adddb9a5190778bcbb7" sha1="109f1806d2d034e163ca8609d354c146844db14d"/>
+		<rom name="BATTLE_LA\PS3_UPDATE\PS3UPDAT.PUP" size="177696774" crc="acc5fc18" md5="0215e26d1dadeb950471a9c3397a140a" sha1="b819861f75d50882142cbec8af54b00012bc049d"/>
+		<rom name="BATTLE_LA\PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="bd9328db" md5="1b20981065493dd686191ad4a0787a8d" sha1="3995983f9491f3a5c7e6b42fdbb7757a3d139353"/>
+		<rom name="BATTLE_LA\PS3_VPRM\PARAM.SFO" size="88" crc="8f304b1e" md5="40c70fc59396032bf6075be0e35d38bb" sha1="009181bac8a7876543c1705fac563dd8010d8311"/>
+	</game>
 	<game name="Battle - Los Angeles (USA) (En,Fr,Es,Pt)">
 		<description>Battle - Los Angeles (USA) (En,Fr,Es,Pt)</description>
 		<rom name="PS3_CONTENT\THEMEDIR\D000\DATA000.P3T" size="2142432" crc="98dd9551" md5="f519b749da892adddb9a5190778bcbb7" sha1="109f1806d2d034e163ca8609d354c146844db14d"/>
@@ -34,15 +43,6 @@
 		<rom name="PS3_GAME\PKGDIR\SND0.AT3" size="2030600" crc="ce8474a2" md5="5819bfab97272043b005a7e28ead27d0" sha1="d14b19debc94f6fe7237532a624576cef3c3b5dc"/>
 		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="ecaef267" md5="0c33bb4683f17f999fef69f4a5d43b74" sha1="b41dfc1d254ebc65c0f0070d6bbe32e7319369ec"/>
 		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="c89031ce" md5="2b01ce3eb9eef7f39ecc96d4438af894" sha1="8243352d8d7001cebc2206992dce9e3b08bd6f84"/>
-	</game>
-	<game name="Battle - Los Angeles (Australia)">
-		<description>Battle - Los Angeles (Australia)</description>
-		<rom name="BATTLE_LA\PS3_DISC.SFB" size="1536" crc="d4da6bc2" md5="b3c8225d61aa2d67e3a69b697ad2bb62" sha1="787b520ec561419bbc999f22ac79a6d6d958ffac"/>
-		<rom name="BATTLE_LA\PS3_CONTENT\THEMEDIR\PARAM.SFO" size="376" crc="c70cd65d" md5="493ee99d6e917dcddd02302cc32b01dd" sha1="7a330f3829d9763b27366bb7caa5d9b4319cbf67"/>
-		<rom name="BATTLE_LA\PS3_CONTENT\THEMEDIR\D000\DATA000.P3T" size="2142432" crc="98dd9551" md5="f519b749da892adddb9a5190778bcbb7" sha1="109f1806d2d034e163ca8609d354c146844db14d"/>
-		<rom name="BATTLE_LA\PS3_UPDATE\PS3UPDAT.PUP" size="177696774" crc="acc5fc18" md5="0215e26d1dadeb950471a9c3397a140a" sha1="b819861f75d50882142cbec8af54b00012bc049d"/>
-		<rom name="BATTLE_LA\PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="bd9328db" md5="1b20981065493dd686191ad4a0787a8d" sha1="3995983f9491f3a5c7e6b42fdbb7757a3d139353"/>
-		<rom name="BATTLE_LA\PS3_VPRM\PARAM.SFO" size="88" crc="8f304b1e" md5="40c70fc59396032bf6075be0e35d38bb" sha1="009181bac8a7876543c1705fac563dd8010d8311"/>
 	</game>
 	<game name="District 9 (USA) (En,Fr,Hi)">
 		<description>District 9 (USA) (En,Fr,Hi)</description>
@@ -156,19 +156,12 @@
 		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="31f40286" md5="4f1924a0ecd5e6f40e495c71b031a289" sha1="10be3b123987c76a68d835c42bc8abbf6e9e1003"/>
 		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="3acb9d85" md5="59124c8fa68ff8364bdf4bfb3d08e984" sha1="6a7a661776bb519cee48671ca6867cb74d0f5599"/>
 	</game>
-	<game name="PS3 System Software Update (World) (v4.76)">
-		<description>PS3 System Software Update (World) (v4.76)</description>
+	<game name="PS3 System Software Update (World) (v3.65)">
+		<description>PS3 System Software Update (World) (v3.65)</description>
 		<rom name="PS3_DISC.SFB" size="1536" crc="04e836af" md5="990e64d930eb114822f4e4b6aa69b156" sha1="81bef6acd6c0d62a57b235e82c737a372ab034ee"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="206278628" crc="39c3094a" md5="bf0563dc7d3450945d080a15a64d876d" sha1="dc44bedb49ad943c797901160f23a80c1e4b8d02"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="20c5f1fa" md5="3a68600fe08738fd30ff6dc2845e48b4" sha1="5b1d5183e29550e5a323288b7f8aca0746417d75"/>
-		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="153c792c" md5="c225e40245f7a38482735b9bfbef7566" sha1="4a3ca6419b2d8fb0ef38bb58af60a8debbb19dac"/>
-	</game>
-	<game name="PS3 System Software Update (World) (v4.55)">
-		<description>PS3 System Software Update (World) (v4.55)</description>
-		<rom name="PS3_DISC.SFB" size="1536" crc="04e836af" md5="990e64d930eb114822f4e4b6aa69b156" sha1="81bef6acd6c0d62a57b235e82c737a372ab034ee"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="204373988" crc="258a1f9e" md5="15048b78cd1f7635ef0796fe42727ce2" sha1="ef522446b3e6f10d5e006a49fef9a900fa9d8a7b"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="676f96cf" md5="55a112ba8f99db0e962adbb1f0b99770" sha1="a94ebe842fafd50aa7da5cae79c05168ea67362b"/>
-		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="7d4985a2" md5="307e877770fde5c0b0e79ea904df0f46" sha1="863790168021220a9313d4a22ea4a95accb4d1ad"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="186820088" crc="27859cd1" md5="3001e6becbea7abf30fc35a7819c4478" sha1="3efd8c919a984de4e77b76db34467dd3524ca0b2"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="dc894aee" md5="5b18d39f81c6369a194405189ca89beb" sha1="28f371178a2bcaa671d54dfaa1c17767297bc0c7"/>
+		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="ff4ec1fc" md5="f4093a92889a15cde6932e8146cb5d1b" sha1="d6f3f7b3137b6006cb8ccb82bbd665045050bedc"/>
 	</game>
 	<game name="PS3 System Software Update (World) (v4.21)">
 		<description>PS3 System Software Update (World) (v4.21)</description>
@@ -177,12 +170,19 @@
 		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="931c3622" md5="e079d03be18ae2e02f4cc923471ae8df" sha1="f9e4caa776451f5c26341b55600eb09defa01608"/>
 		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="400bcee5" md5="d7721b587ada86a43ada544dee1d008e" sha1="a56296e2bf4ed25ad6378bf434d19f263ce34817"/>
 	</game>
-	<game name="PS3 System Software Update (World) (v3.65)">
-		<description>PS3 System Software Update (World) (v3.65)</description>
+	<game name="PS3 System Software Update (World) (v4.55)">
+		<description>PS3 System Software Update (World) (v4.55)</description>
 		<rom name="PS3_DISC.SFB" size="1536" crc="04e836af" md5="990e64d930eb114822f4e4b6aa69b156" sha1="81bef6acd6c0d62a57b235e82c737a372ab034ee"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="186820088" crc="27859cd1" md5="3001e6becbea7abf30fc35a7819c4478" sha1="3efd8c919a984de4e77b76db34467dd3524ca0b2"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="dc894aee" md5="5b18d39f81c6369a194405189ca89beb" sha1="28f371178a2bcaa671d54dfaa1c17767297bc0c7"/>
-		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="ff4ec1fc" md5="f4093a92889a15cde6932e8146cb5d1b" sha1="d6f3f7b3137b6006cb8ccb82bbd665045050bedc"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="204373988" crc="258a1f9e" md5="15048b78cd1f7635ef0796fe42727ce2" sha1="ef522446b3e6f10d5e006a49fef9a900fa9d8a7b"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="676f96cf" md5="55a112ba8f99db0e962adbb1f0b99770" sha1="a94ebe842fafd50aa7da5cae79c05168ea67362b"/>
+		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="7d4985a2" md5="307e877770fde5c0b0e79ea904df0f46" sha1="863790168021220a9313d4a22ea4a95accb4d1ad"/>
+	</game>
+	<game name="PS3 System Software Update (World) (v4.76)">
+		<description>PS3 System Software Update (World) (v4.76)</description>
+		<rom name="PS3_DISC.SFB" size="1536" crc="04e836af" md5="990e64d930eb114822f4e4b6aa69b156" sha1="81bef6acd6c0d62a57b235e82c737a372ab034ee"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="206278628" crc="39c3094a" md5="bf0563dc7d3450945d080a15a64d876d" sha1="dc44bedb49ad943c797901160f23a80c1e4b8d02"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.SHA" size="64" crc="20c5f1fa" md5="3a68600fe08738fd30ff6dc2845e48b4" sha1="5b1d5183e29550e5a323288b7f8aca0746417d75"/>
+		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="153c792c" md5="c225e40245f7a38482735b9bfbef7566" sha1="4a3ca6419b2d8fb0ef38bb58af60a8debbb19dac"/>
 	</game>
 	<game name="Total Recall (Bonus Disc) (USA) (En,Es,Pt)">
 		<description>Total Recall (Bonus Disc) (USA) (En,Es,Pt)</description>
@@ -222,6 +222,29 @@
 		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="ecaef267" md5="0c33bb4683f17f999fef69f4a5d43b74" sha1="b41dfc1d254ebc65c0f0070d6bbe32e7319369ec"/>
 		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="c89031ce" md5="2b01ce3eb9eef7f39ecc96d4438af894" sha1="8243352d8d7001cebc2206992dce9e3b08bd6f84"/>
 	</game>
+	<game name="Zookeeper (France)">
+		<description>Zookeeper (France)</description>
+		<rom name="PS3VOLUME\PS3_DISC.SFB" size="1536" crc="fe4c9008" md5="bdbf47a7e4aa78ca3381cab52ac73b55" sha1="a563bba8e60132712359b71c868b0ddbc1ac13c9"/>
+		<rom name="PS3VOLUME\PS3_GAME\PARAM.SFO" size="656" crc="8e6f3ea4" md5="a7f683d2f60946b95d7c73d37d49e716" sha1="fd13f540026d91e3023e197a6ce160bef6d06fd2"/>
+		<rom name="PS3VOLUME\PS3_GAME\LICDIR\LIC.DAT" size="65536" crc="0d66aae8" md5="559dfe01bdfd6969ad7415e162032432" sha1="12af21e3762e9dc31ca2fc9b221fb7b07894d2b4"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\ICON0_03.PNG" size="81560" crc="16b9013f" md5="beb865c34b22e9e4957b7729e9363d33" sha1="0cd05b131c26111cfc436ca51c10d9c169172261"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\ICON0_05.PNG" size="77142" crc="db7f2c13" md5="a0b9c0e0df3b533240fe5824bdc094bd" sha1="334d89caf0a03a3ae49b68b2ba106e246832794a"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PARAM.SFO" size="652" crc="f754e42c" md5="019590c4cf9c8331c6ccee73b7e7bbc9" sha1="4373ef1b09c3791ef231ff960137f426c9d2217e"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PIC0.PNG" size="14848" crc="4d248fbb" md5="d57846c2cbccff587553273687088833" sha1="f60bd24d56d9733c9e7d37128ee9b2fc1c613541"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\ICON0_03.PNG" size="81560" crc="16b9013f" md5="beb865c34b22e9e4957b7729e9363d33" sha1="0cd05b131c26111cfc436ca51c10d9c169172261"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\ICON0_05.PNG" size="77142" crc="db7f2c13" md5="a0b9c0e0df3b533240fe5824bdc094bd" sha1="334d89caf0a03a3ae49b68b2ba106e246832794a"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\INSTALL.PKG" size="2360989024" crc="fd4a45b5" md5="601771be92084f824fabd09a4cef7275" sha1="1aff1a345e78c5964569e2620db9c70d36ee426c"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PARAM.SFO" size="612" crc="3d9d14c5" md5="b679a4bb699591b9ebc250cc329fe850" sha1="88a0f7721724bcb0992a5f94fa7855d58bc69639"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PIC0.PNG" size="14848" crc="4d248fbb" md5="d57846c2cbccff587553273687088833" sha1="f60bd24d56d9733c9e7d37128ee9b2fc1c613541"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
+		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
+		<rom name="PS3VOLUME\PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="13f97e24" md5="5699ca3ff8cb9e8a504fe44258e2f84a" sha1="985508b47a629900e4f217953f4dcadb8c397f2c"/>
+		<rom name="PS3VOLUME\PS3_VPRM\PARAM.SFO" size="88" crc="edfb6e12" md5="5f40d0293c7b252b58f04a71b19cff93" sha1="8507fc980f190e97eb5d9faef645d4a9f77c38f0"/>
+	</game>
 	<game name="Zookeeper (Australia)">
 		<description>Zookeeper (Australia)</description>
 		<rom name="PS3_DISC.SFB" size="1536" crc="df0c7333" md5="8570b61f3f86d605ef9e4c6de4078b0f" sha1="0dc3621956b49f59ced062c804172bb3b06d56b1"/>
@@ -244,25 +267,6 @@
 		<rom name="PS3_GAME\PKGDIR\PKG00\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
 		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="998ac3db" md5="aac3b04c455a9c6a6e6e21c49f7f9130" sha1="60a33ebd1f40bc974a386e78425a4fad03a4638c"/>
 		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="e745b790" md5="ed0c0eb9df3f8047fcc363846e99f69a" sha1="e82df8c6835600566545fe67d7238ba3a9584ef6"/>
-	</game>
-	<game name="Zookeeper (USA) (En,Fr,Es)">
-		<description>Zookeeper (USA) (En,Fr,Es)</description>
-		<rom name="PS3_DISC.SFB" size="1536" crc="c8c7546e" md5="2a39c037349c39324629cbd020235868" sha1="9fd0f1a200646a221ca04384f5e8bed50bcdfe0e"/>
-		<rom name="PS3_GAME\LICDIR\LIC.DAT" size="65536" crc="f3054c87" md5="cb5579858385a0e0bc9b8a66c6ebc046" sha1="b98fed888f3c80801fab6e8cebcf5d424a428a22"/>
-		<rom name="PS3_GAME\PARAM.SFO" size="656" crc="4b90ea13" md5="2b1ee3d16c4d68eb39f7850b1f619efb" sha1="5e09f7014b4e8a64e322a8e3aab3e6915f313a59"/>
-		<rom name="PS3_GAME\PKGDIR\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
-		<rom name="PS3_GAME\PKGDIR\PARAM.SFO" size="344" crc="d271a604" md5="218a104841de1f978a6181e21a16e91b" sha1="1867860ee75e3db8b4c04d53c56f2aff684ac0a1"/>
-		<rom name="PS3_GAME\PKGDIR\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\INSTALL.PKG" size="2145337584" crc="c224fbae" md5="b7e21d9f0b1a98f60fbb66a11d638698" sha1="1cf84f8facba75e14dc07f8a7d853917509e58ec"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\PARAM.SFO" size="308" crc="144cc265" md5="103f0ed03b24927a1d8a7e8b8bd476c6" sha1="b77836ddf8fac024bda4742837c28afe172972fc"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\PIC0.PNG" size="14848" crc="4d248fbb" md5="d57846c2cbccff587553273687088833" sha1="f60bd24d56d9733c9e7d37128ee9b2fc1c613541"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
-		<rom name="PS3_GAME\PKGDIR\PKG00\SND0.AT3" size="1224248" crc="5afe64d0" md5="50e6dbb6f776dc71010617e08363bb19" sha1="00aef2185a97ad179fb27f2d72e2d1176d53e2ac"/>
-		<rom name="PS3_GAME\PKGDIR\SND0.AT3" size="1224248" crc="5afe64d0" md5="50e6dbb6f776dc71010617e08363bb19" sha1="00aef2185a97ad179fb27f2d72e2d1176d53e2ac"/>
-		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="13f97e24" md5="5699ca3ff8cb9e8a504fe44258e2f84a" sha1="985508b47a629900e4f217953f4dcadb8c397f2c"/>
-		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="edfb6e12" md5="5f40d0293c7b252b58f04a71b19cff93" sha1="8507fc980f190e97eb5d9faef645d4a9f77c38f0"/>
 	</game>
 	<game name="Zookeeper (Europe, Asia) (En,Pt,Zh,Ko,Pl,Ru,El,Tr,Cs,Hu,Hr,Hi,Ar,He,Is,Sl,Ro,Bg,Uk,Sr,Sk,Lt)">
 		<description>Zookeeper (Europe, Asia) (En,Pt,Zh,Ko,Pl,Ru,El,Tr,Cs,Hu,Hr,Hi,Ar,He,Is,Sl,Ro,Bg,Uk,Sr,Sk,Lt)</description>
@@ -287,28 +291,24 @@
 		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="13f97e24" md5="5699ca3ff8cb9e8a504fe44258e2f84a" sha1="985508b47a629900e4f217953f4dcadb8c397f2c"/>
 		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="edfb6e12" md5="5f40d0293c7b252b58f04a71b19cff93" sha1="8507fc980f190e97eb5d9faef645d4a9f77c38f0"/>
 	</game>
-	<game name="Zookeeper (France)">
-		<description>Zookeeper (France)</description>
-		<rom name="PS3VOLUME\PS3_DISC.SFB" size="1536" crc="fe4c9008" md5="bdbf47a7e4aa78ca3381cab52ac73b55" sha1="a563bba8e60132712359b71c868b0ddbc1ac13c9"/>
-		<rom name="PS3VOLUME\PS3_GAME\PARAM.SFO" size="656" crc="8e6f3ea4" md5="a7f683d2f60946b95d7c73d37d49e716" sha1="fd13f540026d91e3023e197a6ce160bef6d06fd2"/>
-		<rom name="PS3VOLUME\PS3_GAME\LICDIR\LIC.DAT" size="65536" crc="0d66aae8" md5="559dfe01bdfd6969ad7415e162032432" sha1="12af21e3762e9dc31ca2fc9b221fb7b07894d2b4"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\ICON0_03.PNG" size="81560" crc="16b9013f" md5="beb865c34b22e9e4957b7729e9363d33" sha1="0cd05b131c26111cfc436ca51c10d9c169172261"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\ICON0_05.PNG" size="77142" crc="db7f2c13" md5="a0b9c0e0df3b533240fe5824bdc094bd" sha1="334d89caf0a03a3ae49b68b2ba106e246832794a"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PARAM.SFO" size="652" crc="f754e42c" md5="019590c4cf9c8331c6ccee73b7e7bbc9" sha1="4373ef1b09c3791ef231ff960137f426c9d2217e"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PIC0.PNG" size="14848" crc="4d248fbb" md5="d57846c2cbccff587553273687088833" sha1="f60bd24d56d9733c9e7d37128ee9b2fc1c613541"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\ICON0_03.PNG" size="81560" crc="16b9013f" md5="beb865c34b22e9e4957b7729e9363d33" sha1="0cd05b131c26111cfc436ca51c10d9c169172261"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\ICON0_05.PNG" size="77142" crc="db7f2c13" md5="a0b9c0e0df3b533240fe5824bdc094bd" sha1="334d89caf0a03a3ae49b68b2ba106e246832794a"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\INSTALL.PKG" size="2360989024" crc="fd4a45b5" md5="601771be92084f824fabd09a4cef7275" sha1="1aff1a345e78c5964569e2620db9c70d36ee426c"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PARAM.SFO" size="612" crc="3d9d14c5" md5="b679a4bb699591b9ebc250cc329fe850" sha1="88a0f7721724bcb0992a5f94fa7855d58bc69639"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PIC0.PNG" size="14848" crc="4d248fbb" md5="d57846c2cbccff587553273687088833" sha1="f60bd24d56d9733c9e7d37128ee9b2fc1c613541"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
-		<rom name="PS3VOLUME\PS3_GAME\PKGDIR\PKG00\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
-		<rom name="PS3VOLUME\PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="13f97e24" md5="5699ca3ff8cb9e8a504fe44258e2f84a" sha1="985508b47a629900e4f217953f4dcadb8c397f2c"/>
-		<rom name="PS3VOLUME\PS3_VPRM\PARAM.SFO" size="88" crc="edfb6e12" md5="5f40d0293c7b252b58f04a71b19cff93" sha1="8507fc980f190e97eb5d9faef645d4a9f77c38f0"/>
+	<game name="Zookeeper (USA) (En,Fr,Es)">
+		<description>Zookeeper (USA) (En,Fr,Es)</description>
+		<rom name="PS3_DISC.SFB" size="1536" crc="c8c7546e" md5="2a39c037349c39324629cbd020235868" sha1="9fd0f1a200646a221ca04384f5e8bed50bcdfe0e"/>
+		<rom name="PS3_GAME\LICDIR\LIC.DAT" size="65536" crc="f3054c87" md5="cb5579858385a0e0bc9b8a66c6ebc046" sha1="b98fed888f3c80801fab6e8cebcf5d424a428a22"/>
+		<rom name="PS3_GAME\PARAM.SFO" size="656" crc="4b90ea13" md5="2b1ee3d16c4d68eb39f7850b1f619efb" sha1="5e09f7014b4e8a64e322a8e3aab3e6915f313a59"/>
+		<rom name="PS3_GAME\PKGDIR\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
+		<rom name="PS3_GAME\PKGDIR\PARAM.SFO" size="344" crc="d271a604" md5="218a104841de1f978a6181e21a16e91b" sha1="1867860ee75e3db8b4c04d53c56f2aff684ac0a1"/>
+		<rom name="PS3_GAME\PKGDIR\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\ICON0.PNG" size="77422" crc="23c12227" md5="cef037213a73498db812c59f27d84019" sha1="9a89ed480dfaf91b7dd3675949b38c2a83b9f100"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\INSTALL.PKG" size="2145337584" crc="c224fbae" md5="b7e21d9f0b1a98f60fbb66a11d638698" sha1="1cf84f8facba75e14dc07f8a7d853917509e58ec"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\PARAM.SFO" size="308" crc="144cc265" md5="103f0ed03b24927a1d8a7e8b8bd476c6" sha1="b77836ddf8fac024bda4742837c28afe172972fc"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\PIC0.PNG" size="14848" crc="4d248fbb" md5="d57846c2cbccff587553273687088833" sha1="f60bd24d56d9733c9e7d37128ee9b2fc1c613541"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\PIC1.PNG" size="2380188" crc="d8bc9449" md5="66f344d2922eee1fdb6f4cdfe9a992fb" sha1="2b784999967dad97f7c2fac41cf3b18d9139c77e"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\PIC2.PNG" size="8168" crc="01e3f9f4" md5="3c01321f28c0fde7884ca694218618ba" sha1="9924a1570de5824e0942424a0d83d6a2cada2407"/>
+		<rom name="PS3_GAME\PKGDIR\PKG00\SND0.AT3" size="1224248" crc="5afe64d0" md5="50e6dbb6f776dc71010617e08363bb19" sha1="00aef2185a97ad179fb27f2d72e2d1176d53e2ac"/>
+		<rom name="PS3_GAME\PKGDIR\SND0.AT3" size="1224248" crc="5afe64d0" md5="50e6dbb6f776dc71010617e08363bb19" sha1="00aef2185a97ad179fb27f2d72e2d1176d53e2ac"/>
+		<rom name="PS3_UPDATE\PS3UPDAT.PUP" size="268435456" crc="13f97e24" md5="5699ca3ff8cb9e8a504fe44258e2f84a" sha1="985508b47a629900e4f217953f4dcadb8c397f2c"/>
+		<rom name="PS3_VPRM\PARAM.SFO" size="88" crc="edfb6e12" md5="5f40d0293c7b252b58f04a71b19cff93" sha1="8507fc980f190e97eb5d9faef645d4a9f77c38f0"/>
 	</game>
 	<game name="Zookeeper - Djurens Hjaelte (Sweden) (En,Pt,Sv,No,Da,Fi)">
 		<description>Zookeeper - Djurens Hjaelte (Sweden) (En,Pt,Sv,No,Da,Fi)</description>

@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>85</id>
 		<name>Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (VPK) (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20220715-105412</date>
 		<author>Densetsu, diego-rbb, Gefflon, Hiccup, SonGoku, UnlockerPT, xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Azkend 2 - The World Beneath (USA) (PSN)">
 		<description>Azkend 2 - The World Beneath (USA) (PSN)</description>
@@ -95,15 +97,15 @@
 		<release name="Home - A Unique Horror Adventure (Europe) (PSN)" region="EUR"/>
 		<rom name="Home - A Unique Horror Adventure (Europe) (PSN).vpk" size="45849381" crc="0a801a22" md5="05ad04d5c3761ee961061d4ece8c0eba" sha1="37dd71eab0c9c536ae3dc57b034bb003cb2658f0"/>
 	</game>
-	<game name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC)">
-		<description>Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC)</description>
-		<release name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC)" region="JPN"/>
-		<rom name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC).vpk" size="45247060" crc="5ee362a5" md5="ac9e3f7bfb7e1c857af50486bff84639" sha1="c0d440b5c89d7e2ccd78d7007074a0ac47a44707"/>
-	</game>
 	<game name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (PSN)">
 		<description>Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (PSN)</description>
 		<release name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (PSN)" region="JPN"/>
 		<rom name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (PSN).vpk" size="1553150584" crc="b3144c10" md5="6d449872b67fc988f8c30ba77ee1fd14" sha1="0e431d3b7c939adc76b4611a76c3d11d8645a276"/>
+	</game>
+	<game name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC)">
+		<description>Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC)</description>
+		<release name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC)" region="JPN"/>
+		<rom name="Hyakka Hyakurou - Sengoku Ninpoujou (Japan) (5 Extra Stories) (DLC).vpk" size="45247060" crc="5ee362a5" md5="ac9e3f7bfb7e1c857af50486bff84639" sha1="c0d440b5c89d7e2ccd78d7007074a0ac47a44707"/>
 	</game>
 	<game name="Kono Aozora ni Yakusoku o (Japan) (PSN)">
 		<description>Kono Aozora ni Yakusoku o (Japan) (PSN)</description>
@@ -230,15 +232,15 @@
 		<release name="Stick it to the Man! (Europe) (PSN)" region="EUR"/>
 		<rom name="Stick it to the Man! (Europe) (PSN).vpk" size="1035124130" crc="ba628e17" md5="fd3c771565c3ad842bb09d4e631de522" sha1="e998623644e12df37baed569a0b79b1f8f3927a6"/>
 	</game>
-	<game name="Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC)">
-		<description>Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC)</description>
-		<release name="Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC)" region="JPN"/>
-		<rom name="Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC).vpk" size="258178966" crc="f7f2d2ca" md5="f4c6912292d7718fe4ae8ba63f99d8c0" sha1="a2135df24f58bb6ccd0d33fccb919d778d7eb485"/>
-	</game>
 	<game name="Taiko no Tatsujin - V Version (Japan) (PSN)">
 		<description>Taiko no Tatsujin - V Version (Japan) (PSN)</description>
 		<release name="Taiko no Tatsujin - V Version (Japan) (PSN)" region="JPN"/>
 		<rom name="Taiko no Tatsujin - V Version (Japan) (PSN).vpk" size="717924656" crc="10e811e8" md5="b4a7ee49bd44d3cdd37a27a5aa6c3e9d" sha1="40a164728f7da39850a0ffcddff0da79ad2589ae"/>
+	</game>
+	<game name="Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC)">
+		<description>Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC)</description>
+		<release name="Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC)" region="JPN"/>
+		<rom name="Taiko no Tatsujin - V Version (Japan) (Song Addons) (DLC).vpk" size="258178966" crc="f7f2d2ca" md5="f4c6912292d7718fe4ae8ba63f99d8c0" sha1="a2135df24f58bb6ccd0d33fccb919d778d7eb485"/>
 	</game>
 	<game name="Uta no Prince-Sama - Music 3 (Japan) (PSN)">
 		<description>Uta no Prince-Sama - Music 3 (Japan) (PSN)</description>

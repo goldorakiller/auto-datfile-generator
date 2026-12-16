@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>414</id>
 		<name>Arduboy Inc - Arduboy (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20230528-053947</date>
 		<author>EggmanPEI, Hiccup, rarenight, SonGoku</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="101 Starships (World) (Erwin's Collection)">
 		<description>101 Starships (World) (Erwin's Collection)</description>
@@ -41,8 +43,8 @@
 		<description>1944 (World) (v1.0.3)</description>
 		<rom name="1944 (World) (v1.0.3).hex" size="80408" crc="4e46deaf" md5="8ebaf3ca6fd73daf4e5383fb3a693e1d" sha1="dd8d5ce223dc371312dd14964e578fa3f360528b"/>
 	</game>
-	<game name="1nvader (World) (v1.0) (Alt)">
-		<description>1nvader (World) (v1.0) (Alt)</description>
+	<game name="1nvader (World) (Alt)">
+		<description>1nvader (World) (Alt)</description>
 		<rom name="1nvader (World) (v1.0) (Alt).hex" size="73580" crc="b5c9d91a" md5="81a9a966be766d0ae0a1d608eeb97faf" sha1="3b5f087176e016ea5a20ffe825696a98bef54fbe" status="verified"/>
 	</game>
 	<game name="1nvader (World) (Erwin's Collection)">
@@ -53,8 +55,8 @@
 		<description>1nvader (World) (v1.1)</description>
 		<rom name="1nvader (World) (v1.1).hex" size="72562" crc="c7483aeb" md5="84ed72f4c96b7e9548640c877f41a008" sha1="f8a901613b09528468bc3fc07b91b3f5eeebb926"/>
 	</game>
-	<game name="1nvader (World) (v1.0)">
-		<description>1nvader (World) (v1.0)</description>
+	<game name="1nvader (World)">
+		<description>1nvader (World)</description>
 		<rom name="1nvader (World) (v1.0).hex" size="67530" crc="a5b041e6" md5="6544f237ae5a8a6faecec8e84adac539" sha1="7ed32079728f951c37dd7b8c08864f62185914c7"/>
 	</game>
 	<game name="2048 (World) (v0.5)">
@@ -113,8 +115,8 @@
 		<description>Arcodia (World) (Erwin's Collection)</description>
 		<rom name="Arcodia (World) (Erwin's Collection).hex" size="70952" crc="7b2edee0" md5="d7112e210f80e02f4ea27520a145a948" sha1="bb21d124e90622eea64d82c4779a013b786d32b1" status="verified"/>
 	</game>
-	<game name="Arcodia (World) (v1.0)">
-		<description>Arcodia (World) (v1.0)</description>
+	<game name="Arcodia (World)">
+		<description>Arcodia (World)</description>
 		<rom name="Arcodia (World) (v1.0).hex" size="72566" crc="fa3bd8e0" md5="fa6bb3283a85b429e1c767986e84a78c" sha1="d152ae6afe4e2934f3686eaf5d1fe0bcacb706aa"/>
 	</game>
 	<game name="Ard-Drivin (World) (Erwin's Collection)">
@@ -125,8 +127,8 @@
 		<description>Ardletics (World) (Erwin's Collection)</description>
 		<rom name="Ardletics (World) (Erwin's Collection).hex" size="78704" crc="1a4b9529" md5="e0e591ac80c9cb2e0ddd2b2c1d985770" sha1="147a52dbfcb74b652b62681b94b1ab2d2c1438d6" status="verified"/>
 	</game>
-	<game name="Ardu Buggy (World) (v1.0) (Erwin's Collection)">
-		<description>Ardu Buggy (World) (v1.0) (Erwin's Collection)</description>
+	<game name="Ardu Buggy (World) (Erwin's Collection)">
+		<description>Ardu Buggy (World) (Erwin's Collection)</description>
 		<rom name="Ardu Buggy (World) (v1.0) (Erwin's Collection).hex" size="52704" crc="db7484c6" md5="0f3f98bab2becd9ed11b95d4da579678" sha1="1c371a05079504ca451791b2e56bed29aee28c4a" status="verified"/>
 	</game>
 	<game name="Ardu Turf Masters (World) (Erwin's Collection)">
@@ -137,25 +139,21 @@
 		<description>Ardu-EZ Button (World) (Program) (Erwin's Collection)</description>
 		<rom name="Ardu-EZ Button (World) (Program) (Erwin's Collection).hex" size="38740" crc="3a3d07f9" md5="33bbab25de35f4f7bf51432fb7fe1ade" sha1="536e7d6c7a40f6b86d0658c2f894acc6fc2f0e79" status="verified"/>
 	</game>
-	<game name="Ardu-EZ Button (World) (v1.0) (Program)">
-		<description>Ardu-EZ Button (World) (v1.0) (Program)</description>
+	<game name="Ardu-EZ Button (World) (Program)">
+		<description>Ardu-EZ Button (World) (Program)</description>
 		<rom name="Ardu-EZ Button (World) (v1.0) (Program).hex" size="39622" crc="bbb528e8" md5="acd9f74254449081098d1f59038a40f2" sha1="9b4edc816c593c2cf2dc6d17f400a88c97cd0b63"/>
 	</game>
 	<game name="Ardu-man (World) (Erwin's Collection)">
 		<description>Ardu-man (World) (Erwin's Collection)</description>
 		<rom name="Ardu-man (World) (Erwin's Collection).hex" size="64412" crc="676203ca" md5="1a808e185a1e9f9199b55ef84e94b8ef" sha1="a10e18c9f135c7f91bb1c2bbc6514f7df40a6b4c" status="verified"/>
 	</game>
-	<game name="Ardu-Nut Button (World) (v1.0) (Program)">
-		<description>Ardu-Nut Button (World) (v1.0) (Program)</description>
+	<game name="Ardu-Nut Button (World) (Program)">
+		<description>Ardu-Nut Button (World) (Program)</description>
 		<rom name="Ardu-Nut Button (World) (v1.0) (Program).hex" size="39536" crc="7adaa2f7" md5="c6f08ad7c28bd97ea97063074e746ff6" sha1="9ee720cc0a6986bec422d51c37364f01ee87b0e5"/>
 	</game>
 	<game name="Ardu-Racer (World) (Erwin's Collection)">
 		<description>Ardu-Racer (World) (Erwin's Collection)</description>
 		<rom name="Ardu-Racer (World) (Erwin's Collection).hex" size="78852" crc="c61450ed" md5="4959dc52e38115b3324e833f15cbf060" sha1="059c3c87e90a1cb30da5ac8aa437f5b12b27a147" status="verified"/>
-	</game>
-	<game name="Ardu-Racer (World) (v1.1)">
-		<description>Ardu-Racer (World) (v1.1)</description>
-		<rom name="Ardu-Racer (World) (v1.1).hex" size="79725" crc="e6dd55b2" md5="de52a0af843ee9c45425a7f58a0e3b31" sha1="eac62a77c8ff2e81747ddcb377e8f73dd72d5075"/>
 	</game>
 	<game name="Ardu-Racer (World) (v1.3)">
 		<description>Ardu-Racer (World) (v1.3)</description>
@@ -165,8 +163,12 @@
 		<description>Ardu-Racer (World) (v1.2)</description>
 		<rom name="Ardu-Racer (World) (v1.2).hex" size="80134" crc="7c43bec0" md5="662a36abc66ae7dcec65a443a1014471" sha1="0ac1b313bd9c184055f4d6d74001f590b2ddb2c9"/>
 	</game>
-	<game name="Ardu-Racer (World) (v1.0)">
-		<description>Ardu-Racer (World) (v1.0)</description>
+	<game name="Ardu-Racer (World) (v1.1)">
+		<description>Ardu-Racer (World) (v1.1)</description>
+		<rom name="Ardu-Racer (World) (v1.1).hex" size="79725" crc="e6dd55b2" md5="de52a0af843ee9c45425a7f58a0e3b31" sha1="eac62a77c8ff2e81747ddcb377e8f73dd72d5075"/>
+	</game>
+	<game name="Ardu-Racer (World)">
+		<description>Ardu-Racer (World)</description>
 		<rom name="Ardu-Racer (World) (v1.0).hex" size="79664" crc="9eda8f2e" md5="d88b2b46fd9fa8e89fa726ec1cfd439b" sha1="4a335b9495c269dba5688a3e57379a67c2d8ca11"/>
 	</game>
 	<game name="Ardu-Whack (World) (Erwin's Collection)">
@@ -185,8 +187,8 @@
 		<description>ArduBall (World) (Erwin's Collection)</description>
 		<rom name="ArduBall (World) (Erwin's Collection).hex" size="47276" crc="689e3805" md5="1b7f79c91407fb00f0e060ea960adeea" sha1="6e1827954cac4dfacb4f7964442717e44e8ebc4f" status="verified"/>
 	</game>
-	<game name="ArduBall (World) (v1.0)">
-		<description>ArduBall (World) (v1.0)</description>
+	<game name="ArduBall (World)">
+		<description>ArduBall (World)</description>
 		<rom name="ArduBall (World) (v1.0).hex" size="48352" crc="b38d02c1" md5="9098c9096401276360062db7aa5bd9c6" sha1="ed4253d83363b09083c33afd5d6c385fc8943cac"/>
 	</game>
 	<game name="Arduboy Assistant (World) (Program) (Erwin's Collection)">
@@ -277,8 +279,8 @@
 		<description>ArduCC (World) (Program) (Erwin's Collection)</description>
 		<rom name="ArduCC (World) (Program) (Erwin's Collection).hex" size="36100" crc="7456939e" md5="6acd231dafd2e215751c8ec0c17b069f" sha1="d6a9479a6ed5d931f6f5c20e9212bba08bf8efce" status="verified"/>
 	</game>
-	<game name="ArduCC (World) (v1.0) (Program)">
-		<description>ArduCC (World) (v1.0) (Program)</description>
+	<game name="ArduCC (World) (Program)">
+		<description>ArduCC (World) (Program)</description>
 		<rom name="ArduCC (World) (v1.0) (Program).hex" size="36922" crc="bed036b5" md5="1a44c4623d7950e9e50cc2d6a470f18e" sha1="635f3a5552ed46e6c92f0cb52f6000137fc6b26b"/>
 	</game>
 	<game name="ArduChess (World)">
@@ -319,16 +321,16 @@
 		<description>Ardulem (World) (Erwin's Collection)</description>
 		<rom name="Ardulem (World) (Erwin's Collection).hex" size="77512" crc="3667db1b" md5="2e9b889bc156d0d47552583d4f40d36b" sha1="b70389a8252ace43d9063b090f5ad4bbdabacfbb" status="verified"/>
 	</game>
-	<game name="Ardulem (World) (v1.0)">
-		<description>Ardulem (World) (v1.0)</description>
+	<game name="Ardulem (World)">
+		<description>Ardulem (World)</description>
 		<rom name="Ardulem (World) (v1.0).hex" size="79275" crc="9ab3eab9" md5="3f7ac93fe04add80ec52858f6465a7d3" sha1="7ad9e6aa244b28284f86132e461cffc173122861"/>
 	</game>
 	<game name="ArduLO (World) (Erwin's Collection)">
 		<description>ArduLO (World) (Erwin's Collection)</description>
 		<rom name="ArduLO (World) (Erwin's Collection).hex" size="38320" crc="6dae2ed7" md5="baaadf324cfcdfd1c9e60fdba4a6ccce" sha1="b211e10d4d512ac2f55d9daeca3f72b030e9553b" status="verified"/>
 	</game>
-	<game name="ArduLO (World) (v1.0)">
-		<description>ArduLO (World) (v1.0)</description>
+	<game name="ArduLO (World)">
+		<description>ArduLO (World)</description>
 		<rom name="ArduLO (World) (v1.0).hex" size="39192" crc="88c1b79c" md5="072362b5aaf53a97c397526297c7fb0d" sha1="20556f2df48192ef9afba9bffa426420264d38d9"/>
 	</game>
 	<game name="Arduloop (World) (Program) (Erwin's Collection)">
@@ -339,8 +341,8 @@
 		<description>ArduMetronome (World) (Program) (Erwin's Collection)</description>
 		<rom name="ArduMetronome (World) (Program) (Erwin's Collection).hex" size="26620" crc="4a855aea" md5="5e480cf5c336ec50815ed6b3f85da2f3" sha1="934d3c90bce614f608f5b838940a3891f8d17474" status="verified"/>
 	</game>
-	<game name="ArduMetronome (World) (v1.0.0) (Program)">
-		<description>ArduMetronome (World) (v1.0.0) (Program)</description>
+	<game name="ArduMetronome (World) (Program)">
+		<description>ArduMetronome (World) (Program)</description>
 		<rom name="ArduMetronome (World) (v1.0.0) (Program).hex" size="27218" crc="16034d8c" md5="c64dc10d4f39209964b3b0de6495c18a" sha1="9d52f9d3d6753f6fb68317b4fa99ad2685e28ffb"/>
 	</game>
 	<game name="ArduMetronome (World) (v1.1.0) (Program)">
@@ -351,13 +353,13 @@
 		<description>Arduminer (World) (Erwin's Collection)</description>
 		<rom name="Arduminer (World) (Erwin's Collection).hex" size="71572" crc="24ef05f8" md5="f0ed75d28428f3cfa8cac2c69b0eef37" sha1="fa53aab12ca302654aff62a6ea8ef5495f9389af" status="verified"/>
 	</game>
-	<game name="Arduminer (World) (v1.0)">
-		<description>Arduminer (World) (v1.0)</description>
-		<rom name="Arduminer (World) (v1.0).hex" size="73200" crc="21591858" md5="2b24bded6daa8e8953a9e515569d7c3e" sha1="145a9ddbc83fbeafcd5ad1f4f6d987fccf3c28a0"/>
-	</game>
 	<game name="Arduminer (World) (v1.1)">
 		<description>Arduminer (World) (v1.1)</description>
 		<rom name="Arduminer (World) (v1.1).hex" size="66560" crc="eaad746c" md5="803cd298bf647e6751b2bb4689a75d41" sha1="73628b3a03442f15e0c50d8dc0bb123aaae0897d" status="verified"/>
+	</game>
+	<game name="Arduminer (World)">
+		<description>Arduminer (World)</description>
+		<rom name="Arduminer (World) (v1.0).hex" size="73200" crc="21591858" md5="2b24bded6daa8e8953a9e515569d7c3e" sha1="145a9ddbc83fbeafcd5ad1f4f6d987fccf3c28a0"/>
 	</game>
 	<game name="ArduRemote (World) (Program) (Erwin's Collection)">
 		<description>ArduRemote (World) (Program) (Erwin's Collection)</description>
@@ -395,8 +397,8 @@
 		<description>ArduTosh (World) (Program) (Erwin's Collection)</description>
 		<rom name="ArduTosh (World) (Program) (Erwin's Collection).hex" size="77620" crc="6f5375fc" md5="758653b7371cc893e96e28fd3155fe84" sha1="76c683cfe2f47f068bb7ecbb9f239206261dc723" status="verified"/>
 	</game>
-	<game name="ArduTosh (World) (v1.0) (Program)">
-		<description>ArduTosh (World) (v1.0) (Program)</description>
+	<game name="ArduTosh (World) (Program)">
+		<description>ArduTosh (World) (Program)</description>
 		<rom name="ArduTosh (World) (v1.0) (Program).hex" size="79075" crc="dc9c1705" md5="9b18a3afdac23ab11e4e8948c40faae2" sha1="55a31083e996637d0036929b10729c3cbf15c613"/>
 	</game>
 	<game name="ArduTosh (World) (v1.0.1) (Program)">
@@ -455,8 +457,8 @@
 		<description>Back to the Jungle (World) (Erwin's Collection)</description>
 		<rom name="Back to the Jungle (World) (Erwin's Collection).hex" size="77360" crc="e00c5031" md5="581600eb5d0082aa0a1d9691af7547cc" sha1="06fa653fabc0c68404a3df8d15077cf88d38e26a" status="verified"/>
 	</game>
-	<game name="Balancing Act (World) (v1.0)">
-		<description>Balancing Act (World) (v1.0)</description>
+	<game name="Balancing Act (World)">
+		<description>Balancing Act (World)</description>
 		<rom name="Balancing Act (World) (v1.0).hex" size="61042" crc="28fa9daf" md5="888340307191fde37430df1118bc8043" sha1="7fa75c6c52666415f0cdad2940ce2b0c729851f2"/>
 	</game>
 	<game name="Bang! Bang! (World) (Erwin's Collection)">
@@ -495,8 +497,8 @@
 		<description>BiriBiriBeat (World) (Erwin's Collection)</description>
 		<rom name="BiriBiriBeat (World) (Erwin's Collection).hex" size="78256" crc="f5e1248a" md5="5b1c604f166f9023c1b13895228d18f9" sha1="10c7d4cd6808a5a6fbc676055e72d5cf74438d3b" status="verified"/>
 	</game>
-	<game name="BitWars (World) (v1.0)">
-		<description>BitWars (World) (v1.0)</description>
+	<game name="BitWars (World)">
+		<description>BitWars (World)</description>
 		<rom name="BitWars (World) (v1.0).hex" size="43455" crc="5aab708f" md5="5a494c47822cca3c312965357888596b" sha1="4c65820407770856f00554dcd5d117c67f56ea64" status="verified"/>
 	</game>
 	<game name="BitWars (World) (v1.1)">
@@ -511,8 +513,8 @@
 		<description>Blackjack (World) (Erwin's Collection)</description>
 		<rom name="Blackjack (World) (Erwin's Collection).hex" size="74940" crc="10a4519f" md5="b9c04db6fa3ebbc25acad67690095373" sha1="294396a553205cdf04155e1ad416904ff80e5eda" status="verified"/>
 	</game>
-	<game name="Blackjack (World) (v1.0)">
-		<description>Blackjack (World) (v1.0)</description>
+	<game name="Blackjack (World)">
+		<description>Blackjack (World)</description>
 		<rom name="Blackjack (World) (v1.0).hex" size="76694" crc="679ef596" md5="52f87261ffc628bbc89bf2b8ff0553fa" sha1="e7b0ef7aa5fdc0868b4343d5f4058f5ba9ec0f0b"/>
 	</game>
 	<game name="Blade Runner (World)">
@@ -555,12 +557,12 @@
 		<description>Boris Goes Skiing (World) (Erwin's Collection)</description>
 		<rom name="Boris Goes Skiing (World) (Erwin's Collection).hex" size="43616" crc="e902e565" md5="333e5e5234721c893275755373d9fe62" sha1="73ed12d0ae70292f7c1e3a2daa607e62b0fd1920" status="verified"/>
 	</game>
-	<game name="Boris Goes Skiing (World) (v1.0)">
-		<description>Boris Goes Skiing (World) (v1.0)</description>
+	<game name="Boris Goes Skiing (World)">
+		<description>Boris Goes Skiing (World)</description>
 		<rom name="Boris Goes Skiing (World) (v1.0).hex" size="44609" crc="20018b99" md5="7d597636e3fde65b756b3e4ff01a752e" sha1="ee4f5bf28d96e80ae3cfa3968bdb364a14e407b5"/>
 	</game>
-	<game name="Bounce (World) (v1.0)">
-		<description>Bounce (World) (v1.0)</description>
+	<game name="Bounce (World)">
+		<description>Bounce (World)</description>
 		<rom name="Bounce (World) (v1.0).hex" size="39605" crc="5e95bb75" md5="dbb0e7b912dd6299527db7bfca91ead6" sha1="1f337f08efb0f409d9898a9432fc4fc968662ba4" status="verified"/>
 	</game>
 	<game name="Bounce (World) (v1.1)">
@@ -635,8 +637,8 @@
 		<description>Catacombs of the Damned (World) (Erwin's Collection)</description>
 		<rom name="Catacombs of the Damned (World) (Erwin's Collection).hex" size="78460" crc="cefcd22c" md5="c34f0985b8ebef2e8359ca5b228b6c40" sha1="4c54260891d04c130484cede7f5571ac7a3a8a82" status="verified"/>
 	</game>
-	<game name="Catacombs of the Damned (World) (v1.0)">
-		<description>Catacombs of the Damned (World) (v1.0)</description>
+	<game name="Catacombs of the Damned (World)">
+		<description>Catacombs of the Damned (World)</description>
 		<rom name="Catacombs of the Damned (World) (v1.0).hex" size="80244" crc="691c4c6f" md5="a420a3a38cb472563eb3549522b29c64" sha1="ef73bb4bab0ef6d6554bad8b41afaf39186fd99a"/>
 	</game>
 	<game name="Catacombs of the Damned (World) (v0.1) (Demo)">
@@ -759,8 +761,8 @@
 		<description>Crates 3D (World) (Erwin's Collection)</description>
 		<rom name="Crates 3D (World) (Erwin's Collection).hex" size="56255" crc="76ad2971" md5="874c1c85284507fc439ff6f14a7b30b9" sha1="0efc93ad56797e35d24e1f8f262814ade4d8bd99" status="verified"/>
 	</game>
-	<game name="Crates 3D (World) (v1.0)">
-		<description>Crates 3D (World) (v1.0)</description>
+	<game name="Crates 3D (World)">
+		<description>Crates 3D (World)</description>
 		<rom name="Crates 3D (World) (v1.0).hex" size="57536" crc="8928358a" md5="3afe05ca33d5ee3cf674806834acbc2d" sha1="49bfca29f46aa80d8eec8380d2633b4b00970cff"/>
 	</game>
 	<game name="Crawl, The (World) (v1.01)">
@@ -787,12 +789,12 @@
 		<description>Cripple Mr Onion (World) (Erwin's Collection)</description>
 		<rom name="Cripple Mr Onion (World) (Erwin's Collection).hex" size="73072" crc="76f5e3f8" md5="dd5fdb6cebeebcaac27c6fba0774e087" sha1="caa9563047c524c8d5fca8cea68b49cf7edd916a" status="verified"/>
 	</game>
-	<game name="Cripple Mr Onion (World) (v1.0)">
-		<description>Cripple Mr Onion (World) (v1.0)</description>
+	<game name="Cripple Mr Onion (World)">
+		<description>Cripple Mr Onion (World)</description>
 		<rom name="Cripple Mr Onion (World) (v1.0).hex" size="74734" crc="fa28cbf5" md5="d975f67a02a40676a9ce655c2399c834" sha1="f9f6b239901203164cca9ef9170c0cbdbb770028"/>
 	</game>
-	<game name="Curse of Astarok, The (World) (v1.0) (Erwin's Collection)">
-		<description>Curse of Astarok, The (World) (v1.0) (Erwin's Collection)</description>
+	<game name="Curse of Astarok, The (World) (Erwin's Collection)">
+		<description>Curse of Astarok, The (World) (Erwin's Collection)</description>
 		<rom name="Curse of Astarok, The (World) (v1.0) (Erwin's Collection).hex" size="78644" crc="bb4fa382" md5="0993ed56903710adee40c5c5b0da2126" sha1="0ccfa514163c987a36cd5daa40e210c0dc7f7377" status="verified"/>
 	</game>
 	<game name="Curse of Astarok, The (World) (v1.1)">
@@ -831,8 +833,8 @@
 		<description>Deep Dish Nine (World) (Erwin's Collection)</description>
 		<rom name="Deep Dish Nine (World) (Erwin's Collection).hex" size="68712" crc="edce7b03" md5="2f617e69989e39505dbc28b2ef10e830" sha1="94fb7b6b3b49f8c85cada5a6ff3c4b59d64fecac" status="verified"/>
 	</game>
-	<game name="Defenduino (World) (v1.0)">
-		<description>Defenduino (World) (v1.0)</description>
+	<game name="Defenduino (World)">
+		<description>Defenduino (World)</description>
 		<rom name="Defenduino (World) (v1.0).hex" size="79790" crc="1174ea2c" md5="048940c0b7048cdb5b6e009269ddfdd5" sha1="4bc5236d27532f21ba223b79cf10492382bf7fd1"/>
 	</game>
 	<game name="Defenduino (World) (v1.1)">
@@ -1139,13 +1141,13 @@
 		<description>Karateka (World) (FX Enhanced)</description>
 		<rom name="Karateka (World) (FX Enhanced).hex" size="71412" crc="50f27e6c" md5="d2578c2edf3a43045f89de0b39028111" sha1="4b2d09c5e45793733241349c57b362bf9a40562f"/>
 	</game>
-	<game name="Karateka (World) (v0.9) (Alt)">
-		<description>Karateka (World) (v0.9) (Alt)</description>
-		<rom name="Karateka (World) (v0.9) (Alt).hex" size="73036" crc="ea6546be" md5="f580ee392e8af8ab21a542ac5eecf5c8" sha1="c15137ac99809a6c255589a9da393908104d9298"/>
-	</game>
 	<game name="Karateka (World) (Erwin's Collection)">
 		<description>Karateka (World) (Erwin's Collection)</description>
 		<rom name="Karateka (World) (Erwin's Collection).hex" size="70524" crc="a464fb41" md5="6f84e42572be10761ea6a1f4a8daba6c" sha1="c94ea186114b55d5d7212d8ad1431bf0eed5b2e4" status="verified"/>
+	</game>
+	<game name="Karateka (World) (v0.9) (Alt)">
+		<description>Karateka (World) (v0.9) (Alt)</description>
+		<rom name="Karateka (World) (v0.9) (Alt).hex" size="73036" crc="ea6546be" md5="f580ee392e8af8ab21a542ac5eecf5c8" sha1="c15137ac99809a6c255589a9da393908104d9298"/>
 	</game>
 	<game name="Karateka (World) (v0.9)">
 		<description>Karateka (World) (v0.9)</description>
@@ -1183,8 +1185,8 @@
 		<description>Kong (World) (v1.0.4)</description>
 		<rom name="Kong (World) (v1.0.4).hex" size="76526" crc="26ada9bd" md5="a521a7d17a1a7ccd50ca9ca509395882" sha1="47074b008f2c8c9e6c8ac5bdfacd083f8e9e37f8"/>
 	</game>
-	<game name="Kong II (World) (v1.0.0) (Erwin's Collection)">
-		<description>Kong II (World) (v1.0.0) (Erwin's Collection)</description>
+	<game name="Kong II (World) (Erwin's Collection)">
+		<description>Kong II (World) (Erwin's Collection)</description>
 		<rom name="Kong II (World) (v1.0.0) (Erwin's Collection).hex" size="78828" crc="daf07dca" md5="6d082e8eaa6f39460872cdcaebf311ad" sha1="7b884803dfef6a16e6d32d82041583b37e9a4ae3" status="verified"/>
 	</game>
 	<game name="Kooky Kookies (World) (v1.1) (Erwin's Collection)">
@@ -1195,8 +1197,8 @@
 		<description>Kooky Kookies (World) (v1.2)</description>
 		<rom name="Kooky Kookies (World) (v1.2).hex" size="64237" crc="a028a4bb" md5="c829678f91220e95b93fa11f6e486f7b" sha1="25673cfa692d034cf59ce21019ddd186ac46bb02"/>
 	</game>
-	<game name="KPA Quest (World) (v1.0)">
-		<description>KPA Quest (World) (v1.0)</description>
+	<game name="KPA Quest (World)">
+		<description>KPA Quest (World)</description>
 		<rom name="KPA Quest (World) (v1.0).hex" size="54873" crc="ee7adc2b" md5="8da0dadd2c3079c61d1f0a8aa025d2cd" sha1="11161e76deb44d60e37b2b1f76a4938fc51d4d0e"/>
 	</game>
 	<game name="Kung Fu Escape (World) (Erwin's Collection)">
@@ -1388,8 +1390,8 @@
 		<description>Morse Code Trainer (World) (v0.11) (Program)</description>
 		<rom name="Morse Code Trainer (World) (v0.11) (Program).hex" size="80527" crc="f864ca19" md5="d61bdd2bef1fa005c877a8e66c72296d" sha1="62689a160cd42de421a5d624d6a6e93909088458"/>
 	</game>
-	<game name="Mouse Escape (World) (v1.0)">
-		<description>Mouse Escape (World) (v1.0)</description>
+	<game name="Mouse Escape (World)">
+		<description>Mouse Escape (World)</description>
 		<rom name="Mouse Escape (World) (v1.0).hex" size="55216" crc="954027c2" md5="10799722c498f91f65b39a0287aed145" sha1="f1d80cc807c4ad4ee4a68f4860826a036432e2fe" status="verified"/>
 	</game>
 	<game name="MUGICGEN POCKET (World) (Program) (Erwin's Collection)">
@@ -1566,8 +1568,8 @@
 		<rom name="Prince of Arabia (World) (v1.1) (FX Only).hex" size="83211" crc="c5655b66" md5="731d60fb8bc9b8393df6ee521e3d99aa" sha1="539b7890fc1773dd96b76121bb51401f47b28540"/>
 		<rom name="fxdata.bin" size="675072" crc="2254d962" md5="5cfae5f90116de989461c685cade43df" sha1="ecda94e8a3d600b3a530099557d3cd1b1697e8e9"/>
 	</game>
-	<game name="Prince of Arabia (World) (v1.0) (FX Only)">
-		<description>Prince of Arabia (World) (v1.0) (FX Only)</description>
+	<game name="Prince of Arabia (World) (FX Only)">
+		<description>Prince of Arabia (World) (FX Only)</description>
 		<rom name="Prince of Arabia (World) (v1.0) (FX Only).hex" size="82372" crc="43b1e857" md5="6f7de11e2ccc2159f664658860143566" sha1="230d0747dafd10cbd011d3aa6baca99bc9b0595a"/>
 		<rom name="fxdata.bin" size="959488" crc="856f4535" md5="f26602840a8080ed08e6e3c30cfa05fb" sha1="a1fc0317ed75d46b08f6c978ab7b679933345de5"/>
 	</game>
@@ -1603,8 +1605,8 @@
 		<description>Quarto! (World) (v0.10) (Alt)</description>
 		<rom name="Quarto! (World) (v0.10) (Alt).hex" size="72971" crc="70c74253" md5="4f4c0ee28ca9efca648dd4b61c871e64" sha1="90ccf4a09499c7a2771363fa014188fbd01f4b20"/>
 	</game>
-	<game name="Quest for Truth, The (World) (v1.0.0)">
-		<description>Quest for Truth, The (World) (v1.0.0)</description>
+	<game name="Quest for Truth, The (World)">
+		<description>Quest for Truth, The (World)</description>
 		<rom name="Quest for Truth, The (World) (v1.0.0).hex" size="80649" crc="0f814dee" md5="975dedac8415efa199c6fd7bf604b14e" sha1="d7b616653ca2e2c263180bb7b970052cb8b97f5a" status="verified"/>
 	</game>
 	<game name="Quest for Truth, The (World) (Erwin's Collection)">
@@ -1639,8 +1641,8 @@
 		<description>Rayne the Rogue Deluxe (World)</description>
 		<rom name="Rayne the Rogue Deluxe (World).hex" size="43598" crc="18545b0f" md5="a3a9a032f21729d1ba9fab2d0695c294" sha1="328a819b047c8d3894b625cd0868f31fbc0081e0"/>
 	</game>
-	<game name="Rayne the Rogue Part II (World) (v1.0)">
-		<description>Rayne the Rogue Part II (World) (v1.0)</description>
+	<game name="Rayne the Rogue Part II (World)">
+		<description>Rayne the Rogue Part II (World)</description>
 		<rom name="Rayne the Rogue Part II (World) (v1.0).hex" size="75646" crc="8157430d" md5="0e40616ef9dc33c539d1045cb37d5771" sha1="b8de46cc4dd1c0695e40038f712e9c6c3a4227be"/>
 	</game>
 	<game name="Reverse Mermaid Hockey (World)">
@@ -1667,8 +1669,8 @@
 		<description>Rhythum (World) (v1.0.2)</description>
 		<rom name="Rhythum (World) (v1.0.2).hex" size="57127" crc="507f36ea" md5="026580d23114a020f50e4a2bec92c550" sha1="d6c8db010f54ebe3c7f772a8d5049f916e0d2c4c" status="verified"/>
 	</game>
-	<game name="Rhythum (World) (v1.0)">
-		<description>Rhythum (World) (v1.0)</description>
+	<game name="Rhythum (World)">
+		<description>Rhythum (World)</description>
 		<rom name="Rhythum (World) (v1.0).hex" size="58440" crc="3420840e" md5="232dade04bd606f9b03698aa27f1bb87" sha1="145fd357d56b70221e4978076309edbe140b1e61"/>
 	</game>
 	<game name="Rick and Morty Game (World) (Erwin's Collection)">
@@ -1836,8 +1838,8 @@
 		<description>Space Battle - Trench Run (World) (v1.1) (Erwin's Collection)</description>
 		<rom name="Space Battle - Trench Run (World) (v1.1) (Erwin's Collection).hex" size="78384" crc="3a5d6c90" md5="7906ca2c0621bc41cc50af24ffa693df" sha1="9615640ff7ff1de09700c07b196e5b26a11d7d0a" status="verified"/>
 	</game>
-	<game name="Space Cab (World) (v1.0) (Erwin's Collection)">
-		<description>Space Cab (World) (v1.0) (Erwin's Collection)</description>
+	<game name="Space Cab (World) (Erwin's Collection)">
+		<description>Space Cab (World) (Erwin's Collection)</description>
 		<rom name="Space Cab (World) (v1.0) (Erwin's Collection).hex" size="77376" crc="e62501f3" md5="bf8692979cfcfc5ecb622488cf2828cc" sha1="83043254634b72b4f362d018326f5a5c8e714136" status="verified"/>
 	</game>
 	<game name="Space Fighter (World) (Erwin's Collection)">
@@ -1924,8 +1926,8 @@
 		<description>Techno Monkey (World) (Erwin's Collection)</description>
 		<rom name="Techno Monkey (World) (Erwin's Collection).hex" size="59416" crc="1271966b" md5="da9a31685009bbf432d8ae5b78def9eb" sha1="396f0067e84860163c6f452159d3c09a3837cfc4" status="verified"/>
 	</game>
-	<game name="Techno Monkey (World) (v1.0)">
-		<description>Techno Monkey (World) (v1.0)</description>
+	<game name="Techno Monkey (World)">
+		<description>Techno Monkey (World)</description>
 		<rom name="Techno Monkey (World) (v1.0).hex" size="62171" crc="8ad9a025" md5="5b48bda6995b0c363075ef49ed4e8f23" sha1="57e973bd8b5c6bc51fd8fe40f4b43afb3c6d4854"/>
 	</game>
 	<game name="Term Twirl (World)">
@@ -1952,8 +1954,8 @@
 		<description>Tiny Digital Invader (World) (Erwin's Collection)</description>
 		<rom name="Tiny Digital Invader (World) (Erwin's Collection).hex" size="37184" crc="477cfac2" md5="459b074324d7db3f70ec6c7a6abe6fe8" sha1="6e3deab1de5910b867c87167296b10977befeb93" status="verified"/>
 	</game>
-	<game name="Tiny Lander (World) (v1.0) (Erwin's Collection)">
-		<description>Tiny Lander (World) (v1.0) (Erwin's Collection)</description>
+	<game name="Tiny Lander (World) (Erwin's Collection)">
+		<description>Tiny Lander (World) (Erwin's Collection)</description>
 		<rom name="Tiny Lander (World) (v1.0) (Erwin's Collection).hex" size="34161" crc="ee7e735d" md5="6e439c849c3f9dcb6c24d9abc6f1e8fb" sha1="c56b5fe72b6f23868a010ea92a254576f906ff8a"/>
 	</game>
 	<game name="Tiny NS-Tower (World) (Erwin's Collection)">
@@ -2000,8 +2002,8 @@
 		<description>Tiny-Tris (World) (Erwin's Collection)</description>
 		<rom name="Tiny-Tris (World) (Erwin's Collection).hex" size="37323" crc="2ac8a427" md5="2262eb3f4e83dde315a5ab41492ae56d" sha1="edded114271e3a345b2e2eb17c4f33ca71e530ab" status="verified"/>
 	</game>
-	<game name="TNTANK (World) (v1.0)">
-		<description>TNTANK (World) (v1.0)</description>
+	<game name="TNTANK (World)">
+		<description>TNTANK (World)</description>
 		<rom name="TNTANK (World) (v1.0).hex" size="53024" crc="8790605c" md5="84f7a12f62402fa095d2f61b886d37aa" sha1="ef04850ff836b99463eb75b80738cf95ce824bbe"/>
 	</game>
 	<game name="TNTANK (World) (v2.0)">
@@ -2048,8 +2050,8 @@
 		<description>Tronduboy (World)</description>
 		<rom name="Tronduboy (World).hex" size="34128" crc="98739af1" md5="77f0ef1dfa03d18b8dcf2771999c59ad" sha1="cae089d00243f5af598a026e1d367ab4c31241e7"/>
 	</game>
-	<game name="Turtle Bridge (World) (v1.0) (Erwin's Collection)">
-		<description>Turtle Bridge (World) (v1.0) (Erwin's Collection)</description>
+	<game name="Turtle Bridge (World) (Erwin's Collection)">
+		<description>Turtle Bridge (World) (Erwin's Collection)</description>
 		<rom name="Turtle Bridge (World) (v1.0) (Erwin's Collection).hex" size="70916" crc="7416a1f1" md5="a0619fc0a3af2427333da2e0345d85ec" sha1="51d872fde3f520cc0c714d93046765d31ca9862f" status="verified"/>
 	</game>
 	<game name="Turtle Bridge (World) (v1.3)">

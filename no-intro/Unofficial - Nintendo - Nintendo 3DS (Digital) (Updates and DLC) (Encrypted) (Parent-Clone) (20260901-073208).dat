@@ -9,8 +9,8 @@
 		<date>20260901-073208</date>
 		<author>1988reload, Gefflon, Hiccup, nnssxx, rarenight, u53r123, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="1001 Spikes (USA) (v1.2.0, v2096) (Embedded Update)">
 		<description>1001 Spikes (USA) (v1.2.0, v2096) (Embedded Update)</description>
@@ -532,10 +532,6 @@
 		<description>Bibi &amp; Tina - Das Spiel zum Kinofilm (Germany) (v1040) (Embedded Update)</description>
 		<rom name="Bibi &amp; Tina - Das Spiel zum Kinofilm (Germany) (v1040) (Embedded Update).cia" size="93796672" crc="3a068d55" md5="8671424f30b8802bd838f2016cc982eb" sha1="113215f93737a9a26c0bcb80e22b4191a5007094"/>
 	</game>
-	<game name="Bike Rider DX2 - Galaxy (Korea) (En) (DLC)">
-		<description>Bike Rider DX2 - Galaxy (Korea) (En) (DLC)</description>
-		<rom name="Bike Rider DX2 - Galaxy (Korea) (En) (DLC).cia" size="121280" crc="5c58c1ee" md5="fd81e0a584f059ce85cbdd581fbe8c93" sha1="f3000dc55b919e584bd90829a66a5fc58f06ba08"/>
-	</game>
 	<game name="Bike Rider DX2 - Galaxy (Europe) (DLC)">
 		<description>Bike Rider DX2 - Galaxy (Europe) (DLC)</description>
 		<rom name="Bike Rider DX2 - Galaxy (Europe) (DLC).cia" size="121280" crc="ec243e27" md5="c7df773d671a0862135a699c8c867d94" sha1="f4db9bbbcb932a8564d511cbe6df3fdf2a862401"/>
@@ -543,6 +539,10 @@
 	<game name="Bike Rider DX2 - Galaxy (USA) (DLC)">
 		<description>Bike Rider DX2 - Galaxy (USA) (DLC)</description>
 		<rom name="Bike Rider DX2 - Galaxy (USA) (DLC).cia" size="121280" crc="60f348c9" md5="3852c3daf841d0399831ea3071b0f319" sha1="36fbb47dde3a630e2349be89b43dd94d037e0e44"/>
+	</game>
+	<game name="Bike Rider DX2 - Galaxy (Korea) (En) (DLC)">
+		<description>Bike Rider DX2 - Galaxy (Korea) (En) (DLC)</description>
+		<rom name="Bike Rider DX2 - Galaxy (Korea) (En) (DLC).cia" size="121280" crc="5c58c1ee" md5="fd81e0a584f059ce85cbdd581fbe8c93" sha1="f3000dc55b919e584bd90829a66a5fc58f06ba08"/>
 	</game>
 	<game name="Binding of Isaac - Rebirth, The (Europe) (v1.051, v1056) (Embedded Update)">
 		<description>Binding of Isaac - Rebirth, The (Europe) (v1.051, v1056) (Embedded Update)</description>
@@ -584,13 +584,13 @@
 		<description>Bit Boy!! Arcade (USA) (v1.2, v2112) (Embedded Update)</description>
 		<rom name="Bit Boy!! Arcade (USA) (v1.2, v2112) (Embedded Update).cia" size="485624128" crc="404ba460" md5="919d4b23f9a09ebc4790bb1234cb03a1" sha1="c6e6484289a8db4390bfa8ab25ddae74e41681c6"/>
 	</game>
-	<game name="Blast 'Em Bunnies (USA) (v1.1, v1040) (Embedded Update)">
-		<description>Blast 'Em Bunnies (USA) (v1.1, v1040) (Embedded Update)</description>
-		<rom name="Blast 'Em Bunnies (USA) (v1.1, v1040) (Embedded Update).cia" size="111151424" crc="9ab321e9" md5="221016c9d591f05d4daeb2a433d2642f" sha1="a97e975ccabc27357eb0d584fe375fed3fd437da"/>
-	</game>
 	<game name="Blast 'Em Bunnies (USA) (DLC)">
 		<description>Blast 'Em Bunnies (USA) (DLC)</description>
 		<rom name="Blast 'Em Bunnies (USA) (DLC).cia" size="519232" crc="e9385c5d" md5="e49c6c9b47b3197f397f70aede2f9ea6" sha1="c08e56341ec789e631af8566b5e988a4e0bdfda7"/>
+	</game>
+	<game name="Blast 'Em Bunnies (USA) (v1.1, v1040) (Embedded Update)">
+		<description>Blast 'Em Bunnies (USA) (v1.1, v1040) (Embedded Update)</description>
+		<rom name="Blast 'Em Bunnies (USA) (v1.1, v1040) (Embedded Update).cia" size="111151424" crc="9ab321e9" md5="221016c9d591f05d4daeb2a433d2642f" sha1="a97e975ccabc27357eb0d584fe375fed3fd437da"/>
 	</game>
 	<game name="Blaster Master Zero (USA) (En,Ja) (v1.2, v1040) (Update)">
 		<description>Blaster Master Zero (USA) (En,Ja) (v1.2, v1040) (Update)</description>
@@ -764,10 +764,6 @@
 		<description>Bravely Default AR Experience App (Japan) (v1024) (Embedded Update)</description>
 		<rom name="Bravely Default AR Experience App (Japan) (v1024) (Embedded Update).cia" size="36010240" crc="434b9ddc" md5="a7865277b9a01d9f08dc97f6169ed1bf" sha1="132fed4232e5032d0f5c51bce26d2bd3290c069e"/>
 	</game>
-	<game name="Bravely Second - End Layer (Korea) (DLC)">
-		<description>Bravely Second - End Layer (Korea) (DLC)</description>
-		<rom name="Bravely Second - End Layer (Korea) (DLC).cia" size="113088" crc="6f15e545" md5="471acd032d73a43acab000277a02e2e6" sha1="10f1f02276fa8609b0cf8119c078d048ce34260c"/>
-	</game>
 	<game name="Bravely Second - End Layer (Japan) (v1.0.2, v2096) (Update)">
 		<description>Bravely Second - End Layer (Japan) (v1.0.2, v2096) (Update)</description>
 		<rom name="Bravely Second - End Layer (Japan) (v1.0.2, v2096) (Update).cia" size="5617920" crc="1b8ef59a" md5="d5b872793ef02e6310aa02a2a03109a0" sha1="ac31a2fc95cc6390926287a186a8b2cc40e55a1e"/>
@@ -783,6 +779,10 @@
 	<game name="Bravely Second - End Layer (Japan) (v1.0.1, v1056) (Update)">
 		<description>Bravely Second - End Layer (Japan) (v1.0.1, v1056) (Update)</description>
 		<rom name="Bravely Second - End Layer (Japan) (v1.0.1, v1056) (Update).cia" size="4344064" crc="1864872d" md5="61d2d3224c2f6f48ed7fbe72a6a453ec" sha1="421b0dfea6a7b1570e40ff9ef7521f20615de51e"/>
+	</game>
+	<game name="Bravely Second - End Layer (Korea) (DLC)">
+		<description>Bravely Second - End Layer (Korea) (DLC)</description>
+		<rom name="Bravely Second - End Layer (Korea) (DLC).cia" size="113088" crc="6f15e545" md5="471acd032d73a43acab000277a02e2e6" sha1="10f1f02276fa8609b0cf8119c078d048ce34260c"/>
 	</game>
 	<game name="Bravely Second (Muryou de Asoberu Sanjyuushi Hen) (Japan) (v2.0.0, v1040) (Embedded Update)">
 		<description>Bravely Second (Muryou de Asoberu Sanjyuushi Hen) (Japan) (v2.0.0, v1040) (Embedded Update)</description>
@@ -912,6 +912,10 @@
 		<description>Chibi-Robo! Let's Go, Photo! (Europe) (v2096) (Embedded Update)</description>
 		<rom name="Chibi-Robo! Let's Go, Photo! (Europe) (v2096) (Embedded Update).cia" size="514115904" crc="e3d3bb47" md5="760f28e80aed6a1ca912ee2db4bfeb7e" sha1="b6b486e8e216ffca10751a6081d61da80cbc5c8f"/>
 	</game>
+	<game name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.2, v2096) (Update)">
+		<description>Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.2, v2096) (Update)</description>
+		<rom name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.2, v2096) (Update).cia" size="83491200" crc="7a077351" md5="e80e132726e91f590d4779a2381d166f" sha1="affc3b5e7bda67536bb8c14b61984fb4d10ba600"/>
+	</game>
 	<game name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (DLC)">
 		<description>Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (DLC)</description>
 		<rom name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (DLC).cia" size="552128" crc="5e26fbaa" md5="da75bca0c3b806f2d3d5ad50330c9d24" sha1="f719b744fbc1e33c2f8601e7c7026e43dd06a63f"/>
@@ -919,10 +923,6 @@
 	<game name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.1, v1056) (Update)">
 		<description>Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.1, v1056) (Update).cia" size="60795264" crc="11d38648" md5="076d26a86a7fef7a829bb003a4ce74f1" sha1="92fd3af4a22a521207dd9a39d4c847049d1444a9"/>
-	</game>
-	<game name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.2, v2096) (Update)">
-		<description>Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.2, v2096) (Update)</description>
-		<rom name="Chou Chari-Sou - Atsumete! Choujuu Hunter (Japan) (v1.2, v2096) (Update).cia" size="83491200" crc="7a077351" md5="e80e132726e91f590d4779a2381d166f" sha1="affc3b5e7bda67536bb8c14b61984fb4d10ba600"/>
 	</game>
 	<game name="Chou Kagaku Dasshutsu - Gear Detective (Japan) (v1.1, v1040) (Embedded Update)">
 		<description>Chou Kagaku Dasshutsu - Gear Detective (Japan) (v1.1, v1040) (Embedded Update)</description>
@@ -1076,14 +1076,6 @@
 		<description>Cube Creator 3D (USA) (v1.21, v3264) (Embedded Update)</description>
 		<rom name="Cube Creator 3D (USA) (v1.21, v3264) (Embedded Update).cia" size="48388416" crc="ef9606bc" md5="e8a1d8214dc308895c8a2f56b5eb5f36" sha1="67f0467a945d6f9484705d4067a8573c3e289cec"/>
 	</game>
-	<game name="Cube Creator DX (Japan) (v1.1.3, v4208) (Update)">
-		<description>Cube Creator DX (Japan) (v1.1.3, v4208) (Update)</description>
-		<rom name="Cube Creator DX (Japan) (v1.1.3, v4208) (Update).cia" size="19888448" crc="d4a93f70" md5="bcb8d17bd0e7c2369cd62698ccf3051b" sha1="3152a2c10bc09583cd6e8c33fd21b3a34e71f074"/>
-	</game>
-	<game name="Cube Creator DX (Japan) (v1.1.2, v3168) (Update)">
-		<description>Cube Creator DX (Japan) (v1.1.2, v3168) (Update)</description>
-		<rom name="Cube Creator DX (Japan) (v1.1.2, v3168) (Update).cia" size="19888448" crc="860e8749" md5="6027c02d3352f690cf253876a197bcd0" sha1="639dde6621a9b28192a947fafc4954a8001f82b2"/>
-	</game>
 	<game name="Cube Creator DX (Japan) (v1.1, v1088) (Update)">
 		<description>Cube Creator DX (Japan) (v1.1, v1088) (Update)</description>
 		<rom name="Cube Creator DX (Japan) (v1.1, v1088) (Update).cia" size="19904832" crc="bf36df3e" md5="ac44fe4b79421be5149920af2ca9624a" sha1="e1cb8781b7844837cb432ecc3fd7efa2b2d4e790"/>
@@ -1095,6 +1087,14 @@
 	<game name="Cube Creator DX (Korea) (v1.1.1, v1040) (Update)">
 		<description>Cube Creator DX (Korea) (v1.1.1, v1040) (Update)</description>
 		<rom name="Cube Creator DX (Korea) (v1.1.1, v1040) (Update).cia" size="19089664" crc="6290c35c" md5="370143ac77265b2a371f20e5172ed776" sha1="6a56ed19d4415484247d6b403c68955163a3f470"/>
+	</game>
+	<game name="Cube Creator DX (Japan) (v1.1.3, v4208) (Update)">
+		<description>Cube Creator DX (Japan) (v1.1.3, v4208) (Update)</description>
+		<rom name="Cube Creator DX (Japan) (v1.1.3, v4208) (Update).cia" size="19888448" crc="d4a93f70" md5="bcb8d17bd0e7c2369cd62698ccf3051b" sha1="3152a2c10bc09583cd6e8c33fd21b3a34e71f074"/>
+	</game>
+	<game name="Cube Creator DX (Japan) (v1.1.2, v3168) (Update)">
+		<description>Cube Creator DX (Japan) (v1.1.2, v3168) (Update)</description>
+		<rom name="Cube Creator DX (Japan) (v1.1.2, v3168) (Update).cia" size="19888448" crc="860e8749" md5="6027c02d3352f690cf253876a197bcd0" sha1="639dde6621a9b28192a947fafc4954a8001f82b2"/>
 	</game>
 	<game name="Cubit - The Hardcore Platformer Robot (Europe) (v1.1, v1040) (Embedded Update)">
 		<description>Cubit - The Hardcore Platformer Robot (Europe) (v1.1, v1040) (Embedded Update)</description>
@@ -1152,10 +1152,6 @@
 		<description>Cycle of Eternity - Space Anomaly (Europe) (v03.00, v3136) (Embedded Update)</description>
 		<rom name="Cycle of Eternity - Space Anomaly (Europe) (v03.00, v3136) (Embedded Update).cia" size="75905344" crc="c26edee3" md5="d800564a138d0fb2b38e94130522e070" sha1="eca2cc98f75c55d92efa6ddea9c5b275dac22182"/>
 	</game>
-	<game name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (v1.2.0, v2080) (Update)">
-		<description>The Great Ace Attorney - Adventures</description>
-		<rom name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (v1.2.0, v2080) (Update).cia" size="3160320" crc="0768f6ec" md5="db299254f18c9b766b422a5830290705" sha1="7884cfe91e8387cab9852382299a0fc110fff213"/>
-	</game>
 	<game name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (v1.1.0, v1040) (Update)">
 		<description>The Great Ace Attorney - Adventures</description>
 		<rom name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (v1.1.0, v1040) (Update).cia" size="4843840" crc="d895ec65" md5="d21c5e30a76f2efeec019702a9aeec2e" sha1="f54e09e5a8c4357c5d90b41e6d45892e1aaa7b61"/>
@@ -1163,6 +1159,10 @@
 	<game name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (DLC)">
 		<description>The Great Ace Attorney - Adventures</description>
 		<rom name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (DLC).cia" size="335531008" crc="4f08670b" md5="3ed731f63a0c838d1eb996e617a6671d" sha1="e9997f43fa5af045aba34314ebf7a1e4fe973ea3"/>
+	</game>
+	<game name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (v1.2.0, v2080) (Update)">
+		<description>The Great Ace Attorney - Adventures</description>
+		<rom name="Dai Gyakuten Saiban - Naruhodou Ryuunosuke no Bouken (Japan) (v1.2.0, v2080) (Update).cia" size="3160320" crc="0768f6ec" md5="db299254f18c9b766b422a5830290705" sha1="7884cfe91e8387cab9852382299a0fc110fff213"/>
 	</game>
 	<game name="Dai Gyakuten Saiban 2 - Naruhodou Ryuunosuke no Kakugo (Japan) (DLC)">
 		<description>The Great Ace Attorney 2 - Resolve</description>
@@ -1180,13 +1180,13 @@
 		<description>Daigassou! Band Brothers P (Japan) (v2.1, v5280) (Update)</description>
 		<rom name="Daigassou! Band Brothers P (Japan) (v2.1, v5280) (Update).cia" size="124090752" crc="3bc729c8" md5="4e0825ae396c172f60046f28fcc22a97" sha1="8ee57796d36bc785ebb3615b9c55d047c2d35e67"/>
 	</game>
-	<game name="Daigassou! Band Brothers P (Japan) (v1.3, v3184) (Update)">
-		<description>Daigassou! Band Brothers P (Japan) (v1.3, v3184) (Update)</description>
-		<rom name="Daigassou! Band Brothers P (Japan) (v1.3, v3184) (Update).cia" size="42916224" crc="7f0ebf4c" md5="f651197baa199da1a71241136168c56e" sha1="df683b9ff845c856fb6391ea18657c6335e0bdae"/>
-	</game>
 	<game name="Daigassou! Band Brothers P (Japan) (v1.2, v2144) (Update)">
 		<description>Daigassou! Band Brothers P (Japan) (v1.2, v2144) (Update)</description>
 		<rom name="Daigassou! Band Brothers P (Japan) (v1.2, v2144) (Update).cia" size="10094848" crc="996c2674" md5="bc2918469c391e1c2c86411a7e521a7c" sha1="0e7bf2af205bf8620893bbc6993fb1ab04423938"/>
+	</game>
+	<game name="Daigassou! Band Brothers P (Japan) (v1.3, v3184) (Update)">
+		<description>Daigassou! Band Brothers P (Japan) (v1.3, v3184) (Update)</description>
+		<rom name="Daigassou! Band Brothers P (Japan) (v1.3, v3184) (Update).cia" size="42916224" crc="7f0ebf4c" md5="f651197baa199da1a71241136168c56e" sha1="df683b9ff845c856fb6391ea18657c6335e0bdae"/>
 	</game>
 	<game name="Daigassou! Band Brothers P (Japan) (v2.0, v4224) (Update)">
 		<description>Daigassou! Band Brothers P (Japan) (v2.0, v4224) (Update)</description>
@@ -1536,13 +1536,13 @@
 		<description>Dillons Rolling Western - The Last Ranger (Korea) (v1040) (Embedded Update)</description>
 		<rom name="Dillons Rolling Western - The Last Ranger (Korea) (v1040) (Embedded Update).cia" size="301230400" crc="274336f2" md5="0ea4f9cc67184d585a678e397563cb48" sha1="ddb373a2fa98a79d9e5b266bcef288b934a9f8b8"/>
 	</game>
-	<game name="Disney Magic Castle - My Happy Life (Japan) (DLC)">
-		<description>Disney Magical World</description>
-		<rom name="Disney Magic Castle - My Happy Life (Japan) (DLC).cia" size="724544" crc="a18df809" md5="197e55bf3c0ba58b84056bf1aab9db9b" sha1="6c16bb243ce6a80a6dad33f6de02c010689e991f"/>
-	</game>
 	<game name="Disney Magic Castle - My Happy Life (Japan) (v1.1, v1072) (Update)">
 		<description>Disney Magical World</description>
 		<rom name="Disney Magic Castle - My Happy Life (Japan) (v1.1, v1072) (Update).cia" size="63891712" crc="f0200dc2" md5="ef99dcd094fe1bc50bc96bf277f3c17f" sha1="b53fc23864a9f2efa9ea66f59ce9ac6ae0c24269"/>
+	</game>
+	<game name="Disney Magic Castle - My Happy Life (Japan) (DLC)">
+		<description>Disney Magical World</description>
+		<rom name="Disney Magic Castle - My Happy Life (Japan) (DLC).cia" size="724544" crc="a18df809" md5="197e55bf3c0ba58b84056bf1aab9db9b" sha1="6c16bb243ce6a80a6dad33f6de02c010689e991f"/>
 	</game>
 	<game name="Disney Magic Castle - My Happy Life 2 (Japan) (v1.3.1, v4224) (Update)">
 		<description>Disney Magical World 2</description>
@@ -1564,10 +1564,6 @@
 		<description>Disney Magical World 2</description>
 		<rom name="Disney Magic Castle - My Happy Life 2 (Japan) (DLC).cia" size="174656" crc="1b9d29df" md5="3c4d0b787cc1732f9f330c5682d7e5eb" sha1="9a8d6344788acc540314d66fd0cccc153a6e8e5a"/>
 	</game>
-	<game name="Disney Magical World (Korea) (En) (DLC)">
-		<description>Disney Magical World</description>
-		<rom name="Disney Magical World (Korea) (En) (DLC).cia" size="724544" crc="36f46b27" md5="742d35908b38e89a3ccb3e6c01b408b5" sha1="43c2a53da9c43dd2e0f0acb6fc6c1abf2ba89b1a"/>
-	</game>
 	<game name="Disney Magical World (USA) (v1.1, v1072) (Update)">
 		<description>Disney Magical World (USA) (v1.1, v1072) (Update)</description>
 		<rom name="Disney Magical World (USA) (v1.1, v1072) (Update).cia" size="67688704" crc="e5c2fd5f" md5="89fe1b5d333c863feb76632311a2295c" sha1="eceb683b8e4a5b711ea9333eb2c30b80865556b6"/>
@@ -1579,6 +1575,10 @@
 	<game name="Disney Magical World (USA) (DLC)">
 		<description>Disney Magical World (USA) (DLC)</description>
 		<rom name="Disney Magical World (USA) (DLC).cia" size="736832" crc="bc232364" md5="81c3e5238cdff772ddba1c596cf74a8c" sha1="de1eac589de940364d4e376626e949beff48c54b"/>
+	</game>
+	<game name="Disney Magical World (Korea) (En) (DLC)">
+		<description>Disney Magical World</description>
+		<rom name="Disney Magical World (Korea) (En) (DLC).cia" size="724544" crc="36f46b27" md5="742d35908b38e89a3ccb3e6c01b408b5" sha1="43c2a53da9c43dd2e0f0acb6fc6c1abf2ba89b1a"/>
 	</game>
 	<game name="Disney Magical World 2 (USA) (DLC)">
 		<description>Disney Magical World 2 (USA) (DLC)</description>
@@ -2660,6 +2660,10 @@
 		<description>Elliot Quest (Europe) (v1.4, v4240) (Update)</description>
 		<rom name="Elliot Quest (Europe) (v1.4, v4240) (Update).cia" size="3963136" crc="21a6213b" md5="b3cb215b3f6d037ee39646e849ccd8e2" sha1="cc4582d6e3e3f5b68e97f3b498fb363a713b5ee3"/>
 	</game>
+	<game name="Elliot Quest (Europe) (v1.1, v1088) (Update)">
+		<description>Elliot Quest (Europe) (v1.1, v1088) (Update)</description>
+		<rom name="Elliot Quest (Europe) (v1.1, v1088) (Update).cia" size="3753216" crc="143a9785" md5="4360b642b71746a382c88de1cb5fc4e5" sha1="74a035022f20d0fe5b917ac8684f119cfdc494c1"/>
+	</game>
 	<game name="Elliot Quest (Europe) (v1.3, v3200) (Update)">
 		<description>Elliot Quest (Europe) (v1.3, v3200) (Update)</description>
 		<rom name="Elliot Quest (Europe) (v1.3, v3200) (Update).cia" size="3963136" crc="60f802ef" md5="b248235ef139de21a08fe91cd982999d" sha1="9333bc7e6799932d3a133a52f4260f069a8d5e77"/>
@@ -2671,10 +2675,6 @@
 	<game name="Elliot Quest (USA) (v1.3, v3184) (Update)">
 		<description>Elliot Quest (USA) (v1.3, v3184) (Update)</description>
 		<rom name="Elliot Quest (USA) (v1.3, v3184) (Update).cia" size="3963136" crc="5023dce2" md5="7b2c9a3a02a443dbb09348d8742a9e74" sha1="510fd393e4d3fc814e9d026ec3c0c10d10551e1a"/>
-	</game>
-	<game name="Elliot Quest (Europe) (v1.1, v1088) (Update)">
-		<description>Elliot Quest (Europe) (v1.1, v1088) (Update)</description>
-		<rom name="Elliot Quest (Europe) (v1.1, v1088) (Update).cia" size="3753216" crc="143a9785" md5="4360b642b71746a382c88de1cb5fc4e5" sha1="74a035022f20d0fe5b917ac8684f119cfdc494c1"/>
 	</game>
 	<game name="Elminage II - Sousei no Megami to Unmei no Daichi (Japan) (v1.1, v1040) (Update)">
 		<description>Elminage II - Sousei no Megami to Unmei no Daichi (Japan) (v1.1, v1040) (Update)</description>
@@ -2736,14 +2736,6 @@
 		<description>Eurosport (Europe) (v16) (Embedded Update)</description>
 		<rom name="Eurosport (Europe) (v16) (Embedded Update).cia" size="5318976" crc="8dd3f7a6" md5="4ac573318cfc127a88bb5a839b62f708" sha1="935b905fdaef906cf1bed3787d64ac94b5427213"/>
 	</game>
-	<game name="Ever Oasis (Europe) (v1.1, v2080) (Embedded Update)">
-		<description>Ever Oasis (Europe) (v1.1, v2080) (Embedded Update)</description>
-		<rom name="Ever Oasis (Europe) (v1.1, v2080) (Embedded Update).cia" size="897775936" crc="2d52671e" md5="cc35a1816af88d59e07c45ae6d02858c" sha1="bbb184f29f2c9e3340dfcfe4358cfc4c177617fb"/>
-	</game>
-	<game name="Ever Oasis (USA) (v1.1, v2080) (Embedded Update)">
-		<description>Ever Oasis (USA) (v1.1, v2080) (Embedded Update)</description>
-		<rom name="Ever Oasis (USA) (v1.1, v2080) (Embedded Update).cia" size="817518912" crc="b25eda4f" md5="1869d1ae8783edeb6d3079dd9279d42e" sha1="f3214d039595867d5204d808cf036880fd01f41a"/>
-	</game>
 	<game name="Ever Oasis (Europe) (v1.1, v1040) (Update)">
 		<description>Ever Oasis (Europe) (v1.1, v1040) (Update)</description>
 		<rom name="Ever Oasis (Europe) (v1.1, v1040) (Update).cia" size="16943424" crc="8d4d9f56" md5="b6d12be253b87e656d58e55fe3548ae3" sha1="a6f5d01cd0894319e23199ff75c3b3bdbc81b9f5"/>
@@ -2751,6 +2743,14 @@
 	<game name="Ever Oasis (USA) (v1.1, v1040) (Update)">
 		<description>Ever Oasis (USA) (v1.1, v1040) (Update)</description>
 		<rom name="Ever Oasis (USA) (v1.1, v1040) (Update).cia" size="10955072" crc="ec4eacc0" md5="59b393eaf767e12a62730c91ef423e23" sha1="17ae3f9a4b3408418f774ff18ef5a49b9314ae1f"/>
+	</game>
+	<game name="Ever Oasis (Europe) (v1.1, v2080) (Embedded Update)">
+		<description>Ever Oasis (Europe) (v1.1, v2080) (Embedded Update)</description>
+		<rom name="Ever Oasis (Europe) (v1.1, v2080) (Embedded Update).cia" size="897775936" crc="2d52671e" md5="cc35a1816af88d59e07c45ae6d02858c" sha1="bbb184f29f2c9e3340dfcfe4358cfc4c177617fb"/>
+	</game>
+	<game name="Ever Oasis (USA) (v1.1, v2080) (Embedded Update)">
+		<description>Ever Oasis (USA) (v1.1, v2080) (Embedded Update)</description>
+		<rom name="Ever Oasis (USA) (v1.1, v2080) (Embedded Update).cia" size="817518912" crc="b25eda4f" md5="1869d1ae8783edeb6d3079dd9279d42e" sha1="f3214d039595867d5204d808cf036880fd01f41a"/>
 	</game>
 	<game name="Excave - Unmei no Mugentou-Hen (Japan) (v1.1, v1040) (Update)">
 		<description>Excave - Unmei no Mugentou-Hen (Japan) (v1.1, v1040) (Update)</description>
@@ -2788,17 +2788,17 @@
 		<description>Fantasy Life (USA) (DLC)</description>
 		<rom name="Fantasy Life (USA) (DLC).cia" size="80192" crc="f1426102" md5="1b89d0d7f3b28e8d3a7460c8fd9956fe" sha1="79b14fd05b87274f6af564f98b99f9e387fee2aa"/>
 	</game>
-	<game name="Fantasy Life (Japan) (v1.2, v2064) (Update)">
-		<description>Fantasy Life (Japan) (v1.2, v2064) (Update)</description>
-		<rom name="Fantasy Life (Japan) (v1.2, v2064) (Update).cia" size="7776512" crc="61a61b45" md5="41d137475c113698bd02e7e9416781a8" sha1="3c4b4c153511cfd6c3ffdb02c7f36bde978e2826"/>
+	<game name="Fantasy Life (Japan) (DLC)">
+		<description>Fantasy Life (Japan) (DLC)</description>
+		<rom name="Fantasy Life (Japan) (DLC).cia" size="831232" crc="fd2f32a5" md5="98aa0e3b94dba968132bc019627fc673" sha1="3e911dfea11d0fae63c051b073394ddead0f2152"/>
 	</game>
 	<game name="Fantasy Life (Japan) (v1.1, v1024) (Update)">
 		<description>Fantasy Life (Japan) (v1.1, v1024) (Update)</description>
 		<rom name="Fantasy Life (Japan) (v1.1, v1024) (Update).cia" size="7772416" crc="287c28e1" md5="916831cf8be2c315263a1c64695c70ab" sha1="b53f8a0d46621933a590ced4dc9dba58bf9f5b96"/>
 	</game>
-	<game name="Fantasy Life (Japan) (DLC)">
-		<description>Fantasy Life (Japan) (DLC)</description>
-		<rom name="Fantasy Life (Japan) (DLC).cia" size="831232" crc="fd2f32a5" md5="98aa0e3b94dba968132bc019627fc673" sha1="3e911dfea11d0fae63c051b073394ddead0f2152"/>
+	<game name="Fantasy Life (Japan) (v1.2, v2064) (Update)">
+		<description>Fantasy Life (Japan) (v1.2, v2064) (Update)</description>
+		<rom name="Fantasy Life (Japan) (v1.2, v2064) (Update).cia" size="7776512" crc="61a61b45" md5="41d137475c113698bd02e7e9416781a8" sha1="3c4b4c153511cfd6c3ffdb02c7f36bde978e2826"/>
 	</game>
 	<game name="Fantasy Life (Japan) (v1.3, v4176) (Update)">
 		<description>Fantasy Life (Japan) (v1.3, v4176) (Update)</description>
@@ -3020,6 +3020,14 @@
 		<description>Fire Emblem Warriors (USA) (v1.4.0, v5216) (Update)</description>
 		<rom name="Fire Emblem Warriors (USA) (v1.4.0, v5216) (Update).cia" size="73935104" crc="dea48de0" md5="e797e7de72aaac9cb03e2f1edd971d3a" sha1="367f114b0f5d9b23b0e3a131ad380e142fd7d254"/>
 	</game>
+	<game name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (DLC)">
+		<description>Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (DLC)</description>
+		<rom name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (DLC).cia" size="2347203072" crc="be28fa8a" md5="aed05a476b49e360a9a3dde2b9a780a0" sha1="42e1e0406e37e85a833b9655aaa1710dcaa8c186"/>
+	</game>
+	<game name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (v1.5.0, v4160) (Update)">
+		<description>Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (v1.5.0, v4160) (Update)</description>
+		<rom name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (v1.5.0, v4160) (Update).cia" size="99817728" crc="b8a2dec9" md5="0b93150c621024b4b74ba833303aa5b4" sha1="308c100cccbdcba5b246b92cfb5bdbade886db2d"/>
+	</game>
 	<game name="Fire Emblem Warriors (Korea) (Ja) (DLC)">
 		<description>Fire Emblem Warriors (Korea) (Ja) (DLC)</description>
 		<rom name="Fire Emblem Warriors (Korea) (Ja) (DLC).cia" size="2098215424" crc="ac178042" md5="46e3eb39fc2cf21b3ed787b02bae867b" sha1="537baa028cc71a0aa884c07866c69b3310345294"/>
@@ -3051,14 +3059,6 @@
 	<game name="Fire Emblem Warriors (Korea) (Ja) (v1.4.0, v3120) (Update)">
 		<description>Fire Emblem Warriors (Korea) (Ja) (v1.4.0, v3120) (Update)</description>
 		<rom name="Fire Emblem Warriors (Korea) (Ja) (v1.4.0, v3120) (Update).cia" size="90331392" crc="93a1cfc8" md5="c26becc702314885d3d45f42e5af4b17" sha1="30101b0c6ab727f88dc4a00aa31b524c170e6bd7"/>
-	</game>
-	<game name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (DLC)">
-		<description>Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (DLC)</description>
-		<rom name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (DLC).cia" size="2347203072" crc="be28fa8a" md5="aed05a476b49e360a9a3dde2b9a780a0" sha1="42e1e0406e37e85a833b9655aaa1710dcaa8c186"/>
-	</game>
-	<game name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (v1.5.0, v4160) (Update)">
-		<description>Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (v1.5.0, v4160) (Update)</description>
-		<rom name="Fire Emblem Warriors (Korea) (En,Fr,De,Es,It) (v1.5.0, v4160) (Update).cia" size="99817728" crc="b8a2dec9" md5="0b93150c621024b4b74ba833303aa5b4" sha1="308c100cccbdcba5b246b92cfb5bdbade886db2d"/>
 	</game>
 	<game name="Flipnote Studio 3D (Europe) (v1.0.1, v2096) (Embedded Update)">
 		<description>Flipnote Studio 3D (Europe) (v1.0.1, v2096) (Embedded Update)</description>
@@ -3152,13 +3152,13 @@
 		<description>Girls Mode 3 - Kirakira-Code (Japan) (v1.2.0, v3120) (Update)</description>
 		<rom name="Girls Mode 3 - Kirakira-Code (Japan) (v1.2.0, v3120) (Update).cia" size="147138880" crc="2cba37ab" md5="ab2e2c2f2c08517c1df4a4d1bf8c43b6" sha1="2857b0e9a02f0d837ac1a1b38b8af66be8000fed"/>
 	</game>
-	<game name="Girls Mode 3 - Kirakira-Code (Japan) (v1.1.0, v1040) (Update)">
-		<description>Girls Mode 3 - Kirakira-Code (Japan) (v1.1.0, v1040) (Update)</description>
-		<rom name="Girls Mode 3 - Kirakira-Code (Japan) (v1.1.0, v1040) (Update).cia" size="57014528" crc="de7add99" md5="dc245fb31ee77f107c0438d453c79f3c" sha1="080d68d2fbd8c20c8b57376cf46854e214c6c488"/>
-	</game>
 	<game name="Girls Mode 3 - Kirakira-Code (Japan) (DLC)">
 		<description>Girls Mode 3 - Kirakira-Code (Japan) (DLC)</description>
 		<rom name="Girls Mode 3 - Kirakira-Code (Japan) (DLC).cia" size="9058496" crc="ca82e284" md5="235318224603a9ab549853b4018331af" sha1="5615ad72ef50bde69d1d8dc52c37c42b99d57410"/>
+	</game>
+	<game name="Girls Mode 3 - Kirakira-Code (Japan) (v1.1.0, v1040) (Update)">
+		<description>Girls Mode 3 - Kirakira-Code (Japan) (v1.1.0, v1040) (Update)</description>
+		<rom name="Girls Mode 3 - Kirakira-Code (Japan) (v1.1.0, v1040) (Update).cia" size="57014528" crc="de7add99" md5="dc245fb31ee77f107c0438d453c79f3c" sha1="080d68d2fbd8c20c8b57376cf46854e214c6c488"/>
 	</game>
 	<game name="Glory of Generals (USA) (v2.0.0, v1056) (Embedded Update)">
 		<description>Glory of Generals (USA) (v2.0.0, v1056) (Embedded Update)</description>
@@ -3616,13 +3616,13 @@
 		<description>Illustration Koukan Nikki (Japan) (DLC)</description>
 		<rom name="Illustration Koukan Nikki (Japan) (DLC).cia" size="10713728" crc="2eb1f57b" md5="c38a654ce0f7c0d4f8574f103e0426be" sha1="a953ef1e1e9f671313b30c0ee335182293c8c6bb"/>
 	</game>
-	<game name="Illustration Koukan Nikki (Japan) (v2096) (Embedded Update)">
-		<description>Illustration Koukan Nikki (Japan) (v2096) (Embedded Update)</description>
-		<rom name="Illustration Koukan Nikki (Japan) (v2096) (Embedded Update).cia" size="12548416" crc="72e77348" md5="0dce5538d67676ef2bfeebf321b2345a" sha1="01a8d5fca82d8a1e2fd717d38e02c112396aa0e0"/>
-	</game>
 	<game name="Illustration Koukan Nikki (Japan) (v1056) (Embedded Update)">
 		<description>Illustration Koukan Nikki (Japan) (v1056) (Embedded Update)</description>
 		<rom name="Illustration Koukan Nikki (Japan) (v1056) (Embedded Update).cia" size="12548416" crc="10317c70" md5="11a645cdee04f7536e62606a910d1622" sha1="ebfeee9e2256297afdb9db47736cb719468f0e58"/>
+	</game>
+	<game name="Illustration Koukan Nikki (Japan) (v2096) (Embedded Update)">
+		<description>Illustration Koukan Nikki (Japan) (v2096) (Embedded Update)</description>
+		<rom name="Illustration Koukan Nikki (Japan) (v2096) (Embedded Update).cia" size="12548416" crc="72e77348" md5="0dce5538d67676ef2bfeebf321b2345a" sha1="01a8d5fca82d8a1e2fd717d38e02c112396aa0e0"/>
 	</game>
 	<game name="Illustration Koukan Nikki (Japan) (v3136) (Embedded Update)">
 		<description>Illustration Koukan Nikki (Japan) (v3136) (Embedded Update)</description>
@@ -3632,13 +3632,13 @@
 		<description>Illustration Koukan Nikki (Japan) (v4176) (Embedded Update)</description>
 		<rom name="Illustration Koukan Nikki (Japan) (v4176) (Embedded Update).cia" size="12441920" crc="1ec4ecc9" md5="76bdee7f5e919d6366d15b13ec311b6e" sha1="d8c59e1c71d0e4fedb1ba931106bef69ca429913"/>
 	</game>
-	<game name="Illvelo Dillinjah (Japan) (v2080) (Embedded Update)">
-		<description>Illvelo Dillinjah (Japan) (v2080) (Embedded Update)</description>
-		<rom name="Illvelo Dillinjah (Japan) (v2080) (Embedded Update).cia" size="104261952" crc="01475f57" md5="5a22766738349c5368937398cd835af0" sha1="03c8cc07fe15c0044063b3bb4399858e2136353c"/>
-	</game>
 	<game name="Illvelo Dillinjah (Japan) (v1040) (Embedded Update)">
 		<description>Illvelo Dillinjah (Japan) (v1040) (Embedded Update)</description>
 		<rom name="Illvelo Dillinjah (Japan) (v1040) (Embedded Update).cia" size="104327488" crc="ab9ed19b" md5="a306b2c8c416bf2c0e14adeaff04afa3" sha1="de0f891bab943de25d28e8bc5ddfcacc52354e85"/>
+	</game>
+	<game name="Illvelo Dillinjah (Japan) (v2080) (Embedded Update)">
+		<description>Illvelo Dillinjah (Japan) (v2080) (Embedded Update)</description>
+		<rom name="Illvelo Dillinjah (Japan) (v2080) (Embedded Update).cia" size="104261952" crc="01475f57" md5="5a22766738349c5368937398cd835af0" sha1="03c8cc07fe15c0044063b3bb4399858e2136353c"/>
 	</game>
 	<game name="Imagine - Fashion World 3D (Europe) (DLC)">
 		<description>Imagine - Fashion World 3D (Europe) (DLC)</description>
@@ -3860,13 +3860,13 @@
 		<description>Kaseki Horider - Mugen Gear (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Kaseki Horider - Mugen Gear (Japan) (v1.1, v1056) (Update).cia" size="17578240" crc="ef09aded" md5="f5df2e2d8b1411660cfe04041ddd4d24" sha1="acd8847810eb7948f356c074957d2991a5765bee"/>
 	</game>
-	<game name="Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v2048) (Embedded Update) [b]">
-		<description>Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v2048) (Embedded Update) [b]</description>
-		<rom name="Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v2048) (Embedded Update) [b].cia" size="103663936" crc="1b0271c9" md5="d8c168c56fea2782ce67f83c6d3bbdac" sha1="2bdeda0d6bbc7fa1eed4e7cc788960b1be7306f8" status="baddump"/>
-	</game>
 	<game name="Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v1040) (Update)">
 		<description>Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v1040) (Update)</description>
 		<rom name="Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v1040) (Update).cia" size="3582272" crc="9e96c0d0" md5="064b8afe39e0787e8bb38266a42ebde3" sha1="151c3ae9e957e1c99e4e338e119a0bcb2fc8978b"/>
+	</game>
+	<game name="Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v2048) (Embedded Update) [b]">
+		<description>Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v2048) (Embedded Update) [b]</description>
+		<rom name="Kawaii Pet to Kurasou! Wan Nyan &amp; Mini Mini Animal (Japan) (v1.1, v2048) (Embedded Update) [b].cia" size="103663936" crc="1b0271c9" md5="d8c168c56fea2782ce67f83c6d3bbdac" sha1="2bdeda0d6bbc7fa1eed4e7cc788960b1be7306f8" status="baddump"/>
 	</game>
 	<game name="Keep, The (USA) (v1.1.0, v1040) (Embedded Update)">
 		<description>Keep, The (USA) (v1.1.0, v1040) (Embedded Update)</description>
@@ -4052,10 +4052,6 @@
 		<description>Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (v2.0, v1040) (Embedded Update)</description>
 		<rom name="Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (v2.0, v1040) (Embedded Update).cia" size="138021184" crc="11177cf7" md5="be580903420aca1d97ff3f84fd9857d3" sha1="9c6a63f1c4307912d49bfb31b82e28e73d539bb3"/>
 	</game>
-	<game name="Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v2048) (Embedded Update) [b]">
-		<description>Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v2048) (Embedded Update) [b]</description>
-		<rom name="Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v2048) (Embedded Update) [b].cia" size="655866176" crc="948a7f9a" md5="154f09e491612161565fa3aaa45c6a20" sha1="8e4ec62700f82b5b37533bd533fabe59fa1cf2f4" status="baddump"/>
-	</game>
 	<game name="Legend of Zelda, The - Majora's Mask 3D (Europe) (v1.1, v1040) (Update)">
 		<description>Legend of Zelda, The - Majora's Mask 3D (Europe) (v1.1, v1040) (Update)</description>
 		<rom name="Legend of Zelda, The - Majora's Mask 3D (Europe) (v1.1, v1040) (Update).cia" size="4708608" crc="32be9f50" md5="f8f48e5ab6459fe28f8474337cf5f8bd" sha1="e914f7acf182e6587bc7aa533fa4ccac17c0a0a1"/>
@@ -4063,6 +4059,10 @@
 	<game name="Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v1040) (Update)">
 		<description>Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v1040) (Update)</description>
 		<rom name="Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v1040) (Update).cia" size="3926272" crc="5eee35ac" md5="abbb89cbb8cc8d2967ef27c73f623864" sha1="04b5c776fd1fb560a9c514d2ebc26db2a1c5d73d"/>
+	</game>
+	<game name="Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v2048) (Embedded Update) [b]">
+		<description>Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v2048) (Embedded Update) [b]</description>
+		<rom name="Legend of Zelda, The - Majora's Mask 3D (USA) (v1.1, v2048) (Embedded Update) [b].cia" size="655866176" crc="948a7f9a" md5="154f09e491612161565fa3aaa45c6a20" sha1="8e4ec62700f82b5b37533bd533fabe59fa1cf2f4" status="baddump"/>
 	</game>
 	<game name="Legend of Zelda, The - Tri Force Heroes (Europe) (v2.1.0, v3120) (Update)">
 		<description>Legend of Zelda, The - Tri Force Heroes (Europe) (v2.1.0, v3120) (Update)</description>
@@ -4336,13 +4336,13 @@
 		<description>Mario &amp; Luigi - Dream Team (USA) (En,Fr,Es) (v1.1, v2048) (Embedded Update) [b]</description>
 		<rom name="Mario &amp; Luigi - Dream Team (USA) (En,Fr,Es) (v1.1, v2048) (Embedded Update) [b].cia" size="863951168" crc="d5292897" md5="57cf8dfa5268f534f6d07fbe678ba3b1" sha1="4e9ae44ca00dd1095d0c85185ec9e9fa5cb7cf70" status="baddump"/>
 	</game>
-	<game name="Mario &amp; Luigi RPG3 DX (Japan) (v1.1, v1056) (Update)">
-		<description>Mario &amp; Luigi RPG3 DX (Japan) (v1.1, v1056) (Update)</description>
-		<rom name="Mario &amp; Luigi RPG3 DX (Japan) (v1.1, v1056) (Update).cia" size="28756224" crc="0dc4c0ee" md5="f5a42ee0af34f399cd63d9b2f1986dff" sha1="702487a1ed1954c693b69c49986d7e176f11a083"/>
-	</game>
 	<game name="Mario &amp; Luigi RPG3 DX (Japan) (v1.2, v2096) (Update)">
 		<description>Mario &amp; Luigi RPG3 DX (Japan) (v1.2, v2096) (Update)</description>
 		<rom name="Mario &amp; Luigi RPG3 DX (Japan) (v1.2, v2096) (Update).cia" size="28723456" crc="abb4b725" md5="35aeb319c9cd473dec79134d52c544f7" sha1="9f1ab22a971fb21665a18dd1ddf797e9f0f2facc"/>
+	</game>
+	<game name="Mario &amp; Luigi RPG3 DX (Japan) (v1.1, v1056) (Update)">
+		<description>Mario &amp; Luigi RPG3 DX (Japan) (v1.1, v1056) (Update)</description>
+		<rom name="Mario &amp; Luigi RPG3 DX (Japan) (v1.1, v1056) (Update).cia" size="28756224" crc="0dc4c0ee" md5="f5a42ee0af34f399cd63d9b2f1986dff" sha1="702487a1ed1954c693b69c49986d7e176f11a083"/>
 	</game>
 	<game name="Mario &amp; Luigi RPG4 - Dream Adventure (Japan) (v1.1, v1056) (Update)">
 		<description>Mario &amp; Luigi RPG4 - Dream Adventure (Japan) (v1.1, v1056) (Update)</description>
@@ -4351,10 +4351,6 @@
 	<game name="Mario &amp; Sonic at Rio Olympics (Japan) (v1072) (Embedded Update)">
 		<description>Mario &amp; Sonic at Rio Olympics (Japan) (v1072) (Embedded Update)</description>
 		<rom name="Mario &amp; Sonic at Rio Olympics (Japan) (v1072) (Embedded Update).cia" size="647719296" crc="eda7a127" md5="91c8e97069378f7ec4dd87a13bee985f" sha1="dfae6966fbbe0a3cb1186fece483edddc17386da"/>
-	</game>
-	<game name="Mario Golf - World Tour (Korea) (DLC)">
-		<description>Mario Golf - World Tour (Korea) (DLC)</description>
-		<rom name="Mario Golf - World Tour (Korea) (DLC).cia" size="228454336" crc="b083ff74" md5="b9f7bb6eb1ba4ccf1d0cd82994b8ae53" sha1="eb857e30844f82f554176a2dec3666817b4b72b5"/>
 	</game>
 	<game name="Mario Golf - World Tour (Europe) (DLC)">
 		<description>Mario Golf - World Tour (Europe) (DLC)</description>
@@ -4367,6 +4363,10 @@
 	<game name="Mario Golf - World Tour (USA) (DLC)">
 		<description>Mario Golf - World Tour (USA) (DLC)</description>
 		<rom name="Mario Golf - World Tour (USA) (DLC).cia" size="228470720" crc="7bba4829" md5="8ddb80216efa1c5bcdd05c45fc6e6873" sha1="cd6d5bbce0912477a62430633b76a1d0672345bb"/>
+	</game>
+	<game name="Mario Golf - World Tour (Korea) (DLC)">
+		<description>Mario Golf - World Tour (Korea) (DLC)</description>
+		<rom name="Mario Golf - World Tour (Korea) (DLC).cia" size="228454336" crc="b083ff74" md5="b9f7bb6eb1ba4ccf1d0cd82994b8ae53" sha1="eb857e30844f82f554176a2dec3666817b4b72b5"/>
 	</game>
 	<game name="Mario Kart 7 (Europe, Australia) (En,Fr,De,It,Nl,Pt,Ru) (v1.1, v1040) (Update)">
 		<description>Mario Kart 7 (Europe, Australia) (En,Fr,De,It,Nl,Pt,Ru) (v1.1, v1040) (Update)</description>
@@ -4448,13 +4448,13 @@
 		<description>Medarot 8 - Kabuto Ver. (Japan) (DLC)</description>
 		<rom name="Medarot 8 - Kabuto Ver. (Japan) (DLC).cia" size="178238272" crc="c9687a26" md5="7468f01cdbbfdc9e0b2eeb9f1808e182" sha1="ee16852882035cbcb1674041a330cd76054f0361"/>
 	</game>
-	<game name="Medarot 8 - Kuwagata Ver. (Japan) (DLC)">
-		<description>Medarot 8 - Kuwagata Ver. (Japan) (DLC)</description>
-		<rom name="Medarot 8 - Kuwagata Ver. (Japan) (DLC).cia" size="178238272" crc="dc30ce98" md5="f27a2d07dd482cbe0af514c67d06465a" sha1="8e0b019433e25d276134564935edd65e6143440f"/>
-	</game>
 	<game name="Medarot 8 - Kuwagata Ver. (Japan) (v1.1, v1104) (Update)">
 		<description>Medarot 8 - Kuwagata Ver. (Japan) (v1.1, v1104) (Update)</description>
 		<rom name="Medarot 8 - Kuwagata Ver. (Japan) (v1.1, v1104) (Update).cia" size="68851968" crc="65015920" md5="973348db0e9c13b992ba21940c725cd2" sha1="bf739d349fa7a6bd85b896a03e34c94fadd36a6c"/>
+	</game>
+	<game name="Medarot 8 - Kuwagata Ver. (Japan) (DLC)">
+		<description>Medarot 8 - Kuwagata Ver. (Japan) (DLC)</description>
+		<rom name="Medarot 8 - Kuwagata Ver. (Japan) (DLC).cia" size="178238272" crc="dc30ce98" md5="f27a2d07dd482cbe0af514c67d06465a" sha1="8e0b019433e25d276134564935edd65e6143440f"/>
 	</game>
 	<game name="Medarot 9 - Kabuto Ver. (Japan) (v1.1, v1072) (Update)">
 		<description>Medarot 9 - Kabuto Ver. (Japan) (v1.1, v1072) (Update)</description>
@@ -4476,13 +4476,13 @@
 		<description>Medarot Classics - 20th Anniversary Edition (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Medarot Classics - 20th Anniversary Edition (Japan) (v1.1, v1056) (Update).cia" size="2447680" crc="f1ad3f1c" md5="e4c1cc5360e8645c85620c950250a0a8" sha1="d3c3cd2d9d4751b3203c6534e1ea9c6cd78fff55"/>
 	</game>
-	<game name="Medarot Classics - Kabuto Ver. (Japan) (v1.1, v1056) (Update)">
-		<description>Medarot Classics - Kabuto Ver. (Japan) (v1.1, v1056) (Update)</description>
-		<rom name="Medarot Classics - Kabuto Ver. (Japan) (v1.1, v1056) (Update).cia" size="1747200" crc="c21512ae" md5="07b0943bf4b3cd78099dfdcdbe3b38da" sha1="d738fef63d512c570b9a48058667178aa2d6239c"/>
-	</game>
 	<game name="Medarot Classics - Kabuto Ver. (Japan) (v2.0, v2112) (Update)">
 		<description>Medarot Classics - Kabuto Ver. (Japan) (v2.0, v2112) (Update)</description>
 		<rom name="Medarot Classics - Kabuto Ver. (Japan) (v2.0, v2112) (Update).cia" size="2267456" crc="85fe4ad6" md5="2574bcfa324dc5c3976bf0fdd8c2f7c8" sha1="58785f5a10004c950fc45de0d9b9ae17468bebae"/>
+	</game>
+	<game name="Medarot Classics - Kabuto Ver. (Japan) (v1.1, v1056) (Update)">
+		<description>Medarot Classics - Kabuto Ver. (Japan) (v1.1, v1056) (Update)</description>
+		<rom name="Medarot Classics - Kabuto Ver. (Japan) (v1.1, v1056) (Update).cia" size="1747200" crc="c21512ae" md5="07b0943bf4b3cd78099dfdcdbe3b38da" sha1="d738fef63d512c570b9a48058667178aa2d6239c"/>
 	</game>
 	<game name="Medarot Classics - Kuwagata Ver. (Japan) (v2.0, v2112) (Update)">
 		<description>Medarot Classics - Kuwagata Ver. (Japan) (v2.0, v2112) (Update)</description>
@@ -4704,13 +4704,13 @@
 		<description>Mighty Switch Force! 2 (Europe) (v1040) (Embedded Update)</description>
 		<rom name="Mighty Switch Force! 2 (Europe) (v1040) (Embedded Update).cia" size="40139072" crc="4f358229" md5="2bac4649455ad4fc1d80cf834267cd02" sha1="e8e61a2549ed9f447bdfbd7e714a88ae92e77c9b"/>
 	</game>
-	<game name="Miitopia (Japan) (v16) (Embedded Update)">
-		<description>Miitopia (Japan) (v16) (Embedded Update)</description>
-		<rom name="Miitopia (Japan) (v16) (Embedded Update).cia" size="893208896" crc="03b170f5" md5="4695e87c6727357d54b81f7710c753ae" sha1="db872bcbec371d47e024a4789f0ec419cc5ce1da"/>
-	</game>
 	<game name="Miitopia (Japan) (v1.1, v1056) (Update)">
 		<description>Miitopia (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Miitopia (Japan) (v1.1, v1056) (Update).cia" size="12396864" crc="c6f18bad" md5="930d5b3e4205f09d71fdf9c0e018290f" sha1="55751e9192bbbf3d7e5202a419b30d8acd0b04a6"/>
+	</game>
+	<game name="Miitopia (Japan) (v16) (Embedded Update)">
+		<description>Miitopia (Japan) (v16) (Embedded Update)</description>
+		<rom name="Miitopia (Japan) (v16) (Embedded Update).cia" size="893208896" crc="03b170f5" md5="4695e87c6727357d54b81f7710c753ae" sha1="db872bcbec371d47e024a4789f0ec419cc5ce1da"/>
 	</game>
 	<game name="Minecraft - New Nintendo 3DS Edition (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Ru) (v1.9.19, v9392) (Update)">
 		<description>Minecraft - New Nintendo 3DS Edition (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Ru) (v1.9.19, v9392) (Update)</description>
@@ -4976,18 +4976,6 @@
 		<description>Monster Hunter Stories (Taiwan) (Ja) (v1.2.0, v2096) (Update)</description>
 		<rom name="Monster Hunter Stories (Taiwan) (Ja) (v1.2.0, v2096) (Update).cia" size="79120640" crc="b72e3849" md5="caad93d295975c19b1affb8360a550f9" sha1="cb7e528b27e5b72c0bc3552245d694a3a35cc742"/>
 	</game>
-	<game name="Monster Hunter X (Taiwan) (En) (v1.1.0, v1040) (Update)">
-		<description>Monster Hunter X (Taiwan) (En) (v1.1.0, v1040) (Update)</description>
-		<rom name="Monster Hunter X (Taiwan) (En) (v1.1.0, v1040) (Update).cia" size="20355392" crc="c9955d15" md5="ac489b69a6ae49a57d2e2d39ff2add82" sha1="9dfed3c6eeec22f505e4452074b39ef994946b25"/>
-	</game>
-	<game name="Monster Hunter X (Taiwan) (En) (v1.2.0, v2080) (Update)">
-		<description>Monster Hunter X (Taiwan) (En) (v1.2.0, v2080) (Update)</description>
-		<rom name="Monster Hunter X (Taiwan) (En) (v1.2.0, v2080) (Update).cia" size="26773824" crc="362bc8b4" md5="4e01951fe1beb72e689b934dacad3ff1" sha1="6e96d872dcb2442c42863e39513c53fc2cc78946"/>
-	</game>
-	<game name="Monster Hunter X (Taiwan) (En) (v1.3.0, v3120) (Update)">
-		<description>Monster Hunter X (Taiwan) (En) (v1.3.0, v3120) (Update)</description>
-		<rom name="Monster Hunter X (Taiwan) (En) (v1.3.0, v3120) (Update).cia" size="25762112" crc="e76562e0" md5="233a269d61611382b5f775a9b98922d8" sha1="43568bb97dac5a79596d5a10870a46365a035b00"/>
-	</game>
 	<game name="Monster Hunter X (Japan) (v1.3.0, v3168) (Update)">
 		<description>Monster Hunter X (Japan) (v1.3.0, v3168) (Update)</description>
 		<rom name="Monster Hunter X (Japan) (v1.3.0, v3168) (Update).cia" size="25684288" crc="c5c15402" md5="db2d5f42599969798bed0350da18fe9f" sha1="fdd90c9d2c010d53ac6e3901317f0c07d811e1d6"/>
@@ -4999,6 +4987,18 @@
 	<game name="Monster Hunter X (Japan) (v1.2.0, v2128) (Update)">
 		<description>Monster Hunter X (Japan) (v1.2.0, v2128) (Update)</description>
 		<rom name="Monster Hunter X (Japan) (v1.2.0, v2128) (Update).cia" size="26696000" crc="486d3ff7" md5="2db1a5cf6787ac0031a2720adb1d68dc" sha1="befbf8edce2daedb06c007ce627a6776b026cb59"/>
+	</game>
+	<game name="Monster Hunter X (Taiwan) (En) (v1.1.0, v1040) (Update)">
+		<description>Monster Hunter X (Taiwan) (En) (v1.1.0, v1040) (Update)</description>
+		<rom name="Monster Hunter X (Taiwan) (En) (v1.1.0, v1040) (Update).cia" size="20355392" crc="c9955d15" md5="ac489b69a6ae49a57d2e2d39ff2add82" sha1="9dfed3c6eeec22f505e4452074b39ef994946b25"/>
+	</game>
+	<game name="Monster Hunter X (Taiwan) (En) (v1.2.0, v2080) (Update)">
+		<description>Monster Hunter X (Taiwan) (En) (v1.2.0, v2080) (Update)</description>
+		<rom name="Monster Hunter X (Taiwan) (En) (v1.2.0, v2080) (Update).cia" size="26773824" crc="362bc8b4" md5="4e01951fe1beb72e689b934dacad3ff1" sha1="6e96d872dcb2442c42863e39513c53fc2cc78946"/>
+	</game>
+	<game name="Monster Hunter X (Taiwan) (En) (v1.3.0, v3120) (Update)">
+		<description>Monster Hunter X (Taiwan) (En) (v1.3.0, v3120) (Update)</description>
+		<rom name="Monster Hunter X (Taiwan) (En) (v1.3.0, v3120) (Update).cia" size="25762112" crc="e76562e0" md5="233a269d61611382b5f775a9b98922d8" sha1="43568bb97dac5a79596d5a10870a46365a035b00"/>
 	</game>
 	<game name="Monster Hunter XX - Double Cross (Japan) (v1.3.0, v3184) (Update)">
 		<description>Monster Hunter XX - Double Cross (Japan) (v1.3.0, v3184) (Update)</description>
@@ -5528,10 +5528,6 @@
 		<description>Persona Q2 - New Cinema Labyrinth (Japan) (v1.2, v2096) (Update)</description>
 		<rom name="Persona Q2 - New Cinema Labyrinth (Japan) (v1.2, v2096) (Update).cia" size="44202304" crc="4454111b" md5="f3a4800551ee5115ca8f4ad068decab0" sha1="f77a76ba9e500dc00bab5f3aebda2b0d345e825e"/>
 	</game>
-	<game name="Persona Q2 - New Cinema Labyrinth (Europe, Australia) (DLC)">
-		<description>Persona Q2 - New Cinema Labyrinth (Europe, Australia) (DLC)</description>
-		<rom name="Persona Q2 - New Cinema Labyrinth (Europe, Australia) (DLC).cia" size="56483392" crc="f27d4a31" md5="e13fb5300590ea0645c434063bb20681" sha1="7536a599b3e34642c1745019fa15cb487a54b419"/>
-	</game>
 	<game name="Persona Q2 - New Cinema Labyrinth (USA) (DLC)">
 		<description>Persona Q2 - New Cinema Labyrinth (USA) (DLC)</description>
 		<rom name="Persona Q2 - New Cinema Labyrinth (USA) (DLC).cia" size="56479296" crc="8435c196" md5="fd6d19701b1ca11f3c51efde7186d939" sha1="3e921545cd16f8cfef84cefe747babfcef34dd94"/>
@@ -5540,13 +5536,13 @@
 		<description>Persona Q2 - New Cinema Labyrinth (Japan) (DLC)</description>
 		<rom name="Persona Q2 - New Cinema Labyrinth (Japan) (DLC).cia" size="56479296" crc="9df2a851" md5="3d84177470f661b6d5b8df90b8198951" sha1="452c017ec9925b465eb6fce379520680f1289c1d"/>
 	</game>
+	<game name="Persona Q2 - New Cinema Labyrinth (Europe, Australia) (DLC)">
+		<description>Persona Q2 - New Cinema Labyrinth (Europe, Australia) (DLC)</description>
+		<rom name="Persona Q2 - New Cinema Labyrinth (Europe, Australia) (DLC).cia" size="56483392" crc="f27d4a31" md5="e13fb5300590ea0645c434063bb20681" sha1="7536a599b3e34642c1745019fa15cb487a54b419"/>
+	</game>
 	<game name="Petit Novel series - Harvest December (Europe) (v2.0.0, v1040) (Embedded Update)">
 		<description>Petit Novel series - Harvest December (Europe) (v2.0.0, v1040) (Embedded Update)</description>
 		<rom name="Petit Novel series - Harvest December (Europe) (v2.0.0, v1040) (Embedded Update).cia" size="459237696" crc="5f2bde19" md5="be1884dcc07f8ff4904f6b583c36b526" sha1="342b7af1b07c422242a3d9551af93df12dc885a0"/>
-	</game>
-	<game name="Phoenix Wright - Ace Attorney - Dual Destinies (Taiwan) (En) (DLC)">
-		<description>Phoenix Wright - Ace Attorney - Dual Destinies (Taiwan) (En) (DLC)</description>
-		<rom name="Phoenix Wright - Ace Attorney - Dual Destinies (Taiwan) (En) (DLC).cia" size="21072704" crc="bf38169f" md5="1d972ee7d9819f5ecd7bc86bdbb4d40d" sha1="04885c03725fea61de5056b934255b1edc78e189"/>
 	</game>
 	<game name="Phoenix Wright - Ace Attorney - Dual Destinies (Europe) (DLC)">
 		<description>Phoenix Wright - Ace Attorney - Dual Destinies (Europe) (DLC)</description>
@@ -5559,6 +5555,10 @@
 	<game name="Phoenix Wright - Ace Attorney - Dual Destinies (Korea) (DLC)">
 		<description>Phoenix Wright - Ace Attorney - Dual Destinies (Korea) (DLC)</description>
 		<rom name="Phoenix Wright - Ace Attorney - Dual Destinies (Korea) (DLC).cia" size="21072704" crc="ad8782fc" md5="27caf6243506870c5c1925c41741e3e6" sha1="e565dc540e93c1aa66c479b5058bbeb8df7e0eac"/>
+	</game>
+	<game name="Phoenix Wright - Ace Attorney - Dual Destinies (Taiwan) (En) (DLC)">
+		<description>Phoenix Wright - Ace Attorney - Dual Destinies (Taiwan) (En) (DLC)</description>
+		<rom name="Phoenix Wright - Ace Attorney - Dual Destinies (Taiwan) (En) (DLC).cia" size="21072704" crc="bf38169f" md5="1d972ee7d9819f5ecd7bc86bdbb4d40d" sha1="04885c03725fea61de5056b934255b1edc78e189"/>
 	</game>
 	<game name="Phoenix Wright - Ace Attorney - Spirit of Justice (Europe) (DLC)">
 		<description>Phoenix Wright - Ace Attorney - Spirit of Justice (Europe) (DLC)</description>
@@ -5608,6 +5608,10 @@
 		<description>Pika Pika Nurse Monogatari 2 (Japan) (v1.1, v2080) (Update)</description>
 		<rom name="Pika Pika Nurse Monogatari 2 (Japan) (v1.1, v2080) (Update).cia" size="85559552" crc="908c4cc0" md5="aa05aacc4253b93d36e43d8143eb7fb1" sha1="d24c70e7089443f8ab132f1209b929d7b3a95387"/>
 	</game>
+	<game name="Pinch 50 Renpatsu!! (Japan) (v1.1.1, v4160) (Update)">
+		<description>Pinch 50 Renpatsu!! (Japan) (v1.1.1, v4160) (Update)</description>
+		<rom name="Pinch 50 Renpatsu!! (Japan) (v1.1.1, v4160) (Update).cia" size="1394944" crc="33a81045" md5="81d010faf693e754ea87620469edc773" sha1="47707955b11fc9894e1e6ee0575cce5788225626"/>
+	</game>
 	<game name="Pinch 50 Renpatsu!! (Japan) (v1.0.1, v1040) (Update)">
 		<description>Pinch 50 Renpatsu!! (Japan) (v1.0.1, v1040) (Update)</description>
 		<rom name="Pinch 50 Renpatsu!! (Japan) (v1.0.1, v1040) (Update).cia" size="1153280" crc="f393203c" md5="9ab4d1c4677316ba6ec967a51a0dcb02" sha1="6743e6ab2ef27e1a68f9aee1aceef85c92216a5a"/>
@@ -5615,10 +5619,6 @@
 	<game name="Pinch 50 Renpatsu!! (Japan) (v1.0.2, v2080) (Update)">
 		<description>Pinch 50 Renpatsu!! (Japan) (v1.0.2, v2080) (Update)</description>
 		<rom name="Pinch 50 Renpatsu!! (Japan) (v1.0.2, v2080) (Update).cia" size="1153280" crc="0f8dbcb9" md5="8aab6a9ec18ae7c88a83ff7cfaa394e0" sha1="5686ad8a6c6ebcf1c10213eb54f2e2eb1a52de20"/>
-	</game>
-	<game name="Pinch 50 Renpatsu!! (Japan) (v1.1.1, v4160) (Update)">
-		<description>Pinch 50 Renpatsu!! (Japan) (v1.1.1, v4160) (Update)</description>
-		<rom name="Pinch 50 Renpatsu!! (Japan) (v1.1.1, v4160) (Update).cia" size="1394944" crc="33a81045" md5="81d010faf693e754ea87620469edc773" sha1="47707955b11fc9894e1e6ee0575cce5788225626"/>
 	</game>
 	<game name="Poke Transporter (World) (v1.2, v2080) (Update)">
 		<description>Poke Transporter (World) (v1.2, v2080) (Update)</description>
@@ -5652,10 +5652,6 @@
 		<description>Pokemon Alpha Sapphire (World) (v1.4, v7280) (Update)</description>
 		<rom name="Pokemon Alpha Sapphire (World) (v1.4, v7280) (Update).cia" size="35039488" crc="c7454b7a" md5="18cc850a84a8568cd66f27d1974b90f8" sha1="a43794688a7b7d76a1a2b3d981c32364d2a9d96b"/>
 	</game>
-	<game name="Pokemon Alpha Sapphire (World) (v1.3, v6240) (Update)">
-		<description>Pokemon Alpha Sapphire (World) (v1.3, v6240) (Update)</description>
-		<rom name="Pokemon Alpha Sapphire (World) (v1.3, v6240) (Update).cia" size="35039488" crc="592e29dd" md5="3701ef64308635c9d109612898f2f72d" sha1="e61eeaa1e360e85d5487b65db8b363e0905b2d8b"/>
-	</game>
 	<game name="Pokemon Alpha Sapphire (World) (v1.2, v5200) (Update)">
 		<description>Pokemon Alpha Sapphire (World) (v1.2, v5200) (Update)</description>
 		<rom name="Pokemon Alpha Sapphire (World) (v1.2, v5200) (Update).cia" size="35039488" crc="e9414203" md5="9d987ffc94cee721749517e2d34f2c65" sha1="b6949170d016ae99e7eefed307a35b12a9273d10"/>
@@ -5663,6 +5659,10 @@
 	<game name="Pokemon Alpha Sapphire (World) (v1.1, v4160) (Update)">
 		<description>Pokemon Alpha Sapphire (World) (v1.1, v4160) (Update)</description>
 		<rom name="Pokemon Alpha Sapphire (World) (v1.1, v4160) (Update).cia" size="35039488" crc="e961bc40" md5="d49de1b3f7e9da58be652758a91186ab" sha1="9bca309bfc4888eec65542e522cc079bf37af27c"/>
+	</game>
+	<game name="Pokemon Alpha Sapphire (World) (v1.3, v6240) (Update)">
+		<description>Pokemon Alpha Sapphire (World) (v1.3, v6240) (Update)</description>
+		<rom name="Pokemon Alpha Sapphire (World) (v1.3, v6240) (Update).cia" size="35039488" crc="592e29dd" md5="3701ef64308635c9d109612898f2f72d" sha1="e61eeaa1e360e85d5487b65db8b363e0905b2d8b"/>
 	</game>
 	<game name="Pokemon Art Academy (Europe) (v1.1, v1056) (Update)">
 		<description>Pokemon Art Academy (Europe) (v1.1, v1056) (Update)</description>
@@ -5675,6 +5675,10 @@
 	<game name="Pokemon Art Academy (USA) (v2080) (Embedded Update)">
 		<description>Pokemon Art Academy (USA) (v2080) (Embedded Update)</description>
 		<rom name="Pokemon Art Academy (USA) (v2080) (Embedded Update).cia" size="336210240" crc="9e62d923" md5="95d0706559c15d5db765c7871c5a4978" sha1="2b3ebf26af0c315db9218c6f07ff74d88092ea79"/>
+	</game>
+	<game name="Pokemon Bank (World) (v1.2, v3152) (Update)">
+		<description>Pokemon Bank (World) (v1.2, v3152) (Update)</description>
+		<rom name="Pokemon Bank (World) (v1.2, v3152) (Update).cia" size="26962240" crc="bd2c5f32" md5="48468ef9a14ef48200152ee28267686a" sha1="915423026fe469090026e8072181595a60a54dfc"/>
 	</game>
 	<game name="Pokemon Bank (World) (v1.1, v1072) (Embedded Update)">
 		<description>Pokemon Bank (World) (v1.1, v1072) (Embedded Update)</description>
@@ -5691,10 +5695,6 @@
 	<game name="Pokemon Bank (World) (v1.5, v6272) (Embedded Update)">
 		<description>Pokemon Bank (World) (v1.5, v6272) (Embedded Update)</description>
 		<rom name="Pokemon Bank (World) (v1.5, v6272) (Embedded Update).cia" size="67119424" crc="af119627" md5="22ffef56b0ca9ce3efb5b8d4e9dde7ff" sha1="5cb292dbfded1b8857bb841aa5760b8205fff62f"/>
-	</game>
-	<game name="Pokemon Bank (World) (v1.2, v3152) (Update)">
-		<description>Pokemon Bank (World) (v1.2, v3152) (Update)</description>
-		<rom name="Pokemon Bank (World) (v1.2, v3152) (Update).cia" size="26962240" crc="bd2c5f32" md5="48468ef9a14ef48200152ee28267686a" sha1="915423026fe469090026e8072181595a60a54dfc"/>
 	</game>
 	<game name="Pokemon Chou Fushigi no Dungeon (Japan) (v1056) (Update)">
 		<description>Pokemon Chou Fushigi no Dungeon (Japan) (v1056) (Update)</description>
@@ -5760,13 +5760,13 @@
 		<description>Pokemon Shuffle (World) (v1.5.0, v5216) (Embedded Update)</description>
 		<rom name="Pokemon Shuffle (World) (v1.5.0, v5216) (Embedded Update).cia" size="93595968" crc="29d62b44" md5="34c4009d5500533f575b8439d84b4d2c" sha1="82db91140884062066e59e9fd32fee2bb2113a1a"/>
 	</game>
-	<game name="Pokemon Sun (World) (v1.1, v1072) (Update)">
-		<description>Pokemon Sun (World) (v1.1, v1072) (Update)</description>
-		<rom name="Pokemon Sun (World) (v1.1, v1072) (Update).cia" size="38316288" crc="61f006f0" md5="51ca0c2374ec4fb5c709cbe9c392de61" sha1="0b8282e87b4cc1166332513c37d25c401ff50eaa"/>
-	</game>
 	<game name="Pokemon Sun (World) (v1.2, v2112) (Update)">
 		<description>Pokemon Sun (World) (v1.2, v2112) (Update)</description>
 		<rom name="Pokemon Sun (World) (v1.2, v2112) (Update).cia" size="38349056" crc="16202626" md5="c63bac15f45a71722bb4b176ac21f73e" sha1="bd47a44b3c59c2693cf619c7ed23d36a2b855389"/>
+	</game>
+	<game name="Pokemon Sun (World) (v1.1, v1072) (Update)">
+		<description>Pokemon Sun (World) (v1.1, v1072) (Update)</description>
+		<rom name="Pokemon Sun (World) (v1.1, v1072) (Update).cia" size="38316288" crc="61f006f0" md5="51ca0c2374ec4fb5c709cbe9c392de61" sha1="0b8282e87b4cc1166332513c37d25c401ff50eaa"/>
 	</game>
 	<game name="Pokemon Super Mystery Dungeon (Europe) (v1040) (Update)">
 		<description>Pokemon Super Mystery Dungeon (Europe) (v1040) (Update)</description>
@@ -5784,13 +5784,13 @@
 		<description>Pokemon Tretta Lab - Main System (Japan) (v1.1, v1104) (Update)</description>
 		<rom name="Pokemon Tretta Lab - Main System (Japan) (v1.1, v1104) (Update).cia" size="3922240" crc="30e4b466" md5="e548de818c221205205b02d0b57b9740" sha1="3202ff3a2b7960acb49a44bc16ea9e1acafd31c4"/>
 	</game>
-	<game name="Pokemon Ultra Moon (World) (v1.1, v1040) (Update)">
-		<description>Pokemon Ultra Moon (World) (v1.1, v1040) (Update)</description>
-		<rom name="Pokemon Ultra Moon (World) (v1.1, v1040) (Update).cia" size="70125824" crc="9d9d2772" md5="343ec95575c1643024af0845f96dbf24" sha1="7ac649b3d01875479347920fd9aa2e1007d7e5fb"/>
-	</game>
 	<game name="Pokemon Ultra Moon (World) (v1.2, v2080) (Update)">
 		<description>Pokemon Ultra Moon (World) (v1.2, v2080) (Update)</description>
 		<rom name="Pokemon Ultra Moon (World) (v1.2, v2080) (Update).cia" size="70129920" crc="73cc558d" md5="fb0c2f8d6fe9f419fd838ca4c536cca6" sha1="b0df998b70f6106d4c9faf2dd7548641e0b3986d"/>
+	</game>
+	<game name="Pokemon Ultra Moon (World) (v1.1, v1040) (Update)">
+		<description>Pokemon Ultra Moon (World) (v1.1, v1040) (Update)</description>
+		<rom name="Pokemon Ultra Moon (World) (v1.1, v1040) (Update).cia" size="70125824" crc="9d9d2772" md5="343ec95575c1643024af0845f96dbf24" sha1="7ac649b3d01875479347920fd9aa2e1007d7e5fb"/>
 	</game>
 	<game name="Pokemon Ultra Sun (World) (v1.2, v2080) (Update)">
 		<description>Pokemon Ultra Sun (World) (v1.2, v2080) (Update)</description>
@@ -5799,14 +5799,6 @@
 	<game name="Pokemon Ultra Sun (World) (v1.1, v1040) (Update)">
 		<description>Pokemon Ultra Sun (World) (v1.1, v1040) (Update)</description>
 		<rom name="Pokemon Ultra Sun (World) (v1.1, v1040) (Update).cia" size="70125824" crc="9d6eadd8" md5="844ab218e1e9a4e180844e2143efddd1" sha1="3f2274d292f308937fa5a8666da9294f1585c91c"/>
-	</game>
-	<game name="Pokemon X (World) (v1.1, v1072) (Update)">
-		<description>Pokemon X (World) (v1.1, v1072) (Update)</description>
-		<rom name="Pokemon X (World) (v1.1, v1072) (Update).cia" size="29489408" crc="4a713aba" md5="507d69576cfbf4eac529ccf7344f86df" sha1="c3659c074ad864a46be66b1115cb428909338321"/>
-	</game>
-	<game name="Pokemon X (World) (v1.2, v2112) (Update)">
-		<description>Pokemon X (World) (v1.2, v2112) (Update)</description>
-		<rom name="Pokemon X (World) (v1.2, v2112) (Update).cia" size="30361856" crc="8c7ba056" md5="22cce24ddc61ed0db6d9dfb8f86b802a" sha1="4ea54eb4f7e78bdd411c21dac5a41d7481a46961"/>
 	</game>
 	<game name="Pokemon X (World) (v1.5, v5232) (Update)">
 		<description>Pokemon X (World) (v1.5, v5232) (Update)</description>
@@ -5819,6 +5811,14 @@
 	<game name="Pokemon X (World) (v1.4, v4192) (Update)">
 		<description>Pokemon X (World) (v1.4, v4192) (Update)</description>
 		<rom name="Pokemon X (World) (v1.4, v4192) (Update).cia" size="31729920" crc="0fefe5f8" md5="5e04858dd956a4ba33fa279a1d0cbb2b" sha1="7b817d5214ad96c75b5b91eccfa30a75bb3c904a"/>
+	</game>
+	<game name="Pokemon X (World) (v1.1, v1072) (Update)">
+		<description>Pokemon X (World) (v1.1, v1072) (Update)</description>
+		<rom name="Pokemon X (World) (v1.1, v1072) (Update).cia" size="29489408" crc="4a713aba" md5="507d69576cfbf4eac529ccf7344f86df" sha1="c3659c074ad864a46be66b1115cb428909338321"/>
+	</game>
+	<game name="Pokemon X (World) (v1.2, v2112) (Update)">
+		<description>Pokemon X (World) (v1.2, v2112) (Update)</description>
+		<rom name="Pokemon X (World) (v1.2, v2112) (Update).cia" size="30361856" crc="8c7ba056" md5="22cce24ddc61ed0db6d9dfb8f86b802a" sha1="4ea54eb4f7e78bdd411c21dac5a41d7481a46961"/>
 	</game>
 	<game name="Pokemon Y (World) (v1.5, v5216) (Update)">
 		<description>Pokemon Y (World) (v1.5, v5216) (Update)</description>
@@ -5860,14 +5860,6 @@
 		<description>PriPara &amp; Pretty Rhythm - PriPara de Tsukaeru Oshare Item 1450! (Japan) (v1.1.0, v1040) (Update)</description>
 		<rom name="PriPara &amp; Pretty Rhythm - PriPara de Tsukaeru Oshare Item 1450! (Japan) (v1.1.0, v1040) (Update).cia" size="10746176" crc="28f3f712" md5="11edb263e5303d985cafad61870ce80e" sha1="107fbebb40e0c1e43bb44ac67df1dfe82d86c075"/>
 	</game>
-	<game name="Pro Yakyuu Famista Climax (Japan) (DLC)">
-		<description>Professional Baseball Famissa Climax</description>
-		<rom name="Pro Yakyuu Famista Climax (Japan) (DLC).cia" size="72000" crc="57de4ac8" md5="4e770b0063504bf6093e24ce97699f3e" sha1="1a6eec7e7396b8961089bf45578a53b186f9d1e5"/>
-	</game>
-	<game name="Pro Yakyuu Famista Climax (Japan) (v1040) (Embedded Update)">
-		<description>Pro Yakyuu Famista Climax (Japan) (v1040) (Embedded Update)</description>
-		<rom name="Pro Yakyuu Famista Climax (Japan) (v1040) (Embedded Update).cia" size="220428672" crc="2a2486d5" md5="2f69a5f268ebdd93f88038e219fb9d8b" sha1="d2e8fa0ba712375a392ea70382b8aeeb9ca25e8c"/>
-	</game>
 	<game name="Pro Yakyuu Famista Climax (Japan) (v1.1.0, v2080) (Update)">
 		<description>Professional Baseball Famissa Climax</description>
 		<rom name="Pro Yakyuu Famista Climax (Japan) (v1.1.0, v2080) (Update).cia" size="6465856" crc="23ebea62" md5="ed8d661c6e315380f9aeeb96e598d068" sha1="3a7fb9c9bd0a23cddb86f323af04340218e7ae0c"/>
@@ -5887,6 +5879,14 @@
 	<game name="Pro Yakyuu Famista Climax (Japan) (v1.5.0, v6240) (Update)">
 		<description>Professional Baseball Famissa Climax</description>
 		<rom name="Pro Yakyuu Famista Climax (Japan) (v1.5.0, v6240) (Update).cia" size="11004224" crc="f657924a" md5="cb36d0fb141a8d517c1fae5d2a8dc326" sha1="aeb679c9a2d6bfbb140f9392f4261d9c33cc3684"/>
+	</game>
+	<game name="Pro Yakyuu Famista Climax (Japan) (DLC)">
+		<description>Professional Baseball Famissa Climax</description>
+		<rom name="Pro Yakyuu Famista Climax (Japan) (DLC).cia" size="72000" crc="57de4ac8" md5="4e770b0063504bf6093e24ce97699f3e" sha1="1a6eec7e7396b8961089bf45578a53b186f9d1e5"/>
+	</game>
+	<game name="Pro Yakyuu Famista Climax (Japan) (v1040) (Embedded Update)">
+		<description>Pro Yakyuu Famista Climax (Japan) (v1040) (Embedded Update)</description>
+		<rom name="Pro Yakyuu Famista Climax (Japan) (v1040) (Embedded Update).cia" size="220428672" crc="2a2486d5" md5="2f69a5f268ebdd93f88038e219fb9d8b" sha1="d2e8fa0ba712375a392ea70382b8aeeb9ca25e8c"/>
 	</game>
 	<game name="Project Cross Zone 2 (Korea) (DLC)">
 		<description>Project Cross Zone 2 (Korea) (DLC)</description>
@@ -5952,6 +5952,10 @@
 		<description>Proun+ (USA) (v1.1.0, v1040) (Embedded Update)</description>
 		<rom name="Proun+ (USA) (v1.1.0, v1040) (Embedded Update).cia" size="83704128" crc="23956804" md5="6e669b452aa7dbbb81d7f8294013c7f2" sha1="bc29e85e120fc88ab592fcdf0f493873ecc94127"/>
 	</game>
+	<game name="Puchikon No. 3 SmileBASIC (Japan) (v3.6.0, v12576) (Update)">
+		<description>Puchikon No. 3 SmileBASIC (Japan) (v3.6.0, v12576) (Update)</description>
+		<rom name="Puchikon No. 3 SmileBASIC (Japan) (v3.6.0, v12576) (Update).cia" size="8968512" crc="d69813e2" md5="fbddd2e66a29542dbf6c4d67150b2bb6" sha1="eda4b471f7684b759914d7899e9ddd683f26676e"/>
+	</game>
 	<game name="Puchikon No. 3 SmileBASIC (Japan) (DLC)">
 		<description>Puchikon No. 3 SmileBASIC (Japan) (DLC)</description>
 		<rom name="Puchikon No. 3 SmileBASIC (Japan) (DLC).cia" size="321984" crc="bc5109b3" md5="503fb165b60a21bda9ba2b59c28a2d79" sha1="d48eb662589e6ed31bde5333e05c8ecf5c98cb95"/>
@@ -6004,10 +6008,6 @@
 		<description>Puchikon No. 3 SmileBASIC (Japan) (v3.6.1, v13616) (Update)</description>
 		<rom name="Puchikon No. 3 SmileBASIC (Japan) (v3.6.1, v13616) (Update).cia" size="8968512" crc="9ac11506" md5="384c86ee2e793e9283a94604f07b58f8" sha1="6165026698db73e521099dccc95894bbf3a0f3cd"/>
 	</game>
-	<game name="Puchikon No. 3 SmileBASIC (Japan) (v3.6.0, v12576) (Update)">
-		<description>Puchikon No. 3 SmileBASIC (Japan) (v3.6.0, v12576) (Update)</description>
-		<rom name="Puchikon No. 3 SmileBASIC (Japan) (v3.6.0, v12576) (Update).cia" size="8968512" crc="d69813e2" md5="fbddd2e66a29542dbf6c4d67150b2bb6" sha1="eda4b471f7684b759914d7899e9ddd683f26676e"/>
-	</game>
 	<game name="Pullblox (Europe) (v32) (Embedded Update)">
 		<description>Pullblox (Europe) (v32) (Embedded Update)</description>
 		<rom name="Pullblox (Europe) (v32) (Embedded Update).cia" size="21088576" crc="b33da0c3" md5="1eaed84a8e413cee8d10feb48dbe57cf" sha1="7e82344aaafc41093b466a547bbe36597a403677"/>
@@ -6016,13 +6016,13 @@
 		<description>Punch Club (USA) (v1040) (Embedded Update)</description>
 		<rom name="Punch Club (USA) (v1040) (Embedded Update).cia" size="140618048" crc="a0521ef6" md5="5e5ad3d3f3a33734cdbe4c10da59a9a6" sha1="1c4dba70b33bd45c71df5c0243932be077ec91b8"/>
 	</game>
-	<game name="Pure Chess (Europe) (DLC)">
-		<description>Pure Chess (Europe) (DLC)</description>
-		<rom name="Pure Chess (Europe) (DLC).cia" size="95054400" crc="3db6c2b8" md5="8e46965ad4c420a4e8c5da2079cefe0b" sha1="fc6a3b595f0cf437d890a29de13ecdbd3b5e334b"/>
-	</game>
 	<game name="Pure Chess (USA) (DLC)">
 		<description>Pure Chess (USA) (DLC)</description>
 		<rom name="Pure Chess (USA) (DLC).cia" size="95050304" crc="89041819" md5="8352307e461d83f2d920e5b0fa1ed0f2" sha1="30c278d01d8e093c5f697c7fa92b1f030ad9d381"/>
+	</game>
+	<game name="Pure Chess (Europe) (DLC)">
+		<description>Pure Chess (Europe) (DLC)</description>
+		<rom name="Pure Chess (Europe) (DLC).cia" size="95054400" crc="3db6c2b8" md5="8e46965ad4c420a4e8c5da2079cefe0b" sha1="fc6a3b595f0cf437d890a29de13ecdbd3b5e334b"/>
 	</game>
 	<game name="Pushmo (USA) (v32) (Embedded Update)">
 		<description>Pushmo (USA) (v32) (Embedded Update)</description>
@@ -6084,10 +6084,6 @@
 		<description>Puzzle &amp; Dragons X - Ryuu no Shou (Japan) (v4.0, v5264) (Update)</description>
 		<rom name="Puzzle &amp; Dragons X - Ryuu no Shou (Japan) (v4.0, v5264) (Update).cia" size="103078208" crc="eead2708" md5="629d513bc43c68eb39274fa65cdff9f7" sha1="6cd9b6d59a6a3f99f33f2309d18abb60b0e29124"/>
 	</game>
-	<game name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Taiwan) (En) (v2.0, v1056) (Update)">
-		<description>Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Taiwan) (En) (v2.0, v1056) (Update)</description>
-		<rom name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Taiwan) (En) (v2.0, v1056) (Update).cia" size="73292096" crc="ed01baf4" md5="1a9da3410deefade70bad0db21a8915d" sha1="335a875a9fc32e2d0fd59c92f4827a33f3ad1815"/>
-	</game>
 	<game name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Europe) (v2.0, v1056) (Update)">
 		<description>Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Europe) (v2.0, v1056) (Update)</description>
 		<rom name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Europe) (v2.0, v1056) (Update).cia" size="80673088" crc="dc8daa0e" md5="fbd2a9c100edd216133dfbe6f3952fe6" sha1="3eb6b5292e778c9dd05e53dba93a934a506d943f"/>
@@ -6112,6 +6108,10 @@
 		<description>Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (USA) (DLC)</description>
 		<rom name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (USA) (DLC).cia" size="326464" crc="ff43ad09" md5="177ed1cc8b2ef5a6909cdcae7d1fe548" sha1="fd7b47a68fcf53b48588c417007063efe91bd053"/>
 	</game>
+	<game name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Taiwan) (En) (v2.0, v1056) (Update)">
+		<description>Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Taiwan) (En) (v2.0, v1056) (Update)</description>
+		<rom name="Puzzle &amp; Dragons Z + Puzzle &amp; Dragons Super Mario Bros. Edition (Taiwan) (En) (v2.0, v1056) (Update).cia" size="73292096" crc="ed01baf4" md5="1a9da3410deefade70bad0db21a8915d" sha1="335a875a9fc32e2d0fd59c92f4827a33f3ad1815"/>
+	</game>
 	<game name="Pyramids (Europe) (v16) (Embedded Update)">
 		<description>Pyramids (Europe) (v16) (Embedded Update)</description>
 		<rom name="Pyramids (Europe) (v16) (Embedded Update).cia" size="19806528" crc="e49a4035" md5="28ca35cf2d1c1f17114500ad967adbca" sha1="80441c145ada1251c89e9ae3ed5759463c4e8f1e"/>
@@ -6124,13 +6124,13 @@
 		<description>Q (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Q (Japan) (v1.1, v1056) (Update).cia" size="17172800" crc="42aaa2e5" md5="f9fc6ec605fe4370b11f00a84f2f510e" sha1="ba137f0ad3be0686f4624448ad906350387f7583"/>
 	</game>
-	<game name="Quest of Dungeons (Europe, Australia) (v2.1.2, v1040) (Embedded Update)">
-		<description>Quest of Dungeons (Europe, Australia) (v2.1.2, v1040) (Embedded Update)</description>
-		<rom name="Quest of Dungeons (Europe, Australia) (v2.1.2, v1040) (Embedded Update).cia" size="38988096" crc="95116838" md5="fd01a57b2445c68801e8b88da08fd191" sha1="e47ece08f599c1244e686b5d47ab400939a5e249"/>
-	</game>
 	<game name="Quest of Dungeons (USA) (v2.1.2, v1040) (Embedded Update)">
 		<description>Quest of Dungeons (USA) (v2.1.2, v1040) (Embedded Update)</description>
 		<rom name="Quest of Dungeons (USA) (v2.1.2, v1040) (Embedded Update).cia" size="38930752" crc="cd58c3db" md5="053ea98a15a1f94959fb9c0dcd2d0ad4" sha1="69510f03c39309aa974fbb9232e939b8b6498d28"/>
+	</game>
+	<game name="Quest of Dungeons (Europe, Australia) (v2.1.2, v1040) (Embedded Update)">
+		<description>Quest of Dungeons (Europe, Australia) (v2.1.2, v1040) (Embedded Update)</description>
+		<rom name="Quest of Dungeons (Europe, Australia) (v2.1.2, v1040) (Embedded Update).cia" size="38988096" crc="95116838" md5="fd01a57b2445c68801e8b88da08fd191" sha1="e47ece08f599c1244e686b5d47ab400939a5e249"/>
 	</game>
 	<game name="Rabi Labi Gaiden - Witch's Cat (Japan) (v32) (Embedded Update)">
 		<description>Rabi Labi Gaiden - Witch's Cat (Japan) (v32) (Embedded Update)</description>
@@ -6288,10 +6288,6 @@
 		<description>Rodea the Sky Soldier (Korea) (v1.01, v1040) (Update)</description>
 		<rom name="Rodea the Sky Soldier (Korea) (v1.01, v1040) (Update).cia" size="2038016" crc="6e77dd71" md5="3863bad607340db2a2d8f719d1b6e73d" sha1="31dfbc028326077a6c07b12ef98de6a4d053c21a"/>
 	</game>
-	<game name="RPG Maker Fes (Europe) (v1.1.3, v1056) (Update)">
-		<description>RPG Maker Fes (Europe) (v1.1.3, v1056) (Update)</description>
-		<rom name="RPG Maker Fes (Europe) (v1.1.3, v1056) (Update).cia" size="10139968" crc="3dce8126" md5="016b4167669be14276abd4dff55320e5" sha1="9eb32bc8ce2a4366d592512e11161619b8f09c28"/>
-	</game>
 	<game name="RPG Maker Fes (USA) (v1.1.3, v1056) (Update)">
 		<description>RPG Maker Fes (USA) (v1.1.3, v1056) (Update)</description>
 		<rom name="RPG Maker Fes (USA) (v1.1.3, v1056) (Update).cia" size="7235904" crc="9793450c" md5="d5d5fd50b11e1f640a8940b263e348af" sha1="b804e5c37d70c9cb21cd5126c40c74deab353026"/>
@@ -6312,6 +6308,10 @@
 		<description>RPG Maker Fes (USA) (DLC)</description>
 		<rom name="RPG Maker Fes (USA) (DLC).cia" size="126030848" crc="f7ca03e6" md5="f4745e43185ba55076cd38304ff2b708" sha1="93cdf2cf611fd7ca85ac51530b4d04f23536b038"/>
 	</game>
+	<game name="RPG Maker Fes (Europe) (v1.1.3, v1056) (Update)">
+		<description>RPG Maker Fes (Europe) (v1.1.3, v1056) (Update)</description>
+		<rom name="RPG Maker Fes (Europe) (v1.1.3, v1056) (Update).cia" size="10139968" crc="3dce8126" md5="016b4167669be14276abd4dff55320e5" sha1="9eb32bc8ce2a4366d592512e11161619b8f09c28"/>
+	</game>
 	<game name="RPG Maker Fes Player (Europe) (v1.1.5, v1040) (Embedded Update)">
 		<description>RPG Maker Fes Player (Europe) (v1.1.5, v1040) (Embedded Update)</description>
 		<rom name="RPG Maker Fes Player (Europe) (v1.1.5, v1040) (Embedded Update).cia" size="121170240" crc="e8abf841" md5="9d4d3cacab72d8c97c83faea613863cc" sha1="b229ff88075f60e9be00f502edcdcfc129a6a46e"/>
@@ -6319,6 +6319,14 @@
 	<game name="RPG Maker Fes Player (USA) (v1.1.5, v1040) (Embedded Update)">
 		<description>RPG Maker Fes Player (USA) (v1.1.5, v1040) (Embedded Update)</description>
 		<rom name="RPG Maker Fes Player (USA) (v1.1.5, v1040) (Embedded Update).cia" size="120310080" crc="310ea3e0" md5="32d376dfa45d5f40776fa3bb33982db8" sha1="804f585bbcf44b2abf10a23c527b4a806b77d2f5"/>
+	</game>
+	<game name="RPG Tsukuru Fes (Japan) (v1.1.3, v4176) (Update)">
+		<description>RPG Tsukuru Fes (Japan) (v1.1.3, v4176) (Update)</description>
+		<rom name="RPG Tsukuru Fes (Japan) (v1.1.3, v4176) (Update).cia" size="56920384" crc="e164816f" md5="60f2fdc7585554d185634e427ec7cbac" sha1="ee1d7106aa782facff41664c4d189d12354d20f7"/>
+	</game>
+	<game name="RPG Tsukuru Fes (Japan) (DLC)">
+		<description>RPG Tsukuru Fes (Japan) (DLC)</description>
+		<rom name="RPG Tsukuru Fes (Japan) (DLC).cia" size="204973568" crc="8966a739" md5="46da534d9df7a99e772fdda6e0e8a9db" sha1="74c93e02a091c81d54c6c16c5bc1690df1a9387e"/>
 	</game>
 	<game name="RPG Tsukuru Fes (Japan) (v1.1.0, v1056) (Update)">
 		<description>RPG Tsukuru Fes (Japan) (v1.1.0, v1056) (Update)</description>
@@ -6332,14 +6340,6 @@
 		<description>RPG Tsukuru Fes (Japan) (v1.1.2, v3136) (Update)</description>
 		<rom name="RPG Tsukuru Fes (Japan) (v1.1.2, v3136) (Update).cia" size="56961344" crc="2a88b60b" md5="529d8631d651c895ed4fb069b9530160" sha1="d604db7a43330f2ea0d3246a2afb558e5fb0edcc"/>
 	</game>
-	<game name="RPG Tsukuru Fes (Japan) (v1.1.3, v4176) (Update)">
-		<description>RPG Tsukuru Fes (Japan) (v1.1.3, v4176) (Update)</description>
-		<rom name="RPG Tsukuru Fes (Japan) (v1.1.3, v4176) (Update).cia" size="56920384" crc="e164816f" md5="60f2fdc7585554d185634e427ec7cbac" sha1="ee1d7106aa782facff41664c4d189d12354d20f7"/>
-	</game>
-	<game name="RPG Tsukuru Fes (Japan) (DLC)">
-		<description>RPG Tsukuru Fes (Japan) (DLC)</description>
-		<rom name="RPG Tsukuru Fes (Japan) (DLC).cia" size="204973568" crc="8966a739" md5="46da534d9df7a99e772fdda6e0e8a9db" sha1="74c93e02a091c81d54c6c16c5bc1690df1a9387e"/>
-	</game>
 	<game name="RPG Tsukuru Fes (Japan) (v1.1.4, v5232) (Update)">
 		<description>RPG Tsukuru Fes (Japan) (v1.1.4, v5232) (Update)</description>
 		<rom name="RPG Tsukuru Fes (Japan) (v1.1.4, v5232) (Update).cia" size="56965440" crc="f69019b6" md5="96c087eaab3981704a2e3f0d8fa8fd73" sha1="92b1cd09c0e5fd8458f057538d22fcfe8bbf3790"/>
@@ -6347,10 +6347,6 @@
 	<game name="RPG Tsukuru Fes Player (Japan) (v1.1.2, v3136) (Update)">
 		<description>RPG Tsukuru Fes Player (Japan) (v1.1.2, v3136) (Update)</description>
 		<rom name="RPG Tsukuru Fes Player (Japan) (v1.1.2, v3136) (Update).cia" size="55019840" crc="50a7ab01" md5="3170f68d18bf1a557c04c98c4d172175" sha1="d3ef51c64a333a8b42cb34f5ebaebd70d7988f17"/>
-	</game>
-	<game name="RPG Tsukuru Fes Player (Japan) (v1.1.4, v5232) (Update)">
-		<description>RPG Tsukuru Fes Player (Japan) (v1.1.4, v5232) (Update)</description>
-		<rom name="RPG Tsukuru Fes Player (Japan) (v1.1.4, v5232) (Update).cia" size="55023936" crc="f7a125b9" md5="44f0fc3db35be1ef5d5c23e6183cb59c" sha1="d05985654739d9086bc0a467499985a44baf799e"/>
 	</game>
 	<game name="RPG Tsukuru Fes Player (Japan) (v1.1.0, v1056) (Update)">
 		<description>RPG Tsukuru Fes Player (Japan) (v1.1.0, v1056) (Update)</description>
@@ -6364,6 +6360,10 @@
 		<description>RPG Tsukuru Fes Player (Japan) (v1.1.3, v4192) (Embedded Update)</description>
 		<rom name="RPG Tsukuru Fes Player (Japan) (v1.1.3, v4192) (Embedded Update).cia" size="117950784" crc="9dd21779" md5="855bff38c4601f1134c65f03bf14363a" sha1="1a1f9087c79ac7ba144e488613935e2e0e432dd3"/>
 	</game>
+	<game name="RPG Tsukuru Fes Player (Japan) (v1.1.4, v5232) (Update)">
+		<description>RPG Tsukuru Fes Player (Japan) (v1.1.4, v5232) (Update)</description>
+		<rom name="RPG Tsukuru Fes Player (Japan) (v1.1.4, v5232) (Update).cia" size="55023936" crc="f7a125b9" md5="44f0fc3db35be1ef5d5c23e6183cb59c" sha1="d05985654739d9086bc0a467499985a44baf799e"/>
+	</game>
 	<game name="RPG Tsukuru Fes Player (Japan) (v16) (Embedded Update)">
 		<description>RPG Tsukuru Fes Player (Japan) (v16) (Embedded Update)</description>
 		<rom name="RPG Tsukuru Fes Player (Japan) (v16) (Embedded Update).cia" size="103422272" crc="6a00c939" md5="bef7f7e1990ace10f09b276b6cc956bf" sha1="f6e333063804aefcef17af6780fddaf78cf85e64"/>
@@ -6372,13 +6372,13 @@
 		<description>RTO (New Nintendo 3DS version) (Europe, Australia) (v1.1.1, v1056) (Embedded Update)</description>
 		<rom name="RTO (New Nintendo 3DS version) (Europe, Australia) (v1.1.1, v1056) (Embedded Update).cia" size="70760768" crc="4d963a88" md5="880959d27783dbcb21badc9c5f341f19" sha1="5a2cee28400a713ce63a05901cd742a87555f0c9"/>
 	</game>
-	<game name="Runbow Pocket (Europe, Australia) (En,Fr,De,Es,It) (DLC)">
-		<description>Runbow Pocket (Europe, Australia) (En,Fr,De,Es,It) (DLC)</description>
-		<rom name="Runbow Pocket (Europe, Australia) (En,Fr,De,Es,It) (DLC).cia" size="190976" crc="7e032f41" md5="99b82f322d60f9ddde2368eafc6c572d" sha1="518795d1cd50b29c4554e1822625e5eff57b4151"/>
-	</game>
 	<game name="Runbow Pocket (USA) (DLC)">
 		<description>Runbow Pocket (USA) (DLC)</description>
 		<rom name="Runbow Pocket (USA) (DLC).cia" size="190976" crc="9f81eadb" md5="70e3639c971f0beac175641869a1be8d" sha1="8d38120428eff58d0e366eb2f7b3ce6cb260b2cf"/>
+	</game>
+	<game name="Runbow Pocket (Europe, Australia) (En,Fr,De,Es,It) (DLC)">
+		<description>Runbow Pocket (Europe, Australia) (En,Fr,De,Es,It) (DLC)</description>
+		<rom name="Runbow Pocket (Europe, Australia) (En,Fr,De,Es,It) (DLC).cia" size="190976" crc="7e032f41" md5="99b82f322d60f9ddde2368eafc6c572d" sha1="518795d1cd50b29c4554e1822625e5eff57b4151"/>
 	</game>
 	<game name="Rusty's Real Deal Baseball (USA) (DLC)">
 		<description>Rusty's Real Deal Baseball (USA) (DLC)</description>
@@ -6400,10 +6400,6 @@
 		<description>Samurai Defender (Europe) (v2.0, v1040) (Embedded Update)</description>
 		<rom name="Samurai Defender (Europe) (v2.0, v1040) (Embedded Update).cia" size="47991104" crc="0acf7bd5" md5="8bcbde10a79bc82bc6b92d6240fa9f92" sha1="dae81ee5d4fd2f61e576c767b77336e5ec673d9d"/>
 	</game>
-	<game name="Samurai Warriors Chronicles 3 (Europe) (v1.0.1, v1040) (Update)">
-		<description>Samurai Warriors Chronicles 3 (Europe) (v1.0.1, v1040) (Update)</description>
-		<rom name="Samurai Warriors Chronicles 3 (Europe) (v1.0.1, v1040) (Update).cia" size="3025152" crc="ce106b7d" md5="d0bf30e914009586658d3027bf6d6dec" sha1="e550b8e40be6dcd8d91b10d9f071885638064f78"/>
-	</game>
 	<game name="Samurai Warriors Chronicles 3 (Europe) (v1.0.2, v2080) (Update)">
 		<description>Samurai Warriors Chronicles 3 (Europe) (v1.0.2, v2080) (Update)</description>
 		<rom name="Samurai Warriors Chronicles 3 (Europe) (v1.0.2, v2080) (Update).cia" size="3025152" crc="fc43ab67" md5="d19535fcf55f34f001147e4e7d186cab" sha1="69678799e86fea02baaf3a8d89eb1c394aa96871"/>
@@ -6423,6 +6419,10 @@
 	<game name="Samurai Warriors Chronicles 3 (USA) (v1.0.1, v1040) (Update)">
 		<description>Samurai Warriors Chronicles 3 (USA) (v1.0.1, v1040) (Update)</description>
 		<rom name="Samurai Warriors Chronicles 3 (USA) (v1.0.1, v1040) (Update).cia" size="3025152" crc="f95e687b" md5="e5c32eec7237e9ef7c0865e2f895ea72" sha1="9dfa1900dac79e5dd24aa5c76e37ffc746538792"/>
+	</game>
+	<game name="Samurai Warriors Chronicles 3 (Europe) (v1.0.1, v1040) (Update)">
+		<description>Samurai Warriors Chronicles 3 (Europe) (v1.0.1, v1040) (Update)</description>
+		<rom name="Samurai Warriors Chronicles 3 (Europe) (v1.0.1, v1040) (Update).cia" size="3025152" crc="ce106b7d" md5="d0bf30e914009586658d3027bf6d6dec" sha1="e550b8e40be6dcd8d91b10d9f071885638064f78"/>
 	</game>
 	<game name="San Goku Shi (Japan) (DLC)">
 		<description>San Goku Shi (Japan) (DLC)</description>
@@ -6500,14 +6500,6 @@
 		<description>Sengoku Musou Chronicle 3 (Japan) (v1.0.3, v3184) (Update)</description>
 		<rom name="Sengoku Musou Chronicle 3 (Japan) (v1.0.3, v3184) (Update).cia" size="3172608" crc="afb8ff77" md5="cb697b28a7d7663433f6f6c9370f41cc" sha1="1a004ccd2d9b9fbe99f9ee85faa2d4f1674bc884"/>
 	</game>
-	<game name="Senran Kagura 2 - Deep Crimson (Korea) (DLC)">
-		<description>Senran Kagura 2 - Deep Crimson (Korea) (DLC)</description>
-		<rom name="Senran Kagura 2 - Deep Crimson (Korea) (DLC).cia" size="1281300928" crc="36d113fc" md5="bf94b3cb57db24af0bc4e7480000ff21" sha1="64d0b450bfeb082443cc08380a1f620341e794a7"/>
-	</game>
-	<game name="Senran Kagura 2 - Deep Crimson (Korea) (v1.1, v1056) (Update)">
-		<description>Senran Kagura 2 - Deep Crimson (Korea) (v1.1, v1056) (Update)</description>
-		<rom name="Senran Kagura 2 - Deep Crimson (Korea) (v1.1, v1056) (Update).cia" size="4598016" crc="9fb968a8" md5="57bb4bcc288016b2545e6a83d0f87640" sha1="876c8a35a9c4917f46d330396f07fc42b5f55294"/>
-	</game>
 	<game name="Senran Kagura 2 - Deep Crimson (Europe) (DLC)">
 		<description>Senran Kagura 2 - Deep Crimson (Europe) (DLC)</description>
 		<rom name="Senran Kagura 2 - Deep Crimson (Europe) (DLC).cia" size="1280309696" crc="5ee41d93" md5="d19e786f1beb1bff86539056a971556c" sha1="3c4429c81baa279b325f41a8ac3a673f245d34b1"/>
@@ -6515,6 +6507,14 @@
 	<game name="Senran Kagura 2 - Deep Crimson (USA) (DLC)">
 		<description>Senran Kagura 2 - Deep Crimson (USA) (DLC)</description>
 		<rom name="Senran Kagura 2 - Deep Crimson (USA) (DLC).cia" size="1280305600" crc="b480e681" md5="e30ab6dca1b34a60d7e54a0a09615703" sha1="bc8713679a935b42e5d5af31710cd33ed87370a8"/>
+	</game>
+	<game name="Senran Kagura 2 - Deep Crimson (Korea) (DLC)">
+		<description>Senran Kagura 2 - Deep Crimson (Korea) (DLC)</description>
+		<rom name="Senran Kagura 2 - Deep Crimson (Korea) (DLC).cia" size="1281300928" crc="36d113fc" md5="bf94b3cb57db24af0bc4e7480000ff21" sha1="64d0b450bfeb082443cc08380a1f620341e794a7"/>
+	</game>
+	<game name="Senran Kagura 2 - Deep Crimson (Korea) (v1.1, v1056) (Update)">
+		<description>Senran Kagura 2 - Deep Crimson (Korea) (v1.1, v1056) (Update)</description>
+		<rom name="Senran Kagura 2 - Deep Crimson (Korea) (v1.1, v1056) (Update).cia" size="4598016" crc="9fb968a8" md5="57bb4bcc288016b2545e6a83d0f87640" sha1="876c8a35a9c4917f46d330396f07fc42b5f55294"/>
 	</game>
 	<game name="Senran Kagura 2 - Shinku (Japan) (v1.3, v3216) (Update)">
 		<description>Senran Kagura 2 - Shinku (Japan) (v1.3, v3216) (Update)</description>
@@ -6532,10 +6532,6 @@
 		<description>Senran Kagura 2 - Shinku (Japan) (v1.2, v2176) (Update)</description>
 		<rom name="Senran Kagura 2 - Shinku (Japan) (v1.2, v2176) (Update).cia" size="129378560" crc="0301fffc" md5="76eab863fdab13ec39b541342896c5b4" sha1="875ed6cd851a1c1db2d3fd3d15a4b29caab06623"/>
 	</game>
-	<game name="Shantae and the Pirate's Curse (eShop version) (USA) (v01.01, v1056) (Embedded Update)">
-		<description>Shantae and the Pirate's Curse (eShop version) (USA) (v01.01, v1056) (Embedded Update)</description>
-		<rom name="Shantae and the Pirate's Curse (eShop version) (USA) (v01.01, v1056) (Embedded Update).cia" size="302627136" crc="08885e5b" md5="d28525e56eb830eeae2b90cd8ebb2ad1" sha1="4c7376b674786ff3320efb71be3592fc4d2524c3"/>
-	</game>
 	<game name="Shantae and the Pirate's Curse (eShop version) (Europe) (v01.01, v1056) (Update)">
 		<description>Shantae and the Pirate's Curse (eShop version) (Europe) (v01.01, v1056) (Update)</description>
 		<rom name="Shantae and the Pirate's Curse (eShop version) (Europe) (v01.01, v1056) (Update).cia" size="2644288" crc="04c327c4" md5="c797613434696cce7054d8bf21adc0aa" sha1="4cc0381bae9c9a177d7eaa58a87b957065bd4d86"/>
@@ -6543,6 +6539,10 @@
 	<game name="Shantae and the Pirate's Curse (eShop version) (USA) (v02.02, v2112) (Update)">
 		<description>Shantae and the Pirate's Curse (eShop version) (USA) (v02.02, v2112) (Update)</description>
 		<rom name="Shantae and the Pirate's Curse (eShop version) (USA) (v02.02, v2112) (Update).cia" size="11942208" crc="ea25fceb" md5="880c0f72cfe4bab8b97e1003c13146fc" sha1="619a7d1ce642ddff5224505f23bda7b7537eb6ac"/>
+	</game>
+	<game name="Shantae and the Pirate's Curse (eShop version) (USA) (v01.01, v1056) (Embedded Update)">
+		<description>Shantae and the Pirate's Curse (eShop version) (USA) (v01.01, v1056) (Embedded Update)</description>
+		<rom name="Shantae and the Pirate's Curse (eShop version) (USA) (v01.01, v1056) (Embedded Update).cia" size="302627136" crc="08885e5b" md5="d28525e56eb830eeae2b90cd8ebb2ad1" sha1="4c7376b674786ff3320efb71be3592fc4d2524c3"/>
 	</game>
 	<game name="Shin Egokoro Kyoushitsu (Japan) (DLC)">
 		<description>Shin Egokoro Kyoushitsu (Japan) (DLC)</description>
@@ -6592,13 +6592,13 @@
 		<description>Shin Megami Tensei IV (USA) (DLC)</description>
 		<rom name="Shin Megami Tensei IV (USA) (DLC).cia" size="22719552" crc="6b4da49c" md5="837e389a182d58dffed356ed7b3b81fb" sha1="e00cd4503e7eb07b2b860d2d0594c258f137fc66"/>
 	</game>
-	<game name="Shin Megami Tensei IV (Taiwan) (Ja) (DLC)">
-		<description>Shin Megami Tensei IV (Taiwan) (Ja) (DLC)</description>
-		<rom name="Shin Megami Tensei IV (Taiwan) (Ja) (DLC).cia" size="19426240" crc="43d2b6a1" md5="de569e82e5f47d063a2b833dd28111c5" sha1="41fe305b7a4c0ed96400d27a353058eeaa514f9b"/>
-	</game>
 	<game name="Shin Megami Tensei IV (Korea) (DLC)">
 		<description>Shin Megami Tensei IV (Korea) (DLC)</description>
 		<rom name="Shin Megami Tensei IV (Korea) (DLC).cia" size="19409856" crc="21e83ba0" md5="388e23f124176c8b77d6c0550e1bce9f" sha1="b5acafa34ba5578ac92c1594e6e7c25ca02d390b"/>
+	</game>
+	<game name="Shin Megami Tensei IV (Taiwan) (Ja) (DLC)">
+		<description>Shin Megami Tensei IV (Taiwan) (Ja) (DLC)</description>
+		<rom name="Shin Megami Tensei IV (Taiwan) (Ja) (DLC).cia" size="19426240" crc="43d2b6a1" md5="de569e82e5f47d063a2b833dd28111c5" sha1="41fe305b7a4c0ed96400d27a353058eeaa514f9b"/>
 	</game>
 	<game name="Shin Megami Tensei IV - Apocalypse (Europe) (DLC)">
 		<description>Shin Megami Tensei IV - Apocalypse (Europe) (DLC)</description>
@@ -6640,6 +6640,10 @@
 		<description>Shin Sangoku Musou VS (Japan) (v1.1, v1040) (Update)</description>
 		<rom name="Shin Sangoku Musou VS (Japan) (v1.1, v1040) (Update).cia" size="2993920" crc="bab7abc2" md5="0d468682deb7e669cc651464663e1d3a" sha1="8c5fbf523a0e40566c18793e4af795ca364cc75f"/>
 	</game>
+	<game name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (DLC)">
+		<description>Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (DLC)</description>
+		<rom name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (DLC).cia" size="25545536" crc="7fb90a5d" md5="504d442f73a3db6f3ecac50351406a2f" sha1="3fd21769d77f50ce808d12bd2fe8b22332c53813"/>
+	</game>
 	<game name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (v1.1, v1040) (Update)">
 		<description>Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (v1.1, v1040) (Update)</description>
 		<rom name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (v1.1, v1040) (Update).cia" size="2624256" crc="e2a0fae6" md5="c411468bad062e1baad622defef29b76" sha1="7ced9722453f47c646bc0ed79b5d0ff7e2bc3a77"/>
@@ -6647,10 +6651,6 @@
 	<game name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (v1.2, v2080) (Update)">
 		<description>Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (v1.2, v2080) (Update)</description>
 		<rom name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (v1.2, v2080) (Update).cia" size="2624256" crc="81ca7fc1" md5="e9b571d19966be6badbdacd13171898c" sha1="693d85b37ca5da803472c4248db90f1e60d245dd"/>
-	</game>
-	<game name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (DLC)">
-		<description>Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (DLC)</description>
-		<rom name="Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan) (DLC).cia" size="25545536" crc="7fb90a5d" md5="504d442f73a3db6f3ecac50351406a2f" sha1="3fd21769d77f50ce808d12bd2fe8b22332c53813"/>
 	</game>
 	<game name="Shin Sekaiju no Meikyuu 2 - Fafnir-ui Gisa (Korea) (v1.1, v1072) (Update)">
 		<description>Shin Sekaiju no Meikyuu 2 - Fafnir-ui Gisa (Korea) (v1.1, v1072) (Update)</description>
@@ -6688,6 +6688,10 @@
 		<description>Shoshinsha kara Nippon Ichi made - Soroban, Anzan, Flash Anzan (Japan) (v1.1, v1072) (Update)</description>
 		<rom name="Shoshinsha kara Nippon Ichi made - Soroban, Anzan, Flash Anzan (Japan) (v1.1, v1072) (Update).cia" size="1014016" crc="c3cb0ace" md5="b541b1694f369f46b3c0312d285d2e35" sha1="7f1afffbe2d36e4cead73f69903ef42431ee0219"/>
 	</game>
+	<game name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v3.0A, v2080) (Update)">
+		<description>Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v3.0A, v2080) (Update)</description>
+		<rom name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v3.0A, v2080) (Update).cia" size="75266368" crc="cbcad3ce" md5="f29ed64ded22aceeaae30adfc7167a49" sha1="f9e68bf6d191a362718c29e7315306aca1480939"/>
+	</game>
 	<game name="Shovel Knight (Europe, Australia) (v2.1, v1040) (Update)">
 		<description>Shovel Knight (Europe, Australia) (v2.1, v1040) (Update)</description>
 		<rom name="Shovel Knight (Europe, Australia) (v2.1, v1040) (Update).cia" size="18217280" crc="b610a857" md5="6f6a5b6ed056d0cb4d3048bc22211abd" sha1="0a54999594ee3bee26fe1286fed528fff2d8e2f0"/>
@@ -6704,17 +6708,13 @@
 		<description>Shovel Knight (Japan) (En,Ja,Fr,De,Es,It) (v2.3.1, v1040) (Update)</description>
 		<rom name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It) (v2.3.1, v1040) (Update).cia" size="8464704" crc="ede1637c" md5="aadd932b9b41bafe21c9a49a1a5d4b9b" sha1="7b5767f39e08f0e64dcc459957c5b9a8ca76d26c"/>
 	</game>
-	<game name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.0A, v3120) (Update)">
-		<description>Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.0A, v3120) (Update)</description>
-		<rom name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.0A, v3120) (Update).cia" size="180255040" crc="2f617a25" md5="e33bbb756b95cf60b8a886e3946ced4d" sha1="69e4ad4a467467785668492420986246cdf31f94"/>
-	</game>
 	<game name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.1, v4160) (Update)">
 		<description>Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.1, v4160) (Update)</description>
 		<rom name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.1, v4160) (Update).cia" size="180304192" crc="6db8646a" md5="d00e7f9d04aa1ec9bbc622882bddad21" sha1="554df42cc085c8080188c7a0a03ea6ed68bf2c39"/>
 	</game>
-	<game name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v3.0A, v2080) (Update)">
-		<description>Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v3.0A, v2080) (Update)</description>
-		<rom name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v3.0A, v2080) (Update).cia" size="75266368" crc="cbcad3ce" md5="f29ed64ded22aceeaae30adfc7167a49" sha1="f9e68bf6d191a362718c29e7315306aca1480939"/>
+	<game name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.0A, v3120) (Update)">
+		<description>Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.0A, v3120) (Update)</description>
+		<rom name="Shovel Knight (Japan) (En,Ja,Fr,De,Es,It,Pt-BR,Ru) (v4.0A, v3120) (Update).cia" size="180255040" crc="2f617a25" md5="e33bbb756b95cf60b8a886e3946ced4d" sha1="69e4ad4a467467785668492420986246cdf31f94"/>
 	</game>
 	<game name="Shovel Knight - Treasure Trove (Europe, Australia) (v3.1, v3120) (Update)">
 		<description>Shovel Knight - Treasure Trove (Europe, Australia) (v3.1, v3120) (Update)</description>
@@ -6824,13 +6824,13 @@
 		<description>Simple DL Series Vol. 23 - The Kanshiki-kan File. 2 (Japan) (v1040) (Embedded Update)</description>
 		<rom name="Simple DL Series Vol. 23 - The Kanshiki-kan File. 2 (Japan) (v1040) (Embedded Update).cia" size="150104384" crc="a11622f8" md5="0d7c51303c9502c7c688371d1b623b09" sha1="a874dbd872b5a9943e53c475011e1018b900b448"/>
 	</game>
-	<game name="Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (DLC)">
-		<description>Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (DLC)</description>
-		<rom name="Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (DLC).cia" size="4286784" crc="5a4d9bcc" md5="a554f0841cccb0a83a364b8242243f42" sha1="fc1c51ebc5635f04182b0c95d98085332b947a29"/>
-	</game>
 	<game name="Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (v1.1.0, v1040) (Update)">
 		<description>Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (v1.1.0, v1040) (Update)</description>
 		<rom name="Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (v1.1.0, v1040) (Update).cia" size="608512" crc="f999fc61" md5="9592a6ee9b21aa11b8e8d5fee029b9e6" sha1="b70ec0dc5307a1ac32184f670e24a2746b998cda"/>
+	</game>
+	<game name="Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (DLC)">
+		<description>Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (DLC)</description>
+		<rom name="Simple DL Series Vol. 27 - The Illustration Puzzle (Japan) (DLC).cia" size="4286784" crc="5a4d9bcc" md5="a554f0841cccb0a83a364b8242243f42" sha1="fc1c51ebc5635f04182b0c95d98085332b947a29"/>
 	</game>
 	<game name="Simple DL Series Vol. 40 - The Misshitsu Kara no Dasshutsu - Camper-hen (Japan) (v1.1, v1040) (Embedded Update)">
 		<description>Simple DL Series Vol. 40 - The Misshitsu Kara no Dasshutsu - Camper-hen (Japan) (v1.1, v1040) (Embedded Update)</description>
@@ -6848,22 +6848,6 @@
 		<description>Simple Series for Nintendo 3DS Vol. 1 - The Mahjong (Japan) (v1.3, v5296) (Update)</description>
 		<rom name="Simple Series for Nintendo 3DS Vol. 1 - The Mahjong (Japan) (v1.3, v5296) (Update).cia" size="69720384" crc="67a08887" md5="da8503d3636640c79dcb1ab459ac2bfc" sha1="49eff7529a7361cd5d8b7756f459d74c5990f8ba"/>
 	</game>
-	<game name="SmileBASIC (USA) (v3.3.0, v1056) (Update)">
-		<description>SmileBASIC (USA) (v3.3.0, v1056) (Update)</description>
-		<rom name="SmileBASIC (USA) (v3.3.0, v1056) (Update).cia" size="9541952" crc="8497779f" md5="2f8973002d08a4dd85b11765e35bb093" sha1="78cc8e0dbe6700d8fb0f1161e782c03926b49233"/>
-	</game>
-	<game name="SmileBASIC (USA) (v3.3.1, v2096) (Update)">
-		<description>SmileBASIC (USA) (v3.3.1, v2096) (Update)</description>
-		<rom name="SmileBASIC (USA) (v3.3.1, v2096) (Update).cia" size="9546048" crc="6389c728" md5="42186cc3d9da1fc8fe3811fff96dd73a" sha1="eb9e3fbec7eeb8818c5f86c7ca274245814ca985"/>
-	</game>
-	<game name="SmileBASIC (USA) (v3.3.2, v3136) (Embedded Update)">
-		<description>SmileBASIC (USA) (v3.3.2, v3136) (Embedded Update)</description>
-		<rom name="SmileBASIC (USA) (v3.3.2, v3136) (Embedded Update).cia" size="11245888" crc="3b733439" md5="222ada522cd4a98ee01e4192d3944608" sha1="600d35922d9cecf5366dae10491986560f3d34ac"/>
-	</game>
-	<game name="SmileBASIC (USA) (v3.5.2, v4176) (Update)">
-		<description>SmileBASIC (USA) (v3.5.2, v4176) (Update)</description>
-		<rom name="SmileBASIC (USA) (v3.5.2, v4176) (Update).cia" size="9021760" crc="766df1c1" md5="a63f017ca74013ec9f12246c2581d268" sha1="edc97175775740ea902fe186eca45a70bc29990f"/>
-	</game>
 	<game name="SmileBASIC (USA) (v3.6.0, v5248) (Update)">
 		<description>SmileBASIC (USA) (v3.6.0, v5248) (Update)</description>
 		<rom name="SmileBASIC (USA) (v3.6.0, v5248) (Update).cia" size="9156928" crc="a2400cc1" md5="a7afdb500b14ca47f082e29b6326e90c" sha1="385ebcbb8d5dc797e98964df87acb6383314bf09"/>
@@ -6879,6 +6863,22 @@
 	<game name="SmileBASIC (USA) (DLC)">
 		<description>SmileBASIC (USA) (DLC)</description>
 		<rom name="SmileBASIC (USA) (DLC).cia" size="72000" crc="ce4c1822" md5="c1e3e1c0a140632fcd465734464d3822" sha1="6b4dc14fd83d7a54ddb64d5970feea703ffc4294"/>
+	</game>
+	<game name="SmileBASIC (USA) (v3.3.0, v1056) (Update)">
+		<description>SmileBASIC (USA) (v3.3.0, v1056) (Update)</description>
+		<rom name="SmileBASIC (USA) (v3.3.0, v1056) (Update).cia" size="9541952" crc="8497779f" md5="2f8973002d08a4dd85b11765e35bb093" sha1="78cc8e0dbe6700d8fb0f1161e782c03926b49233"/>
+	</game>
+	<game name="SmileBASIC (USA) (v3.3.1, v2096) (Update)">
+		<description>SmileBASIC (USA) (v3.3.1, v2096) (Update)</description>
+		<rom name="SmileBASIC (USA) (v3.3.1, v2096) (Update).cia" size="9546048" crc="6389c728" md5="42186cc3d9da1fc8fe3811fff96dd73a" sha1="eb9e3fbec7eeb8818c5f86c7ca274245814ca985"/>
+	</game>
+	<game name="SmileBASIC (USA) (v3.3.2, v3136) (Embedded Update)">
+		<description>SmileBASIC (USA) (v3.3.2, v3136) (Embedded Update)</description>
+		<rom name="SmileBASIC (USA) (v3.3.2, v3136) (Embedded Update).cia" size="11245888" crc="3b733439" md5="222ada522cd4a98ee01e4192d3944608" sha1="600d35922d9cecf5366dae10491986560f3d34ac"/>
+	</game>
+	<game name="SmileBASIC (USA) (v3.5.2, v4176) (Update)">
+		<description>SmileBASIC (USA) (v3.5.2, v4176) (Update)</description>
+		<rom name="SmileBASIC (USA) (v3.5.2, v4176) (Update).cia" size="9021760" crc="766df1c1" md5="a63f017ca74013ec9f12246c2581d268" sha1="edc97175775740ea902fe186eca45a70bc29990f"/>
 	</game>
 	<game name="Snack World, The - TreJarers (Japan) (v3.2, v5264) (Update)">
 		<description>Snack World, The - TreJarers (Japan) (v3.2, v5264) (Update)</description>
@@ -6956,10 +6956,6 @@
 		<description>Star Wars Pinball (USA) (v1.0, v1056) (Embedded Update)</description>
 		<rom name="Star Wars Pinball (USA) (v1.0, v1056) (Embedded Update).cia" size="70109504" crc="04d08f70" md5="b471bd757c5c0646e22980f1621f389e" sha1="cfd1bbb75e22b9bf743e7973750fe930b2b6b6e6"/>
 	</game>
-	<game name="SteamWorld Heist (USA) (v2.0, v1040) (Embedded Update)">
-		<description>SteamWorld Heist (USA) (v2.0, v1040) (Embedded Update)</description>
-		<rom name="SteamWorld Heist (USA) (v2.0, v1040) (Embedded Update).cia" size="185944384" crc="b74b084c" md5="cb81943fb8bbc4464eefbf74095e9f66" sha1="bdd7049e85cdf9571e87f3b164fa71431933e8f1"/>
-	</game>
 	<game name="SteamWorld Heist (Europe) (v2.0, v1040) (Embedded Update)">
 		<description>SteamWorld Heist (Europe) (v2.0, v1040) (Embedded Update)</description>
 		<rom name="SteamWorld Heist (Europe) (v2.0, v1040) (Embedded Update).cia" size="185944384" crc="18cc40bc" md5="0c5ded2ab1081dbc058a1a1ba4291cbe" sha1="7c237704f18b4105a45f401a8df5d346920ba5c4"/>
@@ -6971,6 +6967,10 @@
 	<game name="SteamWorld Heist (USA) (DLC)">
 		<description>SteamWorld Heist (USA) (DLC)</description>
 		<rom name="SteamWorld Heist (USA) (DLC).cia" size="461120" crc="97f48dba" md5="8fedd6fc3570871c898ea30b3711fffb" sha1="7858c8c844f928317e1f90a26dc8620d6c1e3480"/>
+	</game>
+	<game name="SteamWorld Heist (USA) (v2.0, v1040) (Embedded Update)">
+		<description>SteamWorld Heist (USA) (v2.0, v1040) (Embedded Update)</description>
+		<rom name="SteamWorld Heist (USA) (v2.0, v1040) (Embedded Update).cia" size="185944384" crc="b74b084c" md5="cb81943fb8bbc4464eefbf74095e9f66" sha1="bdd7049e85cdf9571e87f3b164fa71431933e8f1"/>
 	</game>
 	<game name="Steel Diver - Sub Wars (Europe) (v4.1, v5200) (Update)">
 		<description>Steel Diver - Sub Wars (Europe) (v4.1, v5200) (Update)</description>
@@ -7120,10 +7120,6 @@
 		<description>StreetPass Mii Plaza (Korea) (v3.3, v9216) (Update)</description>
 		<rom name="StreetPass Mii Plaza (Korea) (v3.3, v9216) (Update).cia" size="41601280" crc="dea906cf" md5="a8ebfc2ab628958b083be85567f94bb8" sha1="14c04b11617929484ed43e077984c0a32757e6f0"/>
 	</game>
-	<game name="StreetPass Mii Plaza - Paid Titles (Korea) (DLC)">
-		<description>StreetPass Mii Plaza - Paid Titles (Korea) (DLC)</description>
-		<rom name="StreetPass Mii Plaza - Paid Titles (Korea) (DLC).cia" size="144615872" crc="75d48ec6" md5="a95f227b81aee90dc80acad8fdf70784" sha1="3070dab2a416b6339b03b89e81f3b88df26dbe28"/>
-	</game>
 	<game name="StreetPass Mii Plaza - Paid Titles (Europe) (v5.0) (DLC)">
 		<description>StreetPass Mii Plaza - Paid Titles (Europe) (v5.0) (DLC)</description>
 		<rom name="StreetPass Mii Plaza - Paid Titles (Europe) (v5.0) (DLC).cia" size="388844352" crc="9f23a792" md5="cdf45531d7b7de42cfe80bba23665a73" sha1="5422707b2bff5e9ddb2b175a836897b1fab90df1"/>
@@ -7147,6 +7143,10 @@
 	<game name="StreetPass Mii Plaza - Paid Titles (USA) (v4.0) (DLC)">
 		<description>StreetPass Mii Plaza - Paid Titles (USA) (v4.0) (DLC)</description>
 		<rom name="StreetPass Mii Plaza - Paid Titles (USA) (v4.0) (DLC).cia" size="260807296" crc="f94b64ce" md5="0b97249b38bd76082798562c0b031bfb" sha1="8da7f81bb6a7eece7223442bff88313a28117c8f"/>
+	</game>
+	<game name="StreetPass Mii Plaza - Paid Titles (Korea) (DLC)">
+		<description>StreetPass Mii Plaza - Paid Titles (Korea) (DLC)</description>
+		<rom name="StreetPass Mii Plaza - Paid Titles (Korea) (DLC).cia" size="144615872" crc="75d48ec6" md5="a95f227b81aee90dc80acad8fdf70784" sha1="3070dab2a416b6339b03b89e81f3b88df26dbe28"/>
 	</game>
 	<game name="Stretchmo (USA) (DLC)">
 		<description>Stretchmo (USA) (DLC)</description>
@@ -7179,6 +7179,18 @@
 	<game name="Sumikko Gurashi - Omise Hajimerundesu (Japan) (v2.0, v3152) (Update)">
 		<description>Sumikko Gurashi - Omise Hajimerundesu (Japan) (v2.0, v3152) (Update)</description>
 		<rom name="Sumikko Gurashi - Omise Hajimerundesu (Japan) (v2.0, v3152) (Update).cia" size="51906816" crc="9b3f75df" md5="b404c277612cb3ee6e5e9195b5e51780" sha1="11329c8855fec3f406fb968e09466211a2ad624f"/>
+	</game>
+	<game name="Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.04, v6256) (Update)">
+		<description>Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.04, v6256) (Update)</description>
+		<rom name="Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.04, v6256) (Update).cia" size="21420352" crc="d257b65d" md5="157219d7fc2d724f503112ffe10c7aec" sha1="f4d4ba9d8333f46175c0aeb7b7b8840f2a4928a3"/>
+	</game>
+	<game name="Super Mario Maker for Nintendo 3DS (Japan) (v1.04, v6256) (Update)">
+		<description>Super Mario Maker for Nintendo 3DS (Japan) (v1.04, v6256) (Update)</description>
+		<rom name="Super Mario Maker for Nintendo 3DS (Japan) (v1.04, v6256) (Update).cia" size="19568960" crc="d0859a7c" md5="0dd11ddda84ef7c255e7d34186ab4087" sha1="b0d0ea0900e9e7efb02a51c03fd4a601d150ae87"/>
+	</game>
+	<game name="Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.04, v6256) (Update)">
+		<description>Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.04, v6256) (Update)</description>
+		<rom name="Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.04, v6256) (Update).cia" size="20171072" crc="5ce7d42a" md5="c5315bd3e6796375267febc20b7f8c7d" sha1="d0b42b3ab993a2cbfe7333f01d60183afea40e36"/>
 	</game>
 	<game name="Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.01, v1056) (Update)">
 		<description>Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.01, v1056) (Update)</description>
@@ -7243,18 +7255,6 @@
 	<game name="Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.05, v8336) (Update)">
 		<description>Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.05, v8336) (Update)</description>
 		<rom name="Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.05, v8336) (Update).cia" size="20171072" crc="1e6e6798" md5="71eadf5806e274e0cf33c66d5cd61a85" sha1="456c075ef59fafb672fca1aa0f20e3bd82164412"/>
-	</game>
-	<game name="Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.04, v6256) (Update)">
-		<description>Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.04, v6256) (Update)</description>
-		<rom name="Super Mario Maker for Nintendo 3DS (Europe, Australia) (En,Fr,De,Es,Nl,Pt,Ru) (v1.04, v6256) (Update).cia" size="21420352" crc="d257b65d" md5="157219d7fc2d724f503112ffe10c7aec" sha1="f4d4ba9d8333f46175c0aeb7b7b8840f2a4928a3"/>
-	</game>
-	<game name="Super Mario Maker for Nintendo 3DS (Japan) (v1.04, v6256) (Update)">
-		<description>Super Mario Maker for Nintendo 3DS (Japan) (v1.04, v6256) (Update)</description>
-		<rom name="Super Mario Maker for Nintendo 3DS (Japan) (v1.04, v6256) (Update).cia" size="19568960" crc="d0859a7c" md5="0dd11ddda84ef7c255e7d34186ab4087" sha1="b0d0ea0900e9e7efb02a51c03fd4a601d150ae87"/>
-	</game>
-	<game name="Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.04, v6256) (Update)">
-		<description>Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.04, v6256) (Update)</description>
-		<rom name="Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (v1.04, v6256) (Update).cia" size="20171072" crc="5ce7d42a" md5="c5315bd3e6796375267febc20b7f8c7d" sha1="d0b42b3ab993a2cbfe7333f01d60183afea40e36"/>
 	</game>
 	<game name="Super Robot Taisen BX (Japan) (DLC)">
 		<description>Super Robot Taisen BX (Japan) (DLC)</description>
@@ -7484,6 +7484,10 @@
 		<description>Surechigai Mii Hiroba (Japan) (v4.1, v13424) (Update)</description>
 		<rom name="Surechigai Mii Hiroba (Japan) (v4.1, v13424) (Update).cia" size="54552896" crc="38b6b966" md5="09ecad345370118423344f20ecbc15f0" sha1="b52cc5e06965968228dbf9846a02edcbf526afe4"/>
 	</game>
+	<game name="Surechigai Mii Hiroba - Paid Titles (Japan) (v4.0) (DLC)">
+		<description>Surechigai Mii Hiroba - Paid Titles (Japan) (v4.0) (DLC)</description>
+		<rom name="Surechigai Mii Hiroba - Paid Titles (Japan) (v4.0) (DLC).cia" size="260872832" crc="f11de01b" md5="37630ebceddb96ae3f8503f5613f8f2e" sha1="f282c9c25bb2d7a6af39444ee3c858c406071d77"/>
+	</game>
 	<game name="Surechigai Mii Hiroba - Paid Titles (Japan) (DLC)">
 		<description>Surechigai Mii Hiroba - Paid Titles (Japan) (DLC)</description>
 		<rom name="Surechigai Mii Hiroba - Paid Titles (Japan) (v0) (DLC).cia" size="138865088" crc="38f623de" md5="cadc487750a53bbd10071fcf55939fee" sha1="9031baf75aead0c67efe433c558439da90c50809"/>
@@ -7495,10 +7499,6 @@
 	<game name="Surechigai Mii Hiroba - Paid Titles (Japan) (v32) (DLC)">
 		<description>Surechigai Mii Hiroba - Paid Titles (Japan) (v32) (DLC)</description>
 		<rom name="Surechigai Mii Hiroba - Paid Titles (Japan) (v32) (DLC).cia" size="388258624" crc="3f612f46" md5="7e423c154804f91cce5034ea1ce35e26" sha1="b855b23fb1db93d1f0e58178742e2066e934dea1"/>
-	</game>
-	<game name="Surechigai Mii Hiroba - Paid Titles (Japan) (v4.0) (DLC)">
-		<description>Surechigai Mii Hiroba - Paid Titles (Japan) (v4.0) (DLC)</description>
-		<rom name="Surechigai Mii Hiroba - Paid Titles (Japan) (v4.0) (DLC).cia" size="260872832" crc="f11de01b" md5="37630ebceddb96ae3f8503f5613f8f2e" sha1="f282c9c25bb2d7a6af39444ee3c858c406071d77"/>
 	</game>
 	<game name="Swapdoodle (Europe) (DLC)">
 		<description>Swapdoodle (Europe) (DLC)</description>
@@ -7584,13 +7584,13 @@
 		<description>Taisen Puzzle &amp; Dragons X (Japan) (v4.0, v3152) (Update)</description>
 		<rom name="Taisen Puzzle &amp; Dragons X (Japan) (v4.0, v3152) (Update).cia" size="54737216" crc="478144f5" md5="3f455e71d65b279a5a4a41c1b37a7e02" sha1="ffdffc0f5f421e5fc48be6ef6d12dfb8622ed635"/>
 	</game>
-	<game name="Taisen Puzzle &amp; Dragons X (Japan) (v3.1, v2112) (Update)">
-		<description>Taisen Puzzle &amp; Dragons X (Japan) (v3.1, v2112) (Update)</description>
-		<rom name="Taisen Puzzle &amp; Dragons X (Japan) (v3.1, v2112) (Update).cia" size="40757568" crc="7d4182fa" md5="ab7624743088d021deb70e891ab6f1a0" sha1="ba2df95ea32331ec4dc49938a6a22cc82dd1fcc4"/>
-	</game>
 	<game name="Taisen Puzzle &amp; Dragons X (Japan) (v3.0, v1072) (Update)">
 		<description>Taisen Puzzle &amp; Dragons X (Japan) (v3.0, v1072) (Update)</description>
 		<rom name="Taisen Puzzle &amp; Dragons X (Japan) (v3.0, v1072) (Update).cia" size="40749376" crc="371bec85" md5="3708241e54008aef19fa3b6e62f87d8f" sha1="1ba8f082b36d4bb3d8c313fbd72ac14e01c646be"/>
+	</game>
+	<game name="Taisen Puzzle &amp; Dragons X (Japan) (v3.1, v2112) (Update)">
+		<description>Taisen Puzzle &amp; Dragons X (Japan) (v3.1, v2112) (Update)</description>
+		<rom name="Taisen Puzzle &amp; Dragons X (Japan) (v3.1, v2112) (Update).cia" size="40757568" crc="7d4182fa" md5="ab7624743088d021deb70e891ab6f1a0" sha1="ba2df95ea32331ec4dc49938a6a22cc82dd1fcc4"/>
 	</game>
 	<game name="TakeyariMan (Japan) (v16) (Embedded Update)">
 		<description>TakeyariMan (Japan) (v16) (Embedded Update)</description>
@@ -7644,9 +7644,13 @@
 		<description>Terraria (Europe) (v1.0.5, v6240) (Update)</description>
 		<rom name="Terraria (Europe) (v1.0.5, v6240) (Update).cia" size="26200320" crc="28b61546" md5="37b8fbd46d517e14f1f99c4b749f4633" sha1="ea0635542bb57b6521413e1c68ab1d6198acd8bb"/>
 	</game>
-	<game name="Terraria (USA) (v1.0.3, v3136) (Update)">
-		<description>Terraria (USA) (v1.0.3, v3136) (Update)</description>
-		<rom name="Terraria (USA) (v1.0.3, v3136) (Update).cia" size="16750848" crc="7f7f5a76" md5="2546256c653d8a934d13f6913594e5e3" sha1="fba2ac6168f657f42a9f49eb0516ab977ba89cb1"/>
+	<game name="Terraria (Europe) (v1.0.1, v2080) (Update)">
+		<description>Terraria (Europe) (v1.0.1, v2080) (Update)</description>
+		<rom name="Terraria (Europe) (v1.0.1, v2080) (Update).cia" size="6535424" crc="d4fc5e2e" md5="107e57288da960bbd663d64b6121d43f" sha1="83efe690482dab521b1056a7d490dfc0c46de591"/>
+	</game>
+	<game name="Terraria (Europe) (v1.0.2, v3120) (Update)">
+		<description>Terraria (Europe) (v1.0.2, v3120) (Update)</description>
+		<rom name="Terraria (Europe) (v1.0.2, v3120) (Update).cia" size="16746752" crc="64feab4f" md5="75d2a5bbcb9c63a0f4a6b79e5d5c3c88" sha1="ea4cd591d1d8c3fa341f0d5107e57a8e952ed469"/>
 	</game>
 	<game name="Terraria (Europe) (v1.0.3, v4160) (Update)">
 		<description>Terraria (Europe) (v1.0.3, v4160) (Update)</description>
@@ -7660,13 +7664,9 @@
 		<description>Terraria (USA) (v1.0.1, v2080) (Update)</description>
 		<rom name="Terraria (USA) (v1.0.1, v2080) (Update).cia" size="6535424" crc="9240482f" md5="49862a4b38c235038c51bb91caeefc6e" sha1="55d1e73c22be73d1e855f3addfe9b45f0e20ff93"/>
 	</game>
-	<game name="Terraria (Europe) (v1.0.2, v3120) (Update)">
-		<description>Terraria (Europe) (v1.0.2, v3120) (Update)</description>
-		<rom name="Terraria (Europe) (v1.0.2, v3120) (Update).cia" size="16746752" crc="64feab4f" md5="75d2a5bbcb9c63a0f4a6b79e5d5c3c88" sha1="ea4cd591d1d8c3fa341f0d5107e57a8e952ed469"/>
-	</game>
-	<game name="Terraria (Europe) (v1.0.1, v2080) (Update)">
-		<description>Terraria (Europe) (v1.0.1, v2080) (Update)</description>
-		<rom name="Terraria (Europe) (v1.0.1, v2080) (Update).cia" size="6535424" crc="d4fc5e2e" md5="107e57288da960bbd663d64b6121d43f" sha1="83efe690482dab521b1056a7d490dfc0c46de591"/>
+	<game name="Terraria (USA) (v1.0.3, v3136) (Update)">
+		<description>Terraria (USA) (v1.0.3, v3136) (Update)</description>
+		<rom name="Terraria (USA) (v1.0.3, v3136) (Update).cia" size="16750848" crc="7f7f5a76" md5="2546256c653d8a934d13f6913594e5e3" sha1="fba2ac6168f657f42a9f49eb0516ab977ba89cb1"/>
 	</game>
 	<game name="Terraria (USA) (v1.0.4, v4176) (Update)">
 		<description>Terraria (USA) (v1.0.4, v4176) (Update)</description>
@@ -7680,10 +7680,6 @@
 		<description>Theatrhythm Dragon Quest (Japan) (DLC)</description>
 		<rom name="Theatrhythm Dragon Quest (Japan) (DLC).cia" size="74689024" crc="cf50e097" md5="32baf93bbc026ae898177490b8fe8c05" sha1="574271607d2da4357e054784b203f851a184e014"/>
 	</game>
-	<game name="Theatrhythm Final Fantasy (Japan) (DLC)">
-		<description>Theatrhythm Final Fantasy (Japan) (DLC)</description>
-		<rom name="Theatrhythm Final Fantasy (Japan) (DLC).cia" size="241255104" crc="c48b2354" md5="b00967d2821b85040af9608884e2aa7c" sha1="00f2833e2d5c7e68d8053b9b4b40ac24dd66596f"/>
-	</game>
 	<game name="Theatrhythm Final Fantasy (Europe) (DLC)">
 		<description>Theatrhythm Final Fantasy (Europe) (DLC)</description>
 		<rom name="Theatrhythm Final Fantasy (Europe) (DLC).cia" size="241230528" crc="a3076c8a" md5="62503f3084e4bdb6deda0bf74e155feb" sha1="3bcf623439d7e7056a07d3479e338b108b4abded"/>
@@ -7692,17 +7688,13 @@
 		<description>Theatrhythm Final Fantasy (USA) (DLC)</description>
 		<rom name="Theatrhythm Final Fantasy (USA) (DLC).cia" size="241230528" crc="830cf360" md5="aedb53d711e8cabce80ea32cf1fd20ed" sha1="5d1ede6f53057efe8962c0c788e82592d28035a2"/>
 	</game>
+	<game name="Theatrhythm Final Fantasy (Japan) (DLC)">
+		<description>Theatrhythm Final Fantasy (Japan) (DLC)</description>
+		<rom name="Theatrhythm Final Fantasy (Japan) (DLC).cia" size="241255104" crc="c48b2354" md5="b00967d2821b85040af9608884e2aa7c" sha1="00f2833e2d5c7e68d8053b9b4b40ac24dd66596f"/>
+	</game>
 	<game name="Theatrhythm Final Fantasy (Korea) (En) (DLC)">
 		<description>Theatrhythm Final Fantasy (Korea) (En) (DLC)</description>
 		<rom name="Theatrhythm Final Fantasy (Korea) (En) (DLC).cia" size="241230528" crc="08da1c9c" md5="ea2b5c20ae069643fe2dfd061b4ca76e" sha1="d9cf6406b5bedfeb9ffa903145a27d6cafedf0e9"/>
-	</game>
-	<game name="Theatrhythm Final Fantasy - Curtain Call (Japan) (DLC)">
-		<description>Theatrhythm Final Fantasy - Curtain Call (Japan) (DLC)</description>
-		<rom name="Theatrhythm Final Fantasy - Curtain Call (Japan) (DLC).cia" size="522405824" crc="06d64644" md5="2b9a33044bef26eff6e95f62e658a955" sha1="55852c9d1488c8d62c1383ef8d73c444a1888930"/>
-	</game>
-	<game name="Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.1, v1056) (Update)">
-		<description>Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.1, v1056) (Update)</description>
-		<rom name="Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.1, v1056) (Update).cia" size="2550016" crc="0eb0136e" md5="686700c65373e76d2b6f9d0741edf2f0" sha1="0c45ce78d6dd0676500f7bb138fb82bc4c49d7e7"/>
 	</game>
 	<game name="Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.2, v2096) (Update)">
 		<description>Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.2, v2096) (Update)</description>
@@ -7716,17 +7708,25 @@
 		<description>Theatrhythm Final Fantasy - Curtain Call (USA) (DLC)</description>
 		<rom name="Theatrhythm Final Fantasy - Curtain Call (USA) (DLC).cia" size="523110336" crc="d3ca5cc0" md5="586a97c9c8b62c12fb71ae30e353817a" sha1="cf872b3e82c8057954541d4dabdb8d4c8f8de687"/>
 	</game>
+	<game name="Theatrhythm Final Fantasy - Curtain Call (Japan) (DLC)">
+		<description>Theatrhythm Final Fantasy - Curtain Call (Japan) (DLC)</description>
+		<rom name="Theatrhythm Final Fantasy - Curtain Call (Japan) (DLC).cia" size="522405824" crc="06d64644" md5="2b9a33044bef26eff6e95f62e658a955" sha1="55852c9d1488c8d62c1383ef8d73c444a1888930"/>
+	</game>
+	<game name="Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.1, v1056) (Update)">
+		<description>Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.1, v1056) (Update)</description>
+		<rom name="Theatrhythm Final Fantasy - Curtain Call (Japan) (v1.1, v1056) (Update).cia" size="2550016" crc="0eb0136e" md5="686700c65373e76d2b6f9d0741edf2f0" sha1="0c45ce78d6dd0676500f7bb138fb82bc4c49d7e7"/>
+	</game>
 	<game name="Thriller (USA) (v16) (Embedded Update)">
 		<description>Thriller (USA) (v16) (Embedded Update)</description>
 		<rom name="Thriller (USA) (v16) (Embedded Update).cia" size="40704256" crc="329dd08f" md5="043eeab7470f9f043336915366110fd1" sha1="1127541078f43d92988d433924e08d36375ef7c5"/>
 	</game>
-	<game name="Time Avenger (Japan) (v1.1, v1040) (Update)">
-		<description>Time Avenger (Japan) (v1.1, v1040) (Update)</description>
-		<rom name="Time Avenger (Japan) (v1.1, v1040) (Update).cia" size="2676992" crc="ded5723e" md5="c8e99a78b5ceddfbeb040a3eddd4d506" sha1="fecb4d67631f16227c1f4f7f086add6d83f64b15"/>
-	</game>
 	<game name="Time Avenger (Japan) (DLC)">
 		<description>Time Avenger (Japan) (DLC)</description>
 		<rom name="Time Avenger (Japan) (DLC).cia" size="3910016" crc="63a7f6eb" md5="a415cb7ed6b152a155c3eb262194fb17" sha1="6eaea22d147aefc3b17ab168c724c091a20e71ab"/>
+	</game>
+	<game name="Time Avenger (Japan) (v1.1, v1040) (Update)">
+		<description>Time Avenger (Japan) (v1.1, v1040) (Update)</description>
+		<rom name="Time Avenger (Japan) (v1.1, v1040) (Update).cia" size="2676992" crc="ded5723e" md5="c8e99a78b5ceddfbeb040a3eddd4d506" sha1="fecb4d67631f16227c1f4f7f086add6d83f64b15"/>
 	</game>
 	<game name="Tiny Games - Knights &amp; Dragons (USA) (v16) (Embedded Update)">
 		<description>Tiny Games - Knights &amp; Dragons (USA) (v16) (Embedded Update)</description>
@@ -7772,13 +7772,13 @@
 		<description>Tobidasu PuriKura - KiraDeko Revolution (Japan) (v33) (Embedded Update)</description>
 		<rom name="Tobidasu PuriKura - KiraDeko Revolution (Japan) (v33) (Embedded Update).cia" size="105204032" crc="cd34310f" md5="87715e8ab05afd5bd4391e7a7709fc71" sha1="a3bee4ad7caefd43f0a58da536fb9ae14b9efa44"/>
 	</game>
-	<game name="Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v2048) (Embedded Update)">
-		<description>Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v2048) (Embedded Update)</description>
-		<rom name="Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v2048) (Embedded Update).cia" size="207067456" crc="0b525184" md5="0e87ae91ad514b6318ee99bdc3cad389" sha1="c8e363ba9250a6fb1eec3ef5c9d6a2c66e5c1c01"/>
-	</game>
 	<game name="Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v1024) (Update)">
 		<description>Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v1024) (Update)</description>
 		<rom name="Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v1024) (Update).cia" size="1988864" crc="363127dc" md5="8edfa47267a2420dd6ccf56453007f59" sha1="a85e1b1bec755f76c0163a7144babe841d9b3699"/>
+	</game>
+	<game name="Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v2048) (Embedded Update)">
+		<description>Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v2048) (Embedded Update)</description>
+		<rom name="Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan) (v1.1, v2048) (Embedded Update).cia" size="207067456" crc="0b525184" md5="0e87ae91ad514b6318ee99bdc3cad389" sha1="c8e363ba9250a6fb1eec3ef5c9d6a2c66e5c1c01"/>
 	</game>
 	<game name="Toki Tori 3D (Europe) (v1040) (Embedded Update)">
 		<description>Toki Tori 3D (Europe) (v1040) (Embedded Update)</description>
@@ -7792,13 +7792,13 @@
 		<description>Tokyo Crash Mobs (USA) (v1024) (Embedded Update)</description>
 		<rom name="Tokyo Crash Mobs (USA) (v1024) (Embedded Update).cia" size="171387200" crc="b7febe5b" md5="56fc5f40aa5909402ef51b195cda774d" sha1="5ac09f5f2bf09c0349558a422f61c9ce671bd91b"/>
 	</game>
-	<game name="Tomodachi Collection - Shin Seikatsu (Japan) (v1.1, v1072) (Update)">
-		<description>Tomodachi Collection - Shin Seikatsu (Japan) (v1.1, v1072) (Update)</description>
-		<rom name="Tomodachi Collection - Shin Seikatsu (Japan) (v1.1, v1072) (Update).cia" size="5159168" crc="df1adc26" md5="98b0c740484cb8a333e3de8003723c00" sha1="1adf49c556cda85e725e5a072c945239ea3facde"/>
-	</game>
 	<game name="Tomodachi Collection - Shin Seikatsu (Japan) (v1.2, v3152) (Update)">
 		<description>Tomodachi Collection - Shin Seikatsu (Japan) (v1.2, v3152) (Update)</description>
 		<rom name="Tomodachi Collection - Shin Seikatsu (Japan) (v1.2, v3152) (Update).cia" size="5146880" crc="db96c994" md5="6fc620b5e21bf4ff9b9a06abb942ba34" sha1="53dec6dffd38cd9ff3330aa75ce1e2162c44ba6f"/>
+	</game>
+	<game name="Tomodachi Collection - Shin Seikatsu (Japan) (v1.1, v1072) (Update)">
+		<description>Tomodachi Collection - Shin Seikatsu (Japan) (v1.1, v1072) (Update)</description>
+		<rom name="Tomodachi Collection - Shin Seikatsu (Japan) (v1.1, v1072) (Update).cia" size="5159168" crc="df1adc26" md5="98b0c740484cb8a333e3de8003723c00" sha1="1adf49c556cda85e725e5a072c945239ea3facde"/>
 	</game>
 	<game name="Tomodachi Life (USA) (v1.1, v1040) (Update)">
 		<description>Tomodachi Life (USA) (v1.1, v1040) (Update)</description>
@@ -8004,14 +8004,6 @@
 		<description>Yeolhyeolgyeongpa Kunio-Kun SP - Nantu Hyeopjugog (Korea) (v1.2, v1040) (Update)</description>
 		<rom name="Yeolhyeolgyeongpa Kunio-Kun SP - Nantu Hyeopjugog (Korea) (v1.2, v1040) (Update).cia" size="1394944" crc="702785f5" md5="ee8581a86d9d7cc9a1b2c49f1c1e6faf" sha1="2d0ac1209b04ba506b6f1606f0adfc32a692e210"/>
 	</game>
-	<game name="Yo-Kai Watch (USA) (v1.1, v1040) (Update)">
-		<description>Yo-Kai Watch (USA) (v1.1, v1040) (Update)</description>
-		<rom name="Yo-Kai Watch (USA) (v1.1, v1040) (Update).cia" size="32987456" crc="75fb1339" md5="0032649f3c90e88b13c04b798e663c84" sha1="c007730917fd82e0f60c5e22d1c7f1b96e533326"/>
-	</game>
-	<game name="Yo-Kai Watch (Australia) (v1.1, v1040) (Update)">
-		<description>Yo-Kai Watch (Australia) (v1.1, v1040) (Update)</description>
-		<rom name="Yo-Kai Watch (Australia) (v1.1, v1040) (Update).cia" size="15411520" crc="f8e54d64" md5="49722dae63487f9c9fdd3307add8202e" sha1="c4d784a4d901a03c2fbdf91a726da74380d12c26"/>
-	</game>
 	<game name="Yo-Kai Watch (Europe) (v1.1, v1040) (Update)">
 		<description>Yo-Kai Watch (Europe) (v1.1, v1040) (Update)</description>
 		<rom name="Yo-Kai Watch (Europe) (v1.1, v1040) (Update).cia" size="20539712" crc="b428185a" md5="7a323aee4d1cb8ab3b8fe115dd105795" sha1="4a495e27ef796cca2877b9a9a1879c920d5ec622"/>
@@ -8020,13 +8012,21 @@
 		<description>Yo-Kai Watch (USA) (v1.2, v2080) (Update)</description>
 		<rom name="Yo-Kai Watch (USA) (v1.2, v2080) (Update).cia" size="527866176" crc="37eea5a5" md5="89adb78b238b6fa8427e36822aa70b7d" sha1="cacd554cd657382c502a3a29f891063bfd81987b"/>
 	</game>
-	<game name="Yo-Kai Watch 2 (USA) (DLC)">
-		<description>Yo-Kai Watch 2 (USA) (DLC)</description>
-		<rom name="Yo-Kai Watch 2 (USA) (DLC).cia" size="125376" crc="db2fff8c" md5="593d1f6e7344735e5c35bdad20b0afd9" sha1="4552cd1f1624e5b1fb9f1a0fbe36925bf9fb182b"/>
+	<game name="Yo-Kai Watch (USA) (v1.1, v1040) (Update)">
+		<description>Yo-Kai Watch (USA) (v1.1, v1040) (Update)</description>
+		<rom name="Yo-Kai Watch (USA) (v1.1, v1040) (Update).cia" size="32987456" crc="75fb1339" md5="0032649f3c90e88b13c04b798e663c84" sha1="c007730917fd82e0f60c5e22d1c7f1b96e533326"/>
+	</game>
+	<game name="Yo-Kai Watch (Australia) (v1.1, v1040) (Update)">
+		<description>Yo-Kai Watch (Australia) (v1.1, v1040) (Update)</description>
+		<rom name="Yo-Kai Watch (Australia) (v1.1, v1040) (Update).cia" size="15411520" crc="f8e54d64" md5="49722dae63487f9c9fdd3307add8202e" sha1="c4d784a4d901a03c2fbdf91a726da74380d12c26"/>
 	</game>
 	<game name="Yo-Kai Watch 2 (Europe) (DLC)">
 		<description>Yo-Kai Watch 2 (Europe) (DLC)</description>
 		<rom name="Yo-Kai Watch 2 (Europe) (DLC).cia" size="129472" crc="9edd5d6c" md5="c0fc933bfcef1a2af44c2585b888f2bf" sha1="31f337078472622fd7dbad2d51142ea19d8402d8"/>
+	</game>
+	<game name="Yo-Kai Watch 2 (USA) (DLC)">
+		<description>Yo-Kai Watch 2 (USA) (DLC)</description>
+		<rom name="Yo-Kai Watch 2 (USA) (DLC).cia" size="125376" crc="db2fff8c" md5="593d1f6e7344735e5c35bdad20b0afd9" sha1="4552cd1f1624e5b1fb9f1a0fbe36925bf9fb182b"/>
 	</game>
 	<game name="Yo-Kai Watch 2 (Korea) (DLC)">
 		<description>Yo-Kai Watch 2 (Korea) (DLC)</description>
@@ -8040,6 +8040,14 @@
 		<description>Yo-Kai Watch 2 - Bonga (Korea) (v2.0, v1040) (Update)</description>
 		<rom name="Yo-Kai Watch 2 - Bonga (Korea) (v2.0, v1040) (Update).cia" size="311454016" crc="bab9c6b5" md5="b3272cc0f30d0a86a17406c2a95325c2" sha1="fba102f7f893558f85d1a4dd5e78a133c8aeaa95"/>
 	</game>
+	<game name="Yo-Kai Watch 2 - Bony Spirits (USA) (v2.0, v2128) (Update)">
+		<description>Yo-Kai Watch 2 - Bony Spirits (USA) (v2.0, v2128) (Update)</description>
+		<rom name="Yo-Kai Watch 2 - Bony Spirits (USA) (v2.0, v2128) (Update).cia" size="801855808" crc="9c1bf9b3" md5="06bee2fe36614a84915c5e875eb59686" sha1="185cd739b10fa32c861cb256d182c3ef2d957b4b"/>
+	</game>
+	<game name="Yo-Kai Watch 2 - Bony Spirits (Europe) (v2.0, v3104) (Update)">
+		<description>Yo-Kai Watch 2 - Bony Spirits (Europe) (v2.0, v3104) (Update)</description>
+		<rom name="Yo-Kai Watch 2 - Bony Spirits (Europe) (v2.0, v3104) (Update).cia" size="597399872" crc="14313dad" md5="203f02b0fd6cc5c6b335c35656f183f6" sha1="d6d7fd0f86b83ad8874473fb027a2627ca19d9e8"/>
+	</game>
 	<game name="Yo-Kai Watch 2 - Bony Spirits (Europe) (v1.1, v1040) (Update)">
 		<description>Yo-Kai Watch 2 - Bony Spirits (Europe) (v1.1, v1040) (Update)</description>
 		<rom name="Yo-Kai Watch 2 - Bony Spirits (Europe) (v1.1, v1040) (Update).cia" size="28846400" crc="bec5bd78" md5="3ab7f261a8e6a5c9761f86ea8202fdd1" sha1="f3edf322f805ce2e06b8777404596447676098c5"/>
@@ -8051,14 +8059,6 @@
 	<game name="Yo-Kai Watch 2 - Bony Spirits (Australia) (v2.0, v1056) (Update)">
 		<description>Yo-Kai Watch 2 - Bony Spirits (Australia) (v2.0, v1056) (Update)</description>
 		<rom name="Yo-Kai Watch 2 - Bony Spirits (Australia) (v2.0, v1056) (Update).cia" size="280226112" crc="dfca4154" md5="088d4c8da22c7bddd7820426f42119d5" sha1="00bafed85a37a45d30bca16b659e4cc26bbb8a19"/>
-	</game>
-	<game name="Yo-Kai Watch 2 - Bony Spirits (USA) (v2.0, v2128) (Update)">
-		<description>Yo-Kai Watch 2 - Bony Spirits (USA) (v2.0, v2128) (Update)</description>
-		<rom name="Yo-Kai Watch 2 - Bony Spirits (USA) (v2.0, v2128) (Update).cia" size="801855808" crc="9c1bf9b3" md5="06bee2fe36614a84915c5e875eb59686" sha1="185cd739b10fa32c861cb256d182c3ef2d957b4b"/>
-	</game>
-	<game name="Yo-Kai Watch 2 - Bony Spirits (Europe) (v2.0, v3104) (Update)">
-		<description>Yo-Kai Watch 2 - Bony Spirits (Europe) (v2.0, v3104) (Update)</description>
-		<rom name="Yo-Kai Watch 2 - Bony Spirits (Europe) (v2.0, v3104) (Update).cia" size="597399872" crc="14313dad" md5="203f02b0fd6cc5c6b335c35656f183f6" sha1="d6d7fd0f86b83ad8874473fb027a2627ca19d9e8"/>
 	</game>
 	<game name="Yo-Kai Watch 2 - Fleshy Souls (USA) (v2.0, v2128) (Update)">
 		<description>Yo-Kai Watch 2 - Fleshy Souls (USA) (v2.0, v2128) (Update)</description>
@@ -8128,13 +8128,13 @@
 		<description>Yo-Kai Watch 3 (Germany) (v1.1, v1056) (Update)</description>
 		<rom name="Yo-Kai Watch 3 (Germany) (v1.1, v1056) (Update).cia" size="12405056" crc="9a76500a" md5="1a54a210abe9eb3b89a965c26fbfc7d7" sha1="d018a31355313c4a90ce006ca478ef5f91d7f471"/>
 	</game>
-	<game name="Yo-Kai Watch 3 (France) (v1.1, v1056) (Update)">
-		<description>Yo-Kai Watch 3 (France) (v1.1, v1056) (Update)</description>
-		<rom name="Yo-Kai Watch 3 (France) (v1.1, v1056) (Update).cia" size="13019456" crc="5332453c" md5="fce9a0a28327b0524afeb3896ec413ef" sha1="ca634c0f7afccec572960304346325bd89221217"/>
-	</game>
 	<game name="Yo-Kai Watch 3 (Europe, Australia) (v1.1, v1040) (Update)">
 		<description>Yo-Kai Watch 3 (Europe, Australia) (v1.1, v1040) (Update)</description>
 		<rom name="Yo-Kai Watch 3 (Europe, Australia) (v1.1, v1040) (Update).cia" size="12900672" crc="928e744d" md5="b370369febb80582b562f28fbd75b8f1" sha1="dc75cd39b3e61baeae762e1c704ee2fa91e477a2"/>
+	</game>
+	<game name="Yo-Kai Watch 3 (France) (v1.1, v1056) (Update)">
+		<description>Yo-Kai Watch 3 (France) (v1.1, v1056) (Update)</description>
+		<rom name="Yo-Kai Watch 3 (France) (v1.1, v1056) (Update).cia" size="13019456" crc="5332453c" md5="fce9a0a28327b0524afeb3896ec413ef" sha1="ca634c0f7afccec572960304346325bd89221217"/>
 	</game>
 	<game name="Yo-Kai Watch 3 (Italy) (v1.1, v1056) (Update)">
 		<description>Yo-Kai Watch 3 (Italy) (v1.1, v1056) (Update)</description>
@@ -8152,10 +8152,6 @@
 		<description>Yo-Kai Watch Blasters (USA) (En,Fr,Es) (DLC)</description>
 		<rom name="Yo-Kai Watch Blasters (USA) (En,Fr,Es) (DLC).cia" size="96640" crc="ded1b25c" md5="c2e612889034f8014eeedf370f3e7fea" sha1="8367096ead7942f68a6f3bd265c35d74d8d6b50b"/>
 	</game>
-	<game name="Yo-Kai Watch Blasters - Red Cat Corps (Europe, Australia) (En,Fr,De,Es,It) (v2.3, v1056) (Update)">
-		<description>Yo-Kai Watch Blasters - Red Cat Corps (Europe, Australia) (En,Fr,De,Es,It) (v2.3, v1056) (Update)</description>
-		<rom name="Yo-Kai Watch Blasters - Red Cat Corps (Europe, Australia) (En,Fr,De,Es,It) (v2.3, v1056) (Update).cia" size="554568000" crc="af1b2e8a" md5="1a41e84500ac8ce8b3e048df0e174ae0" sha1="5b195ebc993735c26ba9a037a9133ae976e37722"/>
-	</game>
 	<game name="Yo-Kai Watch Blasters - Red Cat Corps (USA) (En,Fr,Es) (v2.3, v1072) (Update)">
 		<description>Yo-Kai Watch Blasters - Red Cat Corps (USA) (En,Fr,Es) (v2.3, v1072) (Update)</description>
 		<rom name="Yo-Kai Watch Blasters - Red Cat Corps (USA) (En,Fr,Es) (v2.3, v1072) (Update).cia" size="384035136" crc="6bf22d58" md5="0d1437d54dcb49b9c7e512aa68d86247" sha1="da36c0122f40a5bfce2adc75e85d6262a0cd29b8"/>
@@ -8167,6 +8163,10 @@
 	<game name="Yo-Kai Watch Blasters - Red Cat Corps (USA) (En,Fr,Es) (v2.4, v2112) (Update)">
 		<description>Yo-Kai Watch Blasters - Red Cat Corps (USA) (En,Fr,Es) (v2.4, v2112) (Update)</description>
 		<rom name="Yo-Kai Watch Blasters - Red Cat Corps (USA) (En,Fr,Es) (v2.4, v2112) (Update).cia" size="386079040" crc="cdb849a6" md5="88646d20fcfc0f8ab4d30271a486ded4" sha1="c06844ce6e771e93d2391454c9676e84b3542255"/>
+	</game>
+	<game name="Yo-Kai Watch Blasters - Red Cat Corps (Europe, Australia) (En,Fr,De,Es,It) (v2.3, v1056) (Update)">
+		<description>Yo-Kai Watch Blasters - Red Cat Corps (Europe, Australia) (En,Fr,De,Es,It) (v2.3, v1056) (Update)</description>
+		<rom name="Yo-Kai Watch Blasters - Red Cat Corps (Europe, Australia) (En,Fr,De,Es,It) (v2.3, v1056) (Update).cia" size="554568000" crc="af1b2e8a" md5="1a41e84500ac8ce8b3e048df0e174ae0" sha1="5b195ebc993735c26ba9a037a9133ae976e37722"/>
 	</game>
 	<game name="Yo-Kai Watch Blasters - White Dog Squad (USA) (En,Fr,Es) (v2.3, v1072) (Update)">
 		<description>Yo-Kai Watch Blasters - White Dog Squad (USA) (En,Fr,Es) (v2.3, v1072) (Update)</description>
@@ -8196,10 +8196,6 @@
 		<description>Yoru no Majin to Ikusa no Kuni - Samayoeru Vampire (Japan) (v1024) (Embedded Update)</description>
 		<rom name="Yoru no Majin to Ikusa no Kuni - Samayoeru Vampire (Japan) (v1024) (Embedded Update).cia" size="37943616" crc="613c9bef" md5="ab9c36c8eecbc48181bca582e89e0c75" sha1="9e8889f7c3449cb866b360c77f8bcb974be9f1a7"/>
 	</game>
-	<game name="Youkai Sangokushi (Japan) (v1.1, v1056) (Update)">
-		<description>Youkai Sangokushi (Japan) (v1.1, v1056) (Update)</description>
-		<rom name="Youkai Sangokushi (Japan) (v1.1, v1056) (Update).cia" size="3569920" crc="04332d64" md5="991a888eef8ab478fa1f5a4be9096f77" sha1="eda61691285949272b719787033c93517f99b8b8"/>
-	</game>
 	<game name="Youkai Sangokushi (Japan) (v1.2, v2096) (Update)">
 		<description>Youkai Sangokushi (Japan) (v1.2, v2096) (Update)</description>
 		<rom name="Youkai Sangokushi (Japan) (v1.2, v2096) (Update).cia" size="3569920" crc="f2550401" md5="5155334c160783baf79cba1e547603ed" sha1="b579be99e11ff7aacdc8cebc9921d71ea44659f9"/>
@@ -8207,6 +8203,10 @@
 	<game name="Youkai Sangokushi (Japan) (DLC)">
 		<description>Youkai Sangokushi (Japan) (DLC)</description>
 		<rom name="Youkai Sangokushi (Japan) (DLC).cia" size="72000" crc="30f641d1" md5="001c36c781f7c33c6eccb3dff3c17888" sha1="7cb6d07ecdd636c3ccdd1461b4cb40fee72fb41c"/>
+	</game>
+	<game name="Youkai Sangokushi (Japan) (v1.1, v1056) (Update)">
+		<description>Youkai Sangokushi (Japan) (v1.1, v1056) (Update)</description>
+		<rom name="Youkai Sangokushi (Japan) (v1.1, v1056) (Update).cia" size="3569920" crc="04332d64" md5="991a888eef8ab478fa1f5a4be9096f77" sha1="eda61691285949272b719787033c93517f99b8b8"/>
 	</game>
 	<game name="Youkai Watch (Japan) (v1.2, v2128) (Update)">
 		<description>Youkai Watch (Japan) (v1.2, v2128) (Update)</description>
@@ -8219,6 +8219,10 @@
 	<game name="Youkai Watch 2 (Japan) (DLC)">
 		<description>Youkai Watch 2 (Japan) (DLC)</description>
 		<rom name="Youkai Watch 2 (Japan) (DLC).cia" size="145856" crc="a7b97629" md5="7b9cfb57309cea476aa276eb3ea5c66f" sha1="396bd04ac6584b258bed1d2f1d0081851b280ccb"/>
+	</game>
+	<game name="Youkai Watch 2 - Ganso (Japan) (v2.1, v8272) (Update)">
+		<description>Youkai Watch 2 - Ganso (Japan) (v2.1, v8272) (Update)</description>
+		<rom name="Youkai Watch 2 - Ganso (Japan) (v2.1, v8272) (Update).cia" size="133679424" crc="22449f90" md5="893f71dce8787d7d8c1912b387fc3cab" sha1="5aa6f35badbda278470b3af6b0acf56499c7ffc5"/>
 	</game>
 	<game name="Youkai Watch 2 - Ganso (Japan) (v1.1, v1104) (Update)">
 		<description>Youkai Watch 2 - Ganso (Japan) (v1.1, v1104) (Update)</description>
@@ -8236,17 +8240,9 @@
 		<description>Youkai Watch 2 - Ganso (Japan) (v2.0, v7232) (Update)</description>
 		<rom name="Youkai Watch 2 - Ganso (Japan) (v2.0, v7232) (Update).cia" size="133572928" crc="ff2662d5" md5="2f47081d9b1a5889f2faa93a427e73dd" sha1="0a8fc8f3c35163dd4fa6c97604f504efbab0c62e"/>
 	</game>
-	<game name="Youkai Watch 2 - Ganso (Japan) (v2.1, v8272) (Update)">
-		<description>Youkai Watch 2 - Ganso (Japan) (v2.1, v8272) (Update)</description>
-		<rom name="Youkai Watch 2 - Ganso (Japan) (v2.1, v8272) (Update).cia" size="133679424" crc="22449f90" md5="893f71dce8787d7d8c1912b387fc3cab" sha1="5aa6f35badbda278470b3af6b0acf56499c7ffc5"/>
-	</game>
 	<game name="Youkai Watch 2 - Ganso (Japan) (v1.3, v6144) (Embedded Update) [b]">
 		<description>Youkai Watch 2 - Ganso (Japan) (v1.3, v6144) (Embedded Update) [b]</description>
 		<rom name="Youkai Watch 2 - Ganso (Japan) (v1.3, v6144) (Embedded Update) [b].cia" size="1950435648" crc="9275b556" md5="b103d56222c189606a59ef7f2e948d28" sha1="dc4479d6e57b867b1299356e0add41da3334785b" status="baddump"/>
-	</game>
-	<game name="Youkai Watch 2 - Honke (Japan) (v1.3, v6144) (Embedded Update) [b]">
-		<description>Youkai Watch 2 - Honke (Japan) (v1.3, v6144) (Embedded Update) [b]</description>
-		<rom name="Youkai Watch 2 - Honke (Japan) (v1.3, v6144) (Embedded Update) [b].cia" size="1951590720" crc="afb0d468" md5="dea09b9720c035b5c0d50651e872bd8d" sha1="b7db0f8a79ff3cd1b654a434b8726806284c27b1" status="baddump"/>
 	</game>
 	<game name="Youkai Watch 2 - Honke (Japan) (v1.1, v1104) (Update)">
 		<description>Youkai Watch 2 - Honke (Japan) (v1.1, v1104) (Update)</description>
@@ -8268,6 +8264,14 @@
 		<description>Youkai Watch 2 - Honke (Japan) (v2.1, v8272) (Update)</description>
 		<rom name="Youkai Watch 2 - Honke (Japan) (v2.1, v8272) (Update).cia" size="133679424" crc="2777e649" md5="db2d31993c113bd8d7c1d6951c96e296" sha1="2e2b53a170b529ad4dd607b0a60a50b18b7aa2c3"/>
 	</game>
+	<game name="Youkai Watch 2 - Honke (Japan) (v1.3, v6144) (Embedded Update) [b]">
+		<description>Youkai Watch 2 - Honke (Japan) (v1.3, v6144) (Embedded Update) [b]</description>
+		<rom name="Youkai Watch 2 - Honke (Japan) (v1.3, v6144) (Embedded Update) [b].cia" size="1951590720" crc="afb0d468" md5="dea09b9720c035b5c0d50651e872bd8d" sha1="b7db0f8a79ff3cd1b654a434b8726806284c27b1" status="baddump"/>
+	</game>
+	<game name="Youkai Watch 2 - Shinuchi (Japan) (v1.2, v3136) (Update)">
+		<description>Youkai Watch 2 - Shinuchi (Japan) (v1.2, v3136) (Update)</description>
+		<rom name="Youkai Watch 2 - Shinuchi (Japan) (v1.2, v3136) (Update).cia" size="8755520" crc="458127a0" md5="3126ea8f317310abf67fb899fd75a8aa" sha1="271f7b0a897b6ba73a390bc2057ab74ad1a86f07"/>
+	</game>
 	<game name="Youkai Watch 2 - Shinuchi (Japan) (v1.1, v1056) (Update)">
 		<description>Youkai Watch 2 - Shinuchi (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Youkai Watch 2 - Shinuchi (Japan) (v1.1, v1056) (Update).cia" size="8128832" crc="ea6f8d5f" md5="9cf829c38fea53db4acacc43560a89ec" sha1="a2f3f5bbdcb236ed7009d6f708226a561e8ec0ba"/>
@@ -8275,10 +8279,6 @@
 	<game name="Youkai Watch 2 - Shinuchi (Japan) (v1.2, v4096) (Embedded Update) [b]">
 		<description>Youkai Watch 2 - Shinuchi (Japan) (v1.2, v4096) (Embedded Update) [b]</description>
 		<rom name="Youkai Watch 2 - Shinuchi (Japan) (v1.2, v4096) (Embedded Update) [b].cia" size="1921128768" crc="1ebd43f8" md5="48d2544f3a149ea060416bb9b10afc11" sha1="1967e05bb26eb4e5ecdac22eb6c940dfab0fc6de" status="baddump"/>
-	</game>
-	<game name="Youkai Watch 2 - Shinuchi (Japan) (v1.2, v3136) (Update)">
-		<description>Youkai Watch 2 - Shinuchi (Japan) (v1.2, v3136) (Update)</description>
-		<rom name="Youkai Watch 2 - Shinuchi (Japan) (v1.2, v3136) (Update).cia" size="8755520" crc="458127a0" md5="3126ea8f317310abf67fb899fd75a8aa" sha1="271f7b0a897b6ba73a390bc2057ab74ad1a86f07"/>
 	</game>
 	<game name="Youkai Watch 3 (Japan) (DLC)">
 		<description>Youkai Watch 3 (Japan) (DLC)</description>
@@ -8303,6 +8303,10 @@
 	<game name="Youkai Watch 3 - Sukiyaki (Japan) (v3.0, v4208) (Update)">
 		<description>Youkai Watch 3 - Sukiyaki (Japan) (v3.0, v4208) (Update)</description>
 		<rom name="Youkai Watch 3 - Sukiyaki (Japan) (v3.0, v4208) (Update).cia" size="158955840" crc="07e76966" md5="f640bc1324400f72690433f9ce0973ce" sha1="99a902fc9d5a0b65e9dae7f791c2acb5e1f873f7"/>
+	</game>
+	<game name="Youkai Watch 3 - Sushi (Japan) (v4.0, v13616) (Update)">
+		<description>Youkai Watch 3 - Sushi (Japan) (v4.0, v13616) (Update)</description>
+		<rom name="Youkai Watch 3 - Sushi (Japan) (v4.0, v13616) (Update).cia" size="537889088" crc="fd27cbf3" md5="e687e1ba2a7068bd0e1c415501f1ae35" sha1="32d87d9f4e764bd835d4041115b504fbcaccce08"/>
 	</game>
 	<game name="Youkai Watch 3 - Sushi (Japan) (v1.1, v3168) (Update)">
 		<description>Youkai Watch 3 - Sushi (Japan) (v1.1, v3168) (Update)</description>
@@ -8339,10 +8343,6 @@
 	<game name="Youkai Watch 3 - Sushi (Japan) (v3.0, v12576) (Update)">
 		<description>Youkai Watch 3 - Sushi (Japan) (v3.0, v12576) (Update)</description>
 		<rom name="Youkai Watch 3 - Sushi (Japan) (v3.0, v12576) (Update).cia" size="501909824" crc="ee3d6272" md5="02aaa4f297926436b099898e58ef4a74" sha1="f724e11a1ff98c6e95761c47d930b58f8cc26a4f"/>
-	</game>
-	<game name="Youkai Watch 3 - Sushi (Japan) (v4.0, v13616) (Update)">
-		<description>Youkai Watch 3 - Sushi (Japan) (v4.0, v13616) (Update)</description>
-		<rom name="Youkai Watch 3 - Sushi (Japan) (v4.0, v13616) (Update).cia" size="537889088" crc="fd27cbf3" md5="e687e1ba2a7068bd0e1c415501f1ae35" sha1="32d87d9f4e764bd835d4041115b504fbcaccce08"/>
 	</game>
 	<game name="Youkai Watch 3 - Tempura (Japan) (v4.0, v13616) (Update)">
 		<description>Youkai Watch 3 - Tempura (Japan) (v4.0, v13616) (Update)</description>
@@ -8388,6 +8388,10 @@
 		<description>Youkai Watch Busters (Japan) (DLC)</description>
 		<rom name="Youkai Watch Busters (Japan) (DLC).cia" size="96640" crc="4721fa73" md5="2d12efa53a4c8555dde8945d71f6b5ca" sha1="e16edf5b21b9d9dbd1da32489dc5ab10cce8c8a1"/>
 	</game>
+	<game name="Youkai Watch Busters - Akanekodan (Japan) (v2.3, v7360) (Update)">
+		<description>Youkai Watch Busters - Akanekodan (Japan) (v2.3, v7360) (Update)</description>
+		<rom name="Youkai Watch Busters - Akanekodan (Japan) (v2.3, v7360) (Update).cia" size="218011968" crc="7b604de4" md5="6ee4f59ba7bfb30460380e88528ce2c3" sha1="537f4dddaa61adcd8b3028e64e12f36ac5dbb098"/>
+	</game>
 	<game name="Youkai Watch Busters - Akanekodan (Japan) (v1.1, v1088) (Update)">
 		<description>Youkai Watch Busters - Akanekodan (Japan) (v1.1, v1088) (Update)</description>
 		<rom name="Youkai Watch Busters - Akanekodan (Japan) (v1.1, v1088) (Update).cia" size="5777728" crc="bfa03b4c" md5="d0952142d5eb4bdef000381911798661" sha1="ab0c33b4c17ad0eaf81f3eac8ea3c974132fadc8"/>
@@ -8407,10 +8411,6 @@
 	<game name="Youkai Watch Busters - Akanekodan (Japan) (v2.2, v6320) (Update)">
 		<description>Youkai Watch Busters - Akanekodan (Japan) (v2.2, v6320) (Update)</description>
 		<rom name="Youkai Watch Busters - Akanekodan (Japan) (v2.2, v6320) (Update).cia" size="217893184" crc="3d041330" md5="892946448797fbb09974c66f61792dd8" sha1="86ef235ab7086509d1c859a461ad6cb84b14c6b3"/>
-	</game>
-	<game name="Youkai Watch Busters - Akanekodan (Japan) (v2.3, v7360) (Update)">
-		<description>Youkai Watch Busters - Akanekodan (Japan) (v2.3, v7360) (Update)</description>
-		<rom name="Youkai Watch Busters - Akanekodan (Japan) (v2.3, v7360) (Update).cia" size="218011968" crc="7b604de4" md5="6ee4f59ba7bfb30460380e88528ce2c3" sha1="537f4dddaa61adcd8b3028e64e12f36ac5dbb098"/>
 	</game>
 	<game name="Youkai Watch Busters - Shiroinutai (Japan) (v1.1, v1088) (Update)">
 		<description>Youkai Watch Busters - Shiroinutai (Japan) (v1.1, v1088) (Update)</description>
@@ -8464,6 +8464,14 @@
 		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Magnum (Japan) (v1.4, v5280) (Update)</description>
 		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Magnum (Japan) (v1.4, v5280) (Update).cia" size="84109632" crc="c9a73ee8" md5="df408195d9604de825ffc974d0ad2862" sha1="1381151648360c5b6b99312f51190921f3d7499f"/>
 	</game>
+	<game name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.5, v6272) (Update)">
+		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.5, v6272) (Update)</description>
+		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.5, v6272) (Update).cia" size="84277568" crc="c2a68a7d" md5="a594a6076d37f209b86f841d6d4d9bc3" sha1="86a3cf6ec9853db8b82ca1d26ebacd209a703a9f"/>
+	</game>
+	<game name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.2, v3136) (Update)">
+		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.2, v3136) (Update)</description>
+		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.2, v3136) (Update).cia" size="54913344" crc="51532b4d" md5="ea2a754d68d6854c8f6792d3bc59a7ff" sha1="fa44fcb0927e129b6050a8ab667f32d1b4071d8b"/>
+	</game>
 	<game name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.1, v1056) (Update)">
 		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.1, v1056) (Update)</description>
 		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.1, v1056) (Update).cia" size="44374336" crc="ebdac088" md5="31175ae480535f5eb7444f404411db5e" sha1="81644cf729998b54092f546a4e93ee5f99a7e79a"/>
@@ -8475,14 +8483,6 @@
 	<game name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.4, v5232) (Update)">
 		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.4, v5232) (Update)</description>
 		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.4, v5232) (Update).cia" size="84113728" crc="dd6d6787" md5="80f870cc78ec3cd316895e1a3fb93c87" sha1="39c6c9ddfb1357ea75321e911d03c73cc2bd6021"/>
-	</game>
-	<game name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.5, v6272) (Update)">
-		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.5, v6272) (Update)</description>
-		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.5, v6272) (Update).cia" size="84277568" crc="c2a68a7d" md5="a594a6076d37f209b86f841d6d4d9bc3" sha1="86a3cf6ec9853db8b82ca1d26ebacd209a703a9f"/>
-	</game>
-	<game name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.2, v3136) (Update)">
-		<description>Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.2, v3136) (Update)</description>
-		<rom name="Youkai Watch Busters 2 - Hihou Densetsu Banbarayaa - Sword (Japan) (v1.2, v3136) (Update).cia" size="54913344" crc="51532b4d" md5="ea2a754d68d6854c8f6792d3bc59a7ff" sha1="fa44fcb0927e129b6050a8ab667f32d1b4071d8b"/>
 	</game>
 	<game name="YouTube (Europe) (v1040) (Embedded Update)">
 		<description>YouTube (Europe) (v1040) (Embedded Update)</description>
@@ -8548,21 +8548,13 @@
 		<description>Zelda Jeonseol - Hailal-ui Jeonseoldeul (Korea) (v1.6.0, v5200) (Update)</description>
 		<rom name="Zelda Jeonseol - Hailal-ui Jeonseoldeul (Korea) (v1.6.0, v5200) (Update).cia" size="201111872" crc="5cf34e51" md5="69f3992b8e25a017d78da94de03025d0" sha1="84a01e946d449ffaf52cd3f5fbc4e7e14854639a"/>
 	</game>
-	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.4.0, v4192) (Update)">
-		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.4.0, v4192) (Update)</description>
-		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.4.0, v4192) (Update).cia" size="118552896" crc="ae809dde" md5="b2b640059de8445dcd28c8cdbc94fa8e" sha1="f0368dea8fe61378d78825550ee50fee15a3296a"/>
-	</game>
-	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.3.0, v3152) (Update)">
-		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.3.0, v3152) (Update)</description>
-		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.3.0, v3152) (Update).cia" size="73128256" crc="25e42b0c" md5="cd1a895185c3f1fb9c64763337fb727c" sha1="0acb761d6605904a884b484924aafdc0f42d146c"/>
-	</game>
-	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.5.0, v5232) (Update)">
-		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.5.0, v5232) (Update)</description>
-		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.5.0, v5232) (Update).cia" size="159488320" crc="068f1765" md5="1c7a7f589096c22b174736471cab8608" sha1="ba49047bb26651dbea2ddc841f306df05a702685"/>
-	</game>
 	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.6.0, v6272) (Update)">
 		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.6.0, v6272) (Update)</description>
 		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.6.0, v6272) (Update).cia" size="199661888" crc="1801be7a" md5="2ae02c5a39e7d99116e27797ca926014" sha1="52f65c8d2b6a16251f4af6a1b396e692847e9280"/>
+	</game>
+	<game name="Zelda Musou - Hyrule All-Stars (Japan) (DLC)">
+		<description>Zelda Musou - Hyrule All-Stars (Japan) (DLC)</description>
+		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (DLC).cia" size="671296" crc="03ce2020" md5="51700774b2f624c3dbbf3c2cadaba398" sha1="dbfd7f43182ecfaf291ef6a7aadaa07247de8153"/>
 	</game>
 	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.1.0, v1072) (Update)">
 		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.1.0, v1072) (Update)</description>
@@ -8572,9 +8564,17 @@
 		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.2.0, v2112) (Update)</description>
 		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.2.0, v2112) (Update).cia" size="26065216" crc="b4467351" md5="b0c4d43b535e16fae665164b0c2a4629" sha1="922c76fcecade4122ff351d9126de6a8d9ffe002"/>
 	</game>
-	<game name="Zelda Musou - Hyrule All-Stars (Japan) (DLC)">
-		<description>Zelda Musou - Hyrule All-Stars (Japan) (DLC)</description>
-		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (DLC).cia" size="671296" crc="03ce2020" md5="51700774b2f624c3dbbf3c2cadaba398" sha1="dbfd7f43182ecfaf291ef6a7aadaa07247de8153"/>
+	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.3.0, v3152) (Update)">
+		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.3.0, v3152) (Update)</description>
+		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.3.0, v3152) (Update).cia" size="73128256" crc="25e42b0c" md5="cd1a895185c3f1fb9c64763337fb727c" sha1="0acb761d6605904a884b484924aafdc0f42d146c"/>
+	</game>
+	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.4.0, v4192) (Update)">
+		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.4.0, v4192) (Update)</description>
+		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.4.0, v4192) (Update).cia" size="118552896" crc="ae809dde" md5="b2b640059de8445dcd28c8cdbc94fa8e" sha1="f0368dea8fe61378d78825550ee50fee15a3296a"/>
+	</game>
+	<game name="Zelda Musou - Hyrule All-Stars (Japan) (v1.5.0, v5232) (Update)">
+		<description>Zelda Musou - Hyrule All-Stars (Japan) (v1.5.0, v5232) (Update)</description>
+		<rom name="Zelda Musou - Hyrule All-Stars (Japan) (v1.5.0, v5232) (Update).cia" size="159488320" crc="068f1765" md5="1c7a7f589096c22b174736471cab8608" sha1="ba49047bb26651dbea2ddc841f306df05a702685"/>
 	</game>
 	<game name="Zelda no Densetsu - Mujura no Kamen 3D (Japan) (v1.1, v1040) (Update)">
 		<description>Zelda no Densetsu - Mujura no Kamen 3D (Japan) (v1.1, v1040) (Update)</description>

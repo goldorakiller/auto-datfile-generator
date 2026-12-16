@@ -9,8 +9,8 @@
 		<date>20260903-044143</date>
 		<author>Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, nnssxx, omonim2007, Psychofox11, psykopat, rarenight, relax, smesgr, SonGoku</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] Atari 7800 (Europe)">
 		<description>[BIOS] Atari 7800 (Europe)</description>
@@ -734,6 +734,14 @@
 		<description>Pac-Man 320 (World) (v1.05) (PAL) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man 320 (World) (v1.05) (PAL) (Aftermarket) (Unl).bin" size="32768" crc="1c0dbc7c" md5="180121ecb4aabc7daa945b355e15c254" sha1="8de5e06d8eaf7c92c7e66140906bb645a5aa2b3a"/>
 	</game>
+	<game name="Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl)">
+		<description>Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl)</description>
+		<rom name="Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl).bin" size="32768" crc="0542bff8" md5="290dbb0fa08f4750a5934bbdc27dc5bc" sha1="f44feb600b9b8f705a17aa10ae820334c6aa4b88"/>
+	</game>
+	<game name="Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl)">
+		<description>Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl)</description>
+		<rom name="Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl).bin" size="32768" crc="20a0873c" md5="d622c9de8a823ba1c079510cef6ed817" sha1="b9672ada1d272b738eb8b6fe91db682e9485c62c"/>
+	</game>
 	<game name="Pac-Man Collection - Remastered Edition (World) (NTSC) (TIA) (Aftermarket) (Unl)">
 		<description>Pac-Man Collection - Remastered Edition (World) (NTSC) (TIA) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man Collection - Remastered Edition (World) (NTSC) (TIA) (Aftermarket) (Unl).bin" size="49152" crc="a3ac92b3" md5="200ef9c7b36afd3b1b6ce32065a259bb" sha1="74d8964631b95084f5f09921705ee88fdf0862b4"/>
@@ -749,6 +757,10 @@
 	<game name="Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey) (Aftermarket) (Unl)" cloneof="Pac-Man Collection - Ultimate Edition (World) (NTSC) (Pokey) (Aftermarket) (Unl)">
 		<description>Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey) (Aftermarket) (Unl).bin" size="32768" crc="0d71db9a" md5="41c6dcd63db9c90795903c362a09c5d8" sha1="692774c60ff42029efef733213e2e33f491cae6a"/>
+	</game>
+	<game name="Pac-Man Collection - 40th Anniversary Edition (World) (Digital) (Aftermarket) (Unl)">
+		<description>Pac-Man Collection - 40th Anniversary Edition (World) (Digital) (Aftermarket) (Unl)</description>
+		<rom name="Pac-Man Collection - 40th Anniversary Edition (World) (Digital) (Aftermarket) (Unl).bin" size="131072" crc="8fe553a1" md5="39dc7f6f39f9b3e341a5ffea76e71fb1" sha1="1255af0369ac40718c742b9e416f3b5e3363439a"/>
 	</game>
 	<game name="Pac-Man Plus 320 (World) (NTSC) (Aftermarket) (Unl)">
 		<description>Pac-Man Plus 320 (World) (NTSC) (Aftermarket) (Unl)</description>
@@ -807,6 +819,10 @@
 	<game name="Pole Position II (USA) (Beta)" cloneof="Pole Position II (Europe)">
 		<description>Pole Position II (USA) (Beta)</description>
 		<rom name="Pole Position II (USA) (Beta).bin" size="32768" crc="fd40b838" md5="dab84748d29d3854bca3675a8937988b" sha1="e65e2bbf62f902c4dee3f2e95ec5a222d151beb4"/>
+	</game>
+	<game name="Popeye (World) (v2.40) (Demo) (Aftermarket) (Unl)">
+		<description>Popeye (World) (v2.40) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Popeye (World) (v2.40) (Demo) (Aftermarket) (Unl).bin" size="147456" crc="269bb296" md5="61e6a16889b62216116eea136269a4c0" sha1="b176e6183d9b982c38ecff717b1afd7142e14a31"/>
 	</game>
 	<game name="Rampage (USA)">
 		<description>Rampage (USA)</description>

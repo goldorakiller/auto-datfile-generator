@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>200</id>
 		<name>Bally - Astrocade (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20220411-220423</date>
 		<author>MeguCocoa, xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] Bally Astrocade (USA)">
 		<description>[BIOS] Bally Astrocade (USA)</description>
@@ -25,13 +27,13 @@
 		<description>Amazing Maze ~ Tic-Tac-Toe (USA)</description>
 		<rom name="Amazing Maze ~ Tic-Tac-Toe (USA).bin" size="2048" crc="cd57c485" md5="b748311138c62f384f493b7b41d48317" sha1="8c833f077830db847caad91a3f040ac7ddcd33f8"/>
 	</game>
-	<game name="Artillery Duel (USA) (Proto) (Alt)">
-		<description>Artillery Duel (USA) (Proto) (Alt)</description>
-		<rom name="Artillery Duel (USA) (Proto) (Alt).bin" size="2048" crc="2521a6ec" md5="37f34bad952c6dd1df2b031c4f242ef5" sha1="4b02162dd5503e08479929be36de5a6648410310"/>
-	</game>
 	<game name="Artillery Duel (USA) (Proto)">
 		<description>Artillery Duel (USA) (Proto)</description>
 		<rom name="Artillery Duel (USA) (Proto).bin" size="4096" crc="53f75720" md5="91d06647b9b3eaf7264e0af1783182c6" sha1="376027b2974aa73e523dc0c139f723168a379ece"/>
+	</game>
+	<game name="Artillery Duel (USA) (Proto) (Alt)">
+		<description>Artillery Duel (USA) (Proto) (Alt)</description>
+		<rom name="Artillery Duel (USA) (Proto) (Alt).bin" size="2048" crc="2521a6ec" md5="37f34bad952c6dd1df2b031c4f242ef5" sha1="4b02162dd5503e08479929be36de5a6648410310"/>
 	</game>
 	<game name="Astro Battle (USA)">
 		<description>Astro Battle (USA)</description>
@@ -89,13 +91,13 @@
 		<description>Cosmic Raider (USA)</description>
 		<rom name="Cosmic Raider (USA).bin" size="8192" crc="2a77b3fb" md5="9b431d6bc67c66ed432827d01cbb17f9" sha1="09ae145e3dbfd132f5130a0cbb508f4fbcf35bee"/>
 	</game>
-	<game name="Cosmic Raiders (USA) (Proto) (Alt)">
-		<description>Cosmic Raiders (USA) (Proto) (Alt)</description>
-		<rom name="Cosmic Raiders (USA) (Proto) (Alt).bin" size="8192" crc="37670f78" md5="21905809cece9cad0a5eb1eef6fbb69d" sha1="30044130dd3b41295351fa3905d53e26e52b3745"/>
-	</game>
 	<game name="Cosmic Raiders (USA) (Proto)">
 		<description>Cosmic Raiders (USA) (Proto)</description>
 		<rom name="Cosmic Raiders (USA) (Proto).bin" size="8192" crc="869b692e" md5="8169d1623698cd663851c68c933ada43" sha1="b71b81eeaf10b59efb1b51d88b1e758305d5f1e4"/>
+	</game>
+	<game name="Cosmic Raiders (USA) (Proto) (Alt)">
+		<description>Cosmic Raiders (USA) (Proto) (Alt)</description>
+		<rom name="Cosmic Raiders (USA) (Proto) (Alt).bin" size="8192" crc="37670f78" md5="21905809cece9cad0a5eb1eef6fbb69d" sha1="30044130dd3b41295351fa3905d53e26e52b3745"/>
 	</game>
 	<game name="Cosmic Raiders (v3.5) (USA) (Proto)">
 		<description>Cosmic Raiders (v3.5) (USA) (Proto)</description>
@@ -137,17 +139,21 @@
 		<description>Grand Prix ~ Demolition Derby (USA)</description>
 		<rom name="Grand Prix ~ Demolition Derby (USA).bin" size="4096" crc="7b3b7b70" md5="aaf74ec30a85bb268b729c4b8a719131" sha1="fd133dc402b6ecbcc718ffb895a16e07979ab329"/>
 	</game>
-	<game name="Haunted House (USA) (Part 9)">
-		<description>Haunted House (USA) (Part 9)</description>
-		<rom name="Haunted House (USA) (Part 9).bin" size="1927" crc="a3983f23" md5="21e0b8d5148decb8e7b4df94e4da9eed" sha1="73dbcdb24ee17cde7b5eb8ecf4d484dc82796d5a"/>
+	<game name="Haunted House (USA) (Part 1)">
+		<description>Haunted House (USA) (Part 1)</description>
+		<rom name="Haunted House (USA) (Part 1).bin" size="3933" crc="6e74fb1f" md5="d7f681e68c8892a643bba6f26a9fe6d1" sha1="1b681e18be65af9a4367a272befa4e6f43859adf"/>
 	</game>
-	<game name="Haunted House (USA) (Part 8)">
-		<description>Haunted House (USA) (Part 8)</description>
-		<rom name="Haunted House (USA) (Part 8).bin" size="1857" crc="2a6e8a19" md5="52c80f81c4e0debc9b76986f473a7da0" sha1="b23a82e9dcd30117e8dc666d775b59db145639b7"/>
+	<game name="Haunted House (USA) (Part 2)">
+		<description>Haunted House (USA) (Part 2)</description>
+		<rom name="Haunted House (USA) (Part 2).bin" size="2051" crc="8a0dec01" md5="b8aa697d27f9f1688076b6d32b1be409" sha1="c2d2382bfb295dad3536328ef22df944fa33dc53"/>
 	</game>
-	<game name="Haunted House (USA) (Part 7)">
-		<description>Haunted House (USA) (Part 7)</description>
-		<rom name="Haunted House (USA) (Part 7).bin" size="1965" crc="8af974cf" md5="5e64dac3ca833187545b21d12471822e" sha1="6a5e7e47f03653c851019ed739a3c0842ac1c44a"/>
+	<game name="Haunted House (USA) (Part 3)">
+		<description>Haunted House (USA) (Part 3)</description>
+		<rom name="Haunted House (USA) (Part 3).bin" size="2021" crc="6b047b28" md5="273dc80fdda1109adf37f892720e436c" sha1="5a5562730c58b9edb39a3a72c0f1cbb46f24065d"/>
+	</game>
+	<game name="Haunted House (USA) (Part 4)">
+		<description>Haunted House (USA) (Part 4)</description>
+		<rom name="Haunted House (USA) (Part 4).bin" size="1979" crc="839a81d4" md5="cd44aa608bccd515cf8d6e15799032b4" sha1="738d8de4065414a2720437270a12136435214c96"/>
 	</game>
 	<game name="Haunted House (USA) (Part 5)">
 		<description>Haunted House (USA) (Part 5)</description>
@@ -157,29 +163,25 @@
 		<description>Haunted House (USA) (Part 6)</description>
 		<rom name="Haunted House (USA) (Part 6).bin" size="1993" crc="95dd96d6" md5="16eff6c74b4a055179765ec8c7d72741" sha1="6072ff4a2c0b7471d6733d5bf4dcc812befbc147"/>
 	</game>
-	<game name="Haunted House (USA) (Part 1)">
-		<description>Haunted House (USA) (Part 1)</description>
-		<rom name="Haunted House (USA) (Part 1).bin" size="3933" crc="6e74fb1f" md5="d7f681e68c8892a643bba6f26a9fe6d1" sha1="1b681e18be65af9a4367a272befa4e6f43859adf"/>
+	<game name="Haunted House (USA) (Part 7)">
+		<description>Haunted House (USA) (Part 7)</description>
+		<rom name="Haunted House (USA) (Part 7).bin" size="1965" crc="8af974cf" md5="5e64dac3ca833187545b21d12471822e" sha1="6a5e7e47f03653c851019ed739a3c0842ac1c44a"/>
 	</game>
-	<game name="Haunted House (USA) (Part 2)">
-		<description>Haunted House (USA) (Part 2)</description>
-		<rom name="Haunted House (USA) (Part 2).bin" size="2051" crc="8a0dec01" md5="b8aa697d27f9f1688076b6d32b1be409" sha1="c2d2382bfb295dad3536328ef22df944fa33dc53"/>
+	<game name="Haunted House (USA) (Part 8)">
+		<description>Haunted House (USA) (Part 8)</description>
+		<rom name="Haunted House (USA) (Part 8).bin" size="1857" crc="2a6e8a19" md5="52c80f81c4e0debc9b76986f473a7da0" sha1="b23a82e9dcd30117e8dc666d775b59db145639b7"/>
 	</game>
-	<game name="Haunted House (USA) (Part 4)">
-		<description>Haunted House (USA) (Part 4)</description>
-		<rom name="Haunted House (USA) (Part 4).bin" size="1979" crc="839a81d4" md5="cd44aa608bccd515cf8d6e15799032b4" sha1="738d8de4065414a2720437270a12136435214c96"/>
-	</game>
-	<game name="Haunted House (USA) (Part 3)">
-		<description>Haunted House (USA) (Part 3)</description>
-		<rom name="Haunted House (USA) (Part 3).bin" size="2021" crc="6b047b28" md5="273dc80fdda1109adf37f892720e436c" sha1="5a5562730c58b9edb39a3a72c0f1cbb46f24065d"/>
-	</game>
-	<game name="Incredible Wizard, The (USA) (Proto) [b]">
-		<description>Incredible Wizard, The (USA) (Proto) [b]</description>
-		<rom name="Incredible Wizard, The (USA) (Proto) [b].bin" size="8192" crc="a0cba256" md5="bd65e1ba9658dfacabede986e15bb394" sha1="262c731967b193ece4e1d395e7cb3e8ce9c4fc2c" status="baddump"/>
+	<game name="Haunted House (USA) (Part 9)">
+		<description>Haunted House (USA) (Part 9)</description>
+		<rom name="Haunted House (USA) (Part 9).bin" size="1927" crc="a3983f23" md5="21e0b8d5148decb8e7b4df94e4da9eed" sha1="73dbcdb24ee17cde7b5eb8ecf4d484dc82796d5a"/>
 	</game>
 	<game name="Incredible Wizard, The (USA)">
 		<description>Incredible Wizard, The (USA)</description>
 		<rom name="Incredible Wizard, The (USA).bin" size="8192" crc="1395b130" md5="6048d68aa01850cbb089bc278afc5853" sha1="da366390c91e24206b5034bc525e98f2a3ce5f86"/>
+	</game>
+	<game name="Incredible Wizard, The (USA) (Proto) [b]">
+		<description>Incredible Wizard, The (USA) (Proto) [b]</description>
+		<rom name="Incredible Wizard, The (USA) (Proto) [b].bin" size="8192" crc="a0cba256" md5="bd65e1ba9658dfacabede986e15bb394" sha1="262c731967b193ece4e1d395e7cb3e8ce9c4fc2c" status="baddump"/>
 	</game>
 	<game name="Life (USA)">
 		<description>Life (USA)</description>
@@ -205,13 +207,13 @@
 		<description>No-Die! (USA)</description>
 		<rom name="No-Die! (USA).bin" size="8192" crc="784b256a" md5="ea8b7815e6f342fe9ff91c2ed96e7ee6" sha1="8dd34f2428a65ac590a26b25904a96e6f04e01d2"/>
 	</game>
-	<game name="Pac-Man (USA) (Proto) (Alt)">
-		<description>Pac-Man (USA) (Proto) (Alt)</description>
-		<rom name="Pac-Man (USA) (Proto) (Alt).bin" size="8192" crc="ca3a67dd" md5="24b05106fa163abb9356dbefe7a9d37b" sha1="fc5cd6ec56e0f2d3acf7acfd4dbc560bdf63c768"/>
-	</game>
 	<game name="Pac-Man (USA) (Proto)">
 		<description>Pac-Man (USA) (Proto)</description>
 		<rom name="Pac-Man (USA) (Proto).bin" size="8192" crc="17363546" md5="846a1e4faf0d516571466c36b97580c7" sha1="3d0e2b3fc4adfd0297a609bd78eb8b557414ea23"/>
+	</game>
+	<game name="Pac-Man (USA) (Proto) (Alt)">
+		<description>Pac-Man (USA) (Proto) (Alt)</description>
+		<rom name="Pac-Man (USA) (Proto) (Alt).bin" size="8192" crc="ca3a67dd" md5="24b05106fa163abb9356dbefe7a9d37b" sha1="fc5cd6ec56e0f2d3acf7acfd4dbc560bdf63c768"/>
 	</game>
 	<game name="Pacmaze (USA) (Proto)">
 		<description>Pacmaze (USA) (Proto)</description>
@@ -237,6 +239,10 @@
 		<description>Seawolf ~ Missile (USA) [b]</description>
 		<rom name="Seawolf ~ Missile (USA) [b].bin" size="8192" crc="ee3489ea" md5="8cf9186e72cc0c9c324eca3bf6c5d566" sha1="a0bfee170d0e8dc0b6fec60713e3bdf11d589527" status="baddump"/>
 	</game>
+	<game name="Soccer (USA)">
+		<description>Soccer (USA)</description>
+		<rom name="Soccer (USA).bin" size="8192" crc="56d28b62" md5="a59b1492a42080f596cf84501f520310" sha1="12f1f59d79188b41b39fee40dd4f12cc236b4126"/>
+	</game>
 	<game name="Soccer (USA) (Proto)">
 		<description>Soccer (USA) (Proto)</description>
 		<rom name="Soccer (USA) (Proto).bin" size="8192" crc="7de08d9a" md5="bb6f38209b0aab55f2cca51b09364175" sha1="955b138b4db95e8a7c35ff958724440bd75d5fc2"/>
@@ -256,10 +262,6 @@
 	<game name="Soccer (USA) (Proto) (Alt 4)">
 		<description>Soccer (USA) (Proto) (Alt 4)</description>
 		<rom name="Soccer (USA) (Proto) (Alt 4).bin" size="8192" crc="4f5e93d5" md5="b1f00f634a71f0d5350d31e5030fcba2" sha1="5ea2b708df06b09abd63b58e03229efecb98d464"/>
-	</game>
-	<game name="Soccer (USA)">
-		<description>Soccer (USA)</description>
-		<rom name="Soccer (USA).bin" size="8192" crc="56d28b62" md5="a59b1492a42080f596cf84501f520310" sha1="12f1f59d79188b41b39fee40dd4f12cc236b4126"/>
 	</game>
 	<game name="Solar Conqueror (USA)">
 		<description>Solar Conqueror (USA)</description>

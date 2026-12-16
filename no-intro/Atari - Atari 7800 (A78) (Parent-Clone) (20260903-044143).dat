@@ -9,8 +9,8 @@
 		<date>20260903-044143</date>
 		<author>Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, nnssxx, omonim2007, Psychofox11, psykopat, rarenight, relax, smesgr, SonGoku</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="1942 (World) (Aftermarket) (Unl)">
 		<description>1942 (World) (Aftermarket) (Unl)</description>
@@ -88,6 +88,10 @@
 		<description>Cartesian Chaos (World) (Aftermarket) (Unl)</description>
 		<rom name="Cartesian Chaos (World) (Aftermarket) (Unl).a78" size="32896" crc="29a44422" md5="313f715318f0163385cfaa028f52389b" sha1="0c10daf78c985e5a3c9cc660104e806cfc28c1de"/>
 	</game>
+	<game name="Commando (USA) (Beta) (1988-04-29)">
+		<description>Commando (USA) (Beta) (1988-04-29)</description>
+		<rom name="Commando (USA) (Beta) (1988-04-29).a78" size="16512" crc="048b2bd8" md5="e128ffbbc919959c82164b7e67da9a74" sha1="72f340c9f873ad691982d786c6f258e231eaabb6"/>
+	</game>
 	<game name="Crazy Bricks (World) (Aftermarket) (Unl)">
 		<description>Crazy Bricks (World) (Aftermarket) (Unl)</description>
 		<rom name="Crazy Bricks (World) (Aftermarket) (Unl).a78" size="16512" crc="f8dafbe6" md5="a73306eaf2a2a6f697f3e5ae05e7280a" sha1="1be686cde8c58755e18efe27224f67db43dd5ceb"/>
@@ -99,6 +103,14 @@
 	<game name="DeathMerchant (World) (v1.30) (Digital) (Aftermarket) (Unl)">
 		<description>DeathMerchant (World) (v1.30) (Digital) (Aftermarket) (Unl)</description>
 		<rom name="DeathMerchant (World) (v1.30) (Digital) (Aftermarket) (Unl).a78" size="49280" crc="57adcd6b" md5="596297af60645bf3db97e4c78a21f526" sha1="e01c232f1c51ad1a7f15b0ec5ecc1a47271bc232"/>
+	</game>
+	<game name="Desert Falcon (USA) (Beta) (1987-03-09) [b]">
+		<description>Desert Falcon (USA) (Beta) (1987-03-09) [b]</description>
+		<rom name="Desert Falcon (USA) (Beta) (1987-03-09) [b].a78" size="49280" crc="3718ffca" md5="208f1380b6518a8bb725c9454ca8be29" sha1="e3486d9422f9cc6d61fcfade553f2e73b0eadaa4" status="baddump"/>
+	</game>
+	<game name="Desert Falcon (USA) (Beta) (1987-03-25)">
+		<description>Desert Falcon (USA) (Beta) (1987-03-25)</description>
+		<rom name="Desert Falcon (USA) (Beta) (1987-03-25).a78" size="49280" crc="c5a9c969" md5="27dbbf61c82f90570b26441b32d1c91d" sha1="7c677b7812880e6871882e3e32966fb1ae23db5f"/>
 	</game>
 	<game name="Destroyer 7800 (World) (v1.03) (Aftermarket) (Unl)">
 		<description>Destroyer 7800 (World) (v1.03) (Aftermarket) (Unl)</description>
@@ -175,6 +187,15 @@
 	<game name="Harpy's Curse (World) (2023-09-17) (Proto) (Aftermarket) (Unl)">
 		<description>Harpy's Curse (World) (2023-09-17) (Proto) (Aftermarket) (Unl)</description>
 		<rom name="Harpy's Curse (World) (2023-09-17) (Proto) (Aftermarket) (Unl).a78" size="131200" crc="5b404ce1" md5="ce57d614e6104767c8b31c9f762e1475" sha1="52144277e6c654551c868c5970bf4d0ec802abaa"/>
+	</game>
+	<game name="Hat Trick (USA) (Beta) (1987-05-01)">
+		<description>Hat Trick (USA) (Beta) (1987-05-01)</description>
+		<rom name="Hat Trick (USA) (Beta) (1987-05-01).a78" size="49280" crc="2d07ccca" md5="fc06fb1cfa303d0969edcebd78e297b0" sha1="c43d7970573dc3cae9221f0902f94dd9280ee377"/>
+	</game>
+	<game name="Impossible Mission (USA) (Rev 1) (Proto)">
+		<description>Impossible Mission (USA) (Rev 1) (Proto)</description>
+		<release name="Impossible Mission (USA) (Rev 1) (Proto)" region="USA"/>
+		<rom name="Impossible Mission (USA) (Rev 1) (Proto).a78" size="131200" crc="a7a4adb5" md5="3fbb7c2e1f2f40140db285636dcf6928" sha1="2ae7d2fa3f0b6682491abbd773c43982a68249e1"/>
 	</game>
 	<game name="Jacks or Better Poker (World) (v1.37) (Aftermarket) (Unl)">
 		<description>Jacks or Better Poker (World) (v1.37) (Aftermarket) (Unl)</description>
@@ -268,6 +289,14 @@
 		<description>Pac-Man 320 (World) (v1.05) (PAL) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man 320 (World) (v1.05) (PAL) (Aftermarket) (Unl).a78" size="32896" crc="0694b7fe" md5="bce39849fe488f06f4b28988acf55c4c" sha1="424dd598a224185d8fb0b47cc01e4d5f84dff708"/>
 	</game>
+	<game name="Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl)">
+		<description>Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl)</description>
+		<rom name="Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl).a78" size="32896" crc="1e857ea5" md5="06762cfc3c6086a7e0e11c2c3dd7d908" sha1="2a8e374e032364b9168d5d70475eda91a23bb6b2"/>
+	</game>
+	<game name="Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl)">
+		<description>Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl)</description>
+		<rom name="Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl).a78" size="32896" crc="3b674661" md5="40a409911fa51ff0b5aa3ecad332cfed" sha1="1c139b85a151fff18f8921e91dcc8ada35864896"/>
+	</game>
 	<game name="Pac-Man Collection - Remastered Edition (World) (NTSC) (TIA) (Aftermarket) (Unl)">
 		<description>Pac-Man Collection - Remastered Edition (World) (NTSC) (TIA) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man Collection - Remastered Edition (World) (NTSC) (TIA) (Aftermarket) (Unl).a78" size="49280" crc="e2a5a351" md5="5d418bbe79e1e31351c4d44f7c137e9f" sha1="1efd31d55be8abbe369e47fff5fe97cc04aeff7e"/>
@@ -283,6 +312,10 @@
 	<game name="Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey) (Aftermarket) (Unl)" cloneof="Pac-Man Collection - Ultimate Edition (World) (NTSC) (Pokey) (Aftermarket) (Unl)">
 		<description>Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey) (Aftermarket) (Unl).a78" size="32896" crc="63caa656" md5="9fd0387a0fe057c97905c87103e5dc33" sha1="108de34dcd8b89402faeb950ba588c7113a04f6f"/>
+	</game>
+	<game name="Pac-Man Collection - 40th Anniversary Edition (World) (Digital) (Aftermarket) (Unl)">
+		<description>Pac-Man Collection - 40th Anniversary Edition (World) (Digital) (Aftermarket) (Unl)</description>
+		<rom name="Pac-Man Collection - 40th Anniversary Edition (World) (Digital) (Aftermarket) (Unl).a78" size="131200" crc="9110b4d5" md5="65be9f6928eddc24ffcbd471a6bd9850" sha1="3830154cd50c0355e55a13611377377fa6442972"/>
 	</game>
 	<game name="Pac-Man Plus 320 (World) (NTSC) (Aftermarket) (Unl)">
 		<description>Pac-Man Plus 320 (World) (NTSC) (Aftermarket) (Unl)</description>
@@ -307,6 +340,10 @@
 	<game name="Poetiru (World) (Aftermarket) (Unl)">
 		<description>Poetiru (World) (Aftermarket) (Unl)</description>
 		<rom name="Poetiru (World) (Aftermarket) (Unl).a78" size="32896" crc="526b8eac" md5="241dcf1e267d38e3d8354628b586ae54" sha1="90fe11217b9d3ff09a5c45cc2fe806a13eaea999"/>
+	</game>
+	<game name="Popeye (World) (v2.40) (Demo) (Aftermarket) (Unl)">
+		<description>Popeye (World) (v2.40) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Popeye (World) (v2.40) (Demo) (Aftermarket) (Unl).a78" size="147584" crc="540ee434" md5="fd43685b87d8d040a3a8d03ea7790ec7" sha1="2cd957d09a251234aefa1e5badd4941ae8bc4a87"/>
 	</game>
 	<game name="Rip-Off (World) (v1.06) (NTSC) (Aftermarket) (Unl)">
 		<description>Rip-Off (World) (v1.06) (NTSC) (Aftermarket) (Unl)</description>

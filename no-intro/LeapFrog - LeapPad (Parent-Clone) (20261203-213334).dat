@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>115</id>
+		<name>LeapFrog - LeapPad (Parent-Clone)</name>
+		<description>LeapFrog - LeapPad (Parent-Clone)</description>
+		<version>20261203-213334</version>
+		<date>20261203-213334</date>
+		<author>1988reload, FakeShemp</author>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+	</header>
+	<game name="ABC-Abenteuer (Germany)">
+		<description>ABC-Abenteuer (Germany)</description>
+		<release name="ABC-Abenteuer (Germany)" region="DEU"/>
+		<rom name="ABC-Abenteuer (Germany).bin" size="4194304" crc="6c5c0180" md5="2cd8bc519a515967a7c402fe732cc61b" sha1="3cfacb759d3cac16e52aad4629f0759bb8817f1a"/>
+	</game>
+	<game name="Angel-Abenteuer, Das (Germany)">
+		<description>Angel-Abenteuer, Das (Germany)</description>
+		<release name="Angel-Abenteuer, Das (Germany)" region="DEU"/>
+		<rom name="Angel-Abenteuer, Das (Germany).bin" size="2097152" crc="c90b3a2d" md5="068b27c2823adcfa2b0128ba68a91df9" sha1="48e08bbef6b1f4d4671b808ef5a35b954449d0d2"/>
+	</game>
+	<game name="Finding Nemo (USA, Europe)">
+		<description>Finding Nemo (USA, Europe)</description>
+		<release name="Finding Nemo (USA, Europe)" region="EUR"/>
+		<release name="Finding Nemo (USA, Europe)" region="USA"/>
+		<rom name="Finding Nemo (USA, Europe).bin" size="2097152" crc="b299286b" md5="cd85c7e7f4ff0279ccc7e9d0c6b00b60" sha1="3e8c63486f5646f65b5f86efeee4a6ee9d979f32"/>
+	</game>
+	<game name="Hop on Pop (USA, Europe)">
+		<description>Hop on Pop (USA, Europe)</description>
+		<release name="Hop on Pop (USA, Europe)" region="EUR"/>
+		<release name="Hop on Pop (USA, Europe)" region="USA"/>
+		<rom name="Hop on Pop (USA, Europe).bin" size="4194304" crc="49308dc4" md5="63a8f34b11ab24b2ea1925366374f8b8" sha1="50864fdd604f6b88a0545df45663cae60e30c0e4"/>
+	</game>
+	<game name="Was ist das - Von Richard Scarry (Germany)">
+		<description>Was ist das - Von Richard Scarry (Germany)</description>
+		<release name="Was ist das - Von Richard Scarry (Germany)" region="DEU"/>
+		<rom name="Was ist das - Von Richard Scarry (Germany).bin" size="2097152" crc="744cd1f4" md5="f6b6d73967167c50123739d90e0179e6" sha1="797b9856ef6f96c92978303c6604c2f1ae2e9278"/>
+	</game>
+</datafile>

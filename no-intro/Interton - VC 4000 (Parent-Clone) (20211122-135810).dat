@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>194</id>
 		<name>Interton - VC 4000 (Parent-Clone)</name>
@@ -8,14 +8,16 @@
 		<date>20211122-135810</date>
 		<author>MeguCocoa</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
-	<game name="Air-Sea Battle (Europe) (Unknown)">
-		<description>Air-Sea Battle (Europe) (Unknown)</description>
-		<rom name="Air-Sea Battle (Europe) (Unknown).bin" size="2048" crc="a8503624" md5="66d1285e85dc911fe858fec52bafe8af" sha1="da88fbb744bd48764e3dc70734c328396dbeee05"/>
-	</game>
 	<game name="Air-Sea Battle (Europe)">
 		<description>Air-Sea Battle (Europe)</description>
 		<rom name="Air-Sea Battle (Europe).bin" size="2048" crc="f3d37699" md5="62189ca0a1541840ab09c41210968bfb" sha1="922b9469b2262eb1a135defd5dbc11f33094df5c"/>
+	</game>
+	<game name="Air-Sea Battle (Europe) (Unknown)">
+		<description>Air-Sea Battle (Europe) (Unknown)</description>
+		<rom name="Air-Sea Battle (Europe) (Unknown).bin" size="2048" crc="a8503624" md5="66d1285e85dc911fe858fec52bafe8af" sha1="da88fbb744bd48764e3dc70734c328396dbeee05"/>
 	</game>
 	<game name="Backgammon (Europe)">
 		<description>Backgammon (Europe)</description>
@@ -29,13 +31,13 @@
 		<description>Bowling - Ninepins (Europe)</description>
 		<rom name="Bowling - Ninepins (Europe).bin" size="2048" crc="a47fe1bf" md5="b9f0c9da87c892f06b5e552d5e2f536c" sha1="e637787ed9d868f85339a413bbf2989a785fa2a7"/>
 	</game>
-	<game name="Boxing Match (Europe) (Unknown)">
-		<description>Boxing Match (Europe) (Unknown)</description>
-		<rom name="Boxing Match (Europe) (Unknown).bin" size="2048" crc="a931407c" md5="558de3fea3b956edd6bfc146bcd8a627" sha1="d04603c7a0ddc5c69da29949f3d665d579a4a660"/>
-	</game>
 	<game name="Boxing Match (Europe)">
 		<description>Boxing Match (Europe)</description>
 		<rom name="Boxing Match (Europe).bin" size="4096" crc="922c9f0d" md5="c9ff3f14d11543551f79f2bd90f4a17d" sha1="b49a37dd6d0272f6c71d778ffada6bc7c90f8348"/>
+	</game>
+	<game name="Boxing Match (Europe) (Unknown)">
+		<description>Boxing Match (Europe) (Unknown)</description>
+		<rom name="Boxing Match (Europe) (Unknown).bin" size="2048" crc="a931407c" md5="558de3fea3b956edd6bfc146bcd8a627" sha1="d04603c7a0ddc5c69da29949f3d665d579a4a660"/>
 	</game>
 	<game name="Car Races (Europe)">
 		<description>Car Races (Europe)</description>
@@ -69,33 +71,33 @@
 		<description>Electronic Pinball (Europe)</description>
 		<rom name="Electronic Pinball (Europe).bin" size="2048" crc="c6b2cd9a" md5="095a5a904d18ec38e158b4b99c32ce11" sha1="208038dba5ff56c115d7fdebfb71973a87f814e7"/>
 	</game>
-	<game name="Four in a Row (Europe) (Unknown)">
-		<description>Four in a Row (Europe) (Unknown)</description>
-		<rom name="Four in a Row (Europe) (Unknown).bin" size="2048" crc="8ab96827" md5="f3c75e2f544603691b5f3a126c360c68" sha1="58c7cabd14e3cd0505f8ea27aaf08cc8045bc590"/>
-	</game>
 	<game name="Four in a Row (Europe)">
 		<description>Four in a Row (Europe)</description>
 		<rom name="Four in a Row (Europe).bin" size="2048" crc="a0f5320a" md5="9f513213f1ee6c6867dcf959a6dc03c9" sha1="ce1ab1ad5e085a3237e0de645fa3238d7702d578"/>
 	</game>
-	<game name="Golf (Europe) (Unknown)">
-		<description>Golf (Europe) (Unknown)</description>
-		<rom name="Golf (Europe) (Unknown).bin" size="2048" crc="3cf3baf6" md5="1923a420b01d27b1cad75e18aac1edeb" sha1="2b95478d2b132f1710fba748f7bb9e5cb1970ec5"/>
+	<game name="Four in a Row (Europe) (Unknown)">
+		<description>Four in a Row (Europe) (Unknown)</description>
+		<rom name="Four in a Row (Europe) (Unknown).bin" size="2048" crc="8ab96827" md5="f3c75e2f544603691b5f3a126c360c68" sha1="58c7cabd14e3cd0505f8ea27aaf08cc8045bc590"/>
 	</game>
 	<game name="Golf (Europe)">
 		<description>Golf (Europe)</description>
 		<rom name="Golf (Europe).bin" size="4096" crc="d399ce07" md5="4ff7209dd64f98e6adbbf94888871026" sha1="41b6c7d3bc8ea2ef9777066dfd74ec2c5932ddb6"/>
 	</game>
+	<game name="Golf (Europe) (Unknown)">
+		<description>Golf (Europe) (Unknown)</description>
+		<rom name="Golf (Europe) (Unknown).bin" size="2048" crc="3cf3baf6" md5="1923a420b01d27b1cad75e18aac1edeb" sha1="2b95478d2b132f1710fba748f7bb9e5cb1970ec5"/>
+	</game>
 	<game name="Head On (Europe)">
 		<description>Head On (Europe)</description>
 		<rom name="Head On (Europe).BIN" size="2048" crc="ff39521a" md5="baf6abcbb508f187c5bd3293750021c7" sha1="a985f128458a9ccaeb15894c4ad04a8634af9339"/>
 	</game>
-	<game name="Hippodrome (Europe) (Unknown)">
-		<description>Hippodrome (Europe) (Unknown)</description>
-		<rom name="Hippodrome (Europe) (Unknown).bin" size="2048" crc="4339e630" md5="cd91c5af421af33bd5e447c07324ef76" sha1="788bf78277c63e3682b302b3af0da61c76c0dfd6"/>
-	</game>
 	<game name="Hippodrome (Europe)">
 		<description>Hippodrome (Europe)</description>
 		<rom name="Hippodrome (Europe).bin" size="2048" crc="aaea290f" md5="bfbd5ee9d94d19e7919ade9325b186f4" sha1="0c4dd4f31adccdf02ba783a23ca9debe2c4cee02"/>
+	</game>
+	<game name="Hippodrome (Europe) (Unknown)">
+		<description>Hippodrome (Europe) (Unknown)</description>
+		<rom name="Hippodrome (Europe) (Unknown).bin" size="2048" crc="4339e630" md5="cd91c5af421af33bd5e447c07324ef76" sha1="788bf78277c63e3682b302b3af0da61c76c0dfd6"/>
 	</game>
 	<game name="Hunting (Europe)">
 		<description>Hunting (Europe)</description>
@@ -105,21 +107,21 @@
 		<description>Hyperspace (Europe)</description>
 		<rom name="Hyperspace (Europe).bin" size="2048" crc="b3ed1129" md5="7f5f2b802bec9e34e5b672f5828987eb" sha1="4c0f862f6fa4850e5e7305b90df71f7b899f0c27"/>
 	</game>
-	<game name="Invaders (Europe) (Interton)">
-		<description>Invaders (Europe) (Interton)</description>
-		<rom name="Invaders (Europe) (Interton).bin" size="2048" crc="9497204a" md5="5864620260e0ee714e824b91a1ddc853" sha1="1fba78476ee93f09b6db033ec4d5332498ebc4d0"/>
-	</game>
 	<game name="Invaders (Europe) (Fountain)">
 		<description>Invaders (Europe) (Fountain)</description>
 		<rom name="Invaders (Europe) (Fountain).bin" size="2048" crc="6ae47072" md5="679f5e747b2c4e1a12538234adb1d9b1" sha1="87f38511e3b182cd09cc53825ac2aa952256e3f7"/>
 	</game>
-	<game name="Labyrinth (Europe) (Unknown)">
-		<description>Labyrinth (Europe) (Unknown)</description>
-		<rom name="Labyrinth (Europe) (Unknown).bin" size="2048" crc="4d3f9cfb" md5="cee762d329819b3f2ad2ec3fd4d46a81" sha1="b8cba1672f5b7286e8895fc6e6c46bbb54fb3f46"/>
+	<game name="Invaders (Europe) (Interton)">
+		<description>Invaders (Europe) (Interton)</description>
+		<rom name="Invaders (Europe) (Interton).bin" size="2048" crc="9497204a" md5="5864620260e0ee714e824b91a1ddc853" sha1="1fba78476ee93f09b6db033ec4d5332498ebc4d0"/>
 	</game>
 	<game name="Labyrinth (Europe)">
 		<description>Labyrinth (Europe)</description>
 		<rom name="Labyrinth (Europe).bin" size="2048" crc="7b2b2b61" md5="c303fe548504fb0029f764875a15ca99" sha1="a1abf569f458dde8aefe11df5a4603da96c82e49"/>
+	</game>
+	<game name="Labyrinth (Europe) (Unknown)">
+		<description>Labyrinth (Europe) (Unknown)</description>
+		<rom name="Labyrinth (Europe) (Unknown).bin" size="2048" crc="4d3f9cfb" md5="cee762d329819b3f2ad2ec3fd4d46a81" sha1="b8cba1672f5b7286e8895fc6e6c46bbb54fb3f46"/>
 	</game>
 	<game name="Laser Attack (Europe)">
 		<description>Laser Attack (Europe)</description>
@@ -181,13 +183,13 @@
 		<description>Planet Defender (Europe)</description>
 		<rom name="Planet Defender (Europe).bin" size="2048" crc="2aeb516e" md5="802550e1879d4c59876beb1742f9467f" sha1="eff47857e94b0610780d5b1c4721aefb3c12cabc"/>
 	</game>
-	<game name="Reversi (Europe) (Unknown)">
-		<description>Reversi (Europe) (Unknown)</description>
-		<rom name="Reversi (Europe) (Unknown).bin" size="2048" crc="4d3f9cfb" md5="cee762d329819b3f2ad2ec3fd4d46a81" sha1="b8cba1672f5b7286e8895fc6e6c46bbb54fb3f46"/>
-	</game>
 	<game name="Reversi (Europe)">
 		<description>Reversi (Europe)</description>
 		<rom name="Reversi (Europe).bin" size="2048" crc="619c07c9" md5="99a7dba888bf49be0694abb33ba67d76" sha1="30c595f60e464a93c69579ae9bffdd42ee2f73e7"/>
+	</game>
+	<game name="Reversi (Europe) (Unknown)">
+		<description>Reversi (Europe) (Unknown)</description>
+		<rom name="Reversi (Europe) (Unknown).bin" size="2048" crc="4d3f9cfb" md5="cee762d329819b3f2ad2ec3fd4d46a81" sha1="b8cba1672f5b7286e8895fc6e6c46bbb54fb3f46"/>
 	</game>
 	<game name="Road Race (Europe)">
 		<description>Road Race (Europe)</description>

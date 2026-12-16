@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>267</id>
 		<name>Mobile - Pocket PC (Digital) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20221220-122641</date>
 		<author>Arctic Circle System, NovaAurora</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="1942 (USA) (ARM)">
 		<description>1942 (USA) (ARM)</description>
@@ -1015,125 +1017,9 @@
 		<description>Pocket CT-ART (Russia) (ARMV4)</description>
 		<rom name="Pocket CT-ART (Russia) (ARMV4).cab" size="2870743" crc="92d6c7be" md5="fab7f48257cbed0c50e72bcaa0c099dd" sha1="d0ed86a40daed73e43ba907b0c1e7d4be000264c"/>
 	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (MIPSIV FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (MIPSIV FP)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSIV FP).cab" size="2872974" crc="9153930d" md5="84fc11ad9c5c81f0dd5d0ee8a446ba61" sha1="cd945da3f5511144dac6b10997f55460639fe9a1"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (ARMV4T)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (ARMV4T).cab" size="2872919" crc="534ec137" md5="40cfc5360ec8b824929a9ccb61449b27" sha1="d936dff598cbbd4becc26c4ca9a47b971dc5e391"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (MIPS16)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (MIPS16).cab" size="2872919" crc="99d06091" md5="3d4f1314daf948c8d6635e553a070676" sha1="a854b94ae93b9576e17ce3db3aa982f6826d0e40"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (MIPSII FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (MIPSII FP)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (MIPSII FP).cab" size="2872919" crc="c7a24fe6" md5="84d4d79df566346b4ccfff7e11cf25c9" sha1="3f5ba86dc80fe0f9bdde20504e5ed39791647ba8"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (MIPSII)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (MIPSII)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (MIPSII).cab" size="2872919" crc="db766bff" md5="72608cfac59af2c39fab4afd455801e9" sha1="dca5c5d0dd7f939880450ba0720a4c6dbe21f0ad"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (MIPSIV FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (MIPSIV FP)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (MIPSIV FP).cab" size="2872919" crc="136f1fd3" md5="f9425613396b4df0eea4993fa982f52d" sha1="22bdb02a42535244b4890ab9b8fd779c9b52602c"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (MIPSIV)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (MIPSIV).cab" size="2872919" crc="0cc731e5" md5="7afa29b6e9685496b0050d7411b6bf59" sha1="e136a4a9f1909c93abacc58f54408d367b887d8d"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (SH3)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (SH3).cab" size="2872919" crc="7c887afa" md5="2a5c59fcba889e478f6b218fa068a797" sha1="e2572755902a2e3bdf1605449a7fe01025cf12ae"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (SH4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (SH4)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (SH4).cab" size="2872919" crc="ca4426c9" md5="7ff53b75e5af4f40438d86ac81008b38" sha1="48a3bd4f676259655aacba4a723872929fe4e717"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (X86)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (X86)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (X86).cab" size="2872919" crc="45d088c9" md5="ec5a62a83df5e476764ba1ec5ce4c72f" sha1="5e8c9517e52002ca6c1fc0634da54ef4c8494a4d"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (ARMV4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (ARMV4)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (ARMV4).cab" size="2872974" crc="90afe9ec" md5="572faf4461d49cdbe29bdd0a58cf182a" sha1="43b893bec42f27824dc32dee01b8279faf53eb85"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (ARMV4T)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (ARMV4T).cab" size="2872974" crc="2037ba80" md5="840e8e3d722e11e0c5bb21b7ca31e0fb" sha1="13b17b284f1145edc59b54e2324ab3bc1430cb8b"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (MIPS16)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (MIPS16).cab" size="2872974" crc="f5efdb6f" md5="ad5e9f1fcecfa4fb8671586da7d834be" sha1="e77331f57959454b6c0b23efd358f276aa017d27"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (MIPSII FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (MIPSII FP)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSII FP).cab" size="2872974" crc="d6e5a774" md5="1967ee8f2072149d7669c763d2b58fdb" sha1="ab3d397e58670c175f072371453c26495836d70b"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (MIPSII)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (MIPSII)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSII).cab" size="2872974" crc="381f1e2e" md5="eb80713229368783c7bc0aef56425eaf" sha1="f600a5b1a46f55644a2daddcec92f9ae7e692304"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Es) (ARMV4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Es) (ARMV4)</description>
-		<rom name="Pocket CT-ART (Russia) (Es) (ARMV4).cab" size="2872919" crc="7a0cc733" md5="306459d764a9eb52d0662a6d51e89eee" sha1="9baac50bedcafe1d0b7aab2ad49bd3b991011567"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (MIPSIV)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSIV).cab" size="2872974" crc="94988c34" md5="c12086d905f09b12b3fce96d228e292a" sha1="f53a6863b32bd375fd4cb4572c0e6bf6dd730fd4"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (SH3)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (SH3).cab" size="2872974" crc="4fbf8ba4" md5="a605bb308b46f7d3c4a8d8989271af94" sha1="fb28b032407412a01f6b1e599504723cc1e30397"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (SH4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (SH4)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (SH4).cab" size="2872974" crc="dadaef76" md5="ceaea7ee3eae03ad7c0da59b0162e192" sha1="408bcb9d56029527ebfc91bfa95e4a6b0def8e1e"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (Fr) (X86)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (Fr) (X86)</description>
-		<rom name="Pocket CT-ART (Russia) (Fr) (X86).cab" size="2872974" crc="8c35d101" md5="d50b025fd57bc7f67bac00f0c048afba" sha1="d8eaed9a42cc72bf13dda27fb2c1ae86b18f05e0"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (ARMV4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (ARMV4)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (ARMV4).cab" size="2872373" crc="4b6d8857" md5="fb06d030e82479595afdaf993d156eae" sha1="647f14ead48faa7c3d15fd3b3fc741ec2a56b96a"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (ARMV4T)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (ARMV4T).cab" size="2872373" crc="a8605327" md5="e96108816b7ce43e51e0e9d2a3b83716" sha1="b1e3b0b1bb24b135047b2822e013806e42305fe5"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (MIPS16)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (MIPS16).cab" size="2872373" crc="95660dd7" md5="65b156f2f5172e00dcb9c90ce4a277df" sha1="303c70ca1fa98f359ddc92c870c452060ce9ac2d"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (MIPSII FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (MIPSII FP)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (MIPSII FP).cab" size="2872373" crc="31724f89" md5="e9fe3d0e9bccb4e5c04d59398d1dcbf8" sha1="320cdc4eeee488f92b3e45a758b83dca9ddbd9ed"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (MIPSII)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (MIPSII)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (MIPSII).cab" size="2872373" crc="86004544" md5="0f82e4fff3af51ab2826d1a8a57c3f4e" sha1="02b4b148140797185774dca6f01fb66046685744"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (MIPSIV FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (MIPSIV FP)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (MIPSIV FP).cab" size="2872373" crc="1b16e06f" md5="4d8536e60cd98c8866b70894971bed0e" sha1="b97f715eead0c243b9a3a89257a7a92e93a9f254"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (MIPSIV)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (MIPSIV).cab" size="2872373" crc="488b4b3c" md5="9876b66316a475d3c26295fd08301326" sha1="706733bb57ddb9e5d01c32955c71c511e76475ab"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (SH3)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (SH3).cab" size="2872373" crc="404be7c8" md5="12d83316679612ff6e2106543bbffac1" sha1="a24be76d9850319b826699a0ff394db9b18ed967"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (It) (X86)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (It) (X86)</description>
-		<rom name="Pocket CT-ART (Russia) (It) (X86).cab" size="2872373" crc="5d924f2f" md5="f4dbbf9b672bfe782f14d9b22669baa3" sha1="0ac9ad0880ee89a49811fe5d3bbcc8da96bfef9c"/>
-	</game>
-	<game name="Pocket CT-ART (Russia) (De) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (De) (MIPSIV)</description>
-		<rom name="Pocket CT-ART (Russia) (De) (MIPSIV).cab" size="2872918" crc="cb71b9f3" md5="fbb3afb73759aafad5ec7768a93a1b42" sha1="73b221bbc454288bb4945c92a839949484b1af28"/>
+	<game name="Pocket CT-ART (Russia) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (ARMV4T)</description>
+		<rom name="Pocket CT-ART (Russia) (ARMV4T).cab" size="2870743" crc="9dac6e6a" md5="5e3529f064690ebd265b7ce078b50da0" sha1="cfb4565d218a62d2287552b9190dcafeca4ab98d"/>
 	</game>
 	<game name="Pocket CT-ART (Russia) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
 		<description>Pocket CT-ART (Russia) (MIPS16)</description>
@@ -1191,9 +1077,9 @@
 		<description>Pocket CT-ART (Russia) (De) (MIPSIV FP)</description>
 		<rom name="Pocket CT-ART (Russia) (De) (MIPSIV FP).cab" size="2872918" crc="46019e8b" md5="63860e9da64f3b9c68a14881bbc246a4" sha1="607078b8d1a5ce539adb936d274391fdae6973ac"/>
 	</game>
-	<game name="Pocket CT-ART (Russia) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
-		<description>Pocket CT-ART (Russia) (ARMV4T)</description>
-		<rom name="Pocket CT-ART (Russia) (ARMV4T).cab" size="2870743" crc="9dac6e6a" md5="5e3529f064690ebd265b7ce078b50da0" sha1="cfb4565d218a62d2287552b9190dcafeca4ab98d"/>
+	<game name="Pocket CT-ART (Russia) (De) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (De) (MIPSIV)</description>
+		<rom name="Pocket CT-ART (Russia) (De) (MIPSIV).cab" size="2872918" crc="cb71b9f3" md5="fbb3afb73759aafad5ec7768a93a1b42" sha1="73b221bbc454288bb4945c92a839949484b1af28"/>
 	</game>
 	<game name="Pocket CT-ART (Russia) (De) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
 		<description>Pocket CT-ART (Russia) (De) (SH3)</description>
@@ -1247,6 +1133,122 @@
 		<description>Pocket CT-ART (Russia) (En) (X86)</description>
 		<rom name="Pocket CT-ART (Russia) (En) (X86).cab" size="2872342" crc="70a25561" md5="7272259b7a452e2e9f7078346a3b6a7c" sha1="a4f7653f52e1b4f4f74c97da1bbb6196e8ebadd4"/>
 	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (ARMV4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (ARMV4)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (ARMV4).cab" size="2872919" crc="7a0cc733" md5="306459d764a9eb52d0662a6d51e89eee" sha1="9baac50bedcafe1d0b7aab2ad49bd3b991011567"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (ARMV4T)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (ARMV4T).cab" size="2872919" crc="534ec137" md5="40cfc5360ec8b824929a9ccb61449b27" sha1="d936dff598cbbd4becc26c4ca9a47b971dc5e391"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (MIPS16)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (MIPS16).cab" size="2872919" crc="99d06091" md5="3d4f1314daf948c8d6635e553a070676" sha1="a854b94ae93b9576e17ce3db3aa982f6826d0e40"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (MIPSII FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (MIPSII FP)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (MIPSII FP).cab" size="2872919" crc="c7a24fe6" md5="84d4d79df566346b4ccfff7e11cf25c9" sha1="3f5ba86dc80fe0f9bdde20504e5ed39791647ba8"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (MIPSII)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (MIPSII)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (MIPSII).cab" size="2872919" crc="db766bff" md5="72608cfac59af2c39fab4afd455801e9" sha1="dca5c5d0dd7f939880450ba0720a4c6dbe21f0ad"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (MIPSIV FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (MIPSIV FP)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (MIPSIV FP).cab" size="2872919" crc="136f1fd3" md5="f9425613396b4df0eea4993fa982f52d" sha1="22bdb02a42535244b4890ab9b8fd779c9b52602c"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (MIPSIV)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (MIPSIV).cab" size="2872919" crc="0cc731e5" md5="7afa29b6e9685496b0050d7411b6bf59" sha1="e136a4a9f1909c93abacc58f54408d367b887d8d"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (SH3)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (SH3).cab" size="2872919" crc="7c887afa" md5="2a5c59fcba889e478f6b218fa068a797" sha1="e2572755902a2e3bdf1605449a7fe01025cf12ae"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (SH4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (SH4)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (SH4).cab" size="2872919" crc="ca4426c9" md5="7ff53b75e5af4f40438d86ac81008b38" sha1="48a3bd4f676259655aacba4a723872929fe4e717"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Es) (X86)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Es) (X86)</description>
+		<rom name="Pocket CT-ART (Russia) (Es) (X86).cab" size="2872919" crc="45d088c9" md5="ec5a62a83df5e476764ba1ec5ce4c72f" sha1="5e8c9517e52002ca6c1fc0634da54ef4c8494a4d"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (ARMV4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (ARMV4)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (ARMV4).cab" size="2872974" crc="90afe9ec" md5="572faf4461d49cdbe29bdd0a58cf182a" sha1="43b893bec42f27824dc32dee01b8279faf53eb85"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (ARMV4T)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (ARMV4T).cab" size="2872974" crc="2037ba80" md5="840e8e3d722e11e0c5bb21b7ca31e0fb" sha1="13b17b284f1145edc59b54e2324ab3bc1430cb8b"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (MIPS16)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (MIPS16).cab" size="2872974" crc="f5efdb6f" md5="ad5e9f1fcecfa4fb8671586da7d834be" sha1="e77331f57959454b6c0b23efd358f276aa017d27"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (MIPSII FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (MIPSII FP)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSII FP).cab" size="2872974" crc="d6e5a774" md5="1967ee8f2072149d7669c763d2b58fdb" sha1="ab3d397e58670c175f072371453c26495836d70b"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (MIPSII)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (MIPSII)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSII).cab" size="2872974" crc="381f1e2e" md5="eb80713229368783c7bc0aef56425eaf" sha1="f600a5b1a46f55644a2daddcec92f9ae7e692304"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (MIPSIV FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (MIPSIV FP)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSIV FP).cab" size="2872974" crc="9153930d" md5="84fc11ad9c5c81f0dd5d0ee8a446ba61" sha1="cd945da3f5511144dac6b10997f55460639fe9a1"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (MIPSIV)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (MIPSIV).cab" size="2872974" crc="94988c34" md5="c12086d905f09b12b3fce96d228e292a" sha1="f53a6863b32bd375fd4cb4572c0e6bf6dd730fd4"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (SH3)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (SH3).cab" size="2872974" crc="4fbf8ba4" md5="a605bb308b46f7d3c4a8d8989271af94" sha1="fb28b032407412a01f6b1e599504723cc1e30397"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (SH4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (SH4)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (SH4).cab" size="2872974" crc="dadaef76" md5="ceaea7ee3eae03ad7c0da59b0162e192" sha1="408bcb9d56029527ebfc91bfa95e4a6b0def8e1e"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (Fr) (X86)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (Fr) (X86)</description>
+		<rom name="Pocket CT-ART (Russia) (Fr) (X86).cab" size="2872974" crc="8c35d101" md5="d50b025fd57bc7f67bac00f0c048afba" sha1="d8eaed9a42cc72bf13dda27fb2c1ae86b18f05e0"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (ARMV4)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (ARMV4)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (ARMV4).cab" size="2872373" crc="4b6d8857" md5="fb06d030e82479595afdaf993d156eae" sha1="647f14ead48faa7c3d15fd3b3fc741ec2a56b96a"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (ARMV4T)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (ARMV4T)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (ARMV4T).cab" size="2872373" crc="a8605327" md5="e96108816b7ce43e51e0e9d2a3b83716" sha1="b1e3b0b1bb24b135047b2822e013806e42305fe5"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (MIPS16)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (MIPS16)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (MIPS16).cab" size="2872373" crc="95660dd7" md5="65b156f2f5172e00dcb9c90ce4a277df" sha1="303c70ca1fa98f359ddc92c870c452060ce9ac2d"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (MIPSII FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (MIPSII FP)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (MIPSII FP).cab" size="2872373" crc="31724f89" md5="e9fe3d0e9bccb4e5c04d59398d1dcbf8" sha1="320cdc4eeee488f92b3e45a758b83dca9ddbd9ed"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (MIPSII)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (MIPSII)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (MIPSII).cab" size="2872373" crc="86004544" md5="0f82e4fff3af51ab2826d1a8a57c3f4e" sha1="02b4b148140797185774dca6f01fb66046685744"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (MIPSIV FP)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (MIPSIV FP)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (MIPSIV FP).cab" size="2872373" crc="1b16e06f" md5="4d8536e60cd98c8866b70894971bed0e" sha1="b97f715eead0c243b9a3a89257a7a92e93a9f254"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (MIPSIV)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (MIPSIV)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (MIPSIV).cab" size="2872373" crc="488b4b3c" md5="9876b66316a475d3c26295fd08301326" sha1="706733bb57ddb9e5d01c32955c71c511e76475ab"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (SH3)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (SH3)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (SH3).cab" size="2872373" crc="404be7c8" md5="12d83316679612ff6e2106543bbffac1" sha1="a24be76d9850319b826699a0ff394db9b18ed967"/>
+	</game>
+	<game name="Pocket CT-ART (Russia) (It) (X86)" cloneof="Pocket CT-ART (Russia) (ARMV4)">
+		<description>Pocket CT-ART (Russia) (It) (X86)</description>
+		<rom name="Pocket CT-ART (Russia) (It) (X86).cab" size="2872373" crc="5d924f2f" md5="f4dbbf9b672bfe782f14d9b22669baa3" sha1="0ac9ad0880ee89a49811fe5d3bbcc8da96bfef9c"/>
+	</game>
 	<game name="Pocket CT-ART (Russia) (It) (SH4)">
 		<description>Pocket CT-ART (Russia) (It) (SH4)</description>
 		<rom name="Pocket CT-ART (Russia) (It) (SH4).cab" size="2872373" crc="eb5f0ea4" md5="dce7800021edad2fca019320a1e52a3c" sha1="89e3e79888a3adf6a7d6fa9bb44ee5627dcf9126"/>
@@ -1255,85 +1257,85 @@
 		<description>Pocket Fritz (Europe) (ARM)</description>
 		<rom name="Pocket Fritz (Europe) (ARM).cab" size="1170626" crc="db3b37cb" md5="04fc2a9e5058ecca8c068931c5fa05ae" sha1="29c78fa33872ee569c7fc55407e2c257a2ab6000"/>
 	</game>
-	<game name="Pocket Fritz (Europe) (Fr) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Fr) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (Fr) (SH3).cab" size="1160502" crc="b856ee83" md5="5bd5b5fea4f4d40055262deeac4679bf" sha1="b9722c0e9faf91246700437ac2e42e705a9942cc"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Sv) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Sv) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (Sv) (SH3).cab" size="1157765" crc="5c75b431" md5="5aefa665c45e75238456f0daee3649b1" sha1="9f1ac1cb1e8d4e6f2de802629fce67c2d43f7b83"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Sv) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Sv) (MIPS)</description>
-		<rom name="Pocket Fritz (Europe) (Sv) (MIPS).cab" size="1238690" crc="acf9537d" md5="4d4b46ac7f3966b746d0a24978574d81" sha1="6e53add62bab3712483a41a224c40bd230f434e3"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Sv) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Sv) (ARM)</description>
-		<rom name="Pocket Fritz (Europe) (Sv) (ARM).cab" size="1171090" crc="51058e12" md5="92f34b5390377040bbe49cda4907c8ab" sha1="52865c65c2419523c1ab81f18bec7bf7c45c07c4"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Nl) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Nl) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (Nl) (SH3).cab" size="1160473" crc="94db4392" md5="33a1869f84bfd664370db3e0572afacf" sha1="df88bb6ee4cb75ab522e0c73c782cc7e03243205"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Nl) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Nl) (MIPS)</description>
-		<rom name="Pocket Fritz (Europe) (Nl) (MIPS).cab" size="1241398" crc="50aaf04a" md5="944e8b25f2b42f0a793b6b112a8d0ba7" sha1="66d86253c3a49134947cd49afc7a4092c9a9c14c"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Nl) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Nl) (ARM)</description>
-		<rom name="Pocket Fritz (Europe) (Nl) (ARM).cab" size="1173798" crc="40f2d820" md5="0fa0b0874458585c201ce447a9e17ea6" sha1="2dd0f97c4d70f5c6e3a931cda857989a1de15a3c"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (It) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (It) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (It) (SH3).cab" size="1161441" crc="c61ef719" md5="43401a8d2a6f7861958bee14645abca9" sha1="fd8813d74b2940137ee9017142dd9969c2b25ac8"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (It) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (It) (MIPS)</description>
-		<rom name="Pocket Fritz (Europe) (It) (MIPS).cab" size="1242366" crc="76e03cd1" md5="60b3859e7367347da9e586640aca237c" sha1="83d4a170b43f10f91f0aee018b582cac7e4956cf"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (It) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (It) (ARM)</description>
-		<rom name="Pocket Fritz (Europe) (It) (ARM).cab" size="1174766" crc="de74e12b" md5="5db980eb26d533ae8ec74ab507baa1a2" sha1="9283ad0f3cb486da5b2a8a4d541bad801d49ac58"/>
-	</game>
 	<game name="Pocket Fritz (Europe) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
 		<description>Pocket Fritz (Europe) (MIPS)</description>
 		<rom name="Pocket Fritz (Europe) (MIPS).cab" size="1238226" crc="4a7ec559" md5="1f5f21bd275547e025ebce087a5ab3d9" sha1="839a771b93e1513162b1f109f790c567c07fe00a"/>
 	</game>
-	<game name="Pocket Fritz (Europe) (Fr) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Fr) (MIPS)</description>
-		<rom name="Pocket Fritz (Europe) (Fr) (MIPS).cab" size="1241427" crc="4bbc61a0" md5="a19edbb9591a28b07f3da995ddb81fad" sha1="1d9eac4c77806a79d440ac1ec6efb77edcf02341"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Fr) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Fr) (ARM)</description>
-		<rom name="Pocket Fritz (Europe) (Fr) (ARM).cab" size="1173827" crc="bcd98eef" md5="debbf506da25d9feed005b3b9a2005e7" sha1="ad8b24dc8b36f6ba971720e2a777840440cc5e6c"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Es) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Es) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (Es) (SH3).cab" size="1165369" crc="18961ae7" md5="4bb65d9aa1575a416e43a8129b1ae86c" sha1="f3986941a231b2e71022b499a56a25fdd00e16f3"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Es) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Es) (MIPS)</description>
-		<rom name="Pocket Fritz (Europe) (Es) (MIPS).cab" size="1246294" crc="b142a9ab" md5="f35eda926e62d293c6cfbf2c15956055" sha1="60c67eab141239a12a985e2955505d4d54523f5b"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (Es) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (Es) (ARM)</description>
-		<rom name="Pocket Fritz (Europe) (Es) (ARM).cab" size="1178694" crc="2127bae4" md5="ef3a088c4686d2b5240ee32ed7e2ea56" sha1="94e2021a538574f3e47c6f65d97531b0e22d0877"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (De) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (De) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (De) (SH3).cab" size="1164288" crc="fc3804a8" md5="d79f22be38bd944cb068d32858a5e54d" sha1="5628639403d1a5f60005c62ffbb1317fb37a8981"/>
-	</game>
-	<game name="Pocket Fritz (Europe) (De) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (De) (MIPS)</description>
-		<rom name="Pocket Fritz (Europe) (De) (MIPS).cab" size="1245213" crc="ea9e6f1f" md5="904247838c98364414e03693ffb53e0d" sha1="0686629cb5638fc29fe4b4abbce5f467b6e6725f"/>
+	<game name="Pocket Fritz (Europe) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (SH3).cab" size="1157301" crc="0aad3703" md5="4b8982182c0cb617256f39614dfbaa81" sha1="b4efb24b24e680639c675fc75d4b656cdb628c3b"/>
 	</game>
 	<game name="Pocket Fritz (Europe) (De) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
 		<description>Pocket Fritz (Europe) (De) (ARM)</description>
 		<rom name="Pocket Fritz (Europe) (De) (ARM).cab" size="1177613" crc="9436516d" md5="4cc124572c6c0147fecf4c41bf6d3e8a" sha1="a8b4e96a4dd7b5212d843e9781053620e434e2f2"/>
 	</game>
-	<game name="Pocket Fritz (Europe) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
-		<description>Pocket Fritz (Europe) (SH3)</description>
-		<rom name="Pocket Fritz (Europe) (SH3).cab" size="1157301" crc="0aad3703" md5="4b8982182c0cb617256f39614dfbaa81" sha1="b4efb24b24e680639c675fc75d4b656cdb628c3b"/>
+	<game name="Pocket Fritz (Europe) (De) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (De) (MIPS)</description>
+		<rom name="Pocket Fritz (Europe) (De) (MIPS).cab" size="1245213" crc="ea9e6f1f" md5="904247838c98364414e03693ffb53e0d" sha1="0686629cb5638fc29fe4b4abbce5f467b6e6725f"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (De) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (De) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (De) (SH3).cab" size="1164288" crc="fc3804a8" md5="d79f22be38bd944cb068d32858a5e54d" sha1="5628639403d1a5f60005c62ffbb1317fb37a8981"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Es) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Es) (ARM)</description>
+		<rom name="Pocket Fritz (Europe) (Es) (ARM).cab" size="1178694" crc="2127bae4" md5="ef3a088c4686d2b5240ee32ed7e2ea56" sha1="94e2021a538574f3e47c6f65d97531b0e22d0877"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Es) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Es) (MIPS)</description>
+		<rom name="Pocket Fritz (Europe) (Es) (MIPS).cab" size="1246294" crc="b142a9ab" md5="f35eda926e62d293c6cfbf2c15956055" sha1="60c67eab141239a12a985e2955505d4d54523f5b"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Es) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Es) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (Es) (SH3).cab" size="1165369" crc="18961ae7" md5="4bb65d9aa1575a416e43a8129b1ae86c" sha1="f3986941a231b2e71022b499a56a25fdd00e16f3"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Fr) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Fr) (ARM)</description>
+		<rom name="Pocket Fritz (Europe) (Fr) (ARM).cab" size="1173827" crc="bcd98eef" md5="debbf506da25d9feed005b3b9a2005e7" sha1="ad8b24dc8b36f6ba971720e2a777840440cc5e6c"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Fr) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Fr) (MIPS)</description>
+		<rom name="Pocket Fritz (Europe) (Fr) (MIPS).cab" size="1241427" crc="4bbc61a0" md5="a19edbb9591a28b07f3da995ddb81fad" sha1="1d9eac4c77806a79d440ac1ec6efb77edcf02341"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Fr) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Fr) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (Fr) (SH3).cab" size="1160502" crc="b856ee83" md5="5bd5b5fea4f4d40055262deeac4679bf" sha1="b9722c0e9faf91246700437ac2e42e705a9942cc"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (It) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (It) (ARM)</description>
+		<rom name="Pocket Fritz (Europe) (It) (ARM).cab" size="1174766" crc="de74e12b" md5="5db980eb26d533ae8ec74ab507baa1a2" sha1="9283ad0f3cb486da5b2a8a4d541bad801d49ac58"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (It) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (It) (MIPS)</description>
+		<rom name="Pocket Fritz (Europe) (It) (MIPS).cab" size="1242366" crc="76e03cd1" md5="60b3859e7367347da9e586640aca237c" sha1="83d4a170b43f10f91f0aee018b582cac7e4956cf"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (It) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (It) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (It) (SH3).cab" size="1161441" crc="c61ef719" md5="43401a8d2a6f7861958bee14645abca9" sha1="fd8813d74b2940137ee9017142dd9969c2b25ac8"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Nl) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Nl) (ARM)</description>
+		<rom name="Pocket Fritz (Europe) (Nl) (ARM).cab" size="1173798" crc="40f2d820" md5="0fa0b0874458585c201ce447a9e17ea6" sha1="2dd0f97c4d70f5c6e3a931cda857989a1de15a3c"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Nl) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Nl) (MIPS)</description>
+		<rom name="Pocket Fritz (Europe) (Nl) (MIPS).cab" size="1241398" crc="50aaf04a" md5="944e8b25f2b42f0a793b6b112a8d0ba7" sha1="66d86253c3a49134947cd49afc7a4092c9a9c14c"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Nl) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Nl) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (Nl) (SH3).cab" size="1160473" crc="94db4392" md5="33a1869f84bfd664370db3e0572afacf" sha1="df88bb6ee4cb75ab522e0c73c782cc7e03243205"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Sv) (ARM)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Sv) (ARM)</description>
+		<rom name="Pocket Fritz (Europe) (Sv) (ARM).cab" size="1171090" crc="51058e12" md5="92f34b5390377040bbe49cda4907c8ab" sha1="52865c65c2419523c1ab81f18bec7bf7c45c07c4"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Sv) (MIPS)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Sv) (MIPS)</description>
+		<rom name="Pocket Fritz (Europe) (Sv) (MIPS).cab" size="1238690" crc="acf9537d" md5="4d4b46ac7f3966b746d0a24978574d81" sha1="6e53add62bab3712483a41a224c40bd230f434e3"/>
+	</game>
+	<game name="Pocket Fritz (Europe) (Sv) (SH3)" cloneof="Pocket Fritz (Europe) (ARM)">
+		<description>Pocket Fritz (Europe) (Sv) (SH3)</description>
+		<rom name="Pocket Fritz (Europe) (Sv) (SH3).cab" size="1157765" crc="5c75b431" md5="5aefa665c45e75238456f0daee3649b1" sha1="9f1ac1cb1e8d4e6f2de802629fce67c2d43f7b83"/>
 	</game>
 	<game name="Pocket Gambler (USA) (ARM)">
 		<description>Pocket Gambler (USA) (ARM)</description>

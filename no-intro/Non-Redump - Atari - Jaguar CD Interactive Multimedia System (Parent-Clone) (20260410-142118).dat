@@ -9,8 +9,8 @@
 		<date>20260410-142118</date>
 		<author>Hiccup, NovaAurora, Seventy7</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="American Hero (USA) (Proto) (Movie Only)">
 		<description>American Hero (USA) (Proto) (Movie Only)</description>
@@ -28,10 +28,6 @@
 		<rom name="AHENC\track05.raw" size="1048578" crc="65335158" md5="9798c81836a1fd7d7b39017dfd9d15ee" sha1="f0aa15767c1a4c2d1b403dbae7f270bc7f2ab7a9"/>
 		<rom name="AHENC\Warning.wav" size="3631012" crc="9549d8b1" md5="98bb4a2f926af3e96e0d53142409fc96" sha1="f66cb6b12d985ac34ddc675a2ab949cdb0d823b6"/>
 	</game>
-	<game name="American Hero (USA) (Proto) (Movie B)">
-		<description>American Hero (USA) (Proto) (Movie B)</description>
-		<rom name="American Hero (USA) (Proto) (Movie B).cdi" size="664243973" crc="4d39ce9c" md5="cf3cbcd37793446087758686c044f6ac" sha1="8f04b0e8dfab9db9296c7b6c8a4c1f572456f311"/>
-	</game>
 	<game name="American Hero (USA) (Proto) (Movie A) (Disc 2)">
 		<description>American Hero (USA) (Proto) (Movie A) (Disc 2)</description>
 		<rom name="American Hero (USA) (Proto) (Movie A) (Disc 2).cdi" size="609628005" crc="5a85207e" md5="38ed75c7194ac858cac6431f17edaeea" sha1="892165c9922817e0e9d90c125345ce0d0350a81d"/>
@@ -39,6 +35,10 @@
 	<game name="American Hero (USA) (Proto) (Movie A) (Disc 1)">
 		<description>American Hero (USA) (Proto) (Movie A) (Disc 1)</description>
 		<rom name="American Hero (USA) (Proto) (Movie A) (Disc 1).cdi" size="364358481" crc="cb4d00fd" md5="9add7f8b072ec48600bfe0cdeeb8223c" sha1="76c127ee09b650698d3a95c5d7b55b3f32be55db"/>
+	</game>
+	<game name="American Hero (USA) (Proto) (Movie B)">
+		<description>American Hero (USA) (Proto) (Movie B)</description>
+		<rom name="American Hero (USA) (Proto) (Movie B).cdi" size="664243973" crc="4d39ce9c" md5="cf3cbcd37793446087758686c044f6ac" sha1="8f04b0e8dfab9db9296c7b6c8a4c1f572456f311"/>
 	</game>
 	<game name="Black ICE - White Noise (USA) (Proto)">
 		<description>Black ICE - White Noise (USA) (Proto)</description>
@@ -50,19 +50,15 @@
 		<rom name="5dec94\BLUE.TOC" size="1024" crc="b98b02e8" md5="0cba9a3523ee199f81e865ce5a4312b1" sha1="05edff641f0a130e6bbce798334aa7b01a0b4970"/>
 		<rom name="5dec94\README.TXT" size="1822" crc="c702a82b" md5="ceae351156044a6627045ffead5decb6" sha1="451eea8ec9ed7b03c86ad7659e4ac08af2f38f93"/>
 	</game>
-	<game name="Blue Lightning (Unknown) (Beta) (1995-04-11)">
-		<description>Blue Lightning (Unknown) (Beta) (1995-04-11)</description>
-		<rom name="T6M1.BIN" size="709000" crc="f5a54bba" md5="52c24118dce7e718dde7d451d613a7bf" sha1="f71a4fe684bbfa62bdd9751ff8ffe756426ca472"/>
-		<rom name="T6M2.BIN" size="706768" crc="e8a90f9d" md5="53bdcdd9301a8242abea7e2690b9e128" sha1="3b5f3d88d00feb803f5b39a8531f7b819b9481fc"/>
-		<rom name="T6M3.BIN" size="709320" crc="dd800671" md5="c47b96a5b438b886a2b1bb2273b53c01" sha1="7a8ca0c4454ec5c0119a3016a6a5093b6af60a3b"/>
-		<rom name="T6M4.BIN" size="691776" crc="29e1c9db" md5="050d5a8b9f0f425286b3aa2ae04a7df0" sha1="77bdfb1641d6f4e315f706b1e6139ab7a52973f2"/>
+	<game name="Blue Lightning (Unknown) (Beta) (1994-12-06)">
+		<description>Blue Lightning (Unknown) (Beta) (1994-12-06)</description>
+		<rom name="6dec94\BLUE.ABS" size="296627" crc="98214af1" md5="d5ac228186806f4e7f432f5e2ed56636" sha1="0b516a38067523804588f62765679b6db7c1d082"/>
+		<rom name="6dec94\BLUE.TOC" size="1024" crc="c514c7db" md5="5584d8aa9e8339cda29d59dad199579a" sha1="405b64f66c04ab97d57dc2e36be1601b7ecfa26f"/>
+		<rom name="6dec94\README.TXT" size="1822" crc="c702a82b" md5="ceae351156044a6627045ffead5decb6" sha1="451eea8ec9ed7b03c86ad7659e4ac08af2f38f93"/>
 	</game>
-	<game name="Blue Lightning (Unknown) (Beta) (1995-04-10)">
-		<description>Blue Lightning (Unknown) (Beta) (1995-04-10)</description>
-		<rom name="T4M1.BIN" size="690632" crc="c733633a" md5="ee8864f5459f6fe162237c13225bc39a" sha1="bc561eda8d8e7d8b884162373d01fd1a9b588449"/>
-		<rom name="T4M2.BIN" size="691576" crc="f603caa9" md5="091523eb9b2c8c424ab2afb0853fd678" sha1="b75640deb4fa14b3a22444943fd96b3fbfebf1f6"/>
-		<rom name="T4M3.BIN" size="723648" crc="414485c6" md5="5ca6eb9781c194bd790d76fb53ae5e76" sha1="ecdf5e5e5497820b2b4b8c83c09b83d94fc959de"/>
-		<rom name="T4M4.BIN" size="721936" crc="391cc798" md5="27c88a811cfc9aeaf3f853d9d2bd555a" sha1="5bbfd8aa33d652b5b78012a45f43c91c14ee8351"/>
+	<game name="Blue Lightning (Unknown) (Beta) (1995-01-25)">
+		<description>Blue Lightning (Unknown) (Beta) (1995-01-25)</description>
+		<rom name="25jan95\DEMO.ABS" size="317585" crc="50e53e1f" md5="865ee4ccb1a87c27f6b4cdcf037bd575" sha1="b878912035649578afe93d259d0e0ac3a7a11ed9"/>
 	</game>
 	<game name="Blue Lightning (Unknown) (Beta) (1995-04-07)">
 		<description>Blue Lightning (Unknown) (Beta) (1995-04-07)</description>
@@ -71,15 +67,19 @@
 		<rom name="T5M3.BIN" size="713128" crc="1e2b491e" md5="6a1a3d7af316aae224e8d35c4bac3b97" sha1="6f8d44c2f8113db430cda38b728842194637a829"/>
 		<rom name="T5M4.BIN" size="722040" crc="0c907830" md5="e7ce1cfbfecdc3c7cf78f107964e1b43" sha1="a0eed566f86940efba37666f889af0dc80f863e5"/>
 	</game>
-	<game name="Blue Lightning (Unknown) (Beta) (1995-01-25)">
-		<description>Blue Lightning (Unknown) (Beta) (1995-01-25)</description>
-		<rom name="25jan95\DEMO.ABS" size="317585" crc="50e53e1f" md5="865ee4ccb1a87c27f6b4cdcf037bd575" sha1="b878912035649578afe93d259d0e0ac3a7a11ed9"/>
+	<game name="Blue Lightning (Unknown) (Beta) (1995-04-10)">
+		<description>Blue Lightning (Unknown) (Beta) (1995-04-10)</description>
+		<rom name="T4M1.BIN" size="690632" crc="c733633a" md5="ee8864f5459f6fe162237c13225bc39a" sha1="bc561eda8d8e7d8b884162373d01fd1a9b588449"/>
+		<rom name="T4M2.BIN" size="691576" crc="f603caa9" md5="091523eb9b2c8c424ab2afb0853fd678" sha1="b75640deb4fa14b3a22444943fd96b3fbfebf1f6"/>
+		<rom name="T4M3.BIN" size="723648" crc="414485c6" md5="5ca6eb9781c194bd790d76fb53ae5e76" sha1="ecdf5e5e5497820b2b4b8c83c09b83d94fc959de"/>
+		<rom name="T4M4.BIN" size="721936" crc="391cc798" md5="27c88a811cfc9aeaf3f853d9d2bd555a" sha1="5bbfd8aa33d652b5b78012a45f43c91c14ee8351"/>
 	</game>
-	<game name="Blue Lightning (Unknown) (Beta) (1994-12-06)">
-		<description>Blue Lightning (Unknown) (Beta) (1994-12-06)</description>
-		<rom name="6dec94\BLUE.ABS" size="296627" crc="98214af1" md5="d5ac228186806f4e7f432f5e2ed56636" sha1="0b516a38067523804588f62765679b6db7c1d082"/>
-		<rom name="6dec94\BLUE.TOC" size="1024" crc="c514c7db" md5="5584d8aa9e8339cda29d59dad199579a" sha1="405b64f66c04ab97d57dc2e36be1601b7ecfa26f"/>
-		<rom name="6dec94\README.TXT" size="1822" crc="c702a82b" md5="ceae351156044a6627045ffead5decb6" sha1="451eea8ec9ed7b03c86ad7659e4ac08af2f38f93"/>
+	<game name="Blue Lightning (Unknown) (Beta) (1995-04-11)">
+		<description>Blue Lightning (Unknown) (Beta) (1995-04-11)</description>
+		<rom name="T6M1.BIN" size="709000" crc="f5a54bba" md5="52c24118dce7e718dde7d451d613a7bf" sha1="f71a4fe684bbfa62bdd9751ff8ffe756426ca472"/>
+		<rom name="T6M2.BIN" size="706768" crc="e8a90f9d" md5="53bdcdd9301a8242abea7e2690b9e128" sha1="3b5f3d88d00feb803f5b39a8531f7b819b9481fc"/>
+		<rom name="T6M3.BIN" size="709320" crc="dd800671" md5="c47b96a5b438b886a2b1bb2273b53c01" sha1="7a8ca0c4454ec5c0119a3016a6a5093b6af60a3b"/>
+		<rom name="T6M4.BIN" size="691776" crc="29e1c9db" md5="050d5a8b9f0f425286b3aa2ae04a7df0" sha1="77bdfb1641d6f4e315f706b1e6139ab7a52973f2"/>
 	</game>
 	<game name="Brett Hull NHL Hockey (Unknown) (Beta)">
 		<description>Brett Hull NHL Hockey (Unknown) (Beta)</description>

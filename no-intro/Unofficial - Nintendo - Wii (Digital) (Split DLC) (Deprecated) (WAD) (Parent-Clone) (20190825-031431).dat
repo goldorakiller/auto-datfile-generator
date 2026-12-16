@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>129</id>
 		<name>Unofficial - Nintendo - Wii (Digital) (Split DLC) (Deprecated) (WAD) (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20190825-031431</date>
 		<author>xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Beatles - Rock Band, The - Abbey Road - Because (Europe) (DLC) (BRB)">
 		<description>Beatles - Rock Band, The - Abbey Road - Because (Europe) (DLC) (BRB)</description>
@@ -122,13 +124,13 @@
 		<description>Beatles - Rock Band, The - Sgt. Pepper's Lonely Hearts Club Band - Within You Without You (Europe) (DLC) (BRB)</description>
 		<rom name="Beatles - Rock Band, The - Sgt. Pepper's Lonely Hearts Club Band - Within You Without You (Europe) (DLC) (BRB).wad" size="22455040" crc="7c3421aa" md5="ad9c1649ac979e8d283b951fb05092fc" sha1="7ae0afc40d255f3765368b98f82ee5573d94342e"/>
 	</game>
-	<game name="DJ Hero 2 - Electro Hits Mix Pack (USA) (DLC) (DH2)">
-		<description>DJ Hero 2 - Electro Hits Mix Pack (USA) (DLC) (DH2)</description>
-		<rom name="DJ Hero 2 - Electro Hits Mix Pack (USA) (DLC) (DH2).wad" size="39588800" crc="f12598eb" md5="dbcca84082ae6dc196d707d98c4f43e3" sha1="6e7c8d8ab818c44c866ce85ed3c723e17f2a4514"/>
-	</game>
 	<game name="DJ Hero 2 - Electro Hits Mix Pack (Europe) (DLC) (DH2)">
 		<description>DJ Hero 2 - Electro Hits Mix Pack (Europe) (DLC) (DH2)</description>
 		<rom name="DJ Hero 2 - Electro Hits Mix Pack (Europe) (DLC) (DH2).wad" size="39588800" crc="57bfbde9" md5="e172480c7d69e45e6c7244f06f8f8e5f" sha1="6673b746011d8041442388db952bece41b06cbc1"/>
+	</game>
+	<game name="DJ Hero 2 - Electro Hits Mix Pack (USA) (DLC) (DH2)">
+		<description>DJ Hero 2 - Electro Hits Mix Pack (USA) (DLC) (DH2)</description>
+		<rom name="DJ Hero 2 - Electro Hits Mix Pack (USA) (DLC) (DH2).wad" size="39588800" crc="f12598eb" md5="dbcca84082ae6dc196d707d98c4f43e3" sha1="6e7c8d8ab818c44c866ce85ed3c723e17f2a4514"/>
 	</game>
 	<game name="DJ Hero 2 - Hard Edge Mix Pack (Europe) (DLC) (DH2)">
 		<description>DJ Hero 2 - Hard Edge Mix Pack (Europe) (DLC) (DH2)</description>
@@ -3911,13 +3913,13 @@
 		<description>Rock Band 2 - Asking Alexandria - A Prophecy (USA) (DLC) (RB2) (sZF)</description>
 		<rom name="Rock Band 2 - Asking Alexandria - A Prophecy (USA) (DLC) (RB2) (sZF).wad" size="20998976" crc="09ab67ad" md5="5c08b675c9280674862bdcbf694947af" sha1="653f8cf1bd8058ffedb5e304d6ab077790be18ac"/>
 	</game>
-	<game name="Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (USA) (DLC) (RB2) (sZF)">
-		<description>Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (USA) (DLC) (RB2) (sZF)</description>
-		<rom name="Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (USA) (DLC) (RB2) (sZF).wad" size="23279808" crc="b0790050" md5="2ccee36065c03503e9524e2ce5941a56" sha1="04ee0a490d6058ac89064f68523d338bdfe507e3"/>
-	</game>
 	<game name="Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (Europe) (DLC) (RB2) (sZF)">
 		<description>Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (Europe) (DLC) (RB2) (sZF)</description>
 		<rom name="Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (Europe) (DLC) (RB2) (sZF).wad" size="23279808" crc="e8ecba5a" md5="9903e22ef75497cb5c9e38af7d96a03c" sha1="409f4a23cdd2083dacce3e8dcf6970bc09c5dc53"/>
+	</game>
+	<game name="Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (USA) (DLC) (RB2) (sZF)">
+		<description>Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (USA) (DLC) (RB2) (sZF)</description>
+		<rom name="Rock Band 2 - Asking Alexandria - Hey There Mr. Brooks (USA) (DLC) (RB2) (sZF).wad" size="23279808" crc="b0790050" md5="2ccee36065c03503e9524e2ce5941a56" sha1="04ee0a490d6058ac89064f68523d338bdfe507e3"/>
 	</game>
 	<game name="Rock Band 2 - Asking Alexandria - The Final Episode - Let's Change the Channel (USA) (DLC) (RB2) (sZE)">
 		<description>Rock Band 2 - Asking Alexandria - The Final Episode - Let's Change the Channel (USA) (DLC) (RB2) (sZE)</description>
@@ -11571,11 +11573,6 @@
 		<description>Rock Band 2 - The Devil Wears Prada - Hey John, What's Your Name Again (USA) (DLC) (RB2) (sZB)</description>
 		<rom name="Rock Band 2 - The Devil Wears Prada - Hey John, What's Your Name Again (USA) (DLC) (RB2) (sZB).wad" size="23634944" crc="4250f516" md5="c99db95878a90881dacc7b735de56360" sha1="19005d2ecba54518e7366f0f011c378d8f2d8cb4"/>
 	</game>
-	<game name="Guitar Hero 5 - Blink 182 - First Date (USA) (GH 5)" cloneof="Rock Band 2 - The Devil Wears Prada - Hey John, What's Your Name Again (USA) (DLC) (RB2) (sZB)">
-		<description>Guitar Hero 5 - Blink 182 - First Date (USA) (GH 5)</description>
-		<release name="Guitar Hero 5 - Blink 182 - First Date (USA) (GH 5)" region="USA"/>
-		<rom name="Guitar Hero 5 - Blink 182 - First Date (USA) (GH 5).wad" size="25031104" crc="f56bdea5" md5="0bf616b8d4d33effb4e380ae462b4bb0" sha1="0aae9424d89ffbc0a23ec2e9664779e20e6e88d9"/>
-	</game>
 	<game name="Rock Band 2 - The Devil Wears Prada - HTML Rulez D00d (Europe) (DLC) (RB2) (sZE)">
 		<description>Rock Band 2 - The Devil Wears Prada - HTML Rulez D00d (Europe) (DLC) (RB2) (sZE)</description>
 		<rom name="Rock Band 2 - The Devil Wears Prada - HTML Rulez D00d (Europe) (DLC) (RB2) (sZE).wad" size="23755136" crc="f0014220" md5="cf2b88ef2d45579e2195fb870b4713e4" sha1="fef6d8b66ca30e2c6768efd3c6106bed87fde1f0"/>
@@ -19148,6 +19145,110 @@
 		<description>Rock Band 3 - Young the Giant - My Body (USA) (DLC) (RB3) (sZL)</description>
 		<rom name="Rock Band 3 - Young the Giant - My Body (USA) (DLC) (RB3) (sZL).wad" size="17354624" crc="c9fb5eb5" md5="f944a0dffba54aef7ff0c73b5994a6dd" sha1="7f78d3afbadf9153e2ee16e8cf980699d806645e"/>
 	</game>
+	<game name="Title Files (Europe) (BRB)">
+		<description>Title Files (Europe) (BRB)</description>
+		<rom name="Title Files (Europe) (BRB).wad" size="54014" crc="983dd209" md5="268322f83e3e17d74bc3554036fb637f" sha1="e0f132c4af23ea47fc2d255c1a9ebad42f2572bf"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 1) (GH 5)">
+		<description>Title Files (Europe) (Rev 1) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 1) (GH 5).wad" size="4560" crc="2f6f455a" md5="ad1f7bac32399f59ffd671f346dcf632" sha1="649d37380520716b0bc20330137a476ea5acd5e9"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 1) (GHWT)">
+		<description>Title Files (Europe) (Rev 1) (GHWT)</description>
+		<rom name="Title Files (Europe) (Rev 1) (GHWT).wad" size="8192" crc="60cc72ec" md5="1d3d96a622ac3393552e60b0823fc210" sha1="726b7c104e767a148f2e474fcb2f6d715761f742"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 2) (GH 5)">
+		<description>Title Files (Europe) (Rev 2) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 2) (GH 5).wad" size="5136" crc="b8ab0de4" md5="fd6471b659ab60851dd5ed20bf9deb2e" sha1="7b7eb0cb818d6ad6aba0c6734a99c7d96c0c1cde"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 2) (GHWT)">
+		<description>Title Files (Europe) (Rev 2) (GHWT)</description>
+		<rom name="Title Files (Europe) (Rev 2) (GHWT).wad" size="8800" crc="ae08d492" md5="8e40f1cc12e275cb729f5a177a10c915" sha1="a340f69f6e53df458286515faec768f574d55463"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 3) (GH 5)">
+		<description>Title Files (Europe) (Rev 3) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 3) (GH 5).wad" size="5424" crc="0acd68bb" md5="e7e7a4c70805ec9107653e9b83214dab" sha1="17e1a81aa6b1b5559a5621052757a4ee9adaecdc"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 3) (GHWT)">
+		<description>Title Files (Europe) (Rev 3) (GHWT)</description>
+		<rom name="Title Files (Europe) (Rev 3) (GHWT).wad" size="9312" crc="f5c7d639" md5="615503526c75468858d0d15f198a4664" sha1="828ae5ce7a25bbe1337cea56730467dcb74c7ce3"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 4) (GH 5)">
+		<description>Title Files (Europe) (Rev 4) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 4) (GH 5).wad" size="6000" crc="f2049ea8" md5="8b6cf0c236a131966178b672756e663b" sha1="4c9fce7721e04ed6deaf7149523441aaba636b6f"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 5) (GH 5)">
+		<description>Title Files (Europe) (Rev 5) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 5) (GH 5).wad" size="6432" crc="faa34597" md5="594032cf17bb4062f172b4a6531763f5" sha1="865b51ee720d8e84403fa43dd5e6777b0fcf007e"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 6) (GH 5)">
+		<description>Title Files (Europe) (Rev 6) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 6) (GH 5).wad" size="7008" crc="c4e46efc" md5="871b8e1372fb1112e83d027dd9c5dcc7" sha1="a054cd0ef6e0248f8d07275e7372bfbb4a4529d8"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 7) (GH 5)">
+		<description>Title Files (Europe) (Rev 7) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 7) (GH 5).wad" size="7584" crc="f097d185" md5="3b4c5240200f49431e61e2b19d14c711" sha1="5ef3bf1cfb89b0417dca442ea7d7e7ee015e9667"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 8) (GH 5)">
+		<description>Title Files (Europe) (Rev 8) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 8) (GH 5).wad" size="8016" crc="533af00e" md5="4eb10147a3a945e9c03ee562e20c7015" sha1="0785912c42fcd0c8972ebf7ac110e424af975169"/>
+	</game>
+	<game name="Title Files (Europe) (Rev 9) (GH 5)">
+		<description>Title Files (Europe) (Rev 9) (GH 5)</description>
+		<rom name="Title Files (Europe) (Rev 9) (GH 5).wad" size="8448" crc="b1853cfe" md5="2562be58d9a057c87164ea8ad70121b5" sha1="db2e334f835b1ca4edb93648a5c385bbc7102d88"/>
+	</game>
+	<game name="Title Files (USA) (Rev 1) (GH 5)">
+		<description>Title Files (USA) (Rev 1) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 1) (GH 5).wad" size="4560" crc="c2e9c84c" md5="bb1055862a104fe1833d277756354124" sha1="4793fac94c259b4c788fbad265728e447955838b"/>
+	</game>
+	<game name="Title Files (USA) (Rev 1) (GHWT)">
+		<description>Title Files (USA) (Rev 1) (GHWT)</description>
+		<rom name="Title Files (USA) (Rev 1) (GHWT).wad" size="8368" crc="dff4daa7" md5="2225a81e56de6d52cef0534386a240b8" sha1="432e77bf61cfc89e735bb934ee79592cc75a72cb"/>
+	</game>
+	<game name="Title Files (USA) (Rev 2) (GH 5)">
+		<description>Title Files (USA) (Rev 2) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 2) (GH 5).wad" size="5136" crc="a3c292f1" md5="ac599cc35e1e1f70cf305da8ca080213" sha1="61a7dca1c041943fdecc692eaaacf27f1dc77456"/>
+	</game>
+	<game name="Title Files (USA) (Rev 2) (GHWT)">
+		<description>Title Files (USA) (Rev 2) (GHWT)</description>
+		<rom name="Title Files (USA) (Rev 2) (GHWT).wad" size="8688" crc="58130b0d" md5="688c91ea34561830fd3ebec8f0935875" sha1="ba2db7e3a4b840c87aaf96b0075b53b598e8f157"/>
+	</game>
+	<game name="Title Files (USA) (Rev 3) (GH 5)">
+		<description>Title Files (USA) (Rev 3) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 3) (GH 5).wad" size="5424" crc="d951c8e4" md5="1b439382fe74d75f9b66949530f71058" sha1="a9a149fc325825c140522903b867dd96ea61451a"/>
+	</game>
+	<game name="Title Files (USA) (Rev 3) (GHWT)">
+		<description>Title Files (USA) (Rev 3) (GHWT)</description>
+		<rom name="Title Files (USA) (Rev 3) (GHWT).wad" size="9024" crc="9f9c7ccc" md5="092dedb8c5fae16ad3e1913c597d1343" sha1="54f9958732820e45f8d42437071772b14801d2ba"/>
+	</game>
+	<game name="Title Files (USA) (Rev 4) (GH 5)">
+		<description>Title Files (USA) (Rev 4) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 4) (GH 5).wad" size="6000" crc="58c11ae4" md5="17a57d1dbab7ef1a22994f99b096f753" sha1="bc368d8b45402c19e5d6e92bb3b1334df1a6dd39"/>
+	</game>
+	<game name="Title Files (USA) (Rev 4) (GHWT)">
+		<description>Title Files (USA) (Rev 4) (GHWT)</description>
+		<rom name="Title Files (USA) (Rev 4) (GHWT).wad" size="9312" crc="827e3514" md5="70019323dfc6c87a990b786b03375fad" sha1="ae5910b4d6ff8daa71b6a4e88630261c6c9a9ea3"/>
+	</game>
+	<game name="Title Files (USA) (Rev 5) (GH 5)">
+		<description>Title Files (USA) (Rev 5) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 5) (GH 5).wad" size="6432" crc="b3cc9c9a" md5="0f4dc419458549b405b8b25188ad3565" sha1="395527f8d3deb9f7b022626258146d1f10fb9662"/>
+	</game>
+	<game name="Title Files (USA) (Rev 6) (GH 5)">
+		<description>Title Files (USA) (Rev 6) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 6) (GH 5).wad" size="7008" crc="3d367dc9" md5="2e57d550eef0b3dc07b9cba88ef9a595" sha1="95ff54e0775737cbe906a6637c828e06991da5b7"/>
+	</game>
+	<game name="Title Files (USA) (Rev 7) (GH 5)">
+		<description>Title Files (USA) (Rev 7) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 7) (GH 5).wad" size="7584" crc="92c9ea07" md5="6a2e969ebab5c5f0d57f0f744dd5e597" sha1="8e6df36b09310fc4e5b579852bbb83ff115a828b"/>
+	</game>
+	<game name="Title Files (USA) (Rev 8) (GH 5)">
+		<description>Title Files (USA) (Rev 8) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 8) (GH 5).wad" size="8016" crc="e93f3e12" md5="22adde1d43bd48aabadce0763c4ba21f" sha1="361df5d7e92f9209b0264c201d35b4f4e0352929"/>
+	</game>
+	<game name="Title Files (USA) (Rev 9) (GH 5)">
+		<description>Title Files (USA) (Rev 9) (GH 5)</description>
+		<rom name="Title Files (USA) (Rev 9) (GH 5).wad" size="8448" crc="4003c1a7" md5="9d76f7392a096c250a19fd3d1659cbfd" sha1="460d3239aa2f76618c7f25ba40bf8835164da0d9"/>
+	</game>
 	<game name="Title Files (Europe) (DH2)">
 		<description>Title Files (Europe) (DH2)</description>
 		<rom name="Title Files (Europe) (DH2).wad" size="65984" crc="4f45c228" md5="ca020ea3eeb69e2f2908f37a313e0a87" sha1="6f81205c47c970b8def73e8188ad904ccdd8946c"/>
@@ -19275,109 +19376,5 @@
 	<game name="Title Files (USA) (JD4)">
 		<description>Title Files (USA) (JD4)</description>
 		<rom name="Title Files (USA) (JD4).wad" size="33472" crc="65ee89aa" md5="28469b3271644ebc9fb2b22e8d779159" sha1="19d1d41ea64152bf36e3a59eeffb58553f1defc1"/>
-	</game>
-	<game name="Title Files (Europe) (BRB)">
-		<description>Title Files (Europe) (BRB)</description>
-		<rom name="Title Files (Europe) (BRB).wad" size="54014" crc="983dd209" md5="268322f83e3e17d74bc3554036fb637f" sha1="e0f132c4af23ea47fc2d255c1a9ebad42f2572bf"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 1) (GH 5)">
-		<description>Title Files (Europe) (Rev 1) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 1) (GH 5).wad" size="4560" crc="2f6f455a" md5="ad1f7bac32399f59ffd671f346dcf632" sha1="649d37380520716b0bc20330137a476ea5acd5e9"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 1) (GHWT)">
-		<description>Title Files (Europe) (Rev 1) (GHWT)</description>
-		<rom name="Title Files (Europe) (Rev 1) (GHWT).wad" size="8192" crc="60cc72ec" md5="1d3d96a622ac3393552e60b0823fc210" sha1="726b7c104e767a148f2e474fcb2f6d715761f742"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 2) (GH 5)">
-		<description>Title Files (Europe) (Rev 2) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 2) (GH 5).wad" size="5136" crc="b8ab0de4" md5="fd6471b659ab60851dd5ed20bf9deb2e" sha1="7b7eb0cb818d6ad6aba0c6734a99c7d96c0c1cde"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 2) (GHWT)">
-		<description>Title Files (Europe) (Rev 2) (GHWT)</description>
-		<rom name="Title Files (Europe) (Rev 2) (GHWT).wad" size="8800" crc="ae08d492" md5="8e40f1cc12e275cb729f5a177a10c915" sha1="a340f69f6e53df458286515faec768f574d55463"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 3) (GH 5)">
-		<description>Title Files (Europe) (Rev 3) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 3) (GH 5).wad" size="5424" crc="0acd68bb" md5="e7e7a4c70805ec9107653e9b83214dab" sha1="17e1a81aa6b1b5559a5621052757a4ee9adaecdc"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 3) (GHWT)">
-		<description>Title Files (Europe) (Rev 3) (GHWT)</description>
-		<rom name="Title Files (Europe) (Rev 3) (GHWT).wad" size="9312" crc="f5c7d639" md5="615503526c75468858d0d15f198a4664" sha1="828ae5ce7a25bbe1337cea56730467dcb74c7ce3"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 4) (GH 5)">
-		<description>Title Files (Europe) (Rev 4) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 4) (GH 5).wad" size="6000" crc="f2049ea8" md5="8b6cf0c236a131966178b672756e663b" sha1="4c9fce7721e04ed6deaf7149523441aaba636b6f"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 5) (GH 5)">
-		<description>Title Files (Europe) (Rev 5) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 5) (GH 5).wad" size="6432" crc="faa34597" md5="594032cf17bb4062f172b4a6531763f5" sha1="865b51ee720d8e84403fa43dd5e6777b0fcf007e"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 6) (GH 5)">
-		<description>Title Files (Europe) (Rev 6) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 6) (GH 5).wad" size="7008" crc="c4e46efc" md5="871b8e1372fb1112e83d027dd9c5dcc7" sha1="a054cd0ef6e0248f8d07275e7372bfbb4a4529d8"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 7) (GH 5)">
-		<description>Title Files (Europe) (Rev 7) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 7) (GH 5).wad" size="7584" crc="f097d185" md5="3b4c5240200f49431e61e2b19d14c711" sha1="5ef3bf1cfb89b0417dca442ea7d7e7ee015e9667"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 8) (GH 5)">
-		<description>Title Files (Europe) (Rev 8) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 8) (GH 5).wad" size="8016" crc="533af00e" md5="4eb10147a3a945e9c03ee562e20c7015" sha1="0785912c42fcd0c8972ebf7ac110e424af975169"/>
-	</game>
-	<game name="Title Files (Europe) (Rev 9) (GH 5)">
-		<description>Title Files (Europe) (Rev 9) (GH 5)</description>
-		<rom name="Title Files (Europe) (Rev 9) (GH 5).wad" size="8448" crc="b1853cfe" md5="2562be58d9a057c87164ea8ad70121b5" sha1="db2e334f835b1ca4edb93648a5c385bbc7102d88"/>
-	</game>
-	<game name="Title Files (USA) (Rev 1) (GH 5)">
-		<description>Title Files (USA) (Rev 1) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 1) (GH 5).wad" size="4560" crc="c2e9c84c" md5="bb1055862a104fe1833d277756354124" sha1="4793fac94c259b4c788fbad265728e447955838b"/>
-	</game>
-	<game name="Title Files (USA) (Rev 1) (GHWT)">
-		<description>Title Files (USA) (Rev 1) (GHWT)</description>
-		<rom name="Title Files (USA) (Rev 1) (GHWT).wad" size="8368" crc="dff4daa7" md5="2225a81e56de6d52cef0534386a240b8" sha1="432e77bf61cfc89e735bb934ee79592cc75a72cb"/>
-	</game>
-	<game name="Title Files (USA) (Rev 2) (GH 5)">
-		<description>Title Files (USA) (Rev 2) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 2) (GH 5).wad" size="5136" crc="a3c292f1" md5="ac599cc35e1e1f70cf305da8ca080213" sha1="61a7dca1c041943fdecc692eaaacf27f1dc77456"/>
-	</game>
-	<game name="Title Files (USA) (Rev 2) (GHWT)">
-		<description>Title Files (USA) (Rev 2) (GHWT)</description>
-		<rom name="Title Files (USA) (Rev 2) (GHWT).wad" size="8688" crc="58130b0d" md5="688c91ea34561830fd3ebec8f0935875" sha1="ba2db7e3a4b840c87aaf96b0075b53b598e8f157"/>
-	</game>
-	<game name="Title Files (USA) (Rev 3) (GH 5)">
-		<description>Title Files (USA) (Rev 3) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 3) (GH 5).wad" size="5424" crc="d951c8e4" md5="1b439382fe74d75f9b66949530f71058" sha1="a9a149fc325825c140522903b867dd96ea61451a"/>
-	</game>
-	<game name="Title Files (USA) (Rev 3) (GHWT)">
-		<description>Title Files (USA) (Rev 3) (GHWT)</description>
-		<rom name="Title Files (USA) (Rev 3) (GHWT).wad" size="9024" crc="9f9c7ccc" md5="092dedb8c5fae16ad3e1913c597d1343" sha1="54f9958732820e45f8d42437071772b14801d2ba"/>
-	</game>
-	<game name="Title Files (USA) (Rev 4) (GH 5)">
-		<description>Title Files (USA) (Rev 4) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 4) (GH 5).wad" size="6000" crc="58c11ae4" md5="17a57d1dbab7ef1a22994f99b096f753" sha1="bc368d8b45402c19e5d6e92bb3b1334df1a6dd39"/>
-	</game>
-	<game name="Title Files (USA) (Rev 4) (GHWT)">
-		<description>Title Files (USA) (Rev 4) (GHWT)</description>
-		<rom name="Title Files (USA) (Rev 4) (GHWT).wad" size="9312" crc="827e3514" md5="70019323dfc6c87a990b786b03375fad" sha1="ae5910b4d6ff8daa71b6a4e88630261c6c9a9ea3"/>
-	</game>
-	<game name="Title Files (USA) (Rev 5) (GH 5)">
-		<description>Title Files (USA) (Rev 5) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 5) (GH 5).wad" size="6432" crc="b3cc9c9a" md5="0f4dc419458549b405b8b25188ad3565" sha1="395527f8d3deb9f7b022626258146d1f10fb9662"/>
-	</game>
-	<game name="Title Files (USA) (Rev 6) (GH 5)">
-		<description>Title Files (USA) (Rev 6) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 6) (GH 5).wad" size="7008" crc="3d367dc9" md5="2e57d550eef0b3dc07b9cba88ef9a595" sha1="95ff54e0775737cbe906a6637c828e06991da5b7"/>
-	</game>
-	<game name="Title Files (USA) (Rev 7) (GH 5)">
-		<description>Title Files (USA) (Rev 7) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 7) (GH 5).wad" size="7584" crc="92c9ea07" md5="6a2e969ebab5c5f0d57f0f744dd5e597" sha1="8e6df36b09310fc4e5b579852bbb83ff115a828b"/>
-	</game>
-	<game name="Title Files (USA) (Rev 8) (GH 5)">
-		<description>Title Files (USA) (Rev 8) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 8) (GH 5).wad" size="8016" crc="e93f3e12" md5="22adde1d43bd48aabadce0763c4ba21f" sha1="361df5d7e92f9209b0264c201d35b4f4e0352929"/>
-	</game>
-	<game name="Title Files (USA) (Rev 9) (GH 5)">
-		<description>Title Files (USA) (Rev 9) (GH 5)</description>
-		<rom name="Title Files (USA) (Rev 9) (GH 5).wad" size="8448" crc="4003c1a7" md5="9d76f7392a096c250a19fd3d1659cbfd" sha1="460d3239aa2f76618c7f25ba40bf8835164da0d9"/>
 	</game>
 </datafile>

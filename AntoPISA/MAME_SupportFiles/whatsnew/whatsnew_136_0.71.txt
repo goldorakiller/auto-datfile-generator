@@ -1,0 +1,32 @@
+﻿0.71 2003/07/05 [#136 - David Haywood]
+--------------------------------------
+
+
+New Games Supported
+-------------------
+Boxer (prototype) [Stefan Jokisch]
+Magical Spot [Pierpaolo Prazzoli]
+Star Sweep [smf, MooglyGuy]
+
+New Clones Supported
+--------------------
+Maximum Force (v1.05) [Brian Troha] (1)
+Puzzle Bobble (NeoGeo) (set 2) [Razoola]
+Sengekis Striker (Asia) [Brian Troha, David Haywood]
+Space Invasion (Europe Original?) [Brian Troha]
+Underfire (US and Japan) [Brian Troha]
+
+Note:
+-----
+(1): There seems to be a problem with the way mame handles CHD filenames for clones.
+
+
+Source changes:
+---------------
+- Added Rougien as TestDriver. Video hardware emulation needs finishing [Pierpaolo Prazzoli].
+- Added Various ZN based systems as TestDriver [smf, MooglyGuy].
+- Converted a bunch of drivers to tilemaps, fixed DIP switches etc [Curt Coder].
+- Corrected some filenames for Ajax [Brian Troha].
+- Fixed MultiPCM banking for Stadium Cross [R. Belmont].
+- Improved Ay8910 Noise Generator [Jarek Burczynski].
+- Improved Graphics in Strato Fighter and Super Pinball Action [Leon van Rooij].

@@ -8,8 +8,8 @@
 		<date>20260512-134045</date>
 		<author>relax</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Ball (World)">
 		<description>Ball (World)</description>
@@ -68,13 +68,13 @@
 		<description>Donkey Kong Jr. (World) (Panorama Screen)</description>
 		<rom name="Donkey Kong Jr. (World) (Panorama Screen).bin" size="4096" crc="a2cd5a91" md5="8426bee9173b608d38d0b688c058183f" sha1="33f6fd1530e5522491851f16d7c9f928b2dbdc3b"/>
 	</game>
-	<game name="Fire (World) (Wide Screen)">
-		<description>Fire (World) (Wide Screen)</description>
-		<rom name="Fire (World) (Wide Screen).bin" size="1856" crc="f4c53ef0" md5="1c00473ec27a47ccecfcb4b5e7f0ebc9" sha1="6b57120a0f9d2fd4dcd65ad57a5f32def71d905f"/>
-	</game>
 	<game name="Fire (World) (Silver)">
 		<description>Fire (World) (Silver)</description>
 		<rom name="Fire (World) (Silver).bin" size="1856" crc="154ef27d" md5="75aa391d13177334ae9d82c0a8a3dd3a" sha1="fb65826dfd405ad05fe0f5f947c213214bbd61c0"/>
+	</game>
+	<game name="Fire (World) (Wide Screen)">
+		<description>Fire (World) (Wide Screen)</description>
+		<rom name="Fire (World) (Wide Screen).bin" size="1856" crc="f4c53ef0" md5="1c00473ec27a47ccecfcb4b5e7f0ebc9" sha1="6b57120a0f9d2fd4dcd65ad57a5f32def71d905f"/>
 	</game>
 	<game name="Fire Attack (World)">
 		<description>Fire Attack (World)</description>
@@ -172,13 +172,13 @@
 		<description>Pinball (World)</description>
 		<rom name="Pinball (World).bin" size="4096" crc="d29dab34" md5="c171ff5c7a8268e7a9ae63d4e2126ecd" sha1="69ac9ee63eda67360c21627b7d625093709b5cd9"/>
 	</game>
-	<game name="Popeye (World) (Panorama Screen)">
-		<description>Popeye (World) (Panorama Screen)</description>
-		<rom name="Popeye (World) (Panorama Screen).bin" size="4096" crc="f9a2f181" md5="363d1ce1e15894ba5f6beca9b09e339a" sha1="f97969abe63285964ef9585660e82590014bbece"/>
-	</game>
 	<game name="Popeye (World) (Wide Screen)">
 		<description>Popeye (World) (Wide Screen)</description>
 		<rom name="Popeye (World) (Wide Screen).bin" size="1856" crc="49987769" md5="52e1454b7f12e0401f08f8b55889d124" sha1="ad90659a3ce7169a4df16367c5307435d9f9d956"/>
+	</game>
+	<game name="Popeye (World) (Panorama Screen)">
+		<description>Popeye (World) (Panorama Screen)</description>
+		<rom name="Popeye (World) (Panorama Screen).bin" size="4096" crc="f9a2f181" md5="363d1ce1e15894ba5f6beca9b09e339a" sha1="f97969abe63285964ef9585660e82590014bbece"/>
 	</game>
 	<game name="Rain Shower (World)">
 		<description>Rain Shower (World)</description>

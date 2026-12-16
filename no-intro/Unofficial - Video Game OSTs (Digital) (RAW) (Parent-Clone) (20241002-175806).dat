@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>357</id>
 		<name>Unofficial - Video Game OSTs (Digital) (RAW) (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20241002-175806</date>
 		<author>NovaAurora, SonGoku, www2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="7 Billion Humans - Original Soundtrack (World) (FLAC)">
 		<description>7 Billion Humans - Original Soundtrack (World) (FLAC)</description>
@@ -319,10 +321,6 @@
 		<rom name="021-Kirill Pokrovsky-Warmth of a Smile.wav" size="32073214" crc="ee5d8d44" md5="ed9039ac6667ad0b34317087baf3536e" sha1="ef5b84a6b80b9ba42c5bcde2dd9247cd8ce3b1f6"/>
 		<rom name="022-Kirill Pokrovsky-Righteous Reflections.wav" size="32716092" crc="26ece109" md5="c35d58787d5066e0b5080e6626fea906" sha1="8cf442d2e87ba71b54406390346f04c6a73fbc8b"/>
 	</game>
-	<game name="Donkey Kong 64 (World) (Bandcamp) (FLAC)">
-		<description>Donkey Kong 64 (World) (Bandcamp) (FLAC)</description>
-		<rom name="Grant Kirkhope - Donkey Kong 64.zip" size="395138585" crc="a38cafb0" md5="aa98d9c8915a2461615d2363291e9902" sha1="1380c7bd0ef80a46a9dd4d379c714536f87a4bea"/>
-	</game>
 	<game name="Donkey Kong 64 (World) (Bandcamp) (MP3)">
 		<description>Donkey Kong 64 (World) (Bandcamp) (MP3)</description>
 		<rom name="Grant Kirkhope - Donkey Kong 64 - 01 DK Rap.mp3" size="6009635" crc="b4fe6b59" md5="d04d3151a20dd68ed32de122c29f2b08" sha1="2000854d3c6d41c3636fd986d7a5d3e89ee0a569"/>
@@ -343,6 +341,10 @@
 		<rom name="Grant Kirkhope - Donkey Kong 64 - 16 Ice Slide.mp3" size="3939192" crc="c87852f4" md5="cf6a32b3e8b5d3d14c5242fc1fa33409" sha1="90fa656c9fd115b84545135e9daaf57e18a2ac28"/>
 		<rom name="Grant Kirkhope - Donkey Kong 64 - 17 Creepy Castle.mp3" size="11877724" crc="35692a85" md5="a501122b45d564d648e46a6c24fc9b03" sha1="3ad5908e638f0b579d0999691b7fcb0336056ddd"/>
 		<rom name="Grant Kirkhope - Donkey Kong 64 - 18 Hideout Helm.mp3" size="9502360" crc="251c5043" md5="565485840373d7b4b923d2dc39f6f2ef" sha1="96392a27d4f876e6f618c6180ff47a8885cfa4e9"/>
+	</game>
+	<game name="Donkey Kong 64 (World) (Bandcamp) (FLAC)">
+		<description>Donkey Kong 64 (World) (Bandcamp) (FLAC)</description>
+		<rom name="Grant Kirkhope - Donkey Kong 64.zip" size="395138585" crc="a38cafb0" md5="aa98d9c8915a2461615d2363291e9902" sha1="1380c7bd0ef80a46a9dd4d379c714536f87a4bea"/>
 	</game>
 	<game name="Dungeons 3 - Original Soundtrack (World) (Steam) (MP3)">
 		<description>Dungeons 3 - Original Soundtrack (World) (Steam) (MP3)</description>
@@ -591,21 +593,21 @@
 		<rom name="A Hat in Time OST - cover.png" size="3773484" crc="d257bd35" md5="9bd391a2ed868cc31bbb5734ce436cd9" sha1="b96a40f01437f858c53aa48d814d0a05f8cde592"/>
 		<rom name="hello from the hat in time team.txt" size="168" crc="d7ae5794" md5="5ac06ca535f1a1896befba92a43d7fd7" sha1="db6487dda60b632b4d25d2eda3ff625fdf38ada0"/>
 	</game>
-	<game name="Heart of the Woods Original Soundtrack - Moonlight (World) (MP3)">
-		<description>Heart of the Woods Original Soundtrack - Moonlight (World) (MP3)</description>
-		<rom name="hotw_moonlight_mp3.zip" size="169353089" crc="e0d04271" md5="ec17eba844f291ef38949c6bb18949ab" sha1="4618d68473a1a242b31ba50b96d9ab3043eaf4a1"/>
-	</game>
 	<game name="Heart of the Woods Original Soundtrack - Moonlight (World) (WAV)">
 		<description>Heart of the Woods Original Soundtrack - Moonlight (World) (WAV)</description>
 		<rom name="hotw_moonlight_wav.zip" size="512593736" crc="b16a8a11" md5="a67db291f7526c74e684ca5343356c00" sha1="ecef7688b80ce78aa442a11faf637d395d50ca43"/>
 	</game>
-	<game name="Heart of the Woods Original Soundtrack - Snowfall (World) (MP3)">
-		<description>Heart of the Woods Original Soundtrack - Snowfall (World) (MP3)</description>
-		<rom name="hotw_snowfall_mp3.zip" size="94211166" crc="7441aee3" md5="e6702dcf7649d5e1f8bc515601de5362" sha1="5eae462ebd9421fda31b76c43672718f1a0e3cce"/>
+	<game name="Heart of the Woods Original Soundtrack - Moonlight (World) (MP3)">
+		<description>Heart of the Woods Original Soundtrack - Moonlight (World) (MP3)</description>
+		<rom name="hotw_moonlight_mp3.zip" size="169353089" crc="e0d04271" md5="ec17eba844f291ef38949c6bb18949ab" sha1="4618d68473a1a242b31ba50b96d9ab3043eaf4a1"/>
 	</game>
 	<game name="Heart of the Woods Original Soundtrack - Snowfall (World) (WAV)">
 		<description>Heart of the Woods Original Soundtrack - Snowfall (World) (WAV)</description>
 		<rom name="hotw_snowfall_wav.zip" size="272359503" crc="91e2a507" md5="8c21eb275695c1e15abfacdc241c928f" sha1="270f32162e1d3077f7a6d346ba18c09e25ffa08a"/>
+	</game>
+	<game name="Heart of the Woods Original Soundtrack - Snowfall (World) (MP3)">
+		<description>Heart of the Woods Original Soundtrack - Snowfall (World) (MP3)</description>
+		<rom name="hotw_snowfall_mp3.zip" size="94211166" crc="7441aee3" md5="e6702dcf7649d5e1f8bc515601de5362" sha1="5eae462ebd9421fda31b76c43672718f1a0e3cce"/>
 	</game>
 	<game name="Human Resource Machine - Soundtrack (World) (FLAC)">
 		<description>Human Resource Machine - Soundtrack (World) (FLAC)</description>

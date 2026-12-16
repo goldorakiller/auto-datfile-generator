@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>167</id>
 		<name>Non-Redump - Sega - Sega Saturn (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20260306-190347</date>
 		<author>bikerspade, Hiccup, NovaAurora, Seventy7</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] Sega Saturn (Japan) (v1.003) (Dev)">
 		<description>[BIOS] Sega Saturn (Japan) (v1.003) (Dev)</description>
@@ -34,17 +36,10 @@
 		<description>Astrocade (World) (Tech Demo) (1996-08-01)</description>
 		<rom name="Astrocade (World) (Tech Demo) (1996-08-01).bin" size="2620128" crc="4e2c4c7c" md5="032b41ddd896e206bf5d509307fbf4a4" sha1="55d7c5f86f98f2f2979b433500763dd51d137ba8"/>
 	</game>
-	<game name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30)">
-		<description>Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30)</description>
-		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30) (Track 1).bin" size="632288160" crc="c96a9f40" md5="e1252c44c6890fe465fb7543d8058ef9" sha1="fd7864338c59293a6df825730e29499b5b42306f"/>
-		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30) (Track 2).bin" size="3132864" crc="484b9d47" md5="d741ee49b0082192b419c8d7b11c97d0" sha1="f015064b2deb2952c74d877d67f6e158e83e709f"/>
-		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30) (Track 3).bin" size="16708608" crc="c151fd70" md5="ea202b177b2d8332e280e517b46b14b8" sha1="99adc2865078fdd31ce9587fccd74fc32ac7d7d5"/>
-	</game>
-	<game name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30)">
-		<description>Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30)</description>
-		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30) (Track 1).bin" size="559333824" crc="2192f30d" md5="6a41e91fc2a4f9b3c3b0fc20ebd97347" sha1="afe1130ad09533513a3715203c3bc623b5a4b2ab"/>
-		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30) (Track 2).bin" size="2006256" crc="63c25f1f" md5="a8c747b8b132cf7d6fcb6f9d4ba02795" sha1="afacc0385e12aa5cfb552ef028efa38ffbb4193c"/>
-		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30) (Track 3).bin" size="16769760" crc="af791598" md5="8162fb806044f1af927a39662a0fb8a7" sha1="b29ea9812f95ee88cb9f3a95f09a6bd4542a9638"/>
+	<game name="Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16)">
+		<description>Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16)</description>
+		<rom name="Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16) (Track 1).bin" size="500505600" crc="3cc083d1" md5="fb914259e1ac0f6ce459b488dc7614d7" sha1="d5e5efefbe199bbe26ed6e97dcca7f8633efaa97"/>
+		<rom name="Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16) (Track 2).bin" size="16398144" crc="48346f65" md5="3d88847a00bd67bfbb6f8d607e5fa39c" sha1="cc710f1bfcfe8acfde689f33f4ffab25647dcc8b"/>
 	</game>
 	<game name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 1) (Beta) (1997-11-30)">
 		<description>Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 1) (Beta) (1997-11-30)</description>
@@ -52,10 +47,17 @@
 		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 1) (Beta) (1997-11-30) (Track 2).bin" size="1498224" crc="c9b84ec8" md5="aa7acdb3578fcf8ba8cb5127a8123d79" sha1="87712051c1b28cd58b1616a5f4e4b1feefc62588"/>
 		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 1) (Beta) (1997-11-30) (Track 3).bin" size="16765056" crc="2fbeead8" md5="71b68b3a00b97fe3efdebdfed51267b5" sha1="28b3a764d17a3a2bcdc9a31c3e86bb4683858c07"/>
 	</game>
-	<game name="Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16)">
-		<description>Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16)</description>
-		<rom name="Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16) (Track 1).bin" size="500505600" crc="3cc083d1" md5="fb914259e1ac0f6ce459b488dc7614d7" sha1="d5e5efefbe199bbe26ed6e97dcca7f8633efaa97"/>
-		<rom name="Azel - Panzer Dragoon RPG (Japan) (Beta) (1997-09-16) (Track 2).bin" size="16398144" crc="48346f65" md5="3d88847a00bd67bfbb6f8d607e5fa39c" sha1="cc710f1bfcfe8acfde689f33f4ffab25647dcc8b"/>
+	<game name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30)">
+		<description>Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30)</description>
+		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30) (Track 1).bin" size="559333824" crc="2192f30d" md5="6a41e91fc2a4f9b3c3b0fc20ebd97347" sha1="afe1130ad09533513a3715203c3bc623b5a4b2ab"/>
+		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30) (Track 2).bin" size="2006256" crc="63c25f1f" md5="a8c747b8b132cf7d6fcb6f9d4ba02795" sha1="afacc0385e12aa5cfb552ef028efa38ffbb4193c"/>
+		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 2) (Beta) (1997-11-30) (Track 3).bin" size="16769760" crc="af791598" md5="8162fb806044f1af927a39662a0fb8a7" sha1="b29ea9812f95ee88cb9f3a95f09a6bd4542a9638"/>
+	</game>
+	<game name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30)">
+		<description>Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30)</description>
+		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30) (Track 1).bin" size="632288160" crc="c96a9f40" md5="e1252c44c6890fe465fb7543d8058ef9" sha1="fd7864338c59293a6df825730e29499b5b42306f"/>
+		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30) (Track 2).bin" size="3132864" crc="484b9d47" md5="d741ee49b0082192b419c8d7b11c97d0" sha1="f015064b2deb2952c74d877d67f6e158e83e709f"/>
+		<rom name="Azel - Panzer Dragoon RPG (Japan, Asia) (Disc 3) (Beta) (1997-11-30) (Track 3).bin" size="16708608" crc="c151fd70" md5="ea202b177b2d8332e280e517b46b14b8" sha1="99adc2865078fdd31ce9587fccd74fc32ac7d7d5"/>
 	</game>
 	<game name="CD-G Test Disc (Japan) (v2.0)">
 		<description>CD-G Test Disc (Japan) (v2.0)</description>
@@ -106,10 +108,6 @@
 		<rom name="Crypt Killer (USA) (Beta) (1997-01-08) (Track 1).bin" size="426565776" crc="1ad33dba" md5="a5a45636a1ab7569b875d2bc4716e85d" sha1="5ae3e8bc1344cfc5f060118ef6920d5a40e7c29e"/>
 		<rom name="Crypt Killer (USA) (Beta) (1997-01-08) (Track 2).bin" size="1808688" crc="51638ae5" md5="2e5e6e0d77b5f51eacfe68387785d4bb" sha1="33f2844dac0f135e6b2b53f73814440d76d40cb9"/>
 	</game>
-	<game name="Earthworm Jim 2 (World) (Beta) (1996-01-08)">
-		<description>Earthworm Jim 2 (World) (Beta) (1996-01-08)</description>
-		<rom name="Earthworm Jim 2 (World) (Beta) (1996-01-08).bin" size="12743136" crc="00db1056" md5="642317bb84cf6df7f8a6ebeaf292dd78" sha1="82924dc9459893557b20912df91427a02d965ca3"/>
-	</game>
 	<game name="Earthworm Jim 2 (World) (Beta) (1995-12-29)">
 		<description>Earthworm Jim 2 (World) (Beta) (1995-12-29)</description>
 		<rom name="Earthworm Jim 2 (World) (Beta) (1995-12-29) (Track 01).bin" size="12395040" crc="8a34f077" md5="c8338ae03bf7216dedbddaf7f5bb27f0" sha1="a65eb23437bdef7e92acf8a6c1aa764a03a334b6"/>
@@ -126,6 +124,10 @@
 		<rom name="Earthworm Jim 2 (World) (Beta) (1995-12-29) (Track 12).bin" size="6818448" crc="beb8e46c" md5="197473845d8deede2e8d21c856a5f807" sha1="5ddcbc5a17bb5d5a1dbd3106b1181b3328107481"/>
 		<rom name="Earthworm Jim 2 (World) (Beta) (1995-12-29) (Track 13).bin" size="6818448" crc="beb8e46c" md5="197473845d8deede2e8d21c856a5f807" sha1="5ddcbc5a17bb5d5a1dbd3106b1181b3328107481"/>
 		<rom name="Earthworm Jim 2 (World) (Beta) (1995-12-29) (Track 14).bin" size="12326832" crc="37175ab8" md5="3c58fba32a734c45864414adeaff288e" sha1="48961139412ca5f2c26fb91492ca31b9480b12a9"/>
+	</game>
+	<game name="Earthworm Jim 2 (World) (Beta) (1996-01-08)">
+		<description>Earthworm Jim 2 (World) (Beta) (1996-01-08)</description>
+		<rom name="Earthworm Jim 2 (World) (Beta) (1996-01-08).bin" size="12743136" crc="00db1056" md5="642317bb84cf6df7f8a6ebeaf292dd78" sha1="82924dc9459893557b20912df91427a02d965ca3"/>
 	</game>
 	<game name="Ferox (World) (Proto) (1997-07-29)">
 		<description>Ferox (World) (Proto) (1997-07-29)</description>
@@ -258,22 +260,6 @@
 		<rom name="Loaded (Europe) (Beta) (1996-09-03) (Track 29).bin" size="6101088" crc="06eea965" md5="867c81c4a7ca85f131fea6d07cfb5f5b" sha1="9dc58a840541abbdb6dc495148ba022e900a1185"/>
 		<rom name="Loaded (Europe) (Beta) (1996-09-03) (Track 30).bin" size="6580896" crc="3a286d70" md5="f3d2145416765d8b55cf9f69a67b9161" sha1="108c2f3165906d483f4fd2b2523bd0f38c319135"/>
 	</game>
-	<game name="Major Damage (World) (Beta) (1996-07-14)">
-		<description>Major Damage (World) (Beta) (1996-07-14)</description>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 01).bin" size="42724080" crc="d1d83b74" md5="1ca92b48cfc361804e5ff7d2324d7359" sha1="44c4a17e3dc28cc9de6264b06ac56397426309ca"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 02).bin" size="21259728" crc="83b770dc" md5="8f8b3712b1cea0d7524c981fee9c4064" sha1="23dd196a74a1e7eaea0db173f9c8ae6643c48742"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 03).bin" size="22028832" crc="7c25760e" md5="231b34362d2ea7adb9be105d0a309966" sha1="16fe5bcfd095fd55885d644f64a2d8534d4baeef"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 04).bin" size="12157488" crc="7c06a1a0" md5="1af892c3cec38be930a0dcb9bfb068fe" sha1="9ebc3d1ee416c038fc3643857ea684db115e70cb"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 05).bin" size="25766160" crc="41a2d48a" md5="677d15a3868e31d272c016004686ec4c" sha1="c659c8ba09d863ec4af6e65e4dee09549cba2e3d"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 06).bin" size="12411504" crc="c799ee52" md5="9676a9386c4b60009a0e27691ad561c2" sha1="8c8ba971ac2714c2ab96774db9f213c813fb9bbf"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 07).bin" size="12369168" crc="b34c5d99" md5="24cef43bc13231ec7836b2e3e21bc22a" sha1="a1f0464000f0ff67f96f4151cfbe8274e4601572"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 08).bin" size="23447088" crc="6b55203b" md5="3409e4f74ae9e5344680ec4cff3e74ad" sha1="3b296f34b7e05118996bc5d36c6d6aea59042ac6"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 09).bin" size="24056256" crc="0fd3e938" md5="14e092a72e24cb57278910151bab9ca2" sha1="9b75cc9135701ddc1400c68215b5a3ff806b7edc"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 10).bin" size="17329536" crc="b3f4e9c2" md5="657cd0af4c188b850f61b299c13c4b2d" sha1="df83de932f43ac2c216c3e2deaadefc816f3a73a"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 11).bin" size="22567440" crc="29a74171" md5="e88e0b7e65d6dcf8a4b76bf5bd7be027" sha1="23a3edf7a45eb6abe7eae46619e1e2b273c8eaf2"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 12).bin" size="13102992" crc="e0f19d08" md5="ddb8a0c7a22e631de27b55a218895495" sha1="1d32802cc7229c245744bef67cbbc642b0d90209"/>
-		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 13).bin" size="3751440" crc="02e45538" md5="50d4a000ca64eb5c5461c11bda42bcf6" sha1="9462935dfb0a7538ef8e895aeacf1b6924263c76"/>
-	</game>
 	<game name="Major Damage (World) (Beta) (1996-06-14)">
 		<description>Major Damage (World) (Beta) (1996-06-14)</description>
 		<rom name="Major Damage (World) (Beta) (1996-06-14) (Track 01).bin" size="42778176" crc="5fcc609a" md5="eac8ba45a7db4f0a4204ffe4483bec0c" sha1="42104fe08ab40e819ddd0ae244e52429b493a7fa"/>
@@ -289,6 +275,22 @@
 		<rom name="Major Damage (World) (Beta) (1996-06-14) (Track 11).bin" size="22567440" crc="902b5750" md5="fb4bdbcde0cef66067057733771a7e17" sha1="682f63249ee248e5b385900347a407fc8f8593f3"/>
 		<rom name="Major Damage (World) (Beta) (1996-06-14) (Track 12).bin" size="13102992" crc="635ca0a7" md5="4b3de9de4a0b4840354a00184d0351ba" sha1="04b05913028b424c59d707cb5aecf1aac7f08caf"/>
 		<rom name="Major Damage (World) (Beta) (1996-06-14) (Track 13).bin" size="4104240" crc="7d33e80f" md5="fdc77c1bc4cee8d12866693f21eefe29" sha1="00dfe11d62f1fdd1aa780a23f1fce6e73b2dfeae"/>
+	</game>
+	<game name="Major Damage (World) (Beta) (1996-07-14)">
+		<description>Major Damage (World) (Beta) (1996-07-14)</description>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 01).bin" size="42724080" crc="d1d83b74" md5="1ca92b48cfc361804e5ff7d2324d7359" sha1="44c4a17e3dc28cc9de6264b06ac56397426309ca"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 02).bin" size="21259728" crc="83b770dc" md5="8f8b3712b1cea0d7524c981fee9c4064" sha1="23dd196a74a1e7eaea0db173f9c8ae6643c48742"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 03).bin" size="22028832" crc="7c25760e" md5="231b34362d2ea7adb9be105d0a309966" sha1="16fe5bcfd095fd55885d644f64a2d8534d4baeef"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 04).bin" size="12157488" crc="7c06a1a0" md5="1af892c3cec38be930a0dcb9bfb068fe" sha1="9ebc3d1ee416c038fc3643857ea684db115e70cb"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 05).bin" size="25766160" crc="41a2d48a" md5="677d15a3868e31d272c016004686ec4c" sha1="c659c8ba09d863ec4af6e65e4dee09549cba2e3d"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 06).bin" size="12411504" crc="c799ee52" md5="9676a9386c4b60009a0e27691ad561c2" sha1="8c8ba971ac2714c2ab96774db9f213c813fb9bbf"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 07).bin" size="12369168" crc="b34c5d99" md5="24cef43bc13231ec7836b2e3e21bc22a" sha1="a1f0464000f0ff67f96f4151cfbe8274e4601572"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 08).bin" size="23447088" crc="6b55203b" md5="3409e4f74ae9e5344680ec4cff3e74ad" sha1="3b296f34b7e05118996bc5d36c6d6aea59042ac6"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 09).bin" size="24056256" crc="0fd3e938" md5="14e092a72e24cb57278910151bab9ca2" sha1="9b75cc9135701ddc1400c68215b5a3ff806b7edc"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 10).bin" size="17329536" crc="b3f4e9c2" md5="657cd0af4c188b850f61b299c13c4b2d" sha1="df83de932f43ac2c216c3e2deaadefc816f3a73a"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 11).bin" size="22567440" crc="29a74171" md5="e88e0b7e65d6dcf8a4b76bf5bd7be027" sha1="23a3edf7a45eb6abe7eae46619e1e2b273c8eaf2"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 12).bin" size="13102992" crc="e0f19d08" md5="ddb8a0c7a22e631de27b55a218895495" sha1="1d32802cc7229c245744bef67cbbc642b0d90209"/>
+		<rom name="Major Damage (World) (Beta) (1996-07-14) (Track 13).bin" size="3751440" crc="02e45538" md5="50d4a000ca64eb5c5461c11bda42bcf6" sha1="9462935dfb0a7538ef8e895aeacf1b6924263c76"/>
 	</game>
 	<game name="Mortal Kombat II (Brazil) (Beta) (1996-01-02)">
 		<description>Mortal Kombat II (Brazil) (Beta) (1996-01-02)</description>
@@ -333,6 +335,12 @@
 		<rom name="Panzer Dragoon II Zwei (USA, Asia) (Beta) (1996-02-02) (Track 3).bin" size="31321584" crc="e305a13d" md5="c9133f74e7402327dc1222bc62f83f22" sha1="e9356f77aa2778a12d339c154c63d0b5578d7694"/>
 		<rom name="Panzer Dragoon II Zwei (USA, Asia) (Beta) (1996-02-02) (Track 4).bin" size="9897216" crc="54fcbfd2" md5="87156b827b2fe7996a197c055bac6479" sha1="c02e16ed0928a4c473e12cec14d93fc0f459e161"/>
 	</game>
+	<game name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22)">
+		<description>Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22)</description>
+		<rom name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22) (Track 1).bin" size="645661632" crc="31d9aa58" md5="ed33a93f4df34f8729a2a9b6e382f14b" sha1="a625600f32950d7fef683b582458c851d4c3d13b"/>
+		<rom name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22) (Track 2).bin" size="1498224" crc="ec2d5ce3" md5="f4e9d47c1b60792bdf0a529ff055895a" sha1="ee3b0c07caf9e65b5df8b926bf304fda8e6ec80d"/>
+		<rom name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22) (Track 3).bin" size="16670976" crc="a3d6ae65" md5="895d7a396727347330e51f5e924195f8" sha1="b4276e34b0ca7711507c629cedb4b9c69ee851e1"/>
+	</game>
 	<game name="Panzer Dragoon Saga (World) (Disc 3) (Beta) (1997-12-30)">
 		<description>Panzer Dragoon Saga (World) (Disc 3) (Beta) (1997-12-30)</description>
 		<rom name="Panzer Dragoon Saga (World) (Disc 3) (Beta) (1997-12-30) (Track 1).bin" size="632424576" crc="7ff2fb86" md5="b6ad1c37a6378b2ab10b1c7cc4cb19b5" sha1="d719d59e23f7225fefd8567dfae2948ca7707923"/>
@@ -346,31 +354,25 @@
 		<rom name="Panzer Dragoon Saga (World) (Disc 4) (Beta) (1997-12-30) (Track 3).bin" size="16518096" crc="4fa161bf" md5="08ca6643a79c255b719899a12bcd07d6" sha1="0f2a933ce731ad2ef64c0e2c8bf9714d4a4528c7"/>
 		<rom name="Panzer Dragoon Saga (World) (Disc 4) (Beta) (1997-12-30) (Track 4).bin" size="45268944" crc="f192ac23" md5="2be6fe82f8942acf139616540200e3b5" sha1="3406bb760945255857dae7bb67adfc72553514a7"/>
 	</game>
-	<game name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22)">
-		<description>Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22)</description>
-		<rom name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22) (Track 1).bin" size="645661632" crc="31d9aa58" md5="ed33a93f4df34f8729a2a9b6e382f14b" sha1="a625600f32950d7fef683b582458c851d4c3d13b"/>
-		<rom name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22) (Track 2).bin" size="1498224" crc="ec2d5ce3" md5="f4e9d47c1b60792bdf0a529ff055895a" sha1="ee3b0c07caf9e65b5df8b926bf304fda8e6ec80d"/>
-		<rom name="Panzer Dragoon Saga (Japan, USA) (Disc 1) (Beta) (1997-12-22) (Track 3).bin" size="16670976" crc="a3d6ae65" md5="895d7a396727347330e51f5e924195f8" sha1="b4276e34b0ca7711507c629cedb4b9c69ee851e1"/>
-	</game>
 	<game name="Primal Rage (World) (En,Fr,De,Es,It,Pt) (Beta) (1996-02-12)">
 		<description>Primal Rage (World) (En,Fr,De,Es,It,Pt) (Beta) (1996-02-12)</description>
 		<rom name="Primal Rage (World) (En,Fr,De,Es,It,Pt) (Beta) (1996-02-12) (Track 1).bin" size="57010128" crc="85598399" md5="440c296dd30d714a9c73e48e3e0c464f" sha1="59942b9400b87939446a9fe628d5aa597e222a48"/>
 		<rom name="Primal Rage (World) (En,Fr,De,Es,It,Pt) (Beta) (1996-02-12) (Track 2).bin" size="1016064" crc="d0a14438" md5="7923126902d54ca163422e192f624d33" sha1="ff2c3f9153fc49bc5b6b0ab684e9bc81e41caf1e"/>
 	</game>
-	<game name="Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25)">
-		<description>Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25)</description>
-		<rom name="Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25) (Track 1).bin" size="657365184" crc="60ecb851" md5="a92b65eca27237570ca0a9d4b480220e" sha1="42b878b4faf43c334dae0149cf81eef3285123e8"/>
-		<rom name="Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25) (Track 2).bin" size="1458240" crc="0a1a5bd2" md5="f5e95bdd82835d6dd05a38799ea50b1d" sha1="d6d1d088e16344c46d3c2ec275e7cc1a89a3f632"/>
+	<game name="Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18)">
+		<description>Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18)</description>
+		<rom name="Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18) (Track 1).bin" size="657365184" crc="890cae02" md5="217e6555b9f0fa3acc94d3a6dd01133c" sha1="fee7c4091a77c3d00af4594d79830fdcb15c42f4"/>
+		<rom name="Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18) (Track 2).bin" size="1458240" crc="0a1a5bd2" md5="f5e95bdd82835d6dd05a38799ea50b1d" sha1="d6d1d088e16344c46d3c2ec275e7cc1a89a3f632"/>
 	</game>
 	<game name="Prize Fighter - Heavyweight Edition (Japan) (Disc 2) (Proto) (1996-04-18)">
 		<description>Prize Fighter - Heavyweight Edition (Japan) (Disc 2) (Proto) (1996-04-18)</description>
 		<rom name="Prize Fighter - Heavyweight Edition (Japan) (Disc 2) (Proto) (1996-04-18) (Track 1).bin" size="664117776" crc="8f7631bd" md5="56c4b41bcf06500e10d3836f2c628136" sha1="0d888582ade3bb4711d0a4803fc5798335b052ca"/>
 		<rom name="Prize Fighter - Heavyweight Edition (Japan) (Disc 2) (Proto) (1996-04-18) (Track 2).bin" size="1458240" crc="0a1a5bd2" md5="f5e95bdd82835d6dd05a38799ea50b1d" sha1="d6d1d088e16344c46d3c2ec275e7cc1a89a3f632"/>
 	</game>
-	<game name="Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18)">
-		<description>Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18)</description>
-		<rom name="Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18) (Track 1).bin" size="657365184" crc="890cae02" md5="217e6555b9f0fa3acc94d3a6dd01133c" sha1="fee7c4091a77c3d00af4594d79830fdcb15c42f4"/>
-		<rom name="Prize Fighter - Heavyweight Edition (Japan) (Disc 1) (Proto) (1996-04-18) (Track 2).bin" size="1458240" crc="0a1a5bd2" md5="f5e95bdd82835d6dd05a38799ea50b1d" sha1="d6d1d088e16344c46d3c2ec275e7cc1a89a3f632"/>
+	<game name="Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25)">
+		<description>Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25)</description>
+		<rom name="Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25) (Track 1).bin" size="657365184" crc="60ecb851" md5="a92b65eca27237570ca0a9d4b480220e" sha1="42b878b4faf43c334dae0149cf81eef3285123e8"/>
+		<rom name="Prize Fighter - Heavyweight Edition (USA) (Disc 1) (Proto) (1996-03-25) (Track 2).bin" size="1458240" crc="0a1a5bd2" md5="f5e95bdd82835d6dd05a38799ea50b1d" sha1="d6d1d088e16344c46d3c2ec275e7cc1a89a3f632"/>
 	</game>
 	<game name="Prize Fighter - Heavyweight Edition (USA) (Disc 2) (Proto) (1996-03-25)">
 		<description>Prize Fighter - Heavyweight Edition (USA) (Disc 2) (Proto) (1996-03-25)</description>
@@ -485,9 +487,9 @@
 		<rom name="Sonic R (World) (Beta) (1997-09-10) (Track 6).bin" size="2022720" crc="8997017f" md5="df8f311552688a60416a20f30953dcc7" sha1="a2ccefe3b52673bc9d231da5f1baa29bd4e94129"/>
 		<rom name="Sonic R (World) (Beta) (1997-09-10) (Track 7).bin" size="5673024" crc="a1f2bad8" md5="a76e49196d8e3fa9ebd16621b40b6012" sha1="97065579953eebe2aab9ff14d2e21adf02677abe"/>
 	</game>
-	<game name="Sonic X-treme (World) (Proto) (v40) [b]">
-		<description>Sonic X-treme (World) (Proto) (v40) [b]</description>
-		<rom name="Sonic X-treme (World) (Proto) (v40) [b].bin" size="1241856" crc="e1361203" md5="11c4a3d05d97c0600c10f8faebbbef66" sha1="f303b57cb5521095a1fc9bfe0b60b758eba97493" status="baddump"/>
+	<game name="Sonic X-treme (World) (Proto) (1996-07-14) [b]">
+		<description>Sonic X-treme (World) (Proto) (1996-07-14) [b]</description>
+		<rom name="Sonic X-treme (World) (Proto) (1996-07-14) [b].bin" size="2107392" crc="379b40c5" md5="3f0bf5d8d3993bebbeb75c3cb056a439" sha1="e3025459ec92ad239afd80d2a05078be7467c14f" status="baddump"/>
 	</game>
 	<game name="Sonic X-treme (Japan) (Proto) (1996-07-18)">
 		<description>Sonic X-treme (Japan) (Proto) (1996-07-18)</description>
@@ -496,9 +498,9 @@
 		<rom name="Sonic X-treme (Japan) (Proto) (1996-07-18) (Track 3).bin" size="14881104" crc="af31d33b" md5="e4a6d75054eca419ee83c6fe436013b3" sha1="6ff1f22787f14286444495e54792a92c98f0edfd"/>
 		<rom name="Sonic X-treme (Japan) (Proto) (1996-07-18) (Track 4).bin" size="1662864" crc="c956062b" md5="7c922f9ecf53a0048287bb4d49d3422e" sha1="2b1e2ebbb17f4b5112c4fb8279d0b6545109aae7"/>
 	</game>
-	<game name="Sonic X-treme (World) (Proto) (1996-07-14) [b]">
-		<description>Sonic X-treme (World) (Proto) (1996-07-14) [b]</description>
-		<rom name="Sonic X-treme (World) (Proto) (1996-07-14) [b].bin" size="2107392" crc="379b40c5" md5="3f0bf5d8d3993bebbeb75c3cb056a439" sha1="e3025459ec92ad239afd80d2a05078be7467c14f" status="baddump"/>
+	<game name="Sonic X-treme (World) (Proto) (v40) [b]">
+		<description>Sonic X-treme (World) (Proto) (v40) [b]</description>
+		<rom name="Sonic X-treme (World) (Proto) (v40) [b].bin" size="1241856" crc="e1361203" md5="11c4a3d05d97c0600c10f8faebbbef66" sha1="f303b57cb5521095a1fc9bfe0b60b758eba97493" status="baddump"/>
 	</game>
 	<game name="Tennis Arena (Europe) (Proto) (1997-09-15)">
 		<description>Tennis Arena (Europe) (Proto) (1997-09-15)</description>

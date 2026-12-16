@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>212</id>
 		<name>Apple - IIGS (WOZ) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20220727-120719</date>
 		<author>FakeShemp, MeguCocoa</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="2088 - The Cryllan Mission - The Second Scenario (USA) (Disk 1)">
 		<description>2088 - The Cryllan Mission - The Second Scenario (USA) (Disk 1)</description>
@@ -25,13 +27,13 @@
 		<description>816-Paint (USA)</description>
 		<rom name="816-Paint (USA).woz" size="1319212" crc="03cde91c" md5="ba9b2723ba343586319347951f2165e9" sha1="7f3de5c008fd9bb77cdd2cdb4dc2524cb77be6ff"/>
 	</game>
-	<game name="Aesop's Fables (USA) (Disk 2)">
-		<description>Aesop's Fables (USA) (Disk 2)</description>
-		<rom name="Aesop's Fables (USA) (Disk 2).woz" size="1296187" crc="b43ff258" md5="d58689b217e42e42994f4f66b1e1e980" sha1="925944a9ac634ed2b6a009a0d6e0015f8a896d1f"/>
-	</game>
 	<game name="Aesop's Fables (USA) (Disk 1)">
 		<description>Aesop's Fables (USA) (Disk 1)</description>
 		<rom name="Aesop's Fables (USA) (Disk 1).woz" size="1296699" crc="7534b2f6" md5="a7dc1fae1a73410f83eaf7272e82a3be" sha1="b20944b409de700f1df32e9faf8c9e4e162f7a9c"/>
+	</game>
+	<game name="Aesop's Fables (USA) (Disk 2)">
+		<description>Aesop's Fables (USA) (Disk 2)</description>
+		<rom name="Aesop's Fables (USA) (Disk 2).woz" size="1296187" crc="b43ff258" md5="d58689b217e42e42994f4f66b1e1e980" sha1="925944a9ac634ed2b6a009a0d6e0015f8a896d1f"/>
 	</game>
 	<game name="Alien Mind (USA) (Disk 1)">
 		<description>Alien Mind (USA) (Disk 1)</description>
@@ -69,21 +71,17 @@
 		<description>Audubon Grizzly Bears - Wildlife Adventures (USA) (Disk 2)</description>
 		<rom name="Audubon Grizzly Bears - Wildlife Adventures (USA) (Disk 2).woz" size="1296396" crc="79ae82cc" md5="b8bc45253fe893fb7f83d36b4d103fdf" sha1="e2feb4106181279f061a05bbdbe3add69c65a2a9"/>
 	</game>
-	<game name="Audubon Whales - Wildlife Adventure (USA) (Disk 2)">
-		<description>Audubon Whales - Wildlife Adventure (USA) (Disk 2)</description>
-		<rom name="Audubon Whales - Wildlife Adventure (USA) (Disk 2).woz" size="1296364" crc="4b787b04" md5="2a2cd899eec7a1393ddb362af3d0f587" sha1="9b13466551b1c895853d4ccefb6725a34648a79b"/>
-	</game>
 	<game name="Audubon Whales - Wildlife Adventure (USA) (Disk 1)">
 		<description>Audubon Whales - Wildlife Adventure (USA) (Disk 1)</description>
 		<rom name="Audubon Whales - Wildlife Adventure (USA) (Disk 1).woz" size="1296364" crc="e5cd5217" md5="020b032a2110a739f2ffb2fdcadd37a8" sha1="161168122ad2c805edf856f0ca97d79f89ec2df9"/>
 	</game>
+	<game name="Audubon Whales - Wildlife Adventure (USA) (Disk 2)">
+		<description>Audubon Whales - Wildlife Adventure (USA) (Disk 2)</description>
+		<rom name="Audubon Whales - Wildlife Adventure (USA) (Disk 2).woz" size="1296364" crc="4b787b04" md5="2a2cd899eec7a1393ddb362af3d0f587" sha1="9b13466551b1c895853d4ccefb6725a34648a79b"/>
+	</game>
 	<game name="Balance of Power - The 1990 Edition (USA)">
 		<description>Balance of Power - The 1990 Edition (USA)</description>
 		<rom name="Balance of Power - The 1990 Edition (USA).woz" size="1347407" crc="f473b2aa" md5="2557195aea221afea197daff2011f9fe" sha1="aab87027f1c52cf11d53e54e78635f4d16b22cda"/>
-	</game>
-	<game name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 2 Disk)">
-		<description>Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 2 Disk)</description>
-		<rom name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 2 Disk).woz" size="234805" crc="d33c5544" md5="05df77063e9f7281291bfc4eb4d612cc" sha1="078606ec01c59137b9a50bd18ebc4410a800302a"/>
 	</game>
 	<game name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 1) (Boot Disk)">
 		<description>Bard's Tale II, The - The Destiny Knight (USA) (Disk 1) (Boot Disk)</description>
@@ -96,6 +94,10 @@
 	<game name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 1 Disk)">
 		<description>Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 1 Disk)</description>
 		<rom name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 1 Disk).woz" size="234805" crc="c5214293" md5="fd99b939d3a302180564657c46c8cab0" sha1="49f1b0559be3a94cf1e7b0c1190c57c25e3d8fb4"/>
+	</game>
+	<game name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 2 Disk)">
+		<description>Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 2 Disk)</description>
+		<rom name="Bard's Tale II, The - The Destiny Knight (USA) (Disk 2) (Dungeon 2 Disk).woz" size="234805" crc="d33c5544" md5="05df77063e9f7281291bfc4eb4d612cc" sha1="078606ec01c59137b9a50bd18ebc4410a800302a"/>
 	</game>
 	<game name="Beagle Draw (USA)">
 		<description>Beagle Draw (USA)</description>
@@ -157,13 +159,13 @@
 		<description>Columns GS (USA)</description>
 		<rom name="Columns GS (USA).woz" size="1296172" crc="d812dde7" md5="e12ba47de5c4433928b226e66997d6b3" sha1="069506469e9d558784a0e47cefdf29915d17a807"/>
 	</game>
-	<game name="Cribbage King - Gin King (USA) (Disk 2)">
-		<description>Cribbage King - Gin King (USA) (Disk 2)</description>
-		<rom name="Cribbage King - Gin King (USA) (Disk 2).woz" size="1345397" crc="f38659d9" md5="a275ec40a5f70b4ba4084eec3e0b4eeb" sha1="fd11f19bb38faf58e270ae07f042f259106390ad"/>
-	</game>
 	<game name="Cribbage King - Gin King (USA) (Disk 1)">
 		<description>Cribbage King - Gin King (USA) (Disk 1)</description>
 		<rom name="Cribbage King - Gin King (USA) (Disk 1).woz" size="1296245" crc="976a71a5" md5="5b4acb3e41fca331c24bcfceb9a4d1dd" sha1="3319d52f509cd072aa74cf804b206e3b14c8f348"/>
+	</game>
+	<game name="Cribbage King - Gin King (USA) (Disk 2)">
+		<description>Cribbage King - Gin King (USA) (Disk 2)</description>
+		<rom name="Cribbage King - Gin King (USA) (Disk 2).woz" size="1345397" crc="f38659d9" md5="a275ec40a5f70b4ba4084eec3e0b4eeb" sha1="fd11f19bb38faf58e270ae07f042f259106390ad"/>
 	</game>
 	<game name="Crystal Quest (USA)">
 		<description>Crystal Quest (USA)</description>
@@ -197,29 +199,29 @@
 		<description>Deja Vu II (USA)</description>
 		<rom name="Deja Vu II (USA).woz" size="1361905" crc="55d9e932" md5="6de724d60b80368fbea6444f9bf39be0" sha1="9a82f93d0a200435f05d0b1a0a9d37d4c1978c20"/>
 	</game>
-	<game name="Deluxe Paint II (USA) (Disk 2)">
-		<description>Deluxe Paint II (USA) (Disk 2)</description>
-		<rom name="Deluxe Paint II (USA) (Disk 2).woz" size="1296398" crc="b499dc9b" md5="db79e7b2ebe41a0a809a496529c2c762" sha1="9da9d0446400ba0a14955a70c7969ae1200810a9"/>
-	</game>
 	<game name="Deluxe Paint II (USA) (Disk 1)">
 		<description>Deluxe Paint II (USA) (Disk 1)</description>
 		<rom name="Deluxe Paint II (USA) (Disk 1).woz" size="1296391" crc="b0028911" md5="f1caf15a56992d139c5b5b785166b24a" sha1="bbddbd2078877b4a2526da3cc5da856e444a1322"/>
 	</game>
-	<game name="Designer Prints (USA) (Disk 2)">
-		<description>Designer Prints (USA) (Disk 2)</description>
-		<rom name="Designer Prints (USA) (Disk 2).woz" size="1345405" crc="0311a18d" md5="cadde939f73cd399b0e8731e4380f263" sha1="9a3392746023ac64dc9ef22693a752c4e6968853"/>
+	<game name="Deluxe Paint II (USA) (Disk 2)">
+		<description>Deluxe Paint II (USA) (Disk 2)</description>
+		<rom name="Deluxe Paint II (USA) (Disk 2).woz" size="1296398" crc="b499dc9b" md5="db79e7b2ebe41a0a809a496529c2c762" sha1="9da9d0446400ba0a14955a70c7969ae1200810a9"/>
 	</game>
 	<game name="Designer Prints (USA) (Disk 1)">
 		<description>Designer Prints (USA) (Disk 1)</description>
 		<rom name="Designer Prints (USA) (Disk 1).woz" size="1345404" crc="73f51fb4" md5="1891c15a1f4062b65b07c557c0bc5640" sha1="3e63b030b9608ab17c81f9c78c1e18e70d355a1d"/>
 	</game>
-	<game name="Designer Puzzles (USA) (Disk 2)">
-		<description>Designer Puzzles (USA) (Disk 2)</description>
-		<rom name="Designer Puzzles (USA) (Disk 2).woz" size="1296257" crc="bb30e33b" md5="1d861c1e26b928cd1bad29ca5d133b46" sha1="f85e79e1fff7b7af4bcfb68210beddb6126f5477"/>
+	<game name="Designer Prints (USA) (Disk 2)">
+		<description>Designer Prints (USA) (Disk 2)</description>
+		<rom name="Designer Prints (USA) (Disk 2).woz" size="1345405" crc="0311a18d" md5="cadde939f73cd399b0e8731e4380f263" sha1="9a3392746023ac64dc9ef22693a752c4e6968853"/>
 	</game>
 	<game name="Designer Puzzles (USA) (Disk 1)">
 		<description>Designer Puzzles (USA) (Disk 1)</description>
 		<rom name="Designer Puzzles (USA) (Disk 1).woz" size="1296256" crc="8f84d33d" md5="5e1de478b35c2d487132916687fb5940" sha1="4a5695fa3d862f8c1a634b112c38329b4750ea46"/>
+	</game>
+	<game name="Designer Puzzles (USA) (Disk 2)">
+		<description>Designer Puzzles (USA) (Disk 2)</description>
+		<rom name="Designer Puzzles (USA) (Disk 2).woz" size="1296257" crc="bb30e33b" md5="1d861c1e26b928cd1bad29ca5d133b46" sha1="f85e79e1fff7b7af4bcfb68210beddb6126f5477"/>
 	</game>
 	<game name="Destroyer (USA)">
 		<description>Destroyer (USA)</description>
@@ -313,16 +315,16 @@
 		<description>Grand Prix Circuit (USA)</description>
 		<rom name="Grand Prix Circuit (USA).woz" size="1296752" crc="a895e303" md5="3e88523f22c828fbaae9c1ce4f057001" sha1="18237633ba940ffea726867aba4b3a53445b7ea7"/>
 	</game>
-	<game name="Graphic Writer III (USA) (v1.0) (Disk 1)">
-		<description>Graphic Writer III (USA) (v1.0) (Disk 1)</description>
+	<game name="Graphic Writer III (USA) (Disk 1)">
+		<description>Graphic Writer III (USA) (Disk 1)</description>
 		<rom name="Graphic Writer III (USA) (v1.0) (Disk 1).woz" size="1360720" crc="20234e53" md5="6cdd930ba37fd944ec8434237d9f6c3e" sha1="de039d332924765b21e90296020d1d34bc53ac35"/>
 	</game>
-	<game name="Graphic Writer III (USA) (v1.0) (Disk 2)">
-		<description>Graphic Writer III (USA) (v1.0) (Disk 2)</description>
+	<game name="Graphic Writer III (USA) (Disk 2)">
+		<description>Graphic Writer III (USA) (Disk 2)</description>
 		<rom name="Graphic Writer III (USA) (v1.0) (Disk 2).woz" size="1296208" crc="0b82c50b" md5="ad8b8771513b9615ecab53258bceb1e0" sha1="f9eddd4ab85144b608b72e486484ead4f8c5bb11"/>
 	</game>
-	<game name="Graphic Writer III (USA) (v1.0) (Disk 3)">
-		<description>Graphic Writer III (USA) (v1.0) (Disk 3)</description>
+	<game name="Graphic Writer III (USA) (Disk 3)">
+		<description>Graphic Writer III (USA) (Disk 3)</description>
 		<rom name="Graphic Writer III (USA) (v1.0) (Disk 3).woz" size="1360720" crc="a62a325f" md5="c292d2e49306853e5bb084fbcee844db" sha1="c2499046e52c002bcd48352535633bd6eb577152"/>
 	</game>
 	<game name="Graphics Studio (USA)">
@@ -373,17 +375,13 @@
 		<description>Hunt for Red October, The (USA)</description>
 		<rom name="Hunt for Red October, The (USA).woz" size="1343773" crc="60d2cfa9" md5="51cb1d19d72fc4df1632e793be2a65d3" sha1="5a80858e78527d2fe19c8e7c94785d2ecbc39a4e"/>
 	</game>
-	<game name="HyperStudio (USA) (v3.1c) (Disk 6)">
-		<description>HyperStudio (USA) (v3.1c) (Disk 6)</description>
-		<rom name="HyperStudio (USA) (v3.1c) (Disk 6).woz" size="1296332" crc="9b75ac57" md5="56cd811f841cb4022477bc1942f0b8b8" sha1="60ca027728e1c4252cc1ea1d3b62f7c2260ffc46"/>
+	<game name="HyperStudio (USA) (v3.1c) (Disk 1)">
+		<description>HyperStudio (USA) (v3.1c) (Disk 1)</description>
+		<rom name="HyperStudio (USA) (v3.1c) (Disk 1).woz" size="1296332" crc="105cd440" md5="88e03ddd79748c635e25823ca7ca2fb5" sha1="6eb1490032644870e3d7b2198307f92b9f4c9726"/>
 	</game>
-	<game name="HyperStudio (USA) (v3.1c) (Disk 7)">
-		<description>HyperStudio (USA) (v3.1c) (Disk 7)</description>
-		<rom name="HyperStudio (USA) (v3.1c) (Disk 7).woz" size="1296332" crc="4ec61e88" md5="07ba1b65a236082b19934f53c8751724" sha1="8aeb610008ba430aa78cf59f2565b14f4d666e11"/>
-	</game>
-	<game name="HyperStudio (USA) (v3.1c) (Disk 5)">
-		<description>HyperStudio (USA) (v3.1c) (Disk 5)</description>
-		<rom name="HyperStudio (USA) (v3.1c) (Disk 5).woz" size="1296332" crc="59075668" md5="17b7e1dd9e11c6260eac1322c1b7891f" sha1="42c47278b34b37054980255a136447e603bc6a62"/>
+	<game name="HyperStudio (USA) (v3.1c) (Disk 2)">
+		<description>HyperStudio (USA) (v3.1c) (Disk 2)</description>
+		<rom name="HyperStudio (USA) (v3.1c) (Disk 2).woz" size="1296334" crc="dddc1718" md5="54a08df80f32206f4f2271b87bfdad63" sha1="c79d9ae79e9b3b05d404b6fcfc860c2032610749"/>
 	</game>
 	<game name="HyperStudio (USA) (v3.1c) (Disk 3)">
 		<description>HyperStudio (USA) (v3.1c) (Disk 3)</description>
@@ -393,13 +391,17 @@
 		<description>HyperStudio (USA) (v3.1c) (Disk 4)</description>
 		<rom name="HyperStudio (USA) (v3.1c) (Disk 4).woz" size="1296329" crc="a58110b6" md5="25e761207f01b7140d4f765db25e01e7" sha1="7574471d6720393fbbdc59a177f6d6540b7fc659"/>
 	</game>
-	<game name="HyperStudio (USA) (v3.1c) (Disk 1)">
-		<description>HyperStudio (USA) (v3.1c) (Disk 1)</description>
-		<rom name="HyperStudio (USA) (v3.1c) (Disk 1).woz" size="1296332" crc="105cd440" md5="88e03ddd79748c635e25823ca7ca2fb5" sha1="6eb1490032644870e3d7b2198307f92b9f4c9726"/>
+	<game name="HyperStudio (USA) (v3.1c) (Disk 5)">
+		<description>HyperStudio (USA) (v3.1c) (Disk 5)</description>
+		<rom name="HyperStudio (USA) (v3.1c) (Disk 5).woz" size="1296332" crc="59075668" md5="17b7e1dd9e11c6260eac1322c1b7891f" sha1="42c47278b34b37054980255a136447e603bc6a62"/>
 	</game>
-	<game name="HyperStudio (USA) (v3.1c) (Disk 2)">
-		<description>HyperStudio (USA) (v3.1c) (Disk 2)</description>
-		<rom name="HyperStudio (USA) (v3.1c) (Disk 2).woz" size="1296334" crc="dddc1718" md5="54a08df80f32206f4f2271b87bfdad63" sha1="c79d9ae79e9b3b05d404b6fcfc860c2032610749"/>
+	<game name="HyperStudio (USA) (v3.1c) (Disk 6)">
+		<description>HyperStudio (USA) (v3.1c) (Disk 6)</description>
+		<rom name="HyperStudio (USA) (v3.1c) (Disk 6).woz" size="1296332" crc="9b75ac57" md5="56cd811f841cb4022477bc1942f0b8b8" sha1="60ca027728e1c4252cc1ea1d3b62f7c2260ffc46"/>
+	</game>
+	<game name="HyperStudio (USA) (v3.1c) (Disk 7)">
+		<description>HyperStudio (USA) (v3.1c) (Disk 7)</description>
+		<rom name="HyperStudio (USA) (v3.1c) (Disk 7).woz" size="1296332" crc="4ec61e88" md5="07ba1b65a236082b19934f53c8751724" sha1="8aeb610008ba430aa78cf59f2565b14f4d666e11"/>
 	</game>
 	<game name="ImageMaster - Basic Paint (USA)">
 		<description>ImageMaster - Basic Paint (USA)</description>
@@ -417,13 +419,13 @@
 		<description>Impossible Mission II (USA)</description>
 		<rom name="Impossible Mission II (USA).woz" size="1296662" crc="fdc001f2" md5="89fba7e20924b4e4b3883599b7c9d34a" sha1="db6c4c217013a1a4c1b89c87d0956c7a8b21df7c"/>
 	</game>
-	<game name="Instant Synthesizer (USA) (Disk 2)">
-		<description>Instant Synthesizer (USA) (Disk 2)</description>
-		<rom name="Instant Synthesizer (USA) (Disk 2).woz" size="1296227" crc="b3f3db36" md5="117aaddc9926050baf1b5ce3ca6235b0" sha1="278993013a1eb963e06f78af6d5f58d48cd86fc1"/>
-	</game>
 	<game name="Instant Synthesizer (USA) (Disk 1)">
 		<description>Instant Synthesizer (USA) (Disk 1)</description>
 		<rom name="Instant Synthesizer (USA) (Disk 1).woz" size="1296230" crc="d4e982f6" md5="fa3ef754732cdf38b01746b9114bcb82" sha1="25eecac855d0784ba5df1125cecde22977d1474c"/>
+	</game>
+	<game name="Instant Synthesizer (USA) (Disk 2)">
+		<description>Instant Synthesizer (USA) (Disk 2)</description>
+		<rom name="Instant Synthesizer (USA) (Disk 2).woz" size="1296227" crc="b3f3db36" md5="117aaddc9926050baf1b5ce3ca6235b0" sha1="278993013a1eb963e06f78af6d5f58d48cd86fc1"/>
 	</game>
 	<game name="Jack Nicklaus Greatest 18 Holes of Major Championship Golf (USA) (Disk 1)">
 		<description>Jack Nicklaus Greatest 18 Holes of Major Championship Golf (USA) (Disk 1)</description>
@@ -433,13 +435,13 @@
 		<description>Jack Nicklaus Greatest 18 Holes of Major Championship Golf (USA) (Disk 2)</description>
 		<rom name="Jack Nicklaus Greatest 18 Holes of Major Championship Golf (USA) (Disk 2).woz" size="1296251" crc="668bfa15" md5="b1260572c180ea92bd1bae339f46d89f" sha1="1b50bcfd3eeee7a0730f789bcda75530941c3770"/>
 	</game>
-	<game name="Jam Session (USA) (Disk 2)">
-		<description>Jam Session (USA) (Disk 2)</description>
-		<rom name="Jam Session (USA) (Disk 2).woz" size="1296249" crc="58e8e887" md5="19f836de880ac3efffd43f8695f69efb" sha1="e2c8115252a4729ae1dcd8e47a6ca9efc1857384"/>
-	</game>
 	<game name="Jam Session (USA) (Disk 1)">
 		<description>Jam Session (USA) (Disk 1)</description>
 		<rom name="Jam Session (USA) (Disk 1).woz" size="1296761" crc="b145977d" md5="387cc69a613f2f70056f7b2e8527e917" sha1="5d5e075af05dcb8eed20453e42b6654835aece3e"/>
+	</game>
+	<game name="Jam Session (USA) (Disk 2)">
+		<description>Jam Session (USA) (Disk 2)</description>
+		<rom name="Jam Session (USA) (Disk 2).woz" size="1296249" crc="58e8e887" md5="19f836de880ac3efffd43f8695f69efb" sha1="e2c8115252a4729ae1dcd8e47a6ca9efc1857384"/>
 	</game>
 	<game name="Jigsaw (USA) (Disk 1)">
 		<description>Jigsaw (USA) (Disk 1)</description>
@@ -581,13 +583,13 @@
 		<description>Mean 18 (USA) (Disk 4)</description>
 		<rom name="Mean 18 (USA) (Disk 4).woz" size="1297250" crc="f9e50694" md5="d7c0d46a96f0342f142c7bd0ad009aa9" sha1="75871ecc202b0535e45253c5c28ef8447853389f"/>
 	</game>
-	<game name="Mercury (USA) (Disk 2)">
-		<description>Mercury (USA) (Disk 2)</description>
-		<rom name="Mercury (USA) (Disk 2).woz" size="1345427" crc="f89fd07d" md5="4142c55b36ac64941b32a8d5fa605a89" sha1="ef7cc05c80ca00c37d79a3604a2280b85c9b9e2a"/>
-	</game>
 	<game name="Mercury (USA) (Disk 1)">
 		<description>Mercury (USA) (Disk 1)</description>
 		<rom name="Mercury (USA) (Disk 1).woz" size="1345426" crc="43b4de3c" md5="6febe021e248069d00884c15b3b08620" sha1="454548d46d73637756546557cb6dd49f38a22cb8"/>
+	</game>
+	<game name="Mercury (USA) (Disk 2)">
+		<description>Mercury (USA) (Disk 2)</description>
+		<rom name="Mercury (USA) (Disk 2).woz" size="1345427" crc="f89fd07d" md5="4142c55b36ac64941b32a8d5fa605a89" sha1="ef7cc05c80ca00c37d79a3604a2280b85c9b9e2a"/>
 	</game>
 	<game name="Mini-Putt - The Ultimate Challenge (USA)">
 		<description>Mini-Putt - The Ultimate Challenge (USA)</description>
@@ -597,13 +599,13 @@
 		<description>Monte Carlo (USA)</description>
 		<rom name="Monte Carlo (USA).woz" size="1296169" crc="c89c7237" md5="42ba8f52ae59fa4c0f12b15ffc4deec3" sha1="eae72c1446f10e585cb732359bf22a96122c2ede"/>
 	</game>
-	<game name="Music Studio (USA) (v2.0) (Disk 2)">
-		<description>Music Studio (USA) (v2.0) (Disk 2)</description>
-		<rom name="Music Studio (USA) (v2.0) (Disk 2).woz" size="1296362" crc="a834a4c6" md5="f9c1abd51cca13be6a7d13ee50fbee70" sha1="e5b2a5dcd6642725d82c45617a4c2dadea5febd1"/>
-	</game>
 	<game name="Music Studio (USA) (v2.0) (Disk 1)">
 		<description>Music Studio (USA) (v2.0) (Disk 1)</description>
 		<rom name="Music Studio (USA) (v2.0) (Disk 1).woz" size="1296337" crc="a4f7f392" md5="522021c966b2967b6fc7fc8a3472d5e9" sha1="eb2e0e72cdceb392c3f2ef73ff5c576a8c0c2ca8"/>
+	</game>
+	<game name="Music Studio (USA) (v2.0) (Disk 2)">
+		<description>Music Studio (USA) (v2.0) (Disk 2)</description>
+		<rom name="Music Studio (USA) (v2.0) (Disk 2).woz" size="1296362" crc="a834a4c6" md5="f9c1abd51cca13be6a7d13ee50fbee70" sha1="e5b2a5dcd6642725d82c45617a4c2dadea5febd1"/>
 	</game>
 	<game name="Music Writer (USA) (v2.03) (Disk 1)">
 		<description>Music Writer (USA) (v2.03) (Disk 1)</description>
@@ -653,13 +655,13 @@
 		<description>Pipe Dream (USA)</description>
 		<rom name="Pipe Dream (USA).woz" size="1296163" crc="d77ebd90" md5="c5ceaa7aefe146523415fd7f585b3c30" sha1="8d02426c2e3418d5162382ff9040de2523b81915"/>
 	</game>
-	<game name="Platinum Paint (USA) (v2.01) (Disk 2)">
-		<description>Platinum Paint (USA) (v2.01) (Disk 2)</description>
-		<rom name="Platinum Paint (USA) (v2.01) (Disk 2).woz" size="1296171" crc="b778a68c" md5="7d1aae26f33f6a51b05c01275115b716" sha1="a66e372e59945f3ec18491c7df5be01e076411cc"/>
-	</game>
 	<game name="Platinum Paint (USA) (v2.01) (Disk 1)">
 		<description>Platinum Paint (USA) (v2.01) (Disk 1)</description>
 		<rom name="Platinum Paint (USA) (v2.01) (Disk 1).woz" size="1296170" crc="6ccb4390" md5="c87be9220b20b2c8e7728e808ece6f59" sha1="12e9e8da24881506302e19cd9110e831564dd211"/>
+	</game>
+	<game name="Platinum Paint (USA) (v2.01) (Disk 2)">
+		<description>Platinum Paint (USA) (v2.01) (Disk 2)</description>
+		<rom name="Platinum Paint (USA) (v2.01) (Disk 2).woz" size="1296171" crc="b778a68c" md5="7d1aae26f33f6a51b05c01275115b716" sha1="a66e372e59945f3ec18491c7df5be01e076411cc"/>
 	</game>
 	<game name="Police Quest (USA) (Disk 1)">
 		<description>Police Quest (USA) (Disk 1)</description>
@@ -713,25 +715,25 @@
 		<description>Reader Rabbit (USA)</description>
 		<rom name="Reader Rabbit (USA).woz" size="1296165" crc="fc417d0a" md5="7aa38895bb39e2af6e1008d2cdabc25d" sha1="5d6c7179955c227182a5e48f0f1ef16de8b710e5"/>
 	</game>
-	<game name="Reading and Me (USA) (Disk 2)">
-		<description>Reading and Me (USA) (Disk 2)</description>
-		<rom name="Reading and Me (USA) (Disk 2).woz" size="1312556" crc="8c0d3e1f" md5="17ac2649b18e1962c638692b5d2d5658" sha1="ba53651eed2bd0393b8d83390555825302b9bba5"/>
-	</game>
 	<game name="Reading and Me (USA) (Disk 1)">
 		<description>Reading and Me (USA) (Disk 1)</description>
 		<rom name="Reading and Me (USA) (Disk 1).woz" size="1328940" crc="598bd916" md5="2d4d48533f888caa66b6a3bfc492c6f8" sha1="aeff5dc46e4175b69702fd393eea6fc3d95f089c"/>
+	</game>
+	<game name="Reading and Me (USA) (Disk 2)">
+		<description>Reading and Me (USA) (Disk 2)</description>
+		<rom name="Reading and Me (USA) (Disk 2).woz" size="1312556" crc="8c0d3e1f" md5="17ac2649b18e1962c638692b5d2d5658" sha1="ba53651eed2bd0393b8d83390555825302b9bba5"/>
 	</game>
 	<game name="Roadwar 2000 (USA)">
 		<description>Roadwar 2000 (USA)</description>
 		<rom name="Roadwar 2000 (USA).woz" size="1296159" crc="84f0f97c" md5="c37a5dd61c7bfc5cbe990c26cc4adc4d" sha1="697791039e6ae0077feaa26e6032c5c9c3bd7930"/>
 	</game>
-	<game name="Salvation Supreme (USA) (v2.0) (Disk 2)">
-		<description>Salvation Supreme (USA) (v2.0) (Disk 2)</description>
-		<rom name="Salvation Supreme (USA) (v2.0) (Disk 2).woz" size="1296208" crc="75578373" md5="445fc778659511591d2313380bd39797" sha1="aeaa51b3b44f9f0e20e86d0581d9de7fd9f8753d"/>
-	</game>
 	<game name="Salvation Supreme (USA) (v2.0) (Disk 1)">
 		<description>Salvation Supreme (USA) (v2.0) (Disk 1)</description>
 		<rom name="Salvation Supreme (USA) (v2.0) (Disk 1).woz" size="1296208" crc="d33c159f" md5="513729d6f9fcbbf5806d59e8ef85734d" sha1="a20776f1b58647ec57526b72ebe02f22567a383d"/>
+	</game>
+	<game name="Salvation Supreme (USA) (v2.0) (Disk 2)">
+		<description>Salvation Supreme (USA) (v2.0) (Disk 2)</description>
+		<rom name="Salvation Supreme (USA) (v2.0) (Disk 2).woz" size="1296208" crc="75578373" md5="445fc778659511591d2313380bd39797" sha1="aeaa51b3b44f9f0e20e86d0581d9de7fd9f8753d"/>
 	</game>
 	<game name="Sea Strike (USA)">
 		<description>Sea Strike (USA)</description>
@@ -761,6 +763,10 @@
 		<description>Shanghai II - Dragon's Eye (USA) (Disk 2)</description>
 		<rom name="Shanghai II - Dragon's Eye (USA) (Disk 2).woz" size="1296206" crc="0a58a12d" md5="5d09b34edfc0bae6bbcbe593d8b44ada" sha1="bc42f224a719594df64c0098c60fe7d9af185bc6"/>
 	</game>
+	<game name="Show Off (USA) (v1.1) (Disk 1)">
+		<description>Show Off (USA) (v1.1) (Disk 1)</description>
+		<rom name="Show Off (USA) (v1.1) (Disk 1).woz" size="1296706" crc="bfb15e70" md5="cdfa062e8f10b9d60f75df8b37ff38c4" sha1="99bda5575d3865d8ccda8e82c3d5f8a6fe3e6e02"/>
+	</game>
 	<game name="Show Off (USA) (v1.1) (Disk 2)">
 		<description>Show Off (USA) (v1.1) (Disk 2)</description>
 		<rom name="Show Off (USA) (v1.1) (Disk 2).woz" size="1296215" crc="ea8b58f6" md5="69ae25a58d2ccb621240a60190079c0c" sha1="5ac168d50f82fab9a9d859864a595cd9a0190b1f"/>
@@ -768,10 +774,6 @@
 	<game name="Show Off (USA) (v1.1) (Disk 3)">
 		<description>Show Off (USA) (v1.1) (Disk 3)</description>
 		<rom name="Show Off (USA) (v1.1) (Disk 3).woz" size="1296238" crc="9552e081" md5="24ae4d40afb8c9f16eef8d520dcd4c2c" sha1="1166cbf373d52be3e62c167c5261973aba3a3e65"/>
-	</game>
-	<game name="Show Off (USA) (v1.1) (Disk 1)">
-		<description>Show Off (USA) (v1.1) (Disk 1)</description>
-		<rom name="Show Off (USA) (v1.1) (Disk 1).woz" size="1296706" crc="bfb15e70" md5="cdfa062e8f10b9d60f75df8b37ff38c4" sha1="99bda5575d3865d8ccda8e82c3d5f8a6fe3e6e02"/>
 	</game>
 	<game name="Silent Service (USA)">
 		<description>Silent Service (USA)</description>
@@ -857,8 +859,8 @@
 		<description>Star Saga One - Beyond the Boundary (USA) (v1.1)</description>
 		<rom name="Star Saga One - Beyond the Boundary (USA) (v1.1).woz" size="1296274" crc="e96de728" md5="130c9257c7808706509be97bc35ea0c2" sha1="d00257002b10a75f5418e53bf96aa33df914cd2b"/>
 	</game>
-	<game name="Star Saga Two - The Clathran Menance (USA) (v1.0)">
-		<description>Star Saga Two - The Clathran Menance (USA) (v1.0)</description>
+	<game name="Star Saga Two - The Clathran Menance (USA)">
+		<description>Star Saga Two - The Clathran Menance (USA)</description>
 		<rom name="Star Saga Two - The Clathran Menance (USA) (v1.0).woz" size="1296296" crc="39e1e6ee" md5="8f05b0e377f87ba512fc57ecc14a8512" sha1="b712121eb0a254f6ef51010371e308f11ed931b8"/>
 	</game>
 	<game name="Stars &amp; Planets (USA)">
@@ -869,21 +871,21 @@
 		<description>Stickybear Shapes (USA)</description>
 		<rom name="Stickybear Shapes (USA).woz" size="1286466" crc="1d44fbc7" md5="67f09e1ac4b42675ad915462f6b096eb" sha1="8b1c33ed774c590557bc2eff7f5758819b33092c"/>
 	</game>
-	<game name="Storybook Weaver (USA) (Disk 2)">
-		<description>Storybook Weaver (USA) (Disk 2)</description>
-		<rom name="Storybook Weaver (USA) (Disk 2).woz" size="1345435" crc="ddb0fb06" md5="b237ebdbc19cdf2b8a9ac72d3042d3e6" sha1="2dde4e9d2fe49fe8705bbb640a7e36542166c3ce"/>
-	</game>
 	<game name="Storybook Weaver (USA) (Disk 1)">
 		<description>Storybook Weaver (USA) (Disk 1)</description>
 		<rom name="Storybook Weaver (USA) (Disk 1).woz" size="1296282" crc="aff98402" md5="340c9b9d27d52a65d110fb6c79d0c1de" sha1="d9eb47035807a144ea3d861c8f95ef609302329e"/>
 	</game>
-	<game name="Storybook Weaver - World of Make Believe (USA) (Disk 2)">
-		<description>Storybook Weaver - World of Make Believe (USA) (Disk 2)</description>
-		<rom name="Storybook Weaver - World of Make Believe (USA) (Disk 2).woz" size="1345418" crc="2321b1c5" md5="433c760586ff396edc5841c44e306438" sha1="5db8b0f9141a28f1e8039908549cd5bc7e8d8872"/>
+	<game name="Storybook Weaver (USA) (Disk 2)">
+		<description>Storybook Weaver (USA) (Disk 2)</description>
+		<rom name="Storybook Weaver (USA) (Disk 2).woz" size="1345435" crc="ddb0fb06" md5="b237ebdbc19cdf2b8a9ac72d3042d3e6" sha1="2dde4e9d2fe49fe8705bbb640a7e36542166c3ce"/>
 	</game>
 	<game name="Storybook Weaver - World of Make Believe (USA) (Disk 1)">
 		<description>Storybook Weaver - World of Make Believe (USA) (Disk 1)</description>
 		<rom name="Storybook Weaver - World of Make Believe (USA) (Disk 1).woz" size="1345417" crc="0f23663b" md5="e554e997bb55c26bb679e9d7dde8f671" sha1="dc41a0641411ffee8d86c4e7342c15c11acfb8d2"/>
+	</game>
+	<game name="Storybook Weaver - World of Make Believe (USA) (Disk 2)">
+		<description>Storybook Weaver - World of Make Believe (USA) (Disk 2)</description>
+		<rom name="Storybook Weaver - World of Make Believe (USA) (Disk 2).woz" size="1345418" crc="2321b1c5" md5="433c760586ff396edc5841c44e306438" sha1="5db8b0f9141a28f1e8039908549cd5bc7e8d8872"/>
 	</game>
 	<game name="Street Sports Soccer (USA)">
 		<description>Street Sports Soccer (USA)</description>
@@ -897,25 +899,25 @@
 		<description>Superstar Ice Hockey (USA)</description>
 		<rom name="Superstar Ice Hockey (USA).woz" size="1297288" crc="e93a7c38" md5="8277a83133b2f77da86e51dcdc16b061" sha1="64a91083feca13cc2d709b235b0370d8a6afbbc1"/>
 	</game>
-	<game name="Tales From the Arabian Nights (USA) (Disk 2)">
-		<description>Tales From the Arabian Nights (USA) (Disk 2)</description>
-		<rom name="Tales From the Arabian Nights (USA) (Disk 2).woz" size="1296204" crc="06407198" md5="33d09ac8414d6cd1e4ab94170a79ab14" sha1="9c8cf68514acfa818ce6e1807e5cfa05f40d8eb2"/>
-	</game>
 	<game name="Tales From the Arabian Nights (USA) (Disk 1)">
 		<description>Tales From the Arabian Nights (USA) (Disk 1)</description>
 		<rom name="Tales From the Arabian Nights (USA) (Disk 1).woz" size="1296716" crc="551d0a16" md5="1c80e846c13f0300b8746f2b39113386" sha1="b446d573570b7686a76ce7071122dd68dcfce86b"/>
+	</game>
+	<game name="Tales From the Arabian Nights (USA) (Disk 2)">
+		<description>Tales From the Arabian Nights (USA) (Disk 2)</description>
+		<rom name="Tales From the Arabian Nights (USA) (Disk 2).woz" size="1296204" crc="06407198" md5="33d09ac8414d6cd1e4ab94170a79ab14" sha1="9c8cf68514acfa818ce6e1807e5cfa05f40d8eb2"/>
 	</game>
 	<game name="Tarot (USA)">
 		<description>Tarot (USA)</description>
 		<rom name="Tarot (USA).woz" size="1345329" crc="14cd98c9" md5="2bc3b65be7abd561324e186932503a82" sha1="41efccb0166e1891b068f1ad9a072d0fb805ef7a"/>
 	</game>
-	<game name="Task Force (USA) (Disk 2)">
-		<description>Task Force (USA) (Disk 2)</description>
-		<rom name="Task Force (USA) (Disk 2).woz" size="1296174" crc="26a2e3a7" md5="4ab77fb1e218a8262b09bd179bbaeb6b" sha1="21aa9f4fdae6b06a2a9cdffa3b0e2138a78a4b9c"/>
-	</game>
 	<game name="Task Force (USA) (Disk 1)">
 		<description>Task Force (USA) (Disk 1)</description>
 		<rom name="Task Force (USA) (Disk 1).woz" size="1296174" crc="ccd9125c" md5="d064db62770357bf95791a0893a382c3" sha1="567c8645dc377965fcddc1a3ab077fc82986a760"/>
+	</game>
+	<game name="Task Force (USA) (Disk 2)">
+		<description>Task Force (USA) (Disk 2)</description>
+		<rom name="Task Force (USA) (Disk 2).woz" size="1296174" crc="26a2e3a7" md5="4ab77fb1e218a8262b09bd179bbaeb6b" sha1="21aa9f4fdae6b06a2a9cdffa3b0e2138a78a4b9c"/>
 	</game>
 	<game name="Tass Times in Tonetown (USA)">
 		<description>Tass Times in Tonetown (USA)</description>
@@ -961,13 +963,13 @@
 		<description>Uninvited (USA) (Disk 2)</description>
 		<rom name="Uninvited (USA) (Disk 2).woz" size="1361814" crc="eee5e464" md5="4a1e77ba992b1fa02f7aafd96f28410d" sha1="25166f40af6859bb835f63f79f61ee431e1a638e"/>
 	</game>
-	<game name="Wonders of the Animal Kingdom, The (USA) (Disk 2)">
-		<description>Wonders of the Animal Kingdom, The (USA) (Disk 2)</description>
-		<rom name="Wonders of the Animal Kingdom, The (USA) (Disk 2).woz" size="1296195" crc="fbf4f128" md5="8896754ef3cbb6423ad253b46be7903e" sha1="383b93a32b223399e77724e08631d4c256eb4cc8"/>
-	</game>
 	<game name="Wonders of the Animal Kingdom, The (USA) (Disk 1)">
 		<description>Wonders of the Animal Kingdom, The (USA) (Disk 1)</description>
 		<rom name="Wonders of the Animal Kingdom, The (USA) (Disk 1).woz" size="1296707" crc="db85592f" md5="713e78a4e7d979e3660dfb6aabd95e53" sha1="c613731a2e880d4b99cef0acb42eaace1039ba51"/>
+	</game>
+	<game name="Wonders of the Animal Kingdom, The (USA) (Disk 2)">
+		<description>Wonders of the Animal Kingdom, The (USA) (Disk 2)</description>
+		<rom name="Wonders of the Animal Kingdom, The (USA) (Disk 2).woz" size="1296195" crc="fbf4f128" md5="8896754ef3cbb6423ad253b46be7903e" sha1="383b93a32b223399e77724e08631d4c256eb4cc8"/>
 	</game>
 	<game name="Word Master, The (USA)">
 		<description>Word Master, The (USA)</description>

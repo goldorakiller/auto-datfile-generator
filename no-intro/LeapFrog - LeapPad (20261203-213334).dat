@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>115</id>
+		<name>LeapFrog - LeapPad</name>
+		<description>LeapFrog - LeapPad</description>
+		<version>20261203-213334</version>
+		<author>1988reload, FakeShemp</author>
+		<homepage>No-Intro</homepage>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+		<clrmamepro forcenodump="required"/>
+	</header>
+	<game name="ABC-Abenteuer (Germany)" id="0003">
+		<category>Games</category>
+		<description>ABC-Abenteuer (Germany)</description>
+		<rom name="ABC-Abenteuer (Germany).bin" size="4194304" crc="6c5c0180" md5="2cd8bc519a515967a7c402fe732cc61b" sha1="3cfacb759d3cac16e52aad4629f0759bb8817f1a" sha256="5a6bdeab007c7ce24ab20a7d7bac9bf02754d6d70e5ba68973cffc10f4ac51a7" date="2004-04-14 10:40:06" serial="152-10434"/>
+	</game>
+	<game name="Angel-Abenteuer, Das (Germany)" id="0002">
+		<category>Games</category>
+		<description>Angel-Abenteuer, Das (Germany)</description>
+		<rom name="Angel-Abenteuer, Das (Germany).bin" size="2097152" crc="c90b3a2d" md5="068b27c2823adcfa2b0128ba68a91df9" sha1="48e08bbef6b1f4d4671b808ef5a35b954449d0d2" sha256="d305867ce2c0f94ba908aab2823e5dfeef15f07bdcc19205d1153a5a1375f98b" date="2005-03-22 15:35:41" serial="152-11001"/>
+	</game>
+	<game name="Finding Nemo (USA, Europe)" id="0004">
+		<category>Games</category>
+		<description>Finding Nemo (USA, Europe)</description>
+		<rom name="Finding Nemo (USA, Europe).bin" size="2097152" crc="b299286b" md5="cd85c7e7f4ff0279ccc7e9d0c6b00b60" sha1="3e8c63486f5646f65b5f86efeee4a6ee9d979f32" sha256="410b8fd629813517286f83574c04680d0a5a02a0d8a10608efc1c20fbce52e5f" date="2003-03-12 11:21:37" serial="152-01485"/>
+	</game>
+	<game name="Hop on Pop (USA, Europe)" id="0005">
+		<category>Games</category>
+		<description>Hop on Pop (USA, Europe)</description>
+		<rom name="Hop on Pop (USA, Europe).bin" size="4194304" crc="49308dc4" md5="63a8f34b11ab24b2ea1925366374f8b8" sha1="50864fdd604f6b88a0545df45663cae60e30c0e4" sha256="632e18df13ac217e4c3fe0e7c34228f1c440562dcc8bb43c92284ae581934074" date="2004-03-26 18:04:03" serial="155-10291"/>
+	</game>
+	<game name="Was ist das - Von Richard Scarry (Germany)" id="0001">
+		<category>Games</category>
+		<description>Was ist das - Von Richard Scarry (Germany)</description>
+		<rom name="Was ist das - Von Richard Scarry (Germany).bin" size="2097152" crc="744cd1f4" md5="f6b6d73967167c50123739d90e0179e6" sha1="797b9856ef6f96c92978303c6604c2f1ae2e9278" sha256="a198c3df90241e737f24ee6fe565c107f373b224a73d1d9c03d9c356b918cc09" date="2004-03-12 16:11:30" serial="152-10382"/>
+	</game>
+</datafile>

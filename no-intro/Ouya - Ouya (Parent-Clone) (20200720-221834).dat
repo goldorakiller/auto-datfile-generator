@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>130</id>
 		<name>Ouya - Ouya (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20200720-221834</date>
 		<author>C. V. Reynolds, RetroRomper</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="100 Rogues (World)">
 		<description>100 Rogues (World)</description>
@@ -6441,13 +6443,13 @@
 		<description>TadoToss (World)</description>
 		<rom name="TadoToss (World).apk" size="22917346" crc="f4af8f8a" md5="83ab825fcca6a5c48819bd37f85505ba" sha1="7f65546981f5360518db663769c8a1e67615ebd8"/>
 	</game>
-	<game name="Tales of Illyria (World) (v3.55)">
-		<description>Tales of Illyria (World) (v3.55)</description>
-		<rom name="Tales of Illyria (World) (v3.55).apk" size="11324311" crc="88a0dbca" md5="bbdcb938a5efb646ff262d5132812d37" sha1="48e836fc4acb5454b86a29e9b76642f4c1e5b546"/>
-	</game>
 	<game name="Tales of Illyria (World) (v3.57)">
 		<description>Tales of Illyria (World) (v3.57)</description>
 		<rom name="Tales of Illyria (World) (v3.57).apk" size="10753111" crc="8b838b87" md5="2b178fdd92a990c43d2d203d6520a14d" sha1="2dcb4c999459a9c3285c10f670388ba025f86416"/>
+	</game>
+	<game name="Tales of Illyria (World) (v3.55)">
+		<description>Tales of Illyria (World) (v3.55)</description>
+		<rom name="Tales of Illyria (World) (v3.55).apk" size="11324311" crc="88a0dbca" md5="bbdcb938a5efb646ff262d5132812d37" sha1="48e836fc4acb5454b86a29e9b76642f4c1e5b546"/>
 	</game>
 	<game name="Tank Ace Reloaded (World) (v1.0.4)">
 		<description>Tank Ace Reloaded (World) (v1.0.4)</description>

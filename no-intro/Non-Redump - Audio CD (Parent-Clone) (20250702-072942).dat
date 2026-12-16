@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>234</id>
 		<name>Non-Redump - Audio CD (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20250702-072942</date>
 		<author>bikerspade, Gefflon, Hiccup, MeguCocoa, NovaAurora</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="beatmania 2nd Mix Complete (Japan)">
 		<description>beatmania 2nd Mix Complete (Japan)</description>
@@ -465,6 +467,39 @@
 		<rom name="Pop'n Music 11 AC + CS Pop'n Music 9 (Japan) (Disc 3) (Track 23).bin" size="40047504" crc="b5859991" md5="a479b1c61223df9c7517ad77e7e4b33f" sha1="b295fa792ae6741c736654652c4826d720e4d889"/>
 		<rom name="Pop'n Music 11 AC + CS Pop'n Music 9 (Japan) (Disc 3) (Track 24).bin" size="56742000" crc="2e60a52f" md5="099ecda6cedb86d83d0f3c283f9356bf" sha1="fe1a8e369f2968c3ea61199ddbe6bc076f9ad0b3"/>
 	</game>
+	<game name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1)">
+		<description>Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1)</description>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 01).bin" size="19890864" crc="51a63b9b" md5="45b6c54ffb13f4002d5d658363a5bf63" sha1="371e453a854f30d5e6fb4566148eb9b317e28612"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 02).bin" size="17157840" crc="6f821419" md5="fc69730e47e571ef900473f28883a4b5" sha1="6c080736d6234e009e843f86fa7c644e94632fef"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 03).bin" size="21168000" crc="2a42a3ac" md5="d259634a3de5ed04539cce68ddaf54a7" sha1="f7ec4e6c51d253151784c92d8c2006b6a27e5163"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 04).bin" size="18827760" crc="15823542" md5="3747866fa95e826fc7e86dfee053f677" sha1="b6ceddabae604ab146776bf2e463e4b762f514af"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 05).bin" size="20669376" crc="7736894c" md5="8530439efbd75b0e7579330ed107f1a4" sha1="7bdc47f343de3e2f8ed904e9710ce32b4052aa3b"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 06).bin" size="21031584" crc="c473df04" md5="677678f422f6a7a77d716429381b650c" sha1="925dae1206d1509d54c02e2f3033a66a19480565"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 07).bin" size="19592160" crc="9f9cca46" md5="cb3939e6a567c69fd0f1728b64454677" sha1="189f4b198ae4cb5467713605a4c73886b12687f3"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 08).bin" size="19716816" crc="df3eb6f6" md5="4a25a80a07c3f6d2e4ebb3a0bfa35711" sha1="68293af662692526c930c446dea1595d788f29fa"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 09).bin" size="21697200" crc="62e47927" md5="4a91d8ebf67bc73953c6a1d8a970388b" sha1="84a318065641cf87842bda661d413b474cc9ac64"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 10).bin" size="20897520" crc="9551bc7b" md5="aebba41bbbfeb888eb77326260278d83" sha1="c1168a0751a6f195553d89ca2c90f6ec77e1a888"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 11).bin" size="21791280" crc="9f4fb658" md5="416d87502ab5c502a22d17284aab3205" sha1="59bf4a1b912499d632c69225363358b3bc997624"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 12).bin" size="18898320" crc="16b1cfdf" md5="3e4000a61c48cbde4baa8e50833d2b5f" sha1="f1b4cd7addf0dd4f5b03ac5b3d9c33c1ff00e0e8"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 13).bin" size="21309120" crc="96a3619e" md5="f749dd5b0b0a60cee0e2e89600a01ab2" sha1="7ead26fb7f945a1c9e84024ef80dce36c2a3062c"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 14).bin" size="19462800" crc="f41ef5c0" md5="1d91cec280d03b415709c39f40eb8e1b" sha1="57d82cc052f2589f841896f8987271cca198240e"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 15).bin" size="22266384" crc="ad5b642c" md5="96497b251b58704441b5525bfa865eaf" sha1="3a0c0a0a261ba51563a479f879337b3c01b24916"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 16).bin" size="22139376" crc="cd636181" md5="d6fe7d9a63b82c4a6eba0b774d0ea419" sha1="3d5a1984bd6fdeba60269706b3ab41ffac5bb6b6"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 17).bin" size="20250720" crc="5b3b3646" md5="e6178dc0edfe738159542a6597871276" sha1="9171d5e4b842e393b6a03d9de61ae679e2320541"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 18).bin" size="18950064" crc="e1f7adf3" md5="1bcaecd707227f9a0e2da7c0e2e9ecbb" sha1="b7c66dacad39be9c39c04ea476984be416489d17"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 19).bin" size="21567840" crc="84b26cfd" md5="c4e322fd8e06c24786f13749a65dd0a7" sha1="80155180498078f460e7a603833b0a308202f567"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 20).bin" size="21038640" crc="d7924ff4" md5="530b032171bc16e614368159acdf64c9" sha1="19e659efec8783bbbd13a207b179018b82448cc6"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 21).bin" size="19516896" crc="dc05bdb0" md5="8cc3e4c09442fab6b48129f5ebe32687" sha1="8581ce676e0057240b3b02d21acce51bd652cb03"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 22).bin" size="21450240" crc="61b12b0f" md5="91b6b060ca3520d8fd52450fa9b3450f" sha1="eabbb881b6b57a247e96f28fd2e0cbea6fae8e15"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 23).bin" size="18263280" crc="215aebe8" md5="497f7d399d8f62c96a0e43f465cab48c" sha1="8be99c118fd9494ca21d504af8b35779dbb23604"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 24).bin" size="17710560" crc="e44a21a1" md5="faffea6cc08679a59ea12c3f559ea822" sha1="03e36112f80315a716592b9b9fc763d45f46e9c1"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 25).bin" size="17985744" crc="db84a37f" md5="57532c5b3a7303709041b2b0e89baa27" sha1="d48a0a880d0fa086f22047d234575eed71231fdf"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 26).bin" size="19086480" crc="db5011de" md5="16e3c0273b88c5b7979fe2cb270debfd" sha1="2649b72b08cad0386963848723735f9b19afcb52"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 27).bin" size="18004560" crc="e8f35054" md5="12c699dcd271a07432d50fbc3e313f2c" sha1="b65594c6f3ea8c67d762466cf134b7686f84fbaf"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 28).bin" size="32017776" crc="d16c3eab" md5="45c95d7a47895dee8b4ef4d00a90e9ce" sha1="9eb60a2e9b55ec7bb1e4b77839135beafcff6ece"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 29).bin" size="68200944" crc="a7d3111e" md5="df4e4b83f8445df5b535c4e43961350e" sha1="b29c43cf3e186974a9dee6af8ea2a611650aa604"/>
+		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 30).bin" size="43900080" crc="f6f541f3" md5="eab8300ae68afdfd587f1385f8589460" sha1="54e32dcacb0b8730ed1c771494a0ac9296e7c359"/>
+	</game>
 	<game name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 2)">
 		<description>Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 2)</description>
 		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 2) (Track 01).bin" size="15805440" crc="d688ba7b" md5="689f784c7f612212e8fd12f72725b9af" sha1="1ede1cb041856a1d79ca6c925d5b9ab946da42a5"/>
@@ -499,39 +534,6 @@
 		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 2) (Track 30).bin" size="25220496" crc="ffe11f47" md5="3b5bda07a6a93f82e8c729d420bc27ca" sha1="bd25a5b651c35f3234bbdacc9e75829b04d013fd"/>
 		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 2) (Track 31).bin" size="46891824" crc="50db0381" md5="322392db1a22a5ec61dec65e53515940" sha1="21a1a9f0523f1c90b4b8ae24cdf344abc8aef6cd"/>
 		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 2) (Track 32).bin" size="46564896" crc="dc018446" md5="7dc1d4724c0423ad63c83272eec239aa" sha1="df75203cd2c945975579873f7cb1b24e391da79e"/>
-	</game>
-	<game name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1)">
-		<description>Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1)</description>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 01).bin" size="19890864" crc="51a63b9b" md5="45b6c54ffb13f4002d5d658363a5bf63" sha1="371e453a854f30d5e6fb4566148eb9b317e28612"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 02).bin" size="17157840" crc="6f821419" md5="fc69730e47e571ef900473f28883a4b5" sha1="6c080736d6234e009e843f86fa7c644e94632fef"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 03).bin" size="21168000" crc="2a42a3ac" md5="d259634a3de5ed04539cce68ddaf54a7" sha1="f7ec4e6c51d253151784c92d8c2006b6a27e5163"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 04).bin" size="18827760" crc="15823542" md5="3747866fa95e826fc7e86dfee053f677" sha1="b6ceddabae604ab146776bf2e463e4b762f514af"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 05).bin" size="20669376" crc="7736894c" md5="8530439efbd75b0e7579330ed107f1a4" sha1="7bdc47f343de3e2f8ed904e9710ce32b4052aa3b"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 06).bin" size="21031584" crc="c473df04" md5="677678f422f6a7a77d716429381b650c" sha1="925dae1206d1509d54c02e2f3033a66a19480565"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 07).bin" size="19592160" crc="9f9cca46" md5="cb3939e6a567c69fd0f1728b64454677" sha1="189f4b198ae4cb5467713605a4c73886b12687f3"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 08).bin" size="19716816" crc="df3eb6f6" md5="4a25a80a07c3f6d2e4ebb3a0bfa35711" sha1="68293af662692526c930c446dea1595d788f29fa"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 09).bin" size="21697200" crc="62e47927" md5="4a91d8ebf67bc73953c6a1d8a970388b" sha1="84a318065641cf87842bda661d413b474cc9ac64"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 10).bin" size="20897520" crc="9551bc7b" md5="aebba41bbbfeb888eb77326260278d83" sha1="c1168a0751a6f195553d89ca2c90f6ec77e1a888"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 11).bin" size="21791280" crc="9f4fb658" md5="416d87502ab5c502a22d17284aab3205" sha1="59bf4a1b912499d632c69225363358b3bc997624"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 12).bin" size="18898320" crc="16b1cfdf" md5="3e4000a61c48cbde4baa8e50833d2b5f" sha1="f1b4cd7addf0dd4f5b03ac5b3d9c33c1ff00e0e8"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 13).bin" size="21309120" crc="96a3619e" md5="f749dd5b0b0a60cee0e2e89600a01ab2" sha1="7ead26fb7f945a1c9e84024ef80dce36c2a3062c"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 14).bin" size="19462800" crc="f41ef5c0" md5="1d91cec280d03b415709c39f40eb8e1b" sha1="57d82cc052f2589f841896f8987271cca198240e"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 15).bin" size="22266384" crc="ad5b642c" md5="96497b251b58704441b5525bfa865eaf" sha1="3a0c0a0a261ba51563a479f879337b3c01b24916"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 16).bin" size="22139376" crc="cd636181" md5="d6fe7d9a63b82c4a6eba0b774d0ea419" sha1="3d5a1984bd6fdeba60269706b3ab41ffac5bb6b6"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 17).bin" size="20250720" crc="5b3b3646" md5="e6178dc0edfe738159542a6597871276" sha1="9171d5e4b842e393b6a03d9de61ae679e2320541"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 18).bin" size="18950064" crc="e1f7adf3" md5="1bcaecd707227f9a0e2da7c0e2e9ecbb" sha1="b7c66dacad39be9c39c04ea476984be416489d17"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 19).bin" size="21567840" crc="84b26cfd" md5="c4e322fd8e06c24786f13749a65dd0a7" sha1="80155180498078f460e7a603833b0a308202f567"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 20).bin" size="21038640" crc="d7924ff4" md5="530b032171bc16e614368159acdf64c9" sha1="19e659efec8783bbbd13a207b179018b82448cc6"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 21).bin" size="19516896" crc="dc05bdb0" md5="8cc3e4c09442fab6b48129f5ebe32687" sha1="8581ce676e0057240b3b02d21acce51bd652cb03"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 22).bin" size="21450240" crc="61b12b0f" md5="91b6b060ca3520d8fd52450fa9b3450f" sha1="eabbb881b6b57a247e96f28fd2e0cbea6fae8e15"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 23).bin" size="18263280" crc="215aebe8" md5="497f7d399d8f62c96a0e43f465cab48c" sha1="8be99c118fd9494ca21d504af8b35779dbb23604"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 24).bin" size="17710560" crc="e44a21a1" md5="faffea6cc08679a59ea12c3f559ea822" sha1="03e36112f80315a716592b9b9fc763d45f46e9c1"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 25).bin" size="17985744" crc="db84a37f" md5="57532c5b3a7303709041b2b0e89baa27" sha1="d48a0a880d0fa086f22047d234575eed71231fdf"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 26).bin" size="19086480" crc="db5011de" md5="16e3c0273b88c5b7979fe2cb270debfd" sha1="2649b72b08cad0386963848723735f9b19afcb52"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 27).bin" size="18004560" crc="e8f35054" md5="12c699dcd271a07432d50fbc3e313f2c" sha1="b65594c6f3ea8c67d762466cf134b7686f84fbaf"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 28).bin" size="32017776" crc="d16c3eab" md5="45c95d7a47895dee8b4ef4d00a90e9ce" sha1="9eb60a2e9b55ec7bb1e4b77839135beafcff6ece"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 29).bin" size="68200944" crc="a7d3111e" md5="df4e4b83f8445df5b535c4e43961350e" sha1="b29c43cf3e186974a9dee6af8ea2a611650aa604"/>
-		<rom name="Pop'n Music 8 AC + CS Pop'n Music 6 (Japan) (Disc 1) (Track 30).bin" size="43900080" crc="f6f541f3" md5="eab8300ae68afdfd587f1385f8589460" sha1="54e32dcacb0b8730ed1c771494a0ac9296e7c359"/>
 	</game>
 	<game name="REFLEC BEAT - Original Soundtrack (Japan) (Disc 1)">
 		<description>REFLEC BEAT - Original Soundtrack (Japan) (Disc 1)</description>
@@ -665,35 +667,6 @@
 		<rom name="REFLEC BEAT colette - Original Soundtrack Vol. 1 (Japan) (Disc 2 - REFLEC BEAT limelight - Original Soundtrack Extra) (Track 34).bin" size="23218944" crc="967f9fd7" md5="de8fe98d0852150a080e296fbd241df0" sha1="47293540e8138789ef534c71d47ff040fedb74be"/>
 		<rom name="REFLEC BEAT colette - Original Soundtrack Vol. 1 (Japan) (Disc 2 - REFLEC BEAT limelight - Original Soundtrack Extra) (Track 35).bin" size="22621536" crc="a9b92e9b" md5="d8ab746b8d79e271b313ce9e469c246f" sha1="dc599eb97e2bdc71de6510c66c16589eae35421e"/>
 	</game>
-	<game name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2)">
-		<description>REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2)</description>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 01).bin" size="19999056" crc="0290c882" md5="5510b82ece1f57765dc1805cc8eb23a7" sha1="b3e03c407aa599a2e760d2a7ee3a01655d595189"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 02).bin" size="16346400" crc="ac2bd48a" md5="b9ed8998c66ef19c63736f455c757615" sha1="612f063bfacf62f27e2163bbf2c9b28a57ce653d"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 03).bin" size="19693296" crc="288d9ad3" md5="67a88ca7264672287c085c8539645e8e" sha1="6c40ef7dcb97f80a00a4d52434bbd466d56b93eb"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 04).bin" size="22508640" crc="98f5652e" md5="e8f857d5fafbc8ad6d3545c81e72c5c5" sha1="c43ab65e7f1e26497a9b340d4808077ab030f0ff"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 05).bin" size="21847728" crc="99c1c121" md5="3653a3e7c960203a793b52b7fab49d32" sha1="553387131c046f5525fd6e9a9a6ebbe2a6ce1b06"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 06).bin" size="16962624" crc="f1cf97bc" md5="bc3e1b5df9c523797b6000182bfb4750" sha1="4404af326bc78f99f6288bd608c37dd192826fe9"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 07).bin" size="16209984" crc="daf2c300" md5="2b0afe93c9ea7414cd34d24980b3f82e" sha1="0cb29065cfe9afea4880ecee1a9106955c619a5f"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 08).bin" size="20017872" crc="e1c479ee" md5="d5d9681713206e3e78303ae3f690371d" sha1="9c4469ca7042f7f6ecf7af26f1f2d8b1c7b77bf3"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 09).bin" size="21546672" crc="10b164e2" md5="e06fb663c402e3d729aa6b4c3bd518f0" sha1="5ebfcaf04a98b575de41b525a3fe829fd5c37792"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 10).bin" size="16231152" crc="b28b5796" md5="c41415dc3f25f670183dd906a3d1e41f" sha1="504d50adea3e7ef79ca3e5a11a788d8000310c1e"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 11).bin" size="22536864" crc="435553d8" md5="03030dfe61f3d3db33a1938fdba78c9d" sha1="dee56c77878ddef3b4b72bf3523570d240eb5f1e"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 12).bin" size="20551776" crc="44f7b8df" md5="6d7cec8a88e2a9efc03f1625127bb116" sha1="e339980ccb55272e8610181cf21a36667a92c2f6"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 13).bin" size="17451840" crc="91a2617c" md5="9320d6c3e2fc5dcd9e5d03425d316bea" sha1="d5c0fe9ada51e87d82d9e3d15a2271e4983e7f71"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 14).bin" size="18707808" crc="9ff1c7df" md5="983333da9957e7d4bfe638e9bb04968d" sha1="aee48a7f82ec63ffe7552976756034e2f24a26da"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 15).bin" size="18399696" crc="db51cbb9" md5="9494cc7d970ade34d967e8afd392ff91" sha1="c161d14b2effa282118dfd061f24346000a0f1ac"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 16).bin" size="18893616" crc="427a3888" md5="3bb19d8890f4162a1c355a8f16d3b26b" sha1="6f42ae544b871de6f15adca315c6272237219ebc"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 17).bin" size="21972384" crc="0ccd7fde" md5="024487b43e601ead5e0ef67eb1084bef" sha1="bf570bee1793b37ad2515c5f35ba0b3662657bcf"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 18).bin" size="21520800" crc="f4377014" md5="cd4949efbab85996c4d62752e644d8c7" sha1="1ccaae7a6ed158df784827c9e0c0b43fb7a1e3b7"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 19).bin" size="21196224" crc="89bfdff3" md5="e62f7402bc8d2920a1bfca6652de5cbd" sha1="836e6aeefeebdcf21360232816456ff0d5d56c76"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 20).bin" size="22976688" crc="4cbb0cc7" md5="8c0230db1ba183d1cd532dd4d9ba140f" sha1="b2c5dcfd6998c69d6d647227bc470b1d0fa92557"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 21).bin" size="24383184" crc="b4f1833f" md5="666cdddffe88122ae1f25615b8ec9a35" sha1="f0ac0bc7eacd33e2b98bce0e0a573fd5b65cc5dc"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 22).bin" size="20850480" crc="d961fe5c" md5="3fd86105a5b3b96b4faac2e64ff42c9e" sha1="5ab0d139dd768614817d063a75abce7127a4beb4"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 23).bin" size="20805792" crc="001675dd" md5="e7cbf6c28472c2382da4c817ca465860" sha1="857a1253382464d4294b7f4161f7ecbfba1fa49b"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 24).bin" size="44358720" crc="e6d3c0c5" md5="a35c70f29b2adafff75816277d600cda" sha1="e1515db9a49b8f348355638debaff76408b35805"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 25).bin" size="51642864" crc="f7df3799" md5="fe58d715749ca553cec42479d5125824" sha1="3d32534884b570f7aed4a05319e1bef5913d66a4"/>
-		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 26).bin" size="17611776" crc="c57fee4c" md5="245168fe0981344abc475f5812b30272" sha1="c55af2501795e53e3d76db1191e61442ccc635f2"/>
-	</game>
 	<game name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 1)">
 		<description>REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 1)</description>
 		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 1) (Track 01).bin" size="17966928" crc="69e84815" md5="0ba018def682a02cc4d606445a814073" sha1="25eee656dfdbd70ccb16f03dab2f00df5bd10b54"/>
@@ -723,6 +696,35 @@
 		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 1) (Track 25).bin" size="17931648" crc="6535f1cd" md5="92cf8308418a27ea07dca31a22e30403" sha1="c0fbae2a3eb5dac2c4f925f73b21045a6ef93fbf"/>
 		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 1) (Track 26).bin" size="20046096" crc="07954ac4" md5="0897b4dd97c9f92296da9e8e74f92746" sha1="ebc008d9d2f1c533707aa76e61c3502d06841a0e"/>
 		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 1) (Track 27).bin" size="19055904" crc="58c7d802" md5="8cae01b85cb1348e8158eb4443d9eafc" sha1="1b5ba57483f18b1d1d947a1d32fa73eaad451a57"/>
+	</game>
+	<game name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2)">
+		<description>REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2)</description>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 01).bin" size="19999056" crc="0290c882" md5="5510b82ece1f57765dc1805cc8eb23a7" sha1="b3e03c407aa599a2e760d2a7ee3a01655d595189"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 02).bin" size="16346400" crc="ac2bd48a" md5="b9ed8998c66ef19c63736f455c757615" sha1="612f063bfacf62f27e2163bbf2c9b28a57ce653d"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 03).bin" size="19693296" crc="288d9ad3" md5="67a88ca7264672287c085c8539645e8e" sha1="6c40ef7dcb97f80a00a4d52434bbd466d56b93eb"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 04).bin" size="22508640" crc="98f5652e" md5="e8f857d5fafbc8ad6d3545c81e72c5c5" sha1="c43ab65e7f1e26497a9b340d4808077ab030f0ff"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 05).bin" size="21847728" crc="99c1c121" md5="3653a3e7c960203a793b52b7fab49d32" sha1="553387131c046f5525fd6e9a9a6ebbe2a6ce1b06"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 06).bin" size="16962624" crc="f1cf97bc" md5="bc3e1b5df9c523797b6000182bfb4750" sha1="4404af326bc78f99f6288bd608c37dd192826fe9"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 07).bin" size="16209984" crc="daf2c300" md5="2b0afe93c9ea7414cd34d24980b3f82e" sha1="0cb29065cfe9afea4880ecee1a9106955c619a5f"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 08).bin" size="20017872" crc="e1c479ee" md5="d5d9681713206e3e78303ae3f690371d" sha1="9c4469ca7042f7f6ecf7af26f1f2d8b1c7b77bf3"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 09).bin" size="21546672" crc="10b164e2" md5="e06fb663c402e3d729aa6b4c3bd518f0" sha1="5ebfcaf04a98b575de41b525a3fe829fd5c37792"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 10).bin" size="16231152" crc="b28b5796" md5="c41415dc3f25f670183dd906a3d1e41f" sha1="504d50adea3e7ef79ca3e5a11a788d8000310c1e"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 11).bin" size="22536864" crc="435553d8" md5="03030dfe61f3d3db33a1938fdba78c9d" sha1="dee56c77878ddef3b4b72bf3523570d240eb5f1e"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 12).bin" size="20551776" crc="44f7b8df" md5="6d7cec8a88e2a9efc03f1625127bb116" sha1="e339980ccb55272e8610181cf21a36667a92c2f6"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 13).bin" size="17451840" crc="91a2617c" md5="9320d6c3e2fc5dcd9e5d03425d316bea" sha1="d5c0fe9ada51e87d82d9e3d15a2271e4983e7f71"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 14).bin" size="18707808" crc="9ff1c7df" md5="983333da9957e7d4bfe638e9bb04968d" sha1="aee48a7f82ec63ffe7552976756034e2f24a26da"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 15).bin" size="18399696" crc="db51cbb9" md5="9494cc7d970ade34d967e8afd392ff91" sha1="c161d14b2effa282118dfd061f24346000a0f1ac"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 16).bin" size="18893616" crc="427a3888" md5="3bb19d8890f4162a1c355a8f16d3b26b" sha1="6f42ae544b871de6f15adca315c6272237219ebc"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 17).bin" size="21972384" crc="0ccd7fde" md5="024487b43e601ead5e0ef67eb1084bef" sha1="bf570bee1793b37ad2515c5f35ba0b3662657bcf"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 18).bin" size="21520800" crc="f4377014" md5="cd4949efbab85996c4d62752e644d8c7" sha1="1ccaae7a6ed158df784827c9e0c0b43fb7a1e3b7"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 19).bin" size="21196224" crc="89bfdff3" md5="e62f7402bc8d2920a1bfca6652de5cbd" sha1="836e6aeefeebdcf21360232816456ff0d5d56c76"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 20).bin" size="22976688" crc="4cbb0cc7" md5="8c0230db1ba183d1cd532dd4d9ba140f" sha1="b2c5dcfd6998c69d6d647227bc470b1d0fa92557"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 21).bin" size="24383184" crc="b4f1833f" md5="666cdddffe88122ae1f25615b8ec9a35" sha1="f0ac0bc7eacd33e2b98bce0e0a573fd5b65cc5dc"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 22).bin" size="20850480" crc="d961fe5c" md5="3fd86105a5b3b96b4faac2e64ff42c9e" sha1="5ab0d139dd768614817d063a75abce7127a4beb4"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 23).bin" size="20805792" crc="001675dd" md5="e7cbf6c28472c2382da4c817ca465860" sha1="857a1253382464d4294b7f4161f7ecbfba1fa49b"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 24).bin" size="44358720" crc="e6d3c0c5" md5="a35c70f29b2adafff75816277d600cda" sha1="e1515db9a49b8f348355638debaff76408b35805"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 25).bin" size="51642864" crc="f7df3799" md5="fe58d715749ca553cec42479d5125824" sha1="3d32534884b570f7aed4a05319e1bef5913d66a4"/>
+		<rom name="REFLEC BEAT limelight - Original Soundtrack (Japan) (Disc 2) (Track 26).bin" size="17611776" crc="c57fee4c" md5="245168fe0981344abc475f5812b30272" sha1="c55af2501795e53e3d76db1191e61442ccc635f2"/>
 	</game>
 	<game name="Rock Paintings - CD+G Sampler (USA) (SCD System Bundle)">
 		<description>Rock Paintings - CD+G Sampler (USA) (SCD System Bundle)</description>

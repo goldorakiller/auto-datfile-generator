@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>123</id>
 		<name>Mobile - J2ME (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20251208-180029</date>
 		<author>Gefflon, Hiccup, norkmetnoil577, NovaAurora, Tescu, TwoSpacesSG</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="007 - Quantum of Solace (Unknown) (En,Es,Pt) (Nokia s60v3, 240x320) [b]">
 		<description>007 - Quantum of Solace (Unknown) (En,Es,Pt) (Nokia s60v3, 240x320) [b]</description>
@@ -277,29 +279,29 @@
 		<description>1100 AD - Battle of Legends (Unknown) (Nokia s40v3a, 240x320)</description>
 		<rom name="1100 AD - Battle of Legends (Unknown) (Nokia s40v3a, 240x320).jar" size="399842" crc="82e2bbae" md5="f3f2dccb9a83f8ae8c8f9224661e2e47" sha1="28e31ae29f5f67cca1a3a94da12a2c59fc206bdf"/>
 	</game>
-	<game name="1941 Frozen Front (Unknown) (Sony Ericsson, 128x128)">
-		<description>1941 Frozen Front (Unknown) (Sony Ericsson, 128x128)</description>
-		<rom name="1941 Frozen Front (Unknown) (Sony Ericsson, 128x128).jar" size="60821" crc="a382cc2e" md5="a5bcb1a656517085ed1cfb495b75d06c" sha1="38bae93e9d4dd2bcafc48fa624ede332dc29ca75"/>
-	</game>
-	<game name="1941 Frozen Front (Unknown) (Cs) (Nokia Series 40, 128x128)">
-		<description>1941 Frozen Front (Unknown) (Cs) (Nokia Series 40, 128x128)</description>
-		<rom name="1941 Frozen Front (Unknown) (Cs) (Nokia Series 40, 128x128).jar" size="58562" crc="5ee2091a" md5="9c615f6d17df3d7ecca16646ce4eebdc" sha1="57b5074b289a032c5b57584862600156f8448b34"/>
-	</game>
-	<game name="1941 Frozen Front (Unknown) (Nokia Series 30, 96x65)">
-		<description>1941 Frozen Front (Unknown) (Nokia Series 30, 96x65)</description>
-		<rom name="1941 Frozen Front (Unknown) (Nokia Series 30, 96x65).jar" size="55401" crc="19b0f9e3" md5="f7f569f4baba878c84fe180cb2a64f89" sha1="c6a64790a95716638df2b7267ef047996738d0a3"/>
-	</game>
-	<game name="1941 Frozen Front (Unknown) (Nokia Series 60, 176x208)">
-		<description>1941 Frozen Front (Unknown) (Nokia Series 60, 176x208)</description>
-		<rom name="1941 Frozen Front (Unknown) (Nokia Series 60, 176x208).jar" size="86734" crc="1573f50f" md5="d46cc0e070787f9d3c6b49aad052d968" sha1="9fcbf0d900b6cfdb310b8ea1aaa2dbd18104910a"/>
+	<game name="1941 Frozen Front (Unknown) (Siemens, 132x176) [b]">
+		<description>1941 Frozen Front (Unknown) (Siemens, 132x176) [b]</description>
+		<rom name="1941 Frozen Front (Unknown) (Siemens, 132x176) [b].jar" size="63491" crc="b3b6a5a3" md5="43cd6051cf335b51d647237437a67745" sha1="6d5d0dbbbf067a9cad89de5a544dd2978094726d" status="baddump"/>
 	</game>
 	<game name="1941 Frozen Front (Unknown) (Nokia Series 60, 240x320) [b]">
 		<description>1941 Frozen Front (Unknown) (Nokia Series 60, 240x320) [b]</description>
 		<rom name="1941 Frozen Front (Unknown) (Nokia Series 60, 240x320) [b].jar" size="74287" crc="9e3cf276" md5="8ed9416cafd35d21ae5f64affd9b9723" sha1="4e30f18b971bac97ede711b5f45563d5035a8606" status="baddump"/>
 	</game>
-	<game name="1941 Frozen Front (Unknown) (Siemens, 132x176) [b]">
-		<description>1941 Frozen Front (Unknown) (Siemens, 132x176) [b]</description>
-		<rom name="1941 Frozen Front (Unknown) (Siemens, 132x176) [b].jar" size="63491" crc="b3b6a5a3" md5="43cd6051cf335b51d647237437a67745" sha1="6d5d0dbbbf067a9cad89de5a544dd2978094726d" status="baddump"/>
+	<game name="1941 Frozen Front (Unknown) (Nokia Series 60, 176x208)">
+		<description>1941 Frozen Front (Unknown) (Nokia Series 60, 176x208)</description>
+		<rom name="1941 Frozen Front (Unknown) (Nokia Series 60, 176x208).jar" size="86734" crc="1573f50f" md5="d46cc0e070787f9d3c6b49aad052d968" sha1="9fcbf0d900b6cfdb310b8ea1aaa2dbd18104910a"/>
+	</game>
+	<game name="1941 Frozen Front (Unknown) (Nokia Series 30, 96x65)">
+		<description>1941 Frozen Front (Unknown) (Nokia Series 30, 96x65)</description>
+		<rom name="1941 Frozen Front (Unknown) (Nokia Series 30, 96x65).jar" size="55401" crc="19b0f9e3" md5="f7f569f4baba878c84fe180cb2a64f89" sha1="c6a64790a95716638df2b7267ef047996738d0a3"/>
+	</game>
+	<game name="1941 Frozen Front (Unknown) (Cs) (Nokia Series 40, 128x128)">
+		<description>1941 Frozen Front (Unknown) (Cs) (Nokia Series 40, 128x128)</description>
+		<rom name="1941 Frozen Front (Unknown) (Cs) (Nokia Series 40, 128x128).jar" size="58562" crc="5ee2091a" md5="9c615f6d17df3d7ecca16646ce4eebdc" sha1="57b5074b289a032c5b57584862600156f8448b34"/>
+	</game>
+	<game name="1941 Frozen Front (Unknown) (Sony Ericsson, 128x128)">
+		<description>1941 Frozen Front (Unknown) (Sony Ericsson, 128x128)</description>
+		<rom name="1941 Frozen Front (Unknown) (Sony Ericsson, 128x128).jar" size="60821" crc="a382cc2e" md5="a5bcb1a656517085ed1cfb495b75d06c" sha1="38bae93e9d4dd2bcafc48fa624ede332dc29ca75"/>
 	</game>
 	<game name="1941 Frozen Front (Unknown) (Nokia Series 40, 128x128)">
 		<description>1941 Frozen Front (Unknown) (Nokia Series 40, 128x128)</description>
@@ -341,13 +343,13 @@
 		<description>Air Adrenaline (Unknown) (Sony Ericsson Z600, 128x128) (v1.0.6)</description>
 		<rom name="Air Adrenaline (Unknown) (Sony Ericsson Z600, 128x128) (v1.0.6).jar" size="98518" crc="c9b61012" md5="ad96c42e532de6c18eaad7d1ac5b6eb3" sha1="02ea4ce3b8cdff29e4425a209408a363080d70d8"/>
 	</game>
-	<game name="Bejeweled and Peggle Combo (Unknown) (Sony Ericsson, 176x220) (v4.0.37)">
-		<description>Bejeweled and Peggle Combo (Unknown) (Sony Ericsson, 176x220) (v4.0.37)</description>
-		<rom name="Bejeweled and Peggle Combo (Unknown) (Sony Ericsson, 176x220) (v4.0.37).jar" size="425591" crc="2768c26e" md5="f7c9d87a5257d2e9be9550b308f30c4b" sha1="fd437ba25b644b5376792b0f4e67028a4f4b4008"/>
-	</game>
 	<game name="Bejeweled and Peggle Combo (Unknown) (Nokia, 128x160) (v4.0.34)">
 		<description>Bejeweled and Peggle Combo (Unknown) (Nokia, 128x160) (v4.0.34)</description>
 		<rom name="Bejeweled and Peggle Combo (Unknown) (Nokia, 128x160) (v4.0.34).jar" size="297419" crc="65c0b0db" md5="824da2a73c46da27ebdcf674c64e50bc" sha1="e8feecc242ec74e55f0ce6da02047a94db73ac9f"/>
+	</game>
+	<game name="Bejeweled and Peggle Combo (Unknown) (Sony Ericsson, 176x220) (v4.0.37)">
+		<description>Bejeweled and Peggle Combo (Unknown) (Sony Ericsson, 176x220) (v4.0.37)</description>
+		<rom name="Bejeweled and Peggle Combo (Unknown) (Sony Ericsson, 176x220) (v4.0.37).jar" size="425591" crc="2768c26e" md5="f7c9d87a5257d2e9be9550b308f30c4b" sha1="fd437ba25b644b5376792b0f4e67028a4f4b4008"/>
 	</game>
 	<game name="Bejeweled and Peggle Combo (Unknown) (Nokia, 360x640) (v4.0.59)">
 		<description>Bejeweled and Peggle Combo (Unknown) (Nokia, 360x640) (v4.0.59)</description>
@@ -545,6 +547,10 @@
 		<description>Down (Unknown) (Sony Ericsson Txxx, 128x128) (v1.5.3)</description>
 		<rom name="Down (Unknown) (Sony Ericsson Txxx, 128x128) (v1.5.3).jar" size="81096" crc="cd91b7bd" md5="e308ec11b4cbb510f9f8b5bf62772568" sha1="bc0e664118911a2485f96f7eb232948cee71db79"/>
 	</game>
+	<game name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia, 176x208) (v0.2.4)">
+		<description>Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia, 176x208) (v0.2.4)</description>
+		<rom name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia, 176x208) (v0.2.4).jar" size="202055" crc="d8c45819" md5="eabe84572061f8ed9b2eb9304ca00077" sha1="fae8e3513a5e2c5243a6ad20d9e89820db735b2c"/>
+	</game>
 	<game name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Sony Ericsson S700, 240x320) (v0.2.6) [b]">
 		<description>Empire Earth (Unknown) (En,Fr,De,Es,It) (Sony Ericsson S700, 240x320) (v0.2.6) [b]</description>
 		<rom name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Sony Ericsson S700, 240x320) (v0.2.6) [b].jar" size="199733" crc="083a37db" md5="55cafca57d7cce895054b330f2530cb8" sha1="4b34a20dfa3957c306d89dd5a94ee767b708e8c0" status="baddump"/>
@@ -568,10 +574,6 @@
 	<game name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia s40v2, 128x128) (v0.2.8) [b]">
 		<description>Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia s40v2, 128x128) (v0.2.8) [b]</description>
 		<rom name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia s40v2, 128x128) (v0.2.8) [b].jar" size="117246" crc="9421c16a" md5="29e2d5dcf062a4e8b265d4b322010114" sha1="1c33bc03de43fc3f0f096a39686ef94322a13abb" status="baddump"/>
-	</game>
-	<game name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia, 176x208) (v0.2.4)">
-		<description>Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia, 176x208) (v0.2.4)</description>
-		<rom name="Empire Earth (Unknown) (En,Fr,De,Es,It) (Nokia, 176x208) (v0.2.4).jar" size="202055" crc="d8c45819" md5="eabe84572061f8ed9b2eb9304ca00077" sha1="fae8e3513a5e2c5243a6ad20d9e89820db735b2c"/>
 	</game>
 	<game name="Glider (Unknown) (Nokia Series 30, 96x65) (v1.5.0) [b]">
 		<description>Glider (Unknown) (Nokia Series 30, 96x65) (v1.5.0) [b]</description>
@@ -670,100 +672,100 @@
 		<rom name="I_bouncer_LG_128_128_RU.jad" size="331" crc="557955b3" md5="8f83eafc6c95ebd0984fce3872c360df" sha1="014e270fb35aa1457a8729dfb711faa2ca45eeba"/>
 		<rom name="I_bouncer_LG_128_128_RU.jar" size="140539" crc="5acbf652" md5="4d14f746b19c550403259a1fe1f41835" sha1="771ca539128c8c0050ebf305dc959c925e9d46ba"/>
 	</game>
-	<game name="I-Bouncer (Russia) (Samsung, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Samsung, 176x220) (Demo)</description>
-		<rom name="I_bouncer_Sam_176_220_RU.jad" size="332" crc="ddcabeac" md5="382073ebe6bc40bdadb5df841075f60d" sha1="6c17086b5601164acf78bcdf41055a41a5b67478"/>
-		<rom name="I_bouncer_Sam_176_220_RU.jar" size="166790" crc="097005ff" md5="80b5546ddd84ec757965bb90f3904b8c" sha1="321bd6b619ba5ee84e61a6a146cb160c609f7021"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Sony, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Sony, 240x320) (Demo)</description>
-		<rom name="I_bouncer_SE_240_320_RU.jad" size="331" crc="d7511ccb" md5="5368c249c19224ecd7dd59c9e0ec4e00" sha1="6312cb1557332ad321e9a3343469d145479f210e"/>
-		<rom name="I_bouncer_SE_240_320_RU.jar" size="206926" crc="d06d9c4f" md5="a82693646e3b076e9f07f6842c202ed7" sha1="da69a784246b3b297afa464f76aadee506be4c4b"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Sony, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Sony, 176x220) (Demo)</description>
-		<rom name="I_bouncer_SE_176_220_RU.jad" size="331" crc="b8b0b8eb" md5="f3aa4010842d13e560ae10e10f372898" sha1="6ed0ad4ded0de12fc293988c92fd4cf38cc3c336"/>
-		<rom name="I_bouncer_SE_176_220_RU.jar" size="166815" crc="8ecde962" md5="90145dbd6e879782dbb3822d9f35cecf" sha1="bc282806bd2cc5f22f20359eb2fffe79b9b70777"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Sony, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Sony, 128x160) (Demo)</description>
-		<rom name="I_bouncer_SE_128_160_RU.jad" size="331" crc="86b774bc" md5="71a8a152071c11b013837a59e8402881" sha1="5ef1202c8564f8559015f649e69ea323413afdc5"/>
-		<rom name="I_bouncer_SE_128_160_RU.jar" size="142153" crc="f52e534b" md5="4d79dde89f7b0a04f80c1e992f83951c" sha1="6dc5bfd32a8e0e51981bdb2e5aa57a759a06f4d2"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Sony, 128x128) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Sony, 128x128) (Demo)</description>
-		<rom name="I_bouncer_SE_128_128_RU.jad" size="331" crc="391ea54a" md5="80c91208fc82edf70d11780f5fc95a7c" sha1="c716d255b4ca86f43e30702756952f9066a62891"/>
-		<rom name="I_bouncer_SE_128_128_RU.jar" size="140564" crc="3ebfad33" md5="df43d285e4d48c5cbd69e6c8a1dd2ebb" sha1="c4b55a32646cc137e870824acfe50cb8ba695422"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Siemens, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Siemens, 240x320) (Demo)</description>
-		<rom name="I_bouncer_Siem_240_320_RU.jad" size="333" crc="4c9fdce2" md5="b4ebb28d8d78989f11c32e5df653ff9b" sha1="7704aed0bcfd2d4830c5635d71e445d59a959f7a"/>
-		<rom name="I_bouncer_Siem_240_320_RU.jar" size="206713" crc="204e1090" md5="cd09ad4f8dbb6ea0398364632efe1d87" sha1="0355e5c36705068102a4cef5ea48c1c9d837cae1"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Siemens, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Siemens, 176x220) (Demo)</description>
-		<rom name="I_bouncer_Siem_176_220_RU.jad" size="333" crc="9d136984" md5="42fc76d3d0f03f134d4666a0c78ff4df" sha1="b42cc1e0d44abb160dbfcc2c71e2c685d650cd01"/>
-		<rom name="I_bouncer_Siem_176_220_RU.jar" size="224368" crc="aad2b5a2" md5="bbb4d913fbd788bcff98b045285cd491" sha1="9df0aca5d35bda9162b09ab987fab0855bebc331"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Siemens, 132x176) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Siemens, 132x176) (Demo)</description>
-		<rom name="I_bouncer_Siem_132_176_RU.jad" size="333" crc="2d26a5df" md5="09d501b5df88bb6aa2053719f47bb3ce" sha1="92ad04acc21c08658e42572ffc7d22a0638b5409"/>
-		<rom name="I_bouncer_Siem_132_176_RU.jar" size="142381" crc="594987e9" md5="68f210747c717d9c2bf0182671316af7" sha1="aefb3e39573c3d374e82d160d49f076ddcbe162c"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Siemens, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Siemens, 128x160) (Demo)</description>
-		<rom name="I_bouncer_Siem_128_160_RU.jad" size="333" crc="9c90820f" md5="52c6fba75c74ef0edf3409a0fdc96c94" sha1="6f072dea25c98133bc18df81f8ed2e119e972c0e"/>
-		<rom name="I_bouncer_Siem_128_160_RU.jar" size="141947" crc="39456fb2" md5="5583f2870c01086b46491fd49dead514" sha1="341dd4c5cea99d7b0995bcba4034d2ebbd3bb259"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Samsung, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Samsung, 240x320) (Demo)</description>
-		<rom name="I_bouncer_Sam_240_320_RU.jad" size="332" crc="858577ff" md5="47cf125f8a8cc59fefc9a0dbb72db6a0" sha1="557900e3fb33be6c9d0f79a660d9a1b696b36f1b"/>
-		<rom name="I_bouncer_Sam_240_320_RU.jar" size="206904" crc="abc7f2db" md5="d26440f278ee800dc0cf2f826e868e51" sha1="bb3d3146e5cdefde926bf61d6d42bd1d3bf89473"/>
-	</game>
 	<game name="I-Bouncer (Russia) (LG, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
 		<description>I-Bouncer (Russia) (LG, 128x160) (Demo)</description>
 		<rom name="I_bouncer_LG_128_160_RU.jad" size="331" crc="9d98f89b" md5="577e57932a34f20c0ee011e4395a3002" sha1="2106f5762283df530745fa040729a9a016fc735d"/>
 		<rom name="I_bouncer_LG_128_160_RU.jar" size="142133" crc="aa9d53e9" md5="fe408145e806524fd0511ee480fb5c33" sha1="ad8296d645e67a7376ecd0dc64ad3de623e6d1aa"/>
 	</game>
-	<game name="I-Bouncer (Russia) (Samsung, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Samsung, 128x160) (Demo)</description>
-		<rom name="I_bouncer_Sam_128_160_RU.jad" size="332" crc="549acc90" md5="b85321e001945c91d92ad268e4b26dea" sha1="b638b8d50e1f14db586c23a62c481b32c0f22836"/>
-		<rom name="I_bouncer_Sam_128_160_RU.jar" size="141891" crc="a61b3963" md5="d0bba7f7750c0d2c66eee40602d22c2c" sha1="232995017633243ace58697e3285c4ae20236482"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Nokia, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Nokia, 240x320) (Demo)</description>
-		<rom name="I_bouncer_Nokia_240_240_RU.jad" size="334" crc="8cc81d0c" md5="80c9bfb0caef2de8ad2314f0e6f44fc5" sha1="6442d12528cfbbbf248049b93152eb62f64d7e95"/>
-		<rom name="I_bouncer_Nokia_240_240_RU.jar" size="207109" crc="e3d8fefd" md5="c975e45f9d9b2b77f2cc58ca1bccc646" sha1="42c333186d24aaed1883ae6f36714916bae28c6f"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Nokia, 176x208) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Nokia, 176x208) (Demo)</description>
-		<rom name="I_bouncer_Nokia_176_208_RU.jad" size="334" crc="bd56d380" md5="860b2de8f56a515ca8fda24f696d7874" sha1="b63545da31de8054d6d4cd400f3b7db9c325621a"/>
-		<rom name="I_bouncer_Nokia_176_208_RU.jar" size="167552" crc="6f509a49" md5="1f223d0ad03fd229f594d7e91ff2e0b9" sha1="52e787dc288626ebe5b386cd3cf32c738a0f8206"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Nokia, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Nokia, 128x160) (Demo)</description>
-		<rom name="I_bouncer_Nokia_128_160_RU.jad" size="334" crc="935a2dd7" md5="e932134d2d0c3a26793612150bc60ed0" sha1="dcd5e80ab3f1b21dc4dea06f73a29904f6bfee6c"/>
-		<rom name="I_bouncer_Nokia_128_160_RU.jar" size="142334" crc="e5e11a6a" md5="5bd0c6c9dfb95596cdecc914dae45e13" sha1="2b455ab7c4d26e663178717d61c8cf7ff457e90c"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Nokia, 128x128) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Nokia, 128x128) (Demo)</description>
-		<rom name="I_bouncer_Nok_128_128_RU.jad" size="332" crc="c36b90ed" md5="94e741d41020f07fc9406dfcbe564f5b" sha1="1e88202545e27ec9c7f01267d050a87ac2f4bcf1"/>
-		<rom name="I_bouncer_Nok_128_128_RU.jar" size="140998" crc="65b72ea8" md5="54f02e7ac24e25282975f4f410ef5305" sha1="d43d177130780f977304cc658e6bc31296eb6f8b"/>
-	</game>
-	<game name="I-Bouncer (Russia) (Motorola, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (Motorola, 240x320) (Demo)</description>
-		<rom name="I_bouncer_Mot_240_320_RU.jad" size="332" crc="b31ec9da" md5="ba343bf45ccb619631940eec46d30c5d" sha1="fa9c4f177c2daff55683d9e878750099321dc2de"/>
-		<rom name="I_bouncer_Mot_240_320_RU.jar" size="206679" crc="924f0a85" md5="15b830fcff70dadee27c62a4f4f751ab" sha1="3dc0ab6e58cd6a9ede04a05152ec762755ca13a7"/>
+	<game name="I-Bouncer (Russia) (LG, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (LG, 176x220) (Demo)</description>
+		<rom name="I_bouncer_LG_176_220_RU.jad" size="331" crc="ba54f426" md5="22811fffa899fe2940c064628478b0c2" sha1="acd10b958cde5b5b460dffbb2d044977d5d12f2d"/>
+		<rom name="I_bouncer_LG_176_220_RU.jar" size="166791" crc="e2e6e7b4" md5="95be682efa240423c01468c218e9f899" sha1="7f05ba053c116d86667d7195c4a84ef06f299891"/>
 	</game>
 	<game name="I-Bouncer (Russia) (Motorola, 176x204) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
 		<description>I-Bouncer (Russia) (Motorola, 176x204) (Demo)</description>
 		<rom name="I_bouncer_Mot_176_204_RU.jad" size="332" crc="9de6fd9b" md5="8775a50280acb81240d099fd427063f1" sha1="f4316dd96769ab6437d421e1367d6b27cf26cadc"/>
 		<rom name="I_bouncer_Mot_176_204_RU.jar" size="165990" crc="065dcc68" md5="a7b4c676ec461d43c129546b67cda0cf" sha1="e1acdeb9b15e745d9289121a9a1d198b3f859fcc"/>
 	</game>
-	<game name="I-Bouncer (Russia) (LG, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
-		<description>I-Bouncer (Russia) (LG, 176x220) (Demo)</description>
-		<rom name="I_bouncer_LG_176_220_RU.jad" size="331" crc="ba54f426" md5="22811fffa899fe2940c064628478b0c2" sha1="acd10b958cde5b5b460dffbb2d044977d5d12f2d"/>
-		<rom name="I_bouncer_LG_176_220_RU.jar" size="166791" crc="e2e6e7b4" md5="95be682efa240423c01468c218e9f899" sha1="7f05ba053c116d86667d7195c4a84ef06f299891"/>
+	<game name="I-Bouncer (Russia) (Motorola, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Motorola, 240x320) (Demo)</description>
+		<rom name="I_bouncer_Mot_240_320_RU.jad" size="332" crc="b31ec9da" md5="ba343bf45ccb619631940eec46d30c5d" sha1="fa9c4f177c2daff55683d9e878750099321dc2de"/>
+		<rom name="I_bouncer_Mot_240_320_RU.jar" size="206679" crc="924f0a85" md5="15b830fcff70dadee27c62a4f4f751ab" sha1="3dc0ab6e58cd6a9ede04a05152ec762755ca13a7"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Nokia, 128x128) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Nokia, 128x128) (Demo)</description>
+		<rom name="I_bouncer_Nok_128_128_RU.jad" size="332" crc="c36b90ed" md5="94e741d41020f07fc9406dfcbe564f5b" sha1="1e88202545e27ec9c7f01267d050a87ac2f4bcf1"/>
+		<rom name="I_bouncer_Nok_128_128_RU.jar" size="140998" crc="65b72ea8" md5="54f02e7ac24e25282975f4f410ef5305" sha1="d43d177130780f977304cc658e6bc31296eb6f8b"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Nokia, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Nokia, 128x160) (Demo)</description>
+		<rom name="I_bouncer_Nokia_128_160_RU.jad" size="334" crc="935a2dd7" md5="e932134d2d0c3a26793612150bc60ed0" sha1="dcd5e80ab3f1b21dc4dea06f73a29904f6bfee6c"/>
+		<rom name="I_bouncer_Nokia_128_160_RU.jar" size="142334" crc="e5e11a6a" md5="5bd0c6c9dfb95596cdecc914dae45e13" sha1="2b455ab7c4d26e663178717d61c8cf7ff457e90c"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Nokia, 176x208) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Nokia, 176x208) (Demo)</description>
+		<rom name="I_bouncer_Nokia_176_208_RU.jad" size="334" crc="bd56d380" md5="860b2de8f56a515ca8fda24f696d7874" sha1="b63545da31de8054d6d4cd400f3b7db9c325621a"/>
+		<rom name="I_bouncer_Nokia_176_208_RU.jar" size="167552" crc="6f509a49" md5="1f223d0ad03fd229f594d7e91ff2e0b9" sha1="52e787dc288626ebe5b386cd3cf32c738a0f8206"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Nokia, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Nokia, 240x320) (Demo)</description>
+		<rom name="I_bouncer_Nokia_240_240_RU.jad" size="334" crc="8cc81d0c" md5="80c9bfb0caef2de8ad2314f0e6f44fc5" sha1="6442d12528cfbbbf248049b93152eb62f64d7e95"/>
+		<rom name="I_bouncer_Nokia_240_240_RU.jar" size="207109" crc="e3d8fefd" md5="c975e45f9d9b2b77f2cc58ca1bccc646" sha1="42c333186d24aaed1883ae6f36714916bae28c6f"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Samsung, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Samsung, 128x160) (Demo)</description>
+		<rom name="I_bouncer_Sam_128_160_RU.jad" size="332" crc="549acc90" md5="b85321e001945c91d92ad268e4b26dea" sha1="b638b8d50e1f14db586c23a62c481b32c0f22836"/>
+		<rom name="I_bouncer_Sam_128_160_RU.jar" size="141891" crc="a61b3963" md5="d0bba7f7750c0d2c66eee40602d22c2c" sha1="232995017633243ace58697e3285c4ae20236482"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Samsung, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Samsung, 176x220) (Demo)</description>
+		<rom name="I_bouncer_Sam_176_220_RU.jad" size="332" crc="ddcabeac" md5="382073ebe6bc40bdadb5df841075f60d" sha1="6c17086b5601164acf78bcdf41055a41a5b67478"/>
+		<rom name="I_bouncer_Sam_176_220_RU.jar" size="166790" crc="097005ff" md5="80b5546ddd84ec757965bb90f3904b8c" sha1="321bd6b619ba5ee84e61a6a146cb160c609f7021"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Samsung, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Samsung, 240x320) (Demo)</description>
+		<rom name="I_bouncer_Sam_240_320_RU.jad" size="332" crc="858577ff" md5="47cf125f8a8cc59fefc9a0dbb72db6a0" sha1="557900e3fb33be6c9d0f79a660d9a1b696b36f1b"/>
+		<rom name="I_bouncer_Sam_240_320_RU.jar" size="206904" crc="abc7f2db" md5="d26440f278ee800dc0cf2f826e868e51" sha1="bb3d3146e5cdefde926bf61d6d42bd1d3bf89473"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Siemens, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Siemens, 128x160) (Demo)</description>
+		<rom name="I_bouncer_Siem_128_160_RU.jad" size="333" crc="9c90820f" md5="52c6fba75c74ef0edf3409a0fdc96c94" sha1="6f072dea25c98133bc18df81f8ed2e119e972c0e"/>
+		<rom name="I_bouncer_Siem_128_160_RU.jar" size="141947" crc="39456fb2" md5="5583f2870c01086b46491fd49dead514" sha1="341dd4c5cea99d7b0995bcba4034d2ebbd3bb259"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Siemens, 132x176) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Siemens, 132x176) (Demo)</description>
+		<rom name="I_bouncer_Siem_132_176_RU.jad" size="333" crc="2d26a5df" md5="09d501b5df88bb6aa2053719f47bb3ce" sha1="92ad04acc21c08658e42572ffc7d22a0638b5409"/>
+		<rom name="I_bouncer_Siem_132_176_RU.jar" size="142381" crc="594987e9" md5="68f210747c717d9c2bf0182671316af7" sha1="aefb3e39573c3d374e82d160d49f076ddcbe162c"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Siemens, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Siemens, 176x220) (Demo)</description>
+		<rom name="I_bouncer_Siem_176_220_RU.jad" size="333" crc="9d136984" md5="42fc76d3d0f03f134d4666a0c78ff4df" sha1="b42cc1e0d44abb160dbfcc2c71e2c685d650cd01"/>
+		<rom name="I_bouncer_Siem_176_220_RU.jar" size="224368" crc="aad2b5a2" md5="bbb4d913fbd788bcff98b045285cd491" sha1="9df0aca5d35bda9162b09ab987fab0855bebc331"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Siemens, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Siemens, 240x320) (Demo)</description>
+		<rom name="I_bouncer_Siem_240_320_RU.jad" size="333" crc="4c9fdce2" md5="b4ebb28d8d78989f11c32e5df653ff9b" sha1="7704aed0bcfd2d4830c5635d71e445d59a959f7a"/>
+		<rom name="I_bouncer_Siem_240_320_RU.jar" size="206713" crc="204e1090" md5="cd09ad4f8dbb6ea0398364632efe1d87" sha1="0355e5c36705068102a4cef5ea48c1c9d837cae1"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Sony, 128x128) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Sony, 128x128) (Demo)</description>
+		<rom name="I_bouncer_SE_128_128_RU.jad" size="331" crc="391ea54a" md5="80c91208fc82edf70d11780f5fc95a7c" sha1="c716d255b4ca86f43e30702756952f9066a62891"/>
+		<rom name="I_bouncer_SE_128_128_RU.jar" size="140564" crc="3ebfad33" md5="df43d285e4d48c5cbd69e6c8a1dd2ebb" sha1="c4b55a32646cc137e870824acfe50cb8ba695422"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Sony, 128x160) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Sony, 128x160) (Demo)</description>
+		<rom name="I_bouncer_SE_128_160_RU.jad" size="331" crc="86b774bc" md5="71a8a152071c11b013837a59e8402881" sha1="5ef1202c8564f8559015f649e69ea323413afdc5"/>
+		<rom name="I_bouncer_SE_128_160_RU.jar" size="142153" crc="f52e534b" md5="4d79dde89f7b0a04f80c1e992f83951c" sha1="6dc5bfd32a8e0e51981bdb2e5aa57a759a06f4d2"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Sony, 176x220) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Sony, 176x220) (Demo)</description>
+		<rom name="I_bouncer_SE_176_220_RU.jad" size="331" crc="b8b0b8eb" md5="f3aa4010842d13e560ae10e10f372898" sha1="6ed0ad4ded0de12fc293988c92fd4cf38cc3c336"/>
+		<rom name="I_bouncer_SE_176_220_RU.jar" size="166815" crc="8ecde962" md5="90145dbd6e879782dbb3822d9f35cecf" sha1="bc282806bd2cc5f22f20359eb2fffe79b9b70777"/>
+	</game>
+	<game name="I-Bouncer (Russia) (Sony, 240x320) (Demo)" cloneof="I-Bouncer (Russia) (LG, 128x128) (Demo)">
+		<description>I-Bouncer (Russia) (Sony, 240x320) (Demo)</description>
+		<rom name="I_bouncer_SE_240_320_RU.jad" size="331" crc="d7511ccb" md5="5368c249c19224ecd7dd59c9e0ec4e00" sha1="6312cb1557332ad321e9a3343469d145479f210e"/>
+		<rom name="I_bouncer_SE_240_320_RU.jar" size="206926" crc="d06d9c4f" md5="a82693646e3b076e9f07f6842c202ed7" sha1="da69a784246b3b297afa464f76aadee506be4c4b"/>
 	</game>
 	<game name="I-Digger (Russia) (LG, 128x160) (Demo)">
 		<description>I-Digger (Russia) (LG, 128x160) (Demo)</description>

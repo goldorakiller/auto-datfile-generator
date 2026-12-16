@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>156</id>
 		<name>Non-Redump - Microsoft - Xbox (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20251215-001810</date>
 		<author>Deterous, Hiccup, rarenight</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="007 - Everything or Nothing (Asia) (En)">
 		<description>James.Bond.007.Everything.Or.Nothing.XBOX-WAM</description>
@@ -59,13 +61,13 @@
 		<description>NBA_Live_06_USA_XBOXDVD-GANT</description>
 		<rom name="NBA Live 06 (Asia) (En).iso" size="2880307200" crc="317e9b41" md5="7635a4312aceee6706bf4b3d4fbe4c4e" sha1="4c837c80f2210f13e504cc304b217a09b0499ea8"/>
 	</game>
-	<game name="Outlaw Volleyball (Europe) (Beta) (Alt)">
-		<description>Outlaw Volleyball (Europe) (Beta) (Alt)</description>
-		<rom name="dnl-ovm3.iso" size="1577844736" crc="8444acf6" md5="03ddd4fa8c2a7f0fae7fbc8b5badb301" sha1="4ade41c09ae0d420989c0197a1084f464cb8ad78"/>
-	</game>
 	<game name="Outlaw Volleyball (Europe) (Beta)">
 		<description>Outlaw Volleyball (Europe) (Beta)</description>
 		<rom name="dnl-ovp.iso" size="1577844736" crc="b3bbe9b6" md5="070580e101c6c742ece2986f00303811" sha1="6ba9af8e745524e1fb766023a9b302c7696402db"/>
+	</game>
+	<game name="Outlaw Volleyball (Europe) (Beta) (Alt)">
+		<description>Outlaw Volleyball (Europe) (Beta) (Alt)</description>
+		<rom name="dnl-ovm3.iso" size="1577844736" crc="8444acf6" md5="03ddd4fa8c2a7f0fae7fbc8b5badb301" sha1="4ade41c09ae0d420989c0197a1084f464cb8ad78"/>
 	</game>
 	<game name="Rent a Hero No.1 (USA) (Proto) (2003-05-23)">
 		<description>Rent_A_Hero_ENG-XBOXiSOZONE</description>

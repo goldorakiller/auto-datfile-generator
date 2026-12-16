@@ -9,8 +9,8 @@
 		<date>20260824-185457</date>
 		<author>Gefflon, Hiccup, NovaAurora, rarenight, relax</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] iQue Wii (China) (NAND) [b]">
 		<description>[BIOS] iQue Wii (China) (NAND) [b]</description>
@@ -39,13 +39,13 @@
 		<description>Connie Talbot - Over the Rainbow (Europe) (Proto)</description>
 		<rom name="Connie Talbot - Over the Rainbow (Europe) (Proto).iso" size="4707319808" crc="786d13aa" md5="4a39c0146ca1291985e319a5ab84b695" sha1="c02c0f6a278252ac76304bb7b821c9caa999d3c3"/>
 	</game>
-	<game name="Guitar Hero World Tour (USA) (Beta) (2008-05-19)">
-		<description>Guitar Hero World Tour (USA) (Beta) (2008-05-19)</description>
-		<rom name="Guitar Hero World Tour (USA) (Beta) (2008-05-19).iso" size="4707319808" crc="fee189c1" md5="b5c3f6337010ad2ce423d0030ac074ff" sha1="a902d674e65793f60447a4cbd27ccce98368526f"/>
-	</game>
 	<game name="Guitar Hero World Tour (USA) (Beta) (Freestyle)">
 		<description>Guitar Hero World Tour (USA) (Beta) (Freestyle)</description>
 		<rom name="Guitar Hero World Tour (USA) (Beta) (Freestyle).iso" size="4707319808" crc="1a567229" md5="f6a14cd0e0ad7505d9a2379c8bf668cb" sha1="807975523d6531a9424430f3b7487e4c789a8f9c"/>
+	</game>
+	<game name="Guitar Hero World Tour (USA) (Beta) (2008-05-19)">
+		<description>Guitar Hero World Tour (USA) (Beta) (2008-05-19)</description>
+		<rom name="Guitar Hero World Tour (USA) (Beta) (2008-05-19).iso" size="4707319808" crc="fee189c1" md5="b5c3f6337010ad2ce423d0030ac074ff" sha1="a902d674e65793f60447a4cbd27ccce98368526f"/>
 	</game>
 	<game name="Heatseeker (USA) (Beta) [b]">
 		<description>Heatseeker (USA) (Beta) [b]</description>
@@ -84,21 +84,21 @@
 		<description>Rock Band 2 (USA) (Beta) (2008-10-07)</description>
 		<rom name="Rock Band 2 (USA) (Beta) (2008-10-07).iso" size="4707319808" crc="98df40aa" md5="163152fc794d613c89a6177139c8b363" sha1="9b266f4e1254b7a10282b4d556550ffd55ce5662"/>
 	</game>
-	<game name="RVL Diag (Japan) (v4.3)">
-		<description>RVL Diag (Japan) (v4.3)</description>
-		<rom name="RVL Diag (Japan) (v4.3).iso" size="4699979776" crc="d27ffc47" md5="7623b42b333845d41d02e8fbba0a474a" sha1="c3f85939c0382604819df68a587e49add4d6591b"/>
-	</game>
 	<game name="RVL Diag (Japan) (v4.4)">
 		<description>RVL Diag (Japan) (v4.4)</description>
 		<rom name="RVL Diag (Japan) (v4.4).iso" size="4707319808" crc="3c5919fd" md5="cd2c15adf10b9957c4493250c7091674" sha1="99b8ce159c229eab8225c3d4054dcbaabab3ed00"/>
 	</game>
-	<game name="RVL Uji Diag (Japan) (v2.0)">
-		<description>RVL Uji Diag (Japan) (v2.0)</description>
-		<rom name="RVL Uji Diag (Japan) (v2.0).iso" size="4699979776" crc="ff180a0b" md5="8b6191dcd3548d0a816e15c1d1835a1a" sha1="5c29a8c291597fd2b3f8ce0a319f076bb42b5f85"/>
+	<game name="RVL Diag (Japan) (v4.3)">
+		<description>RVL Diag (Japan) (v4.3)</description>
+		<rom name="RVL Diag (Japan) (v4.3).iso" size="4699979776" crc="d27ffc47" md5="7623b42b333845d41d02e8fbba0a474a" sha1="c3f85939c0382604819df68a587e49add4d6591b"/>
 	</game>
 	<game name="RVL Uji Diag (Japan)">
 		<description>RVL Uji Diag (Japan)</description>
 		<rom name="RVL Uji Diag (Japan) (v1.0).iso" size="4707319808" crc="8dd83866" md5="6457d9983cc2d76babffdc84df4ed70f" sha1="d14926faadff9cb7802e6773dff68441f2362dd0"/>
+	</game>
+	<game name="RVL Uji Diag (Japan) (v2.0)">
+		<description>RVL Uji Diag (Japan) (v2.0)</description>
+		<rom name="RVL Uji Diag (Japan) (v2.0).iso" size="4699979776" crc="ff180a0b" md5="8b6191dcd3548d0a816e15c1d1835a1a" sha1="5c29a8c291597fd2b3f8ce0a319f076bb42b5f85"/>
 	</game>
 	<game name="Sky Crawlers, The - Innocent Aces (USA) (Proto)">
 		<description>Sky Crawlers, The - Innocent Aces (USA) (Proto)</description>
@@ -124,10 +124,6 @@
 		<description>WAD Installer (Unknown)</description>
 		<rom name="WAD Installer (Unknown).iso" size="4707319808" crc="a1669fa8" md5="33a34cbf3b2ec76bac5a77e20bc5d0b2" sha1="19beebfec212cb641534003318432f507c1965eb"/>
 	</game>
-	<game name="Wii Startup Disc (USA) (RAAE01-v0.prod) [b]">
-		<description>Wii Startup Disc (USA) (RAAE01-v0.prod) [b]</description>
-		<rom name="Wii Startup Disc (USA) (RAAE01-v0.prod) [b].iso" size="299335680" crc="c17999e4" md5="469203315e7418e30106b0dc6dca724d" sha1="68d0c6e25c4c53edc65594c78f6082ae54c44151" status="baddump"/>
-	</game>
 	<game name="Wii Startup Disc (China) (iQue) [b]">
 		<description>Wii Startup Disc (China) (iQue) [b]</description>
 		<rom name="Wii Startup Disc (China) (iQue) [b].iso" size="101679104" crc="5970d4e8" md5="d18074333f2671f80c2f37ec3ce863c5" sha1="58f0be60096ed5bdb0262fd8f96553eac83cffef" status="baddump"/>
@@ -135,6 +131,10 @@
 	<game name="Wii Startup Disc (USA) (RAAE01-v0.devel) [b]">
 		<description>Wii Startup Disc (USA) (RAAE01-v0.devel) [b]</description>
 		<rom name="Wii Startup Disc (USA) (RAAE01-v0.devel) [b].iso" size="299335680" crc="fb408cb5" md5="0bc731c278d91ceaf2c31e40029a52e1" sha1="77d3afb4a3ea8e334601446c1b9815a7f77d9aa6" status="baddump"/>
+	</game>
+	<game name="Wii Startup Disc (USA) (RAAE01-v0.prod) [b]">
+		<description>Wii Startup Disc (USA) (RAAE01-v0.prod) [b]</description>
+		<rom name="Wii Startup Disc (USA) (RAAE01-v0.prod) [b].iso" size="299335680" crc="c17999e4" md5="469203315e7418e30106b0dc6dca724d" sha1="68d0c6e25c4c53edc65594c78f6082ae54c44151" status="baddump"/>
 	</game>
 	<game name="Wii Startup Disc (USA)">
 		<description>Wii Startup Disc (USA)</description>

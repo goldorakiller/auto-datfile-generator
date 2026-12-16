@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>58</id>
 		<name>GamePark - GP32 (Parent-Clone)</name>
@@ -8,36 +8,38 @@
 		<date>20100224-080928</date>
 		<author>ElBarto</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
 		<description>[BIOS] GamePark GP32 (Europe) (v1.6.6)</description>
 		<release name="[BIOS] GamePark GP32 (Europe) (v1.6.6)" region="EUR"/>
 		<rom name="[BIOS] GamePark GP32 (Europe) (v1.6.6).bin" size="524288" crc="5fb16cb7" md5="4e944d02e46d4a740f68de7c42af93fb" sha1="7c04636c1f15f3f8e3c25e51da7d685e3d07976e"/>
 	</game>
-	<game name="[BIOS] GamePark GP32 (Europe) (v1.5.7)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
-		<description>[BIOS] GamePark GP32 (Europe) (v1.5.7)</description>
-		<rom name="[BIOS] GamePark GP32 (Europe) (v1.5.7).bin" size="524288" crc="b1e35643" md5="19021cc891119c0872d46e87fc0ffe35" sha1="1566bc2a27980602e9eb501cf8b2d62939bfd1e5"/>
-	</game>
-	<game name="[BIOS] GamePark GP32 (Korea) (v1.5.6)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
-		<description>[BIOS] GamePark GP32 (Korea) (v1.5.6)</description>
-		<release name="[BIOS] GamePark GP32 (Korea) (v1.5.6)" region="KOR"/>
-		<rom name="[BIOS] GamePark GP32 (Korea) (v1.5.6).bin" size="524288" crc="667fb1c8" md5="1e4d3216719acea231b81dfcf6069aef" sha1="d179ab8e96411272b6a1d683e59da752067f9da8"/>
-	</game>
 	<game name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (Beta)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
 		<description>[BIOS] GamePark GP32 (Europe) (v1.6.6) (Beta)</description>
 		<rom name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (Beta).bin" size="524288" crc="b6aebf84" md5="2d3634237cdae7d746711086a5b1b484" sha1="3ff033fc247fb8a64e8656f9a810bd4d2f48e954"/>
 	</game>
-	<game name="[BIOS] GamePark GP32 (Korea) (v1.0.0)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
-		<description>[BIOS] GamePark GP32 (Korea) (v1.0.0)</description>
-		<rom name="[BIOS] GamePark GP32 (Korea) (v1.0.0).bin" size="524288" crc="d9925ac9" md5="cac4b56c0db80922cae75403faef40af" sha1="3604d0d7210ed72eddd3e3e0c108f1102508423c"/>
+	<game name="[BIOS] GamePark GP32 (Europe) (v1.5.7)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
+		<description>[BIOS] GamePark GP32 (Europe) (v1.5.7)</description>
+		<rom name="[BIOS] GamePark GP32 (Europe) (v1.5.7).bin" size="524288" crc="b1e35643" md5="19021cc891119c0872d46e87fc0ffe35" sha1="1566bc2a27980602e9eb501cf8b2d62939bfd1e5"/>
+	</game>
+	<game name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (2003-05-21)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
+		<description>[BIOS] GamePark GP32 (Europe) (v1.6.6) (2003-05-21)</description>
+		<rom name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (2003-05-21).bin" size="524288" crc="4548a840" md5="f78092f15f6ffe15975901ee4e92c680" sha1="1ad0cab0af28fb45c182e5e8c87ead2aaa4fffe1"/>
 	</game>
 	<game name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (2004-10-10)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
 		<description>[BIOS] GamePark GP32 (Europe) (v1.6.6) (2004-10-10)</description>
 		<rom name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (2004-10-10).bin" size="524288" crc="5247b681" md5="f3354866c9ef7b20a2f7b0c4e7150996" sha1="dfb45187bd44febcb51ed128be3355a2dad1416b"/>
 	</game>
-	<game name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (2003-05-21)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
-		<description>[BIOS] GamePark GP32 (Europe) (v1.6.6) (2003-05-21)</description>
-		<rom name="[BIOS] GamePark GP32 (Europe) (v1.6.6) (2003-05-21).bin" size="524288" crc="4548a840" md5="f78092f15f6ffe15975901ee4e92c680" sha1="1ad0cab0af28fb45c182e5e8c87ead2aaa4fffe1"/>
+	<game name="[BIOS] GamePark GP32 (Korea)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
+		<description>[BIOS] GamePark GP32 (Korea)</description>
+		<rom name="[BIOS] GamePark GP32 (Korea) (v1.0.0).bin" size="524288" crc="d9925ac9" md5="cac4b56c0db80922cae75403faef40af" sha1="3604d0d7210ed72eddd3e3e0c108f1102508423c"/>
+	</game>
+	<game name="[BIOS] GamePark GP32 (Korea) (v1.5.6)" cloneof="[BIOS] GamePark GP32 (Europe) (v1.6.6)">
+		<description>[BIOS] GamePark GP32 (Korea) (v1.5.6)</description>
+		<release name="[BIOS] GamePark GP32 (Korea) (v1.5.6)" region="KOR"/>
+		<rom name="[BIOS] GamePark GP32 (Korea) (v1.5.6).bin" size="524288" crc="667fb1c8" md5="1e4d3216719acea231b81dfcf6069aef" sha1="d179ab8e96411272b6a1d683e59da752067f9da8"/>
 	</game>
 	<game name="Astonishia Story R (Korea)">
 		<description>Astonishia Story R (Korea)</description>
@@ -149,8 +151,8 @@
 		<release name="Tomak - Save the Earth, Again (Europe) (v2.0)" region="EUR"/>
 		<rom name="Tomak - Save the Earth, Again (Europe) (v2.0).smc" size="17302528" crc="eec1c3db" md5="90ac7332d078caebd45ba8b01dfe18d3" sha1="9c0e29cfa7be8a6644c63499b7065d4e5f40208e"/>
 	</game>
-	<game name="Tomak - Save the Earth, Again (Europe) (v1.0)" cloneof="Tomak - Save the Earth, Again (Europe) (v2.0)">
-		<description>Tomak - Save the Earth, Again (Europe) (v1.0)</description>
+	<game name="Tomak - Save the Earth, Again (Europe)" cloneof="Tomak - Save the Earth, Again (Europe) (v2.0)">
+		<description>Tomak - Save the Earth, Again (Europe)</description>
 		<rom name="Tomak - Save the Earth, Again (Europe) (v1.0).smc" size="17302528" crc="eea98281" md5="6b9c59bd7f3fe7a180ef5d15817abc5a" sha1="0767d37cd7dd29bb572a82cc05d766e8e7321dd9"/>
 	</game>
 	<game name="Tomak - Save the Earth, Again (Korea)" cloneof="Tomak - Save the Earth, Again (Europe) (v2.0)">

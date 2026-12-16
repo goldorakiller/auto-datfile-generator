@@ -8,8 +8,8 @@
 		<date>20261009-004230</date>
 		<author>C. V. Reynolds, EggmanPEI, nnssxx, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="007 - The Living Daylights (USA, Europe)">
 		<description>007 - The Living Daylights (USA, Europe)</description>
@@ -4509,10 +4509,6 @@
 		<rom name="P.H.M. Pegasus (USA, Europe) (Side 1).nib" size="336128" crc="d71593e7" md5="9f088c766deb5ac9773918354adb831e" sha1="a6daa5da45d65b86767aa3b6ab9dd261506f55fb"/>
 		<rom name="P.H.M. Pegasus (USA, Europe) (Side 2).nib" size="336128" crc="c5bc0354" md5="c76d10164251c09f07a3b0f3b663877e" sha1="c05aae70c32c9a5c3b31be8fc558f4a5bb0002cc"/>
 	</game>
-	<game name="Pac-Man (USA, Europe)">
-		<description>Pac-Man (USA, Europe)</description>
-		<rom name="Pac-Man (USA, Europe).nib" size="327936" crc="3ea39644" md5="0d86b1c19eb85f149f367a16097c3829" sha1="f2a30f8c1043eccace3578f1865928c7adbb9a65"/>
-	</game>
 	<game name="Pac-Man (USA, Europe) (Budget)">
 		<description>Pac-Man (USA, Europe) (Budget)</description>
 		<rom name="Pac-Man (USA, Europe) (Budget).nib" size="336128" crc="c9090b93" md5="5490ebde3d6147d328e36a2b5b7ab797" sha1="933d292cd9ac46080d236687c4941fe43df1f26c"/>
@@ -4520,6 +4516,10 @@
 	<game name="Pac-Man (USA, Europe) (Budget) (Alt)">
 		<description>Pac-Man (USA, Europe) (Budget) (Alt)</description>
 		<rom name="Pac-Man (USA, Europe) (Budget) (Alt).nib" size="336128" crc="6f91e900" md5="583ce2346f184ce27357d62787cc7d8d" sha1="174cc3a6a864e594d2dc0b72dbca3988291b1c37"/>
+	</game>
+	<game name="Pac-Man (USA, Europe)">
+		<description>Pac-Man (USA, Europe)</description>
+		<rom name="Pac-Man (USA, Europe).nib" size="327936" crc="3ea39644" md5="0d86b1c19eb85f149f367a16097c3829" sha1="f2a30f8c1043eccace3578f1865928c7adbb9a65"/>
 	</game>
 	<game name="Pac-Mania (USA, Europe)">
 		<description>Pac-Mania (USA, Europe)</description>
@@ -4705,13 +4705,13 @@
 		<description>Pogo Joe (USA, Europe)</description>
 		<rom name="Pogo Joe (USA, Europe).nib" size="327936" crc="169a0cbd" md5="891e105659e1ca5be74a471941b2a416" sha1="49690891fb178f1a6c7246939e4e91541b9467de"/>
 	</game>
-	<game name="Pole Position (USA)">
-		<description>Pole Position (USA)</description>
-		<rom name="Pole Position (USA).nib" size="327936" crc="aa8e0e9e" md5="802bffc414f71bdda39f2e469985b48a" sha1="f7be1861b19216c9bdb4f4ebda82524d522b91a8"/>
-	</game>
 	<game name="Pole Position (USA, Europe) (Budget)">
 		<description>Pole Position (USA, Europe) (Budget)</description>
 		<rom name="Pole Position (USA, Europe) (Budget).nib" size="327936" crc="93d95c25" md5="34747481fae1615b1214927b0054412d" sha1="619e036e4d9ee3ae131b5b8fd522cbeb529dd2ad"/>
+	</game>
+	<game name="Pole Position (USA)">
+		<description>Pole Position (USA)</description>
+		<rom name="Pole Position (USA).nib" size="327936" crc="aa8e0e9e" md5="802bffc414f71bdda39f2e469985b48a" sha1="f7be1861b19216c9bdb4f4ebda82524d522b91a8"/>
 	</game>
 	<game name="Pole Position 2 (USA, Europe)">
 		<description>Pole Position 2 (USA, Europe)</description>
@@ -4923,6 +4923,10 @@
 		<description>Q-bert (USA, Europe)</description>
 		<rom name="Q-bert (USA, Europe).nib" size="336128" crc="84983cf2" md5="4f91d2e20995c77fe42a9a4857e28d43" sha1="f279e31a9dd2e83b04d71ccb8d0a99b4d62aad5f"/>
 	</game>
+	<game name="QIX (USA) (C128)">
+		<description>QIX (USA) (C128)</description>
+		<rom name="QIX (USA) (C128).nib" size="336128" crc="32221f24" md5="92ed98b313fea854b328ccac0f40aa44" sha1="276eceb18e8a18e206e75febbdfc48124d78da98"/>
+	</game>
 	<game name="QIX (USA)">
 		<description>QIX (USA)</description>
 		<rom name="QIX (USA).nib" size="336128" crc="3efae9d9" md5="f5c2cbaaa2c78a24ce50f4de9495de7b" sha1="941f8cc5b8c9fda8cd100d55b9045f363236bffe"/>
@@ -4930,10 +4934,6 @@
 	<game name="QIX (USA) (Alt)">
 		<description>QIX (USA) (Alt)</description>
 		<rom name="QIX (USA) (Alt).nib" size="336128" crc="9c6ac66d" md5="f3b5fe316fce130131ce0ec1a09d55f2" sha1="aaa88d775be14b35f29144eab2a89602895c18c1"/>
-	</game>
-	<game name="QIX (USA) (C128)">
-		<description>QIX (USA) (C128)</description>
-		<rom name="QIX (USA) (C128).nib" size="336128" crc="32221f24" md5="92ed98b313fea854b328ccac0f40aa44" sha1="276eceb18e8a18e206e75febbdfc48124d78da98"/>
 	</game>
 	<game name="QuantumLink (USA, Europe) (v4.0) (Program)">
 		<description>QuantumLink (USA, Europe) (v4.0) (Program)</description>
@@ -5175,10 +5175,6 @@
 		<rom name="Rendezvous with Rama (USA, Europe) (Trillium) (Side 3).nib" size="336128" crc="e3892fa8" md5="2f7b9d4b9f3f437dbdc5e13774e74ccd" sha1="60634f539223a8b6f4ce66316af4024fe083283b"/>
 		<rom name="Rendezvous with Rama (USA, Europe) (Trillium) (Side 4).nib" size="336128" crc="24f7e649" md5="8ddf0e0ff9da4ec24ce74ea2ed36f7d2" sha1="4a8559f255ca28be3ab52cb9540638a2345f5d47"/>
 	</game>
-	<game name="Renegade (USA)">
-		<description>Renegade (USA)</description>
-		<rom name="Renegade (USA).nib" size="327936" crc="b82981d9" md5="407c1560e083f440fcd434eb07411c5e" sha1="57a87b5169de2aaa7541cc8511063922f409a2ec"/>
-	</game>
 	<game name="Renegade (USA, Europe) (v1.02) (Program)">
 		<description>Renegade (USA, Europe) (v1.02) (Program)</description>
 		<rom name="Renegade (USA, Europe) (v1.02) (Program) (Side 1).nib" size="336128" crc="1125c636" md5="dbd00cc4532d2fb1bcefe6c9ac5f7e94" sha1="354ffc66eaffaecfbc73b4df65ae168dab8f48ef"/>
@@ -5193,6 +5189,10 @@
 		<description>Renegade (USA, Europe) (v2.02) (Program)</description>
 		<rom name="Renegade (USA, Europe) (v2.02) (Program) (Side 1).nib" size="336128" crc="282a9e25" md5="f7347977049e81f9aa28b9441622372d" sha1="c1b36462a40935fdc0a4c3b6a7426fd5fd89b189"/>
 		<rom name="Renegade (USA, Europe) (v2.02) (Program) (Side 2).nib" size="336128" crc="f1ca8af6" md5="023753fe5fb584e6f7477f2dc42f6ad6" sha1="aa5d27d573d92df24b13b28e2763bae502655c36"/>
+	</game>
+	<game name="Renegade (USA)">
+		<description>Renegade (USA)</description>
+		<rom name="Renegade (USA).nib" size="327936" crc="b82981d9" md5="407c1560e083f440fcd434eb07411c5e" sha1="57a87b5169de2aaa7541cc8511063922f409a2ec"/>
 	</game>
 	<game name="Renegade Parameters 1 (USA, Europe) (v1.01) (Addon)">
 		<description>Renegade Parameters 1 (USA, Europe) (v1.01) (Addon)</description>

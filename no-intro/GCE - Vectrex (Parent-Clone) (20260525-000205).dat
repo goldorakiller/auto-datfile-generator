@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>7</id>
 		<name>GCE - Vectrex (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20260525-000205</date>
 		<author>1988reload, Arctic Circle System, C. V. Reynolds, Gefflon, Hiccup, kazumi213, Money_114, nnssxx, Psychofox11, psykopat, SonGoku, xuom2</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] GCE Vectrex (World)">
 		<description>[BIOS] GCE Vectrex (World)</description>
@@ -97,15 +99,15 @@
 		<release name="Engine Analyzer (USA) (Proto)" region="USA"/>
 		<rom name="Engine Analyzer (USA) (Proto).vec" size="4096" crc="fe9a501a" md5="896793a17a32932bcd64c52c77b00d55" sha1="c226d78301dbe40f2194c165f2124d5afa885be4"/>
 	</game>
-	<game name="Fortress of Narzod (Europe) (Rev 2)">
-		<description>Fortress of Narzod (Europe) (Rev 2)</description>
-		<release name="Fortress of Narzod (Europe) (Rev 2)" region="EUR"/>
-		<rom name="Fortress of Narzod (Europe) (Rev 2).vec" size="8192" crc="157fb991" md5="b7d7136821984071bddffd185509602d" sha1="2b14de8069c11d9d96c36648595572ced2e98eb5" status="verified"/>
-	</game>
 	<game name="Fortress of Narzod (USA)">
 		<description>Fortress of Narzod (USA)</description>
 		<release name="Fortress of Narzod (USA)" region="USA"/>
 		<rom name="Fortress of Narzod (USA).vec" size="8192" crc="13a35c8a" md5="e65b3262e9447a747d93e0ccb1dbb7df" sha1="286e061331289b031de33725a4966c379c1df47f"/>
+	</game>
+	<game name="Fortress of Narzod (Europe) (Rev 2)">
+		<description>Fortress of Narzod (Europe) (Rev 2)</description>
+		<release name="Fortress of Narzod (Europe) (Rev 2)" region="EUR"/>
+		<rom name="Fortress of Narzod (Europe) (Rev 2).vec" size="8192" crc="157fb991" md5="b7d7136821984071bddffd185509602d" sha1="2b14de8069c11d9d96c36648595572ced2e98eb5" status="verified"/>
 	</game>
 	<game name="Heads-Up - Action Soccer (World)">
 		<description>Heads-Up - Action Soccer (World)</description>

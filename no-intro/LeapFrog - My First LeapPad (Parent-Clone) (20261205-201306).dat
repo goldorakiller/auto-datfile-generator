@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>116</id>
+		<name>LeapFrog - My First LeapPad (Parent-Clone)</name>
+		<description>LeapFrog - My First LeapPad (Parent-Clone)</description>
+		<version>20261205-201306</version>
+		<date>20261205-201306</date>
+		<author>1988reload</author>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+	</header>
+	<game name="[BIOS] My First LeapPad - US (USA)">
+		<description>[BIOS] My First LeapPad - US (USA)</description>
+		<release name="[BIOS] My First LeapPad - US (USA)" region="USA"/>
+		<rom name="[BIOS] My First LeapPad - US (USA)." size="4194304" crc="19174c16" md5="ce3bd8ab588ffec93b56e86dff957550" sha1="e0ba644fdf38fd5f91ab8c4b673c4a658cc3e612"/>
+	</game>
+	<game name="Cars (Spain)">
+		<description>Cars (Spain)</description>
+		<release name="Cars (Spain)" region="ESP"/>
+		<rom name="Cars (Spain)." size="4194304" crc="6ace95ff" md5="3e449c31d6e815128e74a9ce132094ab" sha1="d272646c0a06876a3e39907e6e6e65b45339f53a"/>
+	</game>
+	<game name="Foot Book, The (USA, Europe)">
+		<description>Foot Book, The (USA, Europe)</description>
+		<release name="Foot Book, The (USA, Europe)" region="EUR"/>
+		<release name="Foot Book, The (USA, Europe)" region="USA"/>
+		<rom name="Foot Book, The (USA, Europe)." size="2097152" crc="3708694c" md5="e4367660b7fd7d7f9338d27196a46c6c" sha1="359b118bbb795763e65da0434dc6ddb2e8284388"/>
+	</game>
+	<game name="I Know My ABC's (USA, Europe) (2002-12-18)">
+		<description>I Know My ABC's (USA, Europe) (2002-12-18)</description>
+		<release name="I Know My ABC's (USA, Europe) (2002-12-18)" region="EUR"/>
+		<release name="I Know My ABC's (USA, Europe) (2002-12-18)" region="USA"/>
+		<rom name="I Know My ABC's (USA, Europe) (2002-12-18)." size="2097152" crc="017d6820" md5="f0bfa9fb40d9ef1157b2814730394ce0" sha1="6f30e0731b82c931759b07151a03b5a91e412e58"/>
+	</game>
+	<game name="I Know My ABC's (USA, Europe) (2002-02-12)" cloneof="I Know My ABC's (USA, Europe) (2002-12-18)">
+		<description>I Know My ABC's (USA, Europe) (2002-02-12)</description>
+		<rom name="I Know My ABC's (USA, Europe) (2002-02-12)." size="2097152" crc="1f265010" md5="d681391a43a2375f9674e2ffbee1c184" sha1="a5fa878f5bcf92e80cb606d5f869d166d3805e05"/>
+	</game>
+	<game name="Leap's Big Day (United Kingdom)">
+		<description>Leap's Big Day (United Kingdom)</description>
+		<release name="Leap's Big Day (United Kingdom)" region="EUR"/>
+		<rom name="Leap's Big Day (United Kingdom)." size="2097152" crc="ecab224a" md5="a6cefcb415a38047e9714685ec420939" sha1="2f5155eb4017c91d3129b722201b3d05cf2454b6"/>
+	</game>
+	<game name="Gran Dia de Croki, El (Spain)" cloneof="Leap's Big Day (United Kingdom)">
+		<description>Gran Dia de Croki, El (Spain)</description>
+		<release name="Gran Dia de Croki, El (Spain)" region="ESP"/>
+		<rom name="Gran Dia de Croki, El (Spain)." size="2097152" crc="7939e721" md5="63044835e7fd32fc67fc23678049e7f9" sha1="886e85bdfc56587ef48c94f7bfed055c931b4d3e"/>
+	</game>
+	<game name="Mi Primer Dia de Escuela (Spain)">
+		<description>Mi Primer Dia de Escuela (Spain)</description>
+		<release name="Mi Primer Dia de Escuela (Spain)" region="ESP"/>
+		<rom name="Mi Primer Dia de Escuela (Spain)." size="4194304" crc="878e3d34" md5="55b36d8679c7b1cd1057dd7f43c37834" sha1="b5893b2c852e472312a3f49320cec765fd1e4045"/>
+	</game>
+	<game name="Vroom Vroom - On the Go (United Kingdom)">
+		<description>Vroom Vroom - On the Go (United Kingdom)</description>
+		<release name="Vroom Vroom - On the Go (United Kingdom)" region="EUR"/>
+		<rom name="Vroom Vroom - On the Go (United Kingdom).bin" size="4194304" crc="88c24bd7" md5="d35e85abb9cd71c6a826d41f397c4826" sha1="723a4c6d10d1a5205330c7401594cdc3217a137d"/>
+	</game>
+</datafile>

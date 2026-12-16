@@ -8,8 +8,8 @@
 		<date>20250220-080006</date>
 		<author>Arctic Circle System, BigFred, C. V. Reynolds, Connie, FakeShemp, fuzzball, Gefflon, Hiccup, Money_114, omonim2007, Powerpuff, relax, scorp256, TeamEurope, xNo, xuom2</author>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="3-choume no Tama - Momo-chan wa Doko! (Japan) (Rev A)">
 		<description>3-choume no Tama - Momo-chan wa Doko! (Japan) (Rev A)</description>
@@ -754,10 +754,6 @@
 		<release name="Lion King, The - Adventures at Pride Rock (USA)" region="USA"/>
 		<rom name="Lion King, The - Adventures at Pride Rock (USA).md" size="1048576" crc="2c0db3b9" md5="e0e810b4d2cbf85c41c5170bd484a6c6" sha1="2da72b5ab41d95675163850bab11e38d7e8a098d"/>
 	</game>
-	<game name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-16)" cloneof="Lion King Adventures, The (United Kingdom)">
-		<description>Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-16)</description>
-		<rom name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-16).md" size="1036340" crc="6fbfd61b" md5="909d06c4e02e48214669df1d7e48dc89" sha1="35b1ff9b842271055fea434406eb6d0d2dafcb0f"/>
-	</game>
 	<game name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-04-19)" cloneof="Lion King Adventures, The (United Kingdom)">
 		<description>Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-04-19)</description>
 		<rom name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-04-19).md" size="1048576" crc="97effc7b" md5="0d99e468bb126419da282503e53ae55c" sha1="9df5d484be194516604b901349dee19fa30ee2f7"/>
@@ -769,6 +765,10 @@
 	<game name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-01)" cloneof="Lion King Adventures, The (United Kingdom)">
 		<description>Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-01)</description>
 		<rom name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-01).md" size="1042622" crc="d5ecd5fd" md5="f8fb1d46ac3ce4906549f80ca586c390" sha1="29f505bb944cec4b09e6a2baf7dd72427f9d1574"/>
+	</game>
+	<game name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-16)" cloneof="Lion King Adventures, The (United Kingdom)">
+		<description>Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-16)</description>
+		<rom name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-16).md" size="1036340" crc="6fbfd61b" md5="909d06c4e02e48214669df1d7e48dc89" sha1="35b1ff9b842271055fea434406eb6d0d2dafcb0f"/>
 	</game>
 	<game name="Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-17)" cloneof="Lion King Adventures, The (United Kingdom)">
 		<description>Lion King, The - Adventures at Pride Rock (USA) (Beta) (1995-05-17)</description>
@@ -1408,82 +1408,82 @@
 		<release name="Richard Scarry's El Dia Mas Ajetreado de las Vidas de Felipe y Gusy (Spain)" region="SPA"/>
 		<rom name="Richard Scarry's El Dia Mas Ajetreado de las Vidas de Felipe y Gusy (Spain).md" size="1048576" crc="d529aacd" md5="ae1e176060a4a289d0c114c8485dfb6f" sha1="e65c808a51499c254ec24cbf9fb611a10e7505ff"/>
 	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 3) [b]" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 3) [b]</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 3) [b].md" size="524288" crc="5ea4c99c" md5="29596ee1fdc288ce960ad9f6e808a3c3" sha1="86971ce70727fd3d8b52ba37fa9b7fe2d462037d" status="baddump"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt).md" size="1048576" crc="828c773f" md5="04dce046b15b49b337d964e4a68b92f9" sha1="9c99abeac92bb7a536ea9c12c4f061ad13201261"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 3)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 3)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 3).md" size="1048576" crc="a6bf6009" md5="d9dd80ac7e8b28817ecacdd3e725e577" sha1="930cebb1af06fff37f0b03a1f5eb695f2581ffa5"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 2)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 2)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 2).md" size="1048576" crc="782ea694" md5="7d606cbaf3960db5de3b4b7db5d633b5" sha1="0f17bdd2747faf6a2c3bfe7846279b6ec02b8f60"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt).md" size="1048576" crc="bdd9c8fb" md5="e8f5cdb236cfab17abfb42acf92c3a4a" sha1="99223589cb5117cd8a82d780033545dcf0e53c8a"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09).md" size="1048576" crc="9a128886" md5="86fa663629d62e6572a4a42b3d2abf52" sha1="c28b84f3ea1ada7accbc777683b55c3831c4ec9b"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06) (Alt)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06) (Alt).md" size="1048576" crc="a271864c" md5="325ab81f996bc13b8dfae9a92c29908d" sha1="8acead7e6af488b320d4abb7fce51d2fa0fd49b6"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06).md" size="1048576" crc="98840154" md5="fb21059732173ba44981507602a4e0b2" sha1="73df6e4fbf2f40efd73fa2268833c9a59e9398a1"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 3)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 3)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 3).md" size="1048576" crc="61b37530" md5="886ea0048e93b85e6b9ebfc8018788d0" sha1="10ce4256b5843c0323835a760f91d1f176e7db24"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 2)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 2)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 2).md" size="1048576" crc="a79e8c5a" md5="b6c344c9d3092db4025bb3b2d8326799" sha1="baf0ec378647144948db072d32f926f188bf69e7"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03).md" size="1048576" crc="3491bda7" md5="d68da95258b933ad40c31dcf9170fd96" sha1="a8ba90e9f5071e7191c334ba1ce968fcef9d8ff8"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-27)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-27)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-27).md" size="1048576" crc="11f32054" md5="672f75b70379a72291070d97ba0acbfe" sha1="310683305721f63cd2a50db9464b5cf27fd877ad"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26).md" size="1048576" crc="fbc61621" md5="9db96bd79400572506b188b6db2c2dd7" sha1="c6392ccd79f1140739c42e476fd0c878a3680f75"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-24)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-24)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-24).md" size="1048472" crc="4e032111" md5="7269a425546e3693cf17050ebae63a9c" sha1="7e0966ef8dfd19102a8682f1d8f6ebd41a6903f0"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 2)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 2)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 2).md" size="1048576" crc="f325ab55" md5="1df5fb500454dffc9182b2dfb4abe490" sha1="efaab9cb359acb46034b5e21ce8f5a4c2f8450e5"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt).md" size="1048576" crc="f20535c5" md5="9a1c775e35dbb550744b8e9cc89f189a" sha1="f2dc08c8b0e4be40fec865e6530ffca7a474b6db"/>
-	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-22)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-22)</description>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-22).md" size="1048576" crc="2bfb25ac" md5="db4e23975de5fe76ec2fba40c27866f7" sha1="227a2b1c36044ea4141d49eba006e927ecdd3337"/>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)</description>
+		<release name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)" region="USA"/>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA).md" size="1048576" crc="42007e92" md5="e1ca483d74cb58edf1882f690b6ad711" sha1="ce0b387427226baa4067d6eacebe90cef760a18e" status="verified"/>
 	</game>
 	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-03-02)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
 		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-03-02)</description>
 		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-03-02).md" size="667784" crc="265ad2d0" md5="743f9c5e81002a73be04deb20232c8ae" sha1="de457d6e1c6037a2c165c0f65037aadd9c73042c"/>
 	</game>
-	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)</description>
-		<release name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)" region="USA"/>
-		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA).md" size="1048576" crc="42007e92" md5="e1ca483d74cb58edf1882f690b6ad711" sha1="ce0b387427226baa4067d6eacebe90cef760a18e" status="verified"/>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-22)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-22)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-22).md" size="1048576" crc="2bfb25ac" md5="db4e23975de5fe76ec2fba40c27866f7" sha1="227a2b1c36044ea4141d49eba006e927ecdd3337"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt).md" size="1048576" crc="f20535c5" md5="9a1c775e35dbb550744b8e9cc89f189a" sha1="f2dc08c8b0e4be40fec865e6530ffca7a474b6db"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 2)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 2)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 2).md" size="1048576" crc="f325ab55" md5="1df5fb500454dffc9182b2dfb4abe490" sha1="efaab9cb359acb46034b5e21ce8f5a4c2f8450e5"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 3) [b]" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 3) [b]</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26) (Alt 3) [b].md" size="524288" crc="5ea4c99c" md5="29596ee1fdc288ce960ad9f6e808a3c3" sha1="86971ce70727fd3d8b52ba37fa9b7fe2d462037d" status="baddump"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-24)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-24)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-24).md" size="1048472" crc="4e032111" md5="7269a425546e3693cf17050ebae63a9c" sha1="7e0966ef8dfd19102a8682f1d8f6ebd41a6903f0"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-26).md" size="1048576" crc="fbc61621" md5="9db96bd79400572506b188b6db2c2dd7" sha1="c6392ccd79f1140739c42e476fd0c878a3680f75"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-27)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-27)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-04-27).md" size="1048576" crc="11f32054" md5="672f75b70379a72291070d97ba0acbfe" sha1="310683305721f63cd2a50db9464b5cf27fd877ad"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03).md" size="1048576" crc="3491bda7" md5="d68da95258b933ad40c31dcf9170fd96" sha1="a8ba90e9f5071e7191c334ba1ce968fcef9d8ff8"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt).md" size="1048576" crc="828c773f" md5="04dce046b15b49b337d964e4a68b92f9" sha1="9c99abeac92bb7a536ea9c12c4f061ad13201261"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 2)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 2)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 2).md" size="1048576" crc="a79e8c5a" md5="b6c344c9d3092db4025bb3b2d8326799" sha1="baf0ec378647144948db072d32f926f188bf69e7"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 3)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 3)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-03) (Alt 3).md" size="1048576" crc="61b37530" md5="886ea0048e93b85e6b9ebfc8018788d0" sha1="10ce4256b5843c0323835a760f91d1f176e7db24"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06).md" size="1048576" crc="98840154" md5="fb21059732173ba44981507602a4e0b2" sha1="73df6e4fbf2f40efd73fa2268833c9a59e9398a1"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06) (Alt)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-06) (Alt).md" size="1048576" crc="a271864c" md5="325ab81f996bc13b8dfae9a92c29908d" sha1="8acead7e6af488b320d4abb7fce51d2fa0fd49b6"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09).md" size="1048576" crc="9a128886" md5="86fa663629d62e6572a4a42b3d2abf52" sha1="c28b84f3ea1ada7accbc777683b55c3831c4ec9b"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt).md" size="1048576" crc="bdd9c8fb" md5="e8f5cdb236cfab17abfb42acf92c3a4a" sha1="99223589cb5117cd8a82d780033545dcf0e53c8a"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 2)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 2)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 2).md" size="1048576" crc="782ea694" md5="7d606cbaf3960db5de3b4b7db5d633b5" sha1="0f17bdd2747faf6a2c3bfe7846279b6ec02b8f60"/>
+	</game>
+	<game name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 3)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 3)</description>
+		<rom name="Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA) (Beta) (1994-05-09) (Alt 3).md" size="1048576" crc="a6bf6009" md5="d9dd80ac7e8b28817ecacdd3e725e577" sha1="930cebb1af06fff37f0b03a1f5eb695f2581ffa5"/>
 	</game>
 	<game name="Richard Scarry's La Giornata Indaffaratissima di Sandrino e Zigo-Zago (Italy)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
 		<description>Richard Scarry's La Giornata Indaffaratissima di Sandrino e Zigo-Zago (Italy)</description>
@@ -1500,22 +1500,22 @@
 		<release name="Richard Scarry's Viel zu tun fuer Huckleberry und Egon (Germany)" region="GER"/>
 		<rom name="Richard Scarry's Viel zu tun fuer Huckleberry und Egon (Germany).md" size="1048576" crc="659d7fee" md5="1414d394fb8bf337652c7489807bc85d" sha1="d1e3e9d3dba32c39d53cfbe76f0d233ec36bab79"/>
 	</game>
-	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-10-04)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-10-04)</description>
-		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-10-04).md" size="1048472" crc="f0d08ce0" md5="a50105b4cae8edc0bf6277be5b6c68c7" sha1="46213ef731dc66325e824b620e05577b1b4a9718"/>
-	</game>
-	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-09-19)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-09-19)</description>
-		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-09-19).md" size="1048472" crc="74cadb40" md5="864f35729bc4033c12901177eab13dea" sha1="7a87c09d5827df096ad8572da3a67a3913762589"/>
+	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan)</description>
+		<release name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan)" region="JPN"/>
+		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan).md" size="1048576" crc="1b46e52f" md5="8ebd3845b8805c110cd7da72dfb92d6a" sha1="83f33c26ec829d85b3226f85b2e0da78f7f65ff2"/>
 	</game>
 	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-07-21)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
 		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-07-21)</description>
 		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-07-21).md" size="1023740" crc="026ca6f0" md5="4ee1129ad155b72e7b3c3373a897a6ff" sha1="0e2898a56cf47576e68db772639c23a7efcaf026"/>
 	</game>
-	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
-		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan)</description>
-		<release name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan)" region="JPN"/>
-		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan).md" size="1048576" crc="1b46e52f" md5="8ebd3845b8805c110cd7da72dfb92d6a" sha1="83f33c26ec829d85b3226f85b2e0da78f7f65ff2"/>
+	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-09-19)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-09-19)</description>
+		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-09-19).md" size="1048472" crc="74cadb40" md5="864f35729bc4033c12901177eab13dea" sha1="7a87c09d5827df096ad8572da3a67a3913762589"/>
+	</game>
+	<game name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-10-04)" cloneof="Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)">
+		<description>Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-10-04)</description>
+		<rom name="Unou Kaihatsu Series 1 - Richard Scarry's Huckle to Lowly (Japan) (En) (Beta) (1994-10-04).md" size="1048472" crc="f0d08ce0" md5="a50105b4cae8edc0bf6277be5b6c68c7" sha1="46213ef731dc66325e824b620e05577b1b4a9718"/>
 	</game>
 	<game name="Saa Shuppatsu Da! - Ken-chan to Pepe no Wanpaku Drive (Japan)">
 		<description>Saa Shuppatsu Da! - Ken-chan to Pepe no Wanpaku Drive (Japan)</description>
@@ -1645,14 +1645,14 @@
 		<release name="Sonic The Hedgehog's Gameworld (USA)" region="USA"/>
 		<rom name="Sonic The Hedgehog's Gameworld (USA).md" size="524288" crc="e472a795" md5="825674b726b2545019c4b7bdee05d6b7" sha1="839d8be99eabf371bb992166471c877db6f6e265" status="verified"/>
 	</game>
+	<game name="Sonic The Hedgehog's Gameworld (Japan)" cloneof="Sonic The Hedgehog's Gameworld (USA)">
+		<description>Sonic The Hedgehog's Gameworld (Japan)</description>
+		<rom name="Sonic The Hedgehog's Gameworld (Japan).md" size="524288" crc="df7a9599" md5="fc9f9e294f09072956227c2d0dad903e" sha1="6af6bf20056ccac6ecdc0ebad323eaf4bffb5963"/>
+	</game>
 	<game name="Sonic The Hedgehog's Gameworld (Japan) (Rev A)" cloneof="Sonic The Hedgehog's Gameworld (USA)">
 		<description>Sonic The Hedgehog's Gameworld (Japan) (Rev A)</description>
 		<release name="Sonic The Hedgehog's Gameworld (Japan) (Rev A)" region="JPN"/>
 		<rom name="Sonic The Hedgehog's Gameworld (Japan) (Rev A).md" size="524288" crc="b8f507fa" md5="abee1c260e051ee1b52b651fbb6d6355" sha1="a2f920ea5737eb24591274f84b28da97db72a151"/>
-	</game>
-	<game name="Sonic The Hedgehog's Gameworld (Japan)" cloneof="Sonic The Hedgehog's Gameworld (USA)">
-		<description>Sonic The Hedgehog's Gameworld (Japan)</description>
-		<rom name="Sonic The Hedgehog's Gameworld (Japan).md" size="524288" crc="df7a9599" md5="fc9f9e294f09072956227c2d0dad903e" sha1="6af6bf20056ccac6ecdc0ebad323eaf4bffb5963"/>
 	</game>
 	<game name="Sonic the Hedgehog's Gameworld (USA) (Beta) (1996-07-01)" cloneof="Sonic The Hedgehog's Gameworld (USA)">
 		<description>Sonic the Hedgehog's Gameworld (USA) (Beta) (1996-07-01)</description>

@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>211</id>
 		<name>Apple - I (Tapes) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20230313-130448</date>
 		<author>MeguCocoa, rarenight</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Abandoned Farmhouse Adventure (USA) (Unl)">
 		<description>Abandoned Farmhouse Adventure (USA) (Unl)</description>
@@ -21,10 +23,6 @@
 		<description>Apple 30th Anniversary (USA) (Unl)</description>
 		<rom name="Apple 30th Anniversary (USA) (Unl).wav" size="5279280" crc="eec88347" md5="09e1d2b0201e325d21125eee410bb3f2" sha1="bf9000c304510322c968e4e42a1d0d0276ae352f"/>
 	</game>
-	<game name="Apple I Basic (USA) (Alt 2)">
-		<description>Apple I Basic (USA) (Alt 2)</description>
-		<rom name="Apple I Basic (USA) (Alt 2).wav" size="3663918" crc="1914635e" md5="fc9aa7b1dedb618bf041ca975c98429f" sha1="e5f112bec9236d42c3b5618df0d4607053b0078f"/>
-	</game>
 	<game name="Apple I Basic (USA)">
 		<description>Apple I Basic (USA)</description>
 		<rom name="Apple I Basic (USA).wav" size="6644776" crc="d8b0a997" md5="c96d0b4d84d87678425ac7ad1350e2a5" sha1="8c90938077aaebe83ea707944c7f4d7d24af25ba"/>
@@ -32,6 +30,10 @@
 	<game name="Apple I Basic (USA) (Alt)">
 		<description>Apple I Basic (USA) (Alt)</description>
 		<rom name="Apple I Basic (USA) (Alt).wav" size="6644780" crc="cd5cf5a4" md5="9b22e3c8ecf80a32faa135964a0e2d3b" sha1="ef58e776683581ea6af869ee7775fc0d3ad577b9"/>
+	</game>
+	<game name="Apple I Basic (USA) (Alt 2)">
+		<description>Apple I Basic (USA) (Alt 2)</description>
+		<rom name="Apple I Basic (USA) (Alt 2).wav" size="3663918" crc="1914635e" md5="fc9aa7b1dedb618bf041ca975c98429f" sha1="e5f112bec9236d42c3b5618df0d4607053b0078f"/>
 	</game>
 	<game name="Apple I Basic (USA) (Alt 3)">
 		<description>Apple I Basic (USA) (Alt 3)</description>
@@ -105,13 +107,13 @@
 		<description>Football (USA)</description>
 		<rom name="Football (USA).wav" size="14613756" crc="12613822" md5="8cf8a7f3fbb3fdf7d9ed9815bf2cd5e5" sha1="6f062f02cc9250427a5d94e593983353ab1ed272"/>
 	</game>
-	<game name="Hamurabi (USA) (Computerland)">
-		<description>Hamurabi (USA) (Computerland)</description>
-		<rom name="Hamurabi (USA) (Computerland).wav" size="1012780" crc="9eb266ae" md5="2e8aae65d2b9e24e493a17cf000cae9a" sha1="83c67ba97235443d1e486cf664f2cda0bd990e4f"/>
-	</game>
 	<game name="Hamurabi (USA) (Apple)">
 		<description>Hamurabi (USA) (Apple)</description>
 		<rom name="Hamurabi (USA) (Apple).wav" size="6953140" crc="9760bd93" md5="a631688ccc06289d77a52adcd60dff20" sha1="294b57fc0970ce0844dc615ff017ead11b1ebba1"/>
+	</game>
+	<game name="Hamurabi (USA) (Computerland)">
+		<description>Hamurabi (USA) (Computerland)</description>
+		<rom name="Hamurabi (USA) (Computerland).wav" size="1012780" crc="9eb266ae" md5="2e8aae65d2b9e24e493a17cf000cae9a" sha1="83c67ba97235443d1e486cf664f2cda0bd990e4f"/>
 	</game>
 	<game name="Hangman (USA)">
 		<description>Hangman (USA)</description>

@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>244</id>
 		<name>Fujitsu - FM-7 (Sector) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20240623-225430</date>
 		<author>FakeShemp, MeguCocoa, rarenight</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="[BIOS] FM-77 (Japan)">
 		<description>[BIOS] FM-77 (Japan)</description>
@@ -79,10 +81,6 @@
 		<description>1942 (Japan)</description>
 		<rom name="1942 (Japan).d77" size="348848" crc="d926e02e" md5="c49a3543f8fad5e4fccdc24c1e308acb" sha1="5bcfc676e33d2d5fa1314ca686667fd45c8cc1a7"/>
 	</game>
-	<game name="4th Unit 2, The (Japan) (Disk 3)">
-		<description>4th Unit 2, The (Japan) (Disk 3)</description>
-		<rom name="4th Unit 2, The (Japan) (Disk 3).d77" size="348848" crc="308d06d3" md5="54f76e10bbbfa8cceae7d0f25d3901e2" sha1="1bc4ba440a8f34ee503f635325ab517d434a6ff1"/>
-	</game>
 	<game name="4th Unit 2, The (Japan) (Disk 1)">
 		<description>4th Unit 2, The (Japan) (Disk 1)</description>
 		<rom name="4th Unit 2, The (Japan) (Disk 1).d77" size="349392" crc="51d185e8" md5="002f238b3ec3b5132b4c4bd2ae5ec625" sha1="55733e7040feab5099499faff628b42551584c9b"/>
@@ -90,6 +88,10 @@
 	<game name="4th Unit 2, The (Japan) (Disk 2)">
 		<description>4th Unit 2, The (Japan) (Disk 2)</description>
 		<rom name="4th Unit 2, The (Japan) (Disk 2).d77" size="348848" crc="67ff23c2" md5="1d4965fb67833f584410bc4cc441686e" sha1="0b5c7c365cae28743c20a2a89097c5a8570a01d1"/>
+	</game>
+	<game name="4th Unit 2, The (Japan) (Disk 3)">
+		<description>4th Unit 2, The (Japan) (Disk 3)</description>
+		<rom name="4th Unit 2, The (Japan) (Disk 3).d77" size="348848" crc="308d06d3" md5="54f76e10bbbfa8cceae7d0f25d3901e2" sha1="1bc4ba440a8f34ee503f635325ab517d434a6ff1"/>
 	</game>
 	<game name="A Ressha de Ikou (Japan)">
 		<description>A Ressha de Ikou (Japan)</description>
@@ -111,6 +113,10 @@
 		<description>Akunin, The (Japan) (run AKUNIN-1)</description>
 		<rom name="Akunin, The (Japan) (run AKUNIN-1).d77" size="348848" crc="a7639f58" md5="aee1674490a70ea41fd2dcfadc9e40e3" sha1="6439ee345cb1d09f1eff9909ec73a70e4e315969"/>
 	</game>
+	<game name="Albatross (Japan) (Disk 1)">
+		<description>Albatross (Japan) (Disk 1)</description>
+		<rom name="Albatross (Japan) (Disk 1).d77" size="348848" crc="daad6fc8" md5="ebf8b1a4976c9cdf45dbc438ee58eba8" sha1="681ba86fe4674199b7147657198b5214b600c913"/>
+	</game>
 	<game name="Albatross (Japan) (Disk 2)">
 		<description>Albatross (Japan) (Disk 2)</description>
 		<rom name="Albatross (Japan) (Disk 2).d77" size="348848" crc="810b41a0" md5="398d489c5d0a1d962424414035383956" sha1="789d00302564cfd873d7ded0c9e679cc639f5552"/>
@@ -118,10 +124,6 @@
 	<game name="Albatross (Japan) (Disk 3)">
 		<description>Albatross (Japan) (Disk 3)</description>
 		<rom name="Albatross (Japan) (Disk 3).d77" size="348848" crc="53e1820b" md5="8a443e95a17b69211c956b0cd1b96fde" sha1="250472bac1e21bf8fc1059e3f39e2ba81b957eda"/>
-	</game>
-	<game name="Albatross (Japan) (Disk 1)">
-		<description>Albatross (Japan) (Disk 1)</description>
-		<rom name="Albatross (Japan) (Disk 1).d77" size="348848" crc="daad6fc8" md5="ebf8b1a4976c9cdf45dbc438ee58eba8" sha1="681ba86fe4674199b7147657198b5214b600c913"/>
 	</game>
 	<game name="Alpha (Japan)">
 		<description>Alpha (Japan)</description>
@@ -195,13 +197,13 @@
 		<description>Cranston Manor (Japan) (Disk 2)</description>
 		<rom name="Cranston Manor (Japan) (Disk 2).d77" size="348848" crc="39af220d" md5="d4d7be93a03e49cc19cf93d9dcdc7156" sha1="775bd767e9ecea8f73519e4ed338487b3455594a"/>
 	</game>
-	<game name="Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 2)">
-		<description>Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 2)</description>
-		<rom name="Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 2).d77" size="349392" crc="df817997" md5="51604d7deb4e818a4797df50372b4e0e" sha1="3d50bcf1685ccf0498eb13a25193d54026259418"/>
-	</game>
 	<game name="Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 1)">
 		<description>Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 1)</description>
 		<rom name="Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 1).d77" size="349392" crc="4bb6340c" md5="2394baae7abe3c2b9425c4086a69f453" sha1="f3837f9fc31bc2b8d073d2ff131d824757e6f33f"/>
+	</game>
+	<game name="Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 2)">
+		<description>Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 2)</description>
+		<rom name="Cream Lemon - SF Choujigen Densetsu Rall (Japan) (Disk 2).d77" size="349392" crc="df817997" md5="51604d7deb4e818a4797df50372b4e0e" sha1="3d50bcf1685ccf0498eb13a25193d54026259418"/>
 	</game>
 	<game name="Crisis Mountain (Japan)">
 		<description>Crisis Mountain (Japan)</description>
@@ -243,25 +245,25 @@
 		<description>Death Force (Japan) (FM77AV) (Disk 2)</description>
 		<rom name="Death Force (Japan) (FM77AV) (Disk 2).d77" size="392880" crc="2fea2682" md5="e5055f7ff0c411c6c707f7ac9523bf8d" sha1="3c6935b98ecf6cab3aff0e3b214f0051a4040117"/>
 	</game>
-	<game name="Deep Forest (Japan) (FM77AV) (Disk 2)">
-		<description>Deep Forest (Japan) (FM77AV) (Disk 2)</description>
-		<rom name="Deep Forest (Japan) (FM77AV) (Disk 2).d77" size="348848" crc="47f5efe6" md5="863136bfaf9af25ae4ccd6cc8d5fa247" sha1="78759b99cbc3032d443f5dd9f47e54d3a7654bc5"/>
-	</game>
 	<game name="Deep Forest (Japan) (FM77AV) (Disk 1)">
 		<description>Deep Forest (Japan) (FM77AV) (Disk 1)</description>
 		<rom name="Deep Forest (Japan) (FM77AV) (Disk 1).d77" size="348848" crc="827c26a0" md5="25d12fa41a680072cd1fbbe3229a404e" sha1="394d54dec6cfdc9990a38256df55afc1010f336a"/>
+	</game>
+	<game name="Deep Forest (Japan) (FM77AV) (Disk 2)">
+		<description>Deep Forest (Japan) (FM77AV) (Disk 2)</description>
+		<rom name="Deep Forest (Japan) (FM77AV) (Disk 2).d77" size="348848" crc="47f5efe6" md5="863136bfaf9af25ae4ccd6cc8d5fa247" sha1="78759b99cbc3032d443f5dd9f47e54d3a7654bc5"/>
 	</game>
 	<game name="Dezeni Land (Japan)">
 		<description>Dezeni Land (Japan)</description>
 		<rom name="Dezeni Land (Japan).d77" size="274864" crc="b7488535" md5="59907d72789bd1b64542100e270d108b" sha1="84185c3e8463822b5740f1547e7a63369831b877"/>
 	</game>
-	<game name="Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 2)">
-		<description>Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 2)</description>
-		<rom name="Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 2).d77" size="416688" crc="7e75fd0e" md5="8d8d9ba3e6606095783aec67a73d9257" sha1="e8432c56dd44f807f7e20e54271a51776e44c7e0"/>
-	</game>
 	<game name="Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 1)">
 		<description>Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 1)</description>
 		<rom name="Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 1).d77" size="415840" crc="a9d07a0d" md5="f80ec9c668512616cce3edaa5bbb1610" sha1="105f8698f31f5e43a379efb56e8dc4b6cf12277a"/>
+	</game>
+	<game name="Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 2)">
+		<description>Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 2)</description>
+		<rom name="Digital Devil Story - Megami Tensei (Japan) (FM77AV) (Disk 2).d77" size="416688" crc="7e75fd0e" md5="8d8d9ba3e6606095783aec67a73d9257" sha1="e8432c56dd44f807f7e20e54271a51776e44c7e0"/>
 	</game>
 	<game name="DiskFM Vol. 1 (Japan)">
 		<description>DiskFM Vol. 1 (Japan)</description>
@@ -299,9 +301,9 @@
 		<description>Expert FM Construction (Japan) (Disk 2)</description>
 		<rom name="Expert FM Construction (Japan) (Disk 2).d77" size="348848" crc="02301a5e" md5="6cb5fb27b66edf7967c079a563c08bed" sha1="dc1233745b92bfb9c62ead848bbcb564c2a9482d"/>
 	</game>
-	<game name="F-BASIC (Japan) (v3.4 L21) (FM77AV40SX) (OS)">
-		<description>F-BASIC (Japan) (v3.4 L21) (FM77AV40SX) (OS)</description>
-		<rom name="F-BASIC (Japan) (v3.4 L21) (FM77AV40SX) (OS).d77" size="701360" crc="833ba0cd" md5="c35ecdcc5fe3a61dc9f472e2e218b482" sha1="347c9b22cf18c89ab01400cde1299309e26620aa"/>
+	<game name="F-BASIC (Japan) (v3.0 L10) (OS)">
+		<description>F-BASIC (Japan) (v3.0 L10) (OS)</description>
+		<rom name="F-BASIC (Japan) (v3.0 L10) (OS).d77" size="348848" crc="6063fa8b" md5="94b1ddf4a0d901280790b7b2f347b7a3" sha1="7e340676c3242e89e00e6314383f01ad6ae879ce"/>
 	</game>
 	<game name="F-BASIC (Japan) (v3.3 L10) (FM77AV) (OS)">
 		<description>F-BASIC (Japan) (v3.3 L10) (FM77AV) (OS)</description>
@@ -311,9 +313,9 @@
 		<description>F-BASIC (Japan) (v3.3 L11) (FM77AV) (OS)</description>
 		<rom name="F-BASIC (Japan) (v3.3 L11) (FM77AV) (OS).d77" size="348848" crc="1853fb96" md5="88baf2e519534023951395bbd48c34a4" sha1="0aa69e0f57ad96354762eaa36330d016d44d96ea"/>
 	</game>
-	<game name="F-BASIC (Japan) (v3.0 L10) (OS)">
-		<description>F-BASIC (Japan) (v3.0 L10) (OS)</description>
-		<rom name="F-BASIC (Japan) (v3.0 L10) (OS).d77" size="348848" crc="6063fa8b" md5="94b1ddf4a0d901280790b7b2f347b7a3" sha1="7e340676c3242e89e00e6314383f01ad6ae879ce"/>
+	<game name="F-BASIC (Japan) (v3.4 L21) (FM77AV40SX) (OS)">
+		<description>F-BASIC (Japan) (v3.4 L21) (FM77AV40SX) (OS)</description>
+		<rom name="F-BASIC (Japan) (v3.4 L21) (FM77AV40SX) (OS).d77" size="701360" crc="833ba0cd" md5="c35ecdcc5fe3a61dc9f472e2e218b482" sha1="347c9b22cf18c89ab01400cde1299309e26620aa"/>
 	</game>
 	<game name="Fairie's Residence (Japan) (Disk 1)">
 		<description>Fairie's Residence (Japan) (Disk 1)</description>
@@ -363,13 +365,13 @@
 		<description>File Master FM, The - Hot File Express (Japan) (1989-09-01)</description>
 		<rom name="File Master FM, The - Hot File Express (Japan) (1989-09-01).d77" size="348848" crc="c0a841e7" md5="08ee9aa2f90bb4b99307895320eed385" sha1="f1039b8f93bf6846c2b145ce1cb1c9f4ffc73d0e"/>
 	</game>
-	<game name="Final Lolita (Japan) (Alt)">
-		<description>Final Lolita (Japan) (Alt)</description>
-		<rom name="Final Lolita (Japan) (Alt).d77" size="348848" crc="fb006492" md5="2cb24157aee5c9e62eab05f7a5e8617b" sha1="1125d07bf44eff8a8cf391e6ce587157daab6fe7"/>
-	</game>
 	<game name="Final Lolita (Japan)">
 		<description>Final Lolita (Japan)</description>
 		<rom name="Final Lolita (Japan).d77" size="348848" crc="b552268f" md5="919d2c5706de8800e99de37eadde7724" sha1="3306c7998c4353e9b2998ca8b48b57a7083ed066"/>
+	</game>
+	<game name="Final Lolita (Japan) (Alt)">
+		<description>Final Lolita (Japan) (Alt)</description>
+		<rom name="Final Lolita (Japan) (Alt).d77" size="348848" crc="fb006492" md5="2cb24157aee5c9e62eab05f7a5e8617b" sha1="1125d07bf44eff8a8cf391e6ce587157daab6fe7"/>
 	</game>
 	<game name="Flicky (Japan) [b]">
 		<description>Flicky (Japan) [b]</description>
@@ -399,25 +401,25 @@
 		<description>Genmu no Shiro (Japan)</description>
 		<rom name="Genmu no Shiro (Japan).d77" size="348848" crc="775398ca" md5="ebcff82ce27689fb178c9c1e58a12825" sha1="6565127350148b010af072c6a4b8d4b91e897324"/>
 	</game>
-	<game name="Girls Paradise (Japan) (Disk 5)">
-		<description>Girls Paradise (Japan) (Disk 5)</description>
-		<rom name="Girls Paradise (Japan) (Disk 5).d77" size="348576" crc="d8540775" md5="48f00a85ee9559c8de49a32f977e2271" sha1="36adf7753137fc7fcc577717bb36a741459dea8e"/>
-	</game>
-	<game name="Girls Paradise (Japan) (Disk 4) [b]">
-		<description>Girls Paradise (Japan) (Disk 4) [b]</description>
-		<rom name="Girls Paradise (Japan) (Disk 4) [b].d77" size="364432" crc="8fb450be" md5="1848efa108e4ff3f3327d7060c0400b1" sha1="ac8394e68d7d24e0e056d98ba77e69f72f26f563" status="baddump"/>
-	</game>
-	<game name="Girls Paradise (Japan) (Disk 3) [b]">
-		<description>Girls Paradise (Japan) (Disk 3) [b]</description>
-		<rom name="Girls Paradise (Japan) (Disk 3) [b].d77" size="379744" crc="be1a134d" md5="a856ac558356fd21e9f859dda94b8c8f" sha1="aedcbf6ef004a40107125d449ffe4b546737cc24" status="baddump"/>
+	<game name="Girls Paradise (Japan) (Disk 1) [b]">
+		<description>Girls Paradise (Japan) (Disk 1) [b]</description>
+		<rom name="Girls Paradise (Japan) (Disk 1) [b].d77" size="365248" crc="5ff5ba68" md5="67b613865e60abf59b004a1caae582cd" sha1="ce843f4622a889201f0a7217060e312c3a2400d8" status="baddump"/>
 	</game>
 	<game name="Girls Paradise (Japan) (Disk 2)">
 		<description>Girls Paradise (Japan) (Disk 2)</description>
 		<rom name="Girls Paradise (Japan) (Disk 2).d77" size="348576" crc="aff38a79" md5="bf01237a5942c56e8805091f2783e3f4" sha1="a3117e8536dce9bbeb2d43e5f8f92f2e240e19cf"/>
 	</game>
-	<game name="Girls Paradise (Japan) (Disk 1) [b]">
-		<description>Girls Paradise (Japan) (Disk 1) [b]</description>
-		<rom name="Girls Paradise (Japan) (Disk 1) [b].d77" size="365248" crc="5ff5ba68" md5="67b613865e60abf59b004a1caae582cd" sha1="ce843f4622a889201f0a7217060e312c3a2400d8" status="baddump"/>
+	<game name="Girls Paradise (Japan) (Disk 3) [b]">
+		<description>Girls Paradise (Japan) (Disk 3) [b]</description>
+		<rom name="Girls Paradise (Japan) (Disk 3) [b].d77" size="379744" crc="be1a134d" md5="a856ac558356fd21e9f859dda94b8c8f" sha1="aedcbf6ef004a40107125d449ffe4b546737cc24" status="baddump"/>
+	</game>
+	<game name="Girls Paradise (Japan) (Disk 4) [b]">
+		<description>Girls Paradise (Japan) (Disk 4) [b]</description>
+		<rom name="Girls Paradise (Japan) (Disk 4) [b].d77" size="364432" crc="8fb450be" md5="1848efa108e4ff3f3327d7060c0400b1" sha1="ac8394e68d7d24e0e056d98ba77e69f72f26f563" status="baddump"/>
+	</game>
+	<game name="Girls Paradise (Japan) (Disk 5)">
+		<description>Girls Paradise (Japan) (Disk 5)</description>
+		<rom name="Girls Paradise (Japan) (Disk 5).d77" size="348576" crc="d8540775" md5="48f00a85ee9559c8de49a32f977e2271" sha1="36adf7753137fc7fcc577717bb36a741459dea8e"/>
 	</game>
 	<game name="Golf-kyou (Japan)">
 		<description>Golf-kyou (Japan)</description>
@@ -719,13 +721,13 @@
 		<description>Nugi.com (Japan) (req F-BASIC disk, run NUGI) (Unl)</description>
 		<rom name="Nugi.com (Japan) (req F-BASIC disk, run NUGI) (Unl).d77" size="348848" crc="416a78c0" md5="d00fbde830c1007e34cb88835ae04d4a" sha1="978b171d7870830f050a33ea356c6f6aece765b6"/>
 	</game>
-	<game name="OS-9 Level 1 (Japan) (Disk 2) (boot DOS mode) (OS)">
-		<description>OS-9 Level 1 (Japan) (Disk 2) (boot DOS mode) (OS)</description>
-		<rom name="OS-9 Level 1 (Japan) (Disk 2) (boot DOS mode) (OS).d77" size="357280" crc="34aeacf0" md5="27dfb2b8d57937770f84f046ebbe0d8f" sha1="e2502365e11b8c8d5413766e70aff6e517c81fb6"/>
-	</game>
 	<game name="OS-9 Level 1 (Japan) (Disk 1) (boot DOS mode) (OS)">
 		<description>OS-9 Level 1 (Japan) (Disk 1) (boot DOS mode) (OS)</description>
 		<rom name="OS-9 Level 1 (Japan) (Disk 1) (boot DOS mode) (OS).d77" size="365984" crc="c71f7f56" md5="438bf3d26dd40bdd8b45f03376c8cb2e" sha1="7ad2553a7974d57654780979f11cd42b6b239f9f"/>
+	</game>
+	<game name="OS-9 Level 1 (Japan) (Disk 2) (boot DOS mode) (OS)">
+		<description>OS-9 Level 1 (Japan) (Disk 2) (boot DOS mode) (OS)</description>
+		<rom name="OS-9 Level 1 (Japan) (Disk 2) (boot DOS mode) (OS).d77" size="357280" crc="34aeacf0" md5="27dfb2b8d57937770f84f046ebbe0d8f" sha1="e2502365e11b8c8d5413766e70aff6e517c81fb6"/>
 	</game>
 	<game name="Pacris (Japan) (loadm CALLEB run MAIN)">
 		<description>Pacris (Japan) (loadm CALLEB run MAIN)</description>

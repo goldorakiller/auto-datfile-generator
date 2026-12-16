@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>298</id>
 		<name>Apple - Macintosh (BETA) (FluxDumps) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20220831-024638</date>
 		<author>MeguCocoa</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Adobe Illustrator (USA, Europe) (v3.2)">
 		<description>Adobe Illustrator (USA, Europe) (v3.2)</description>
@@ -6144,6 +6146,26 @@
 		<description>Sargon III (USA, Europe)</description>
 		<rom name="Sargon III (USA, Europe).a2r" size="14685140" crc="468750a0" md5="3fce0e3b6df31a6477c468b87baf7c8c" sha1="826051b5e2d62cb9249da23a3b58ff03d744f767"/>
 	</game>
+	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 10) (Astronomy Unit)">
+		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 10) (Astronomy Unit)</description>
+		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 10) (Astronomy Unit).a2r" size="22318460" crc="3abe23ff" md5="9c657874ebc7d327b274b2d2c0acfa5a" sha1="c3e8275b9e996f8a10d08500f1d72a58b6c65a82"/>
+	</game>
+	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 11) (General Activities)">
+		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 11) (General Activities)</description>
+		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 11) (General Activities).a2r" size="22382991" crc="67abc67c" md5="db8a48fbbc9edf3623e885936e39915d" sha1="6012beca35f2f880a434fe4c54ca4c24e00fc10a"/>
+	</game>
+	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 14) (Clip Art)">
+		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 14) (Clip Art)</description>
+		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 14) (Clip Art).a2r" size="22449542" crc="563256db" md5="4fbd65638d2129fc4f4400b32fb29987" sha1="fe0c77a130a91dd476a208619f1a359c82632e3c"/>
+	</game>
+	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 15) (Classroom Management) (Bonus Disk)">
+		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 15) (Classroom Management) (Bonus Disk)</description>
+		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 15) (Classroom Management) (Bonus Disk).a2r" size="20585233" crc="955658a0" md5="661695de7fc064cb7ae13bc6337364da" sha1="1a67f0ffc879e3d690d54235cb1b301f3abfec19"/>
+	</game>
+	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 4) (Cells Unit)">
+		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 4) (Cells Unit)</description>
+		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 4) (Cells Unit).a2r" size="22422650" crc="244dacfe" md5="daffc5c92b20d4ae903fb23f1b210b24" sha1="b45800def30f0c2725ca80f993438e84f2708160"/>
+	</game>
 	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 6) (Weather Unit)">
 		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 6) (Weather Unit)</description>
 		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 6) (Weather Unit).a2r" size="21105687" crc="61861084" md5="c677600659090f389cdf4896bf2bccdc" sha1="de5e4d822fe179a05aee67288f5a461cc3b8a462"/>
@@ -6152,33 +6174,13 @@
 		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 7) (Lab Skills Unit)</description>
 		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 7) (Lab Skills Unit).a2r" size="22035155" crc="de5adf81" md5="858e1523581132c329c1c9eed3f73870" sha1="ff78ec570dccf5f0c65977f0fa3865ee585718f4"/>
 	</game>
-	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 15) (Classroom Management) (Bonus Disk)">
-		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 15) (Classroom Management) (Bonus Disk)</description>
-		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 15) (Classroom Management) (Bonus Disk).a2r" size="20585233" crc="955658a0" md5="661695de7fc064cb7ae13bc6337364da" sha1="1a67f0ffc879e3d690d54235cb1b301f3abfec19"/>
-	</game>
-	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 11) (General Activities)">
-		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 11) (General Activities)</description>
-		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 11) (General Activities).a2r" size="22382991" crc="67abc67c" md5="db8a48fbbc9edf3623e885936e39915d" sha1="6012beca35f2f880a434fe4c54ca4c24e00fc10a"/>
-	</game>
-	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 4) (Cells Unit)">
-		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 4) (Cells Unit)</description>
-		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 4) (Cells Unit).a2r" size="22422650" crc="244dacfe" md5="daffc5c92b20d4ae903fb23f1b210b24" sha1="b45800def30f0c2725ca80f993438e84f2708160"/>
-	</game>
-	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 9) (Geology Unit)">
-		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 9) (Geology Unit)</description>
-		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 9) (Geology Unit).a2r" size="22493301" crc="251db1fc" md5="6f0ed426b422564234797d3bf2703b24" sha1="a5f931fbe1329c5ba958ebd637ebfa0944fae269"/>
-	</game>
 	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 8) (Protist Unit)">
 		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 8) (Protist Unit)</description>
 		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 8) (Protist Unit).a2r" size="19697098" crc="6dc2f33b" md5="1378c970ba0c6cfe6affb8467a35bd69" sha1="71f3a4623f614cc603bde80f6d0c1b0d30f2926e"/>
 	</game>
-	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 14) (Clip Art)">
-		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 14) (Clip Art)</description>
-		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 14) (Clip Art).a2r" size="22449542" crc="563256db" md5="4fbd65638d2129fc4f4400b32fb29987" sha1="fe0c77a130a91dd476a208619f1a359c82632e3c"/>
-	</game>
-	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 10) (Astronomy Unit)">
-		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 10) (Astronomy Unit)</description>
-		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 10) (Astronomy Unit).a2r" size="22318460" crc="3abe23ff" md5="9c657874ebc7d327b274b2d2c0acfa5a" sha1="c3e8275b9e996f8a10d08500f1d72a58b6c65a82"/>
+	<game name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 9) (Geology Unit)">
+		<description>Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 9) (Geology Unit)</description>
+		<rom name="Science Cap - Curriculum Assistance Program (USA, Europe) (Disk 9) (Geology Unit).a2r" size="22493301" crc="251db1fc" md5="6f0ed426b422564234797d3bf2703b24" sha1="a5f931fbe1329c5ba958ebd637ebfa0944fae269"/>
 	</game>
 	<game name="Science Plus (USA, Europe) (Disk 1) (Program)">
 		<description>Science Plus (USA, Europe) (Disk 1) (Program)</description>

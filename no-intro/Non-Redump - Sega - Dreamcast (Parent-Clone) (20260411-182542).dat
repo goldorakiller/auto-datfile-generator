@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>165</id>
 		<name>Non-Redump - Sega - Dreamcast (Parent-Clone)</name>
@@ -9,6 +9,8 @@
 		<date>20260411-182542</date>
 		<author>Arctic Circle System, bikerspade, FakeShemp, Hiccup, NovaAurora, rarenight, Seventy7, SonGoku</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="102 Dalmatians - Puppies to the Rescue (Unknown) (Beta)">
 		<description>102 Dalmatians - Puppies to the Rescue (Unknown) (Beta)</description>
@@ -215,24 +217,6 @@
 		<rom name="track18.raw" size="39880512" crc="1a04ea36" md5="4127adf009d770874cdca0e3c672c517" sha1="617809404db32aa61f3fb84d49e61e6a02516873"/>
 		<rom name="track19.bin" size="209351520" crc="ae545685" md5="068e103a3fcf05def0065592eb02e3f3" sha1="4235ff2c32c08d643104462133399f59009a50f2"/>
 	</game>
-	<game name="Dave Mirra Freestyle BMX (USA) (Beta) (2000-09-07)">
-		<description>Dave Mirra Freestyle BMX (USA) (Beta) (2000-09-07)</description>
-		<rom name="Dave Mirra Freestyle BMX (USA) (Beta) (2000-09-07).gdi" size="434" crc="ae469af8" md5="7f611bda8cf478750471054dfd69784e" sha1="18d3136d0c5d27aa4299e798612eca8da49a0818"/>
-		<rom name="track01.bin" size="1425312" crc="92b39b4a" md5="5c5a27cef21e255885aba059bbcf4c8b" sha1="d458667987b263444393acbff1678cb5a8d00238"/>
-		<rom name="track02.raw" size="1237152" crc="48fff429" md5="87af6d21a8b10aeffb90874118531e29" sha1="b0d28980a64765c022b4b3e47244aad32a345270"/>
-		<rom name="track03.bin" size="639457056" crc="570f9c61" md5="289ce7a9e242ec2f25b948d05c0dea0a" sha1="fcf3aa85f6fc973226a8d9d8c7b5768fe28feb04"/>
-		<rom name="track04.raw" size="24317328" crc="c2691a96" md5="49f4f5c4e1e7b01531d151f150ea2a5a" sha1="e6ad1fe6f47ac72485d7fd5c3c82191916393d8e"/>
-		<rom name="track05.raw" size="21612528" crc="e3caa580" md5="697499e0e02268862d926acb4a5081eb" sha1="2e837d6a774ec60e0632f59096a9c1033ef39f1c"/>
-		<rom name="track06.raw" size="23244816" crc="ed74eaf3" md5="8800687e0ba07630ff39206b789b6c3e" sha1="52cad26cc2bc974e97be567f6ec00bb2044e7d0b"/>
-		<rom name="track07.raw" size="23520000" crc="b41a9119" md5="afcf8ac9ebace1316d583c8701d496a7" sha1="a5fb8ca06d05866410344218527888cd73c6675d"/>
-		<rom name="track08.raw" size="23477664" crc="bdb5f3de" md5="6c56d0b84ef14a51d050e6b2dd20e93e" sha1="3fc6bb587dc9dc64c762cc88d1c37c958c1e4829"/>
-		<rom name="track09.raw" size="23590560" crc="5951b435" md5="06c3440e9560244ee913e230ee860bb7" sha1="4a36a685bcc109f4c9ad052ab51cc696a1225fa2"/>
-		<rom name="track10.raw" size="22819104" crc="6b1fe1d0" md5="9c2874f8d13772a4a849ef2e05788ec5" sha1="ea6138bbbb48e9dcb689b34d6399b0715365965a"/>
-		<rom name="track11.raw" size="23303616" crc="8d792592" md5="61fbb3e465dd8910f98bee6792f4c8d7" sha1="e4e9de7604575e7d3a7ffc27850593878c7f35c5"/>
-		<rom name="track12.raw" size="23282448" crc="6c817b66" md5="5f4e376b85254b8afc6fbd97c8bcdac1" sha1="4c1246406cf709de8921728bbe84f4403f63a7ba"/>
-		<rom name="track13.raw" size="22111152" crc="7f82cfc1" md5="cf1a3a276c6a5110e1d0b5be5852193f" sha1="839e9399375be6a47574e23ba899e2ca63419a42"/>
-		<rom name="track14.bin" size="314318928" crc="af72a08e" md5="649e235acf8f5c4cac4b3ab33033dac5" sha1="06c964aa8da324951cf0e2ccb922e8de09a989e5"/>
-	</game>
 	<game name="Dave Mirra Freestyle BMX (Unknown) (Beta) (2000-10-16)">
 		<description>Dave Mirra Freestyle BMX (Unknown) (Beta) (2000-10-16)</description>
 		<rom name="IP.BIN" size="32768" crc="261d2378" md5="bf4032b16b21a7303dd01d18468fd15a" sha1="48f8aa272c95c9cf485dadb343a1de3a1da7353e"/>
@@ -251,6 +235,24 @@
 		<rom name="track12.raw" size="23282448" crc="e5e2e9a5" md5="ca7c3bfa6e9d0907520f36db4f5eadbd" sha1="71a99e4468487c8d7b448cad2b95e1f664b41bc9"/>
 		<rom name="track13.raw" size="22111152" crc="18bf2641" md5="1b8d426e09b63f14f839de30970e0e23" sha1="522a20ddcba4e3c87b390ce02405e2549dfc03fc"/>
 		<rom name="track14.iso" size="273692672" crc="5423d311" md5="0c9df058ac5260924aee993b79f3d467" sha1="74171c4104656777ce10b1f6b535a317f1163112"/>
+	</game>
+	<game name="Dave Mirra Freestyle BMX (USA) (Beta) (2000-09-07)">
+		<description>Dave Mirra Freestyle BMX (USA) (Beta) (2000-09-07)</description>
+		<rom name="Dave Mirra Freestyle BMX (USA) (Beta) (2000-09-07).gdi" size="434" crc="ae469af8" md5="7f611bda8cf478750471054dfd69784e" sha1="18d3136d0c5d27aa4299e798612eca8da49a0818"/>
+		<rom name="track01.bin" size="1425312" crc="92b39b4a" md5="5c5a27cef21e255885aba059bbcf4c8b" sha1="d458667987b263444393acbff1678cb5a8d00238"/>
+		<rom name="track02.raw" size="1237152" crc="48fff429" md5="87af6d21a8b10aeffb90874118531e29" sha1="b0d28980a64765c022b4b3e47244aad32a345270"/>
+		<rom name="track03.bin" size="639457056" crc="570f9c61" md5="289ce7a9e242ec2f25b948d05c0dea0a" sha1="fcf3aa85f6fc973226a8d9d8c7b5768fe28feb04"/>
+		<rom name="track04.raw" size="24317328" crc="c2691a96" md5="49f4f5c4e1e7b01531d151f150ea2a5a" sha1="e6ad1fe6f47ac72485d7fd5c3c82191916393d8e"/>
+		<rom name="track05.raw" size="21612528" crc="e3caa580" md5="697499e0e02268862d926acb4a5081eb" sha1="2e837d6a774ec60e0632f59096a9c1033ef39f1c"/>
+		<rom name="track06.raw" size="23244816" crc="ed74eaf3" md5="8800687e0ba07630ff39206b789b6c3e" sha1="52cad26cc2bc974e97be567f6ec00bb2044e7d0b"/>
+		<rom name="track07.raw" size="23520000" crc="b41a9119" md5="afcf8ac9ebace1316d583c8701d496a7" sha1="a5fb8ca06d05866410344218527888cd73c6675d"/>
+		<rom name="track08.raw" size="23477664" crc="bdb5f3de" md5="6c56d0b84ef14a51d050e6b2dd20e93e" sha1="3fc6bb587dc9dc64c762cc88d1c37c958c1e4829"/>
+		<rom name="track09.raw" size="23590560" crc="5951b435" md5="06c3440e9560244ee913e230ee860bb7" sha1="4a36a685bcc109f4c9ad052ab51cc696a1225fa2"/>
+		<rom name="track10.raw" size="22819104" crc="6b1fe1d0" md5="9c2874f8d13772a4a849ef2e05788ec5" sha1="ea6138bbbb48e9dcb689b34d6399b0715365965a"/>
+		<rom name="track11.raw" size="23303616" crc="8d792592" md5="61fbb3e465dd8910f98bee6792f4c8d7" sha1="e4e9de7604575e7d3a7ffc27850593878c7f35c5"/>
+		<rom name="track12.raw" size="23282448" crc="6c817b66" md5="5f4e376b85254b8afc6fbd97c8bcdac1" sha1="4c1246406cf709de8921728bbe84f4403f63a7ba"/>
+		<rom name="track13.raw" size="22111152" crc="7f82cfc1" md5="cf1a3a276c6a5110e1d0b5be5852193f" sha1="839e9399375be6a47574e23ba899e2ca63419a42"/>
+		<rom name="track14.bin" size="314318928" crc="af72a08e" md5="649e235acf8f5c4cac4b3ab33033dac5" sha1="06c964aa8da324951cf0e2ccb922e8de09a989e5"/>
 	</game>
 	<game name="Daytona USA 2001 (Unknown) (Beta) (2001-02-27)">
 		<description>Daytona USA 2001 (Unknown) (Beta) (2001-02-27)</description>
@@ -345,6 +347,10 @@
 		<rom name="track04.raw" size="898464" crc="74cf001f" md5="a3aab7f95cfbba5e2fab45213ec72785" sha1="0d354c1358c621403c6d390c2c9f919698192cf9"/>
 		<rom name="track05.iso" size="91320320" crc="11393bda" md5="a0e9e4bd5a09656daffca56a8024ace3" sha1="65d2364d57aeae5a93b178de025697f940a0e199"/>
 	</game>
+	<game name="Ecco the Dolphin - Defender of the Future (Unknown) (Beta) (2000-04-08) [b]">
+		<description>Ecco the Dolphin - Defender of the Future (Unknown) (Beta) (2000-04-08) [b]</description>
+		<rom name="Ecco the Dolphin - Defender of the Future (Unknown) (Beta) (2000-04-08) [b].cdi" size="788826106" crc="2015de2f" md5="ae64f0ded87ad5f528814563a90e86cb" sha1="6ac8f12283b0390ef0b239276b2df4b11d059723" status="baddump"/>
+	</game>
 	<game name="Ecco the Dolphin - Defender of the Future (Unknown) (Beta)">
 		<description>Ecco the Dolphin - Defender of the Future (Unknown) (Beta)</description>
 		<rom name="disc.gdi" size="151" crc="cdacea2e" md5="f69dcadab34e741548feabf5a8f0a576" sha1="b0c745e83ef0eb0eaf2e77e90e3aac6dbe715966"/>
@@ -381,9 +387,9 @@
 		<rom name="track04.raw" size="9118704" crc="43855321" md5="600718b01152a488f8a531ebf5982d5a" sha1="7b5cc11eeed728a8e30b38e8615c41a65a22b927"/>
 		<rom name="track05.iso" size="636131328" crc="32fafaae" md5="08ef83233bce8243e259f3d07ae8cae2" sha1="8fffa8a25249d42e317faa694a529b1e06998ab3"/>
 	</game>
-	<game name="Ecco the Dolphin - Defender of the Future (Unknown) (Beta) (2000-04-08) [b]">
-		<description>Ecco the Dolphin - Defender of the Future (Unknown) (Beta) (2000-04-08) [b]</description>
-		<rom name="Ecco the Dolphin - Defender of the Future (Unknown) (Beta) (2000-04-08) [b].cdi" size="788826106" crc="2015de2f" md5="ae64f0ded87ad5f528814563a90e86cb" sha1="6ac8f12283b0390ef0b239276b2df4b11d059723" status="baddump"/>
+	<game name="F355 Challenge (Unknown) (Beta) (2000-04-12) [b]">
+		<description>F355 Challenge (Unknown) (Beta) (2000-04-12) [b]</description>
+		<rom name="F355 Challenge (Unknown) (Beta) (2000-04-12) [b].cdi" size="803351148" crc="e082729d" md5="2a8ed81922cc14e471272bbd14603a68" sha1="a0cd643910fddd50d85724aba93074b11576930d" status="baddump"/>
 	</game>
 	<game name="F355 Challenge (Unknown) (Beta) (2000-05-01)">
 		<description>F355 Challenge (Unknown) (Beta) (2000-05-01)</description>
@@ -400,10 +406,6 @@
 		<rom name="track01.iso" size="614400" crc="44791456" md5="6fbff8327917b33d6aadb40511725d6c" sha1="317e8b8191eaf8b38db5a369075c1d4582840f28"/>
 		<rom name="track02.raw" size="1237152" crc="48fff429" md5="87af6d21a8b10aeffb90874118531e29" sha1="b0d28980a64765c022b4b3e47244aad32a345270"/>
 		<rom name="track03.iso" size="1032499200" crc="d94d04ae" md5="fd0897f82a3634ee68d1ebe06cf23e18" sha1="0b8beb0cd7afff83d193635b77573c0eb915f89c"/>
-	</game>
-	<game name="F355 Challenge (Unknown) (Beta) (2000-04-12) [b]">
-		<description>F355 Challenge (Unknown) (Beta) (2000-04-12) [b]</description>
-		<rom name="F355 Challenge (Unknown) (Beta) (2000-04-12) [b].cdi" size="803351148" crc="e082729d" md5="2a8ed81922cc14e471272bbd14603a68" sha1="a0cd643910fddd50d85724aba93074b11576930d" status="baddump"/>
 	</game>
 	<game name="Fighting Force 2 (Unknown) (Beta) (1999-12-02)">
 		<description>Fighting Force 2 (Unknown) (Beta) (1999-12-02)</description>
@@ -858,19 +860,19 @@
 		<rom name="track89.raw" size="2116800" crc="6d127ff8" md5="8ac57390fa4ba17b0e138055267b3f6e" sha1="a74409044d54e3348432b3abaa4b99eb9fca08c7"/>
 		<rom name="track90.iso" size="617672704" crc="321fb15d" md5="4432b85c32545829589d9a3f1cdd3160" sha1="f44b33508e9dc85abe4bb530022676eeb967aa38"/>
 	</game>
-	<game name="Outtrigger (USA) (Beta) (2001-04-02)">
-		<description>Outtrigger (USA) (Beta) (2001-04-02)</description>
-		<rom name="Outtrigger (USA) (Beta) (2001-04-02).gdi" size="87" crc="d7ab4c6b" md5="b3ecdf113fd42344dd84142679e4cb36" sha1="9d50b816d3f69ad192f5986ab487769965c2e082"/>
-		<rom name="track01.bin" size="705600" crc="b0e4d4f6" md5="edf8e927677f8516e0bddffff93e2eb7" sha1="2c5848823586f8f9227358e21646addd56c6112a"/>
-		<rom name="track02.raw" size="1237152" crc="48fff429" md5="87af6d21a8b10aeffb90874118531e29" sha1="b0d28980a64765c022b4b3e47244aad32a345270"/>
-		<rom name="track03.bin" size="1185760800" crc="0fb2d92d" md5="35b62a54ddb58a9f4619b55ea7fb1a13" sha1="3fd6de4de557883b34db81a47f14919f43f9b937"/>
-	</game>
 	<game name="Outtrigger (Unknown) (Beta) (2000-07-21)">
 		<description>Outtrigger (Unknown) (Beta) (2000-07-21)</description>
 		<rom name="Outtrigger (Unknown) (Beta) (2000-07-21).gdi" size="87" crc="d7ab4c6b" md5="b3ecdf113fd42344dd84142679e4cb36" sha1="9d50b816d3f69ad192f5986ab487769965c2e082"/>
 		<rom name="track01.bin" size="705600" crc="98e50a5c" md5="bb56a1f3b4ddb219779b3960a2ab9237" sha1="0d0e4a8d594322dfab7b200ad4eb2e191e293a73"/>
 		<rom name="track02.raw" size="705600" crc="15b9ad9e" md5="b40ea16fa11add2c99da63f5bb2b876f" sha1="9938dfad29789932b6dddd97d563c87aca156266"/>
 		<rom name="track03.bin" size="1185760800" crc="bdc5de3f" md5="d3c5015c334c81364209b8ca501e1d69" sha1="2d2781f251855fa08d9e19281383859e20497082"/>
+	</game>
+	<game name="Outtrigger (USA) (Beta) (2001-04-02)">
+		<description>Outtrigger (USA) (Beta) (2001-04-02)</description>
+		<rom name="Outtrigger (USA) (Beta) (2001-04-02).gdi" size="87" crc="d7ab4c6b" md5="b3ecdf113fd42344dd84142679e4cb36" sha1="9d50b816d3f69ad192f5986ab487769965c2e082"/>
+		<rom name="track01.bin" size="705600" crc="b0e4d4f6" md5="edf8e927677f8516e0bddffff93e2eb7" sha1="2c5848823586f8f9227358e21646addd56c6112a"/>
+		<rom name="track02.raw" size="1237152" crc="48fff429" md5="87af6d21a8b10aeffb90874118531e29" sha1="b0d28980a64765c022b4b3e47244aad32a345270"/>
+		<rom name="track03.bin" size="1185760800" crc="0fb2d92d" md5="35b62a54ddb58a9f4619b55ea7fb1a13" sha1="3fd6de4de557883b34db81a47f14919f43f9b937"/>
 	</game>
 	<game name="Postal (World) (Unl)">
 		<description>Postal (World) (Unl)</description>
@@ -917,6 +919,10 @@
 		<rom name="track06.raw" size="28153440" crc="d508b4a0" md5="2e8d25fbf21d801cdff64901c183e70f" sha1="1855ef04a56461a96c003f414d368432e499e575"/>
 		<rom name="track07.iso" size="489254912" crc="016c89da" md5="28d6969082985a11b13b73d5aa944cb9" sha1="24330934a5ee3e8d9c3be1a302873c6297ef0c0e"/>
 	</game>
+	<game name="Red Dog - Superior Firepower (Unknown) (Beta) (2000-05-11) [b]">
+		<description>Red Dog - Superior Firepower (Unknown) (Beta) (2000-05-11) [b]</description>
+		<rom name="Red Dog - Superior Firepower (Unknown) (Beta) (2000-05-11) [b].cdi" size="814171606" crc="6cd3959f" md5="eef9525a692995c09c4c847e50d0b54f" sha1="c9eaa7ca2376dbf297561486612543dfc891fcd5" status="baddump"/>
+	</game>
 	<game name="Red Dog - Superior Firepower (Unknown) (Beta) (1999-08-23)">
 		<description>Red Dog - Superior Firepower (Unknown) (Beta) (1999-08-23)</description>
 		<rom name="Red Dog - Superior Firepower (Unknown) (Beta) (1999-08-23).gdi" size="212" crc="e0b11fc0" md5="783bfdc137e8a9d7830d4bc15d5f00db" sha1="3e3fe2393e80f8d115b31d322cf3d23a3f8cab0d"/>
@@ -945,9 +951,9 @@
 		<rom name="track02.raw" size="1237152" crc="48fff429" md5="87af6d21a8b10aeffb90874118531e29" sha1="b0d28980a64765c022b4b3e47244aad32a345270"/>
 		<rom name="track03.iso" size="1032499200" crc="26f868a7" md5="1fa2ae96c3fb324ee7510a485e1adefb" sha1="5ccf4cd830e633941d27ebefc15eb2d880acf925"/>
 	</game>
-	<game name="Red Dog - Superior Firepower (Unknown) (Beta) (2000-05-11) [b]">
-		<description>Red Dog - Superior Firepower (Unknown) (Beta) (2000-05-11) [b]</description>
-		<rom name="Red Dog - Superior Firepower (Unknown) (Beta) (2000-05-11) [b].cdi" size="814171606" crc="6cd3959f" md5="eef9525a692995c09c4c847e50d0b54f" sha1="c9eaa7ca2376dbf297561486612543dfc891fcd5" status="baddump"/>
+	<game name="Rez (Unknown) (Beta) (2001-06-01) [b]">
+		<description>Rez (Unknown) (Beta) (2001-06-01) [b]</description>
+		<rom name="Rez (Unknown) (Beta) (2001-06-01) [b].cdi" size="807190382" crc="21763fcb" md5="bbba87ba8e57118072383471350ecdcb" sha1="c5c8775c09a66160a72f9b369021b9fc6b4b07bc" status="baddump"/>
 	</game>
 	<game name="Rez (Unknown) (Beta) (2001-07-30)">
 		<description>Rez (Unknown) (Beta) (2001-07-30)</description>
@@ -956,10 +962,6 @@
 		<rom name="track01.iso" size="1732608" crc="212bce6c" md5="db277c4bd9e6399192de641d738d0a2e" sha1="9b24301ae7ee041fa5c6080391dad914beec8097"/>
 		<rom name="track02.raw" size="1735776" crc="b191b505" md5="8659426a29f58924f5f0458cc720098b" sha1="e12b9ae5ebc79b7da5271bce29df450671ce5d93"/>
 		<rom name="track03.iso" size="1032499200" crc="06ad8a3a" md5="f4d045df455e13afe7a136347075427c" sha1="869e3a176de8df55ccd1688d9fe810b4b785f939"/>
-	</game>
-	<game name="Rez (Unknown) (Beta) (2001-06-01) [b]">
-		<description>Rez (Unknown) (Beta) (2001-06-01) [b]</description>
-		<rom name="Rez (Unknown) (Beta) (2001-06-01) [b].cdi" size="807190382" crc="21763fcb" md5="bbba87ba8e57118072383471350ecdcb" sha1="c5c8775c09a66160a72f9b369021b9fc6b4b07bc" status="baddump"/>
 	</game>
 	<game name="Samba de Amigo (Unknown) (Beta) (2000-09-07)">
 		<description>Samba de Amigo (Unknown) (Beta) (2000-09-07)</description>
@@ -975,6 +977,48 @@
 		<rom name="track01.iso" size="921600" crc="9d0e5fec" md5="b204d34b22b5cbe7fa6dbf2d69312e2f" sha1="0c19fa8643da3d81b8468944c4694a15d9e89026"/>
 		<rom name="track02.raw" size="13994400" crc="15e73429" md5="d1838bcbca4a24b39deddeae2a9d371a" sha1="b643df4def042b6c23f90f54c690ac7df431233f"/>
 		<rom name="track03.iso" size="1032499200" crc="db17881c" md5="7a31a1707931fa700cff90e236b87179" sha1="9a63d63a195ea851bd0a166743ab030196f13b8d"/>
+	</game>
+	<game name="Sega Extreme Sports (Unknown) (Beta) (2000-06-05)">
+		<description>Sega Extreme Sports (Unknown) (Beta) (2000-06-05)</description>
+		<rom name="IP.BIN" size="32768" crc="97ec631d" md5="eb412c3bf3d50dc70f36fbf27966d327" sha1="9dcb42231a05214bcb0914b530476f05ff298354"/>
+		<rom name="Sega Extreme Sports (Unknown) (Beta) (2000-06-05).gdi" size="1130" crc="332d8583" md5="8e767abb214cf1ff98ca1be06ee53f07" sha1="a84a6c991061bf9a66f6bff06e741aff3c6aff37"/>
+		<rom name="track01.iso" size="1150976" crc="3dd39d2b" md5="db50f5d71b3b2048de5203822b7da861" sha1="1477ff077778268832b2bf840b7112a5faa74a12"/>
+		<rom name="track02.raw" size="1152480" crc="b907c4bd" md5="51868557c9355fe374282add197ad1dc" sha1="32256d76f241ade764ee4a30ee720f961ede4115"/>
+		<rom name="track03.iso" size="23754752" crc="501337a3" md5="e841d06389ecb621b447df25c34bdd92" sha1="ba2d63ad7701cd06e4deffd7b50e060e841f102e"/>
+		<rom name="track04.raw" size="63195888" crc="c4c45bb9" md5="ee8a2da957f8b99305695f050c7815c0" sha1="6d68181282937c2d7fb51deb28d2d56328fe4f40"/>
+		<rom name="track05.raw" size="76407072" crc="cf9270f5" md5="711ae2ef6af17ee63a6b7de8e977d796" sha1="188c680b382d0a755324a0f064ab4b161380a912"/>
+		<rom name="track06.raw" size="55796496" crc="25909995" md5="66c0cfe8930795fac2c28c88ee80f3fe" sha1="4a0cdeb1d865962f0e2ab18682c9df47caa2412f"/>
+		<rom name="track07.raw" size="41562192" crc="a24450d4" md5="d048de9025c8bb9d496ab5ca28750a25" sha1="419b9f0e9a6b5b9dd4acc167ea25e6c0614e906b"/>
+		<rom name="track08.raw" size="35152992" crc="b2536ead" md5="f4abe4f049ea9cbf45e7ad2b7b6e7dbd" sha1="8fc3214f20b03335277ffbe439c95f90c0dd997b"/>
+		<rom name="track09.raw" size="55055616" crc="f68b6844" md5="187af204374ff3a70fb43dd8a1f53e9f" sha1="d1c30605e03afa106f22433825d459280a0f805b"/>
+		<rom name="track10.raw" size="48331248" crc="a32f4e4e" md5="717d363627244475025f6f1707b041f8" sha1="2871e9eac937fe2f697bc3795a6136a9b3b0214b"/>
+		<rom name="track11.raw" size="14890512" crc="daf35a36" md5="23b15374d83b6d7c9359eb6ffdfdfad3" sha1="de00619e401402c5e556bebee0c1b00b02ff974c"/>
+		<rom name="track12.raw" size="51896880" crc="dc5edb2a" md5="52db5a8f17532dbb4f442b5ce7b692af" sha1="79b5800591a300097592d101a43815a720cd21c2"/>
+		<rom name="track13.raw" size="81419184" crc="0b8bcfa1" md5="5965c6e1ffc18f0d61fdcbdc4ef9f7f2" sha1="8eab9bc4875b5ec12a4ce731f0a2309187010a5e"/>
+		<rom name="track14.raw" size="23955120" crc="e860ffb0" md5="7238541f6397aff5fcf3c7ac10f8010f" sha1="459309882f313f6ad94ca4a3925cd3c214538085"/>
+		<rom name="track15.raw" size="69346368" crc="2b7659db" md5="36d344bf9c4f37429e622cc22b1c4431" sha1="631077b72e55bb422744122d88e34d093a1417fd"/>
+		<rom name="track16.raw" size="81776688" crc="1f7788bf" md5="71acbfdf45598cf005e2281008a2e3b6" sha1="11f7eabed88771e88e0da86334be373b6f42029b"/>
+		<rom name="track17.raw" size="80290224" crc="c7deb7a3" md5="6f4becce53a831f3e4eefcbc72fa3ef0" sha1="be7dcb7ad927f6a4b05d0c269993bcc1c80f80aa"/>
+		<rom name="track18.raw" size="66639216" crc="5b8ee119" md5="48d51395372ea714703ec06e6196e972" sha1="e3c6f99c0f1ffd2d4d9d4a1faf35c7b75f4668c4"/>
+		<rom name="track19.raw" size="3883152" crc="48042e11" md5="f8122138b115009e6f5947155a65bb26" sha1="60282e646abec6356a1b5e72bb9b684ef11e2778"/>
+		<rom name="track20.raw" size="1561728" crc="823f7f93" md5="06b912273633e4931cfe51b01d39275f" sha1="26f420ade8b75feba34cda6c16b86e5deac54857"/>
+		<rom name="track21.raw" size="2768304" crc="55cea60f" md5="d4c3223816d3f8eb2adc7abeae3cc3db" sha1="fa4bd8ddd0368576eb0ee4b2a7c625d34ab3254c"/>
+		<rom name="track22.raw" size="1152480" crc="8ea20006" md5="743139b405398b0cf3392b2a8b0445dc" sha1="5d99341931b1bb9dab09815c628a7a81d1049228"/>
+		<rom name="track23.raw" size="10555776" crc="a591e7e1" md5="56ac0f6f4db60e735ec6e7e5dfa642e6" sha1="9a692ed9544638d7a8a89284e62c4fd467f2499f"/>
+		<rom name="track24.raw" size="1251264" crc="1060e62b" md5="60db4d2b48da10a620fa4f2a575a764c" sha1="c1cbd95c47ac54e7ecb960afbed132528f34caed"/>
+		<rom name="track25.raw" size="6834912" crc="686dee47" md5="30e7b15a6770df0b3613a4ea72cfd49f" sha1="22d1f3675de452e83ff98ae927866613b1790c11"/>
+		<rom name="track26.raw" size="1152480" crc="3c89905c" md5="d6271f44cba51ede43442037fd88c9f1" sha1="a540995de72ea2298552fbe6e8ddd44f7ac1600e"/>
+		<rom name="track27.raw" size="5047392" crc="5fb25c33" md5="1aee5a4fdf5fe38cea3a9aef2918c334" sha1="8b291d4503923c7831c01764c8872783502c96c6"/>
+		<rom name="track28.raw" size="5047392" crc="114aea93" md5="0ce2905af0ac002ac1c6bfc10f8d7d78" sha1="2439abead497462acdf55d7450454e60711b2b0f"/>
+		<rom name="track29.raw" size="5047392" crc="36597a82" md5="df2267115138302fca8c016788bf71fc" sha1="723a2ffe97f4c7d52df93ec2322f8f90dea03295"/>
+		<rom name="track30.raw" size="5047392" crc="4e76f020" md5="d1823780d83dab8a6ad78f2e4e395822" sha1="abba8ee2aaaf24d6f46bb1e10a9d52884fc96e21"/>
+		<rom name="track31.raw" size="5047392" crc="efa9d085" md5="e51fa991a075b33ad0162dd8cd9d5f03" sha1="f02a1de61f22463291b506dd26b5902ecefcfbcc"/>
+		<rom name="track32.raw" size="1933344" crc="d671f37e" md5="35a48e3f22c97f5fb0ff798421a04698" sha1="b5678ebaa42c3b95b4a221a3b3ea25b5a1196ecb"/>
+		<rom name="track33.raw" size="1933344" crc="2658fbf2" md5="41b21558b5345998f7b58d8e6982a5d4" sha1="88c4221618ee899e1c26d0c8cae84a65c331631f"/>
+		<rom name="track34.raw" size="1933344" crc="323a943d" md5="c72207ffb62f66e63228a00ce2d4726f" sha1="5ab5d0be382ebfa6ecad02f139d787aa053df35d"/>
+		<rom name="track35.raw" size="1933344" crc="2fc6d86c" md5="4f925ed62745fc7c6691d1742a4fef88" sha1="4ad49bc34d043e576d39e31344109ad4fa50418d"/>
+		<rom name="track36.raw" size="1756944" crc="7a9e659f" md5="6d1c3047773f636d0d5fd6b64d6a6a81" sha1="f71d70f97bab5708fc726144e94005d3efdf6041"/>
+		<rom name="track37.iso" size="216094720" crc="21b57eec" md5="cc779a035e84c1e712438c9d60fad2fb" sha1="3e6b0643399bfdd01f60044833945b7489134046"/>
 	</game>
 	<game name="Sega Extreme Sports (Unknown) (Beta) (2000-07-03)">
 		<description>Sega Extreme Sports (Unknown) (Beta) (2000-07-03)</description>
@@ -1062,48 +1106,6 @@
 		<rom name="track37.raw" size="4609920" crc="cb5c256c" md5="8d54c81c2319b5b656a6680d23a15557" sha1="fb792ca5c4654aae6f7607b7b7fc94c78d173683"/>
 		<rom name="track38.iso" size="272005120" crc="b4c8021b" md5="78e293141988871c95f4b41a66d0359e" sha1="93c6be5ec0e7a44fc179a3625c449f68eff109f3"/>
 	</game>
-	<game name="Sega Extreme Sports (Unknown) (Beta) (2000-06-05)">
-		<description>Sega Extreme Sports (Unknown) (Beta) (2000-06-05)</description>
-		<rom name="IP.BIN" size="32768" crc="97ec631d" md5="eb412c3bf3d50dc70f36fbf27966d327" sha1="9dcb42231a05214bcb0914b530476f05ff298354"/>
-		<rom name="Sega Extreme Sports (Unknown) (Beta) (2000-06-05).gdi" size="1130" crc="332d8583" md5="8e767abb214cf1ff98ca1be06ee53f07" sha1="a84a6c991061bf9a66f6bff06e741aff3c6aff37"/>
-		<rom name="track01.iso" size="1150976" crc="3dd39d2b" md5="db50f5d71b3b2048de5203822b7da861" sha1="1477ff077778268832b2bf840b7112a5faa74a12"/>
-		<rom name="track02.raw" size="1152480" crc="b907c4bd" md5="51868557c9355fe374282add197ad1dc" sha1="32256d76f241ade764ee4a30ee720f961ede4115"/>
-		<rom name="track03.iso" size="23754752" crc="501337a3" md5="e841d06389ecb621b447df25c34bdd92" sha1="ba2d63ad7701cd06e4deffd7b50e060e841f102e"/>
-		<rom name="track04.raw" size="63195888" crc="c4c45bb9" md5="ee8a2da957f8b99305695f050c7815c0" sha1="6d68181282937c2d7fb51deb28d2d56328fe4f40"/>
-		<rom name="track05.raw" size="76407072" crc="cf9270f5" md5="711ae2ef6af17ee63a6b7de8e977d796" sha1="188c680b382d0a755324a0f064ab4b161380a912"/>
-		<rom name="track06.raw" size="55796496" crc="25909995" md5="66c0cfe8930795fac2c28c88ee80f3fe" sha1="4a0cdeb1d865962f0e2ab18682c9df47caa2412f"/>
-		<rom name="track07.raw" size="41562192" crc="a24450d4" md5="d048de9025c8bb9d496ab5ca28750a25" sha1="419b9f0e9a6b5b9dd4acc167ea25e6c0614e906b"/>
-		<rom name="track08.raw" size="35152992" crc="b2536ead" md5="f4abe4f049ea9cbf45e7ad2b7b6e7dbd" sha1="8fc3214f20b03335277ffbe439c95f90c0dd997b"/>
-		<rom name="track09.raw" size="55055616" crc="f68b6844" md5="187af204374ff3a70fb43dd8a1f53e9f" sha1="d1c30605e03afa106f22433825d459280a0f805b"/>
-		<rom name="track10.raw" size="48331248" crc="a32f4e4e" md5="717d363627244475025f6f1707b041f8" sha1="2871e9eac937fe2f697bc3795a6136a9b3b0214b"/>
-		<rom name="track11.raw" size="14890512" crc="daf35a36" md5="23b15374d83b6d7c9359eb6ffdfdfad3" sha1="de00619e401402c5e556bebee0c1b00b02ff974c"/>
-		<rom name="track12.raw" size="51896880" crc="dc5edb2a" md5="52db5a8f17532dbb4f442b5ce7b692af" sha1="79b5800591a300097592d101a43815a720cd21c2"/>
-		<rom name="track13.raw" size="81419184" crc="0b8bcfa1" md5="5965c6e1ffc18f0d61fdcbdc4ef9f7f2" sha1="8eab9bc4875b5ec12a4ce731f0a2309187010a5e"/>
-		<rom name="track14.raw" size="23955120" crc="e860ffb0" md5="7238541f6397aff5fcf3c7ac10f8010f" sha1="459309882f313f6ad94ca4a3925cd3c214538085"/>
-		<rom name="track15.raw" size="69346368" crc="2b7659db" md5="36d344bf9c4f37429e622cc22b1c4431" sha1="631077b72e55bb422744122d88e34d093a1417fd"/>
-		<rom name="track16.raw" size="81776688" crc="1f7788bf" md5="71acbfdf45598cf005e2281008a2e3b6" sha1="11f7eabed88771e88e0da86334be373b6f42029b"/>
-		<rom name="track17.raw" size="80290224" crc="c7deb7a3" md5="6f4becce53a831f3e4eefcbc72fa3ef0" sha1="be7dcb7ad927f6a4b05d0c269993bcc1c80f80aa"/>
-		<rom name="track18.raw" size="66639216" crc="5b8ee119" md5="48d51395372ea714703ec06e6196e972" sha1="e3c6f99c0f1ffd2d4d9d4a1faf35c7b75f4668c4"/>
-		<rom name="track19.raw" size="3883152" crc="48042e11" md5="f8122138b115009e6f5947155a65bb26" sha1="60282e646abec6356a1b5e72bb9b684ef11e2778"/>
-		<rom name="track20.raw" size="1561728" crc="823f7f93" md5="06b912273633e4931cfe51b01d39275f" sha1="26f420ade8b75feba34cda6c16b86e5deac54857"/>
-		<rom name="track21.raw" size="2768304" crc="55cea60f" md5="d4c3223816d3f8eb2adc7abeae3cc3db" sha1="fa4bd8ddd0368576eb0ee4b2a7c625d34ab3254c"/>
-		<rom name="track22.raw" size="1152480" crc="8ea20006" md5="743139b405398b0cf3392b2a8b0445dc" sha1="5d99341931b1bb9dab09815c628a7a81d1049228"/>
-		<rom name="track23.raw" size="10555776" crc="a591e7e1" md5="56ac0f6f4db60e735ec6e7e5dfa642e6" sha1="9a692ed9544638d7a8a89284e62c4fd467f2499f"/>
-		<rom name="track24.raw" size="1251264" crc="1060e62b" md5="60db4d2b48da10a620fa4f2a575a764c" sha1="c1cbd95c47ac54e7ecb960afbed132528f34caed"/>
-		<rom name="track25.raw" size="6834912" crc="686dee47" md5="30e7b15a6770df0b3613a4ea72cfd49f" sha1="22d1f3675de452e83ff98ae927866613b1790c11"/>
-		<rom name="track26.raw" size="1152480" crc="3c89905c" md5="d6271f44cba51ede43442037fd88c9f1" sha1="a540995de72ea2298552fbe6e8ddd44f7ac1600e"/>
-		<rom name="track27.raw" size="5047392" crc="5fb25c33" md5="1aee5a4fdf5fe38cea3a9aef2918c334" sha1="8b291d4503923c7831c01764c8872783502c96c6"/>
-		<rom name="track28.raw" size="5047392" crc="114aea93" md5="0ce2905af0ac002ac1c6bfc10f8d7d78" sha1="2439abead497462acdf55d7450454e60711b2b0f"/>
-		<rom name="track29.raw" size="5047392" crc="36597a82" md5="df2267115138302fca8c016788bf71fc" sha1="723a2ffe97f4c7d52df93ec2322f8f90dea03295"/>
-		<rom name="track30.raw" size="5047392" crc="4e76f020" md5="d1823780d83dab8a6ad78f2e4e395822" sha1="abba8ee2aaaf24d6f46bb1e10a9d52884fc96e21"/>
-		<rom name="track31.raw" size="5047392" crc="efa9d085" md5="e51fa991a075b33ad0162dd8cd9d5f03" sha1="f02a1de61f22463291b506dd26b5902ecefcfbcc"/>
-		<rom name="track32.raw" size="1933344" crc="d671f37e" md5="35a48e3f22c97f5fb0ff798421a04698" sha1="b5678ebaa42c3b95b4a221a3b3ea25b5a1196ecb"/>
-		<rom name="track33.raw" size="1933344" crc="2658fbf2" md5="41b21558b5345998f7b58d8e6982a5d4" sha1="88c4221618ee899e1c26d0c8cae84a65c331631f"/>
-		<rom name="track34.raw" size="1933344" crc="323a943d" md5="c72207ffb62f66e63228a00ce2d4726f" sha1="5ab5d0be382ebfa6ecad02f139d787aa053df35d"/>
-		<rom name="track35.raw" size="1933344" crc="2fc6d86c" md5="4f925ed62745fc7c6691d1742a4fef88" sha1="4ad49bc34d043e576d39e31344109ad4fa50418d"/>
-		<rom name="track36.raw" size="1756944" crc="7a9e659f" md5="6d1c3047773f636d0d5fd6b64d6a6a81" sha1="f71d70f97bab5708fc726144e94005d3efdf6041"/>
-		<rom name="track37.iso" size="216094720" crc="21b57eec" md5="cc779a035e84c1e712438c9d60fad2fb" sha1="3e6b0643399bfdd01f60044833945b7489134046"/>
-	</game>
 	<game name="Slave Zero (Unknown) (Beta) (1999-08-20)">
 		<description>Slave Zero (Unknown) (Beta) (1999-08-20)</description>
 		<rom name="IP.BIN" size="32768" crc="02eb99b9" md5="bcd3bcd6f3b3a975a575af497561c34d" sha1="b90ba52d59ddb3fe357b6c8ef55fc7d7c3416506"/>
@@ -1132,15 +1134,6 @@
 		<rom name="track02.raw" size="1237152" crc="c2a176db" md5="f5682651b85445f3ad39eeb547a049ce" sha1="b83ed00148411f6e13c8afb682ed3c60cc171f0a"/>
 		<rom name="track03.iso" size="1032499200" crc="ca97c9b9" md5="b81a71217b8652ae7fa0226437517e24" sha1="25e662f6a632a0171a7821875e34606e52832da6"/>
 	</game>
-	<game name="StarLancer (Unknown) (Beta) (2000-08-15)">
-		<description>StarLancer (Unknown) (Beta) (2000-08-15)</description>
-		<rom name="StarLancer (Unknown) (Beta) (2000-08-15).gdi" size="149" crc="a162f795" md5="52196a21aa9bb9d1cac0628f3ffdd35b" sha1="85a8e4acd9b295bc1d384f2af9fe14b55742e973"/>
-		<rom name="track01.bin" size="1425312" crc="b38fedd0" md5="edaf6bd9652585967555ee0ecfeb3fd3" sha1="4c2fac1bb410cbea2e54d412350f3a9acebb2133"/>
-		<rom name="track02.raw" size="13994400" crc="37fb679e" md5="ca57695e13163a6bff4bf270fac630f1" sha1="1951ae8a0801c0a96dcef8f6fd017ec4f4aae6ce"/>
-		<rom name="track03.bin" size="942622800" crc="ec4610c4" md5="653e64ff1d34b0e8440c2ca24fd7d99e" sha1="16c5e5aaabba90432174e725850e80ab80ce95a9"/>
-		<rom name="track04.raw" size="64" crc="dc83ceed" md5="8fd08cd3407fcf8dc9b6a78548a36816" sha1="2adad1636176dd2829229ac89b2bf0cc5e9ebcb2"/>
-		<rom name="track05.bin" size="241371648" crc="a7acbaec" md5="6fa7668634e4e3412a8cbad87b07a684" sha1="c3b1e0c32485ca8c53de7e0c519eb10621fb19cb"/>
-	</game>
 	<game name="StarLancer (Unknown) (Beta) (2000-08-07) [b]">
 		<description>StarLancer (Unknown) (Beta) (2000-08-07) [b]</description>
 		<rom name="StarLancer (Unknown) (Beta) (2000-08-07) [b].cdi" size="802437878" crc="6c7d4386" md5="b89b88a5c0359c6b6e83a84278623128" sha1="cc1f4e2b07e00cd6894c5e4ad4156b882f6afe74" status="baddump"/>
@@ -1152,6 +1145,15 @@
 	<game name="StarLancer (Unknown) (Beta) (2000-11-01) [b]">
 		<description>StarLancer (Unknown) (Beta) (2000-11-01) [b]</description>
 		<rom name="StarLancer (Unknown) (Beta) (2000-11-01) [b].cdi" size="812344842" crc="0a489de4" md5="88e7e3d5fb2a71dcffa3cb4fa3c54881" sha1="e87298fef0e2303bdcb305ac1942bbaf0c99a14a" status="baddump"/>
+	</game>
+	<game name="StarLancer (Unknown) (Beta) (2000-08-15)">
+		<description>StarLancer (Unknown) (Beta) (2000-08-15)</description>
+		<rom name="StarLancer (Unknown) (Beta) (2000-08-15).gdi" size="149" crc="a162f795" md5="52196a21aa9bb9d1cac0628f3ffdd35b" sha1="85a8e4acd9b295bc1d384f2af9fe14b55742e973"/>
+		<rom name="track01.bin" size="1425312" crc="b38fedd0" md5="edaf6bd9652585967555ee0ecfeb3fd3" sha1="4c2fac1bb410cbea2e54d412350f3a9acebb2133"/>
+		<rom name="track02.raw" size="13994400" crc="37fb679e" md5="ca57695e13163a6bff4bf270fac630f1" sha1="1951ae8a0801c0a96dcef8f6fd017ec4f4aae6ce"/>
+		<rom name="track03.bin" size="942622800" crc="ec4610c4" md5="653e64ff1d34b0e8440c2ca24fd7d99e" sha1="16c5e5aaabba90432174e725850e80ab80ce95a9"/>
+		<rom name="track04.raw" size="64" crc="dc83ceed" md5="8fd08cd3407fcf8dc9b6a78548a36816" sha1="2adad1636176dd2829229ac89b2bf0cc5e9ebcb2"/>
+		<rom name="track05.bin" size="241371648" crc="a7acbaec" md5="6fa7668634e4e3412a8cbad87b07a684" sha1="c3b1e0c32485ca8c53de7e0c519eb10621fb19cb"/>
 	</game>
 	<game name="System Shock 2 (Unknown) (Beta) (2000-11-28) [b]">
 		<description>System Shock 2 (Unknown) (Beta) (2000-11-28) [b]</description>
@@ -1269,13 +1271,13 @@
 		<rom name="track03.iso" size="1032499200" crc="0ca79bff" md5="a2dbcc567a5212e178211a051d4225aa" sha1="f7b34067429d2a93bc04f4cb58af2833354b6fba"/>
 		<rom name="Virtua Athlete 2K (Unknown) (Beta) (2000-07-27).gdi" size="83" crc="24828c78" md5="11a8412d0de4b64d9e34cb595861b279" sha1="d7bace82ec00935aa965e8de359255721abca419"/>
 	</game>
-	<game name="Virtua Tennis (Unknown) (Beta) (2000-07-13) [b]">
-		<description>Virtua Tennis (Unknown) (Beta) (2000-07-13) [b]</description>
-		<rom name="Virtua Tennis (Unknown) (Beta) (2000-07-13) [b].cdi" size="813977740" crc="2b326422" md5="81fee55db870ae5d66683487cb222ba2" sha1="bdc9b70672b5d4594b5128cc2dbc197fe390d346" status="baddump"/>
-	</game>
 	<game name="Virtua Tennis (Unknown) (Beta) (2000-04-28) [b]">
 		<description>Virtua Tennis (Unknown) (Beta) (2000-04-28) [b]</description>
 		<rom name="Virtua Tennis (Unknown) (Beta) (2000-04-28) [b].cdi" size="803351151" crc="619506e8" md5="c05abbca545747418dc13f05df151c16" sha1="e9b469dcc2f1e4e810c9f4648e3fb6c099225f45" status="baddump"/>
+	</game>
+	<game name="Virtua Tennis (Unknown) (Beta) (2000-07-13) [b]">
+		<description>Virtua Tennis (Unknown) (Beta) (2000-07-13) [b]</description>
+		<rom name="Virtua Tennis (Unknown) (Beta) (2000-07-13) [b].cdi" size="813977740" crc="2b326422" md5="81fee55db870ae5d66683487cb222ba2" sha1="bdc9b70672b5d4594b5128cc2dbc197fe390d346" status="baddump"/>
 	</game>
 	<game name="Virtua Tennis (Unknown) (Beta) (2000-06-02)">
 		<description>Virtua Tennis (Unknown) (Beta) (2000-06-02)</description>
@@ -1293,14 +1295,6 @@
 		<rom name="track03.iso" size="1032499200" crc="2dac3401" md5="88f9203941c3c2025479264323cf73bf" sha1="0e3b06c1432f89972b649da4058947fe8ec7fbed"/>
 		<rom name="Virtua Tennis 2 (Unknown) (Beta) (2001-09-16).gdi" size="83" crc="24828c78" md5="11a8412d0de4b64d9e34cb595861b279" sha1="d7bace82ec00935aa965e8de359255721abca419"/>
 	</game>
-	<game name="Wacky Races (Unknown) (Beta) (2000-03-16)">
-		<description>Wacky Races (Unknown) (Beta) (2000-03-16)</description>
-		<rom name="IP.BIN" size="32768" crc="f434d11e" md5="b998e2e42db7ba11f0758f099fbf5295" sha1="1ad6bd9838b7eb42c61133081044177c451bca9b"/>
-		<rom name="track01.iso" size="3164160" crc="1177daa5" md5="187c0a7f19c94bb8049a60c753732ede" sha1="63c46cc28e71ff4e42ade4bda26008940d4e4018"/>
-		<rom name="track02.raw" size="13994400" crc="15e73429" md5="d1838bcbca4a24b39deddeae2a9d371a" sha1="b643df4def042b6c23f90f54c690ac7df431233f"/>
-		<rom name="track03.iso" size="1032499200" crc="13504eb7" md5="e113a38aa4fd71af7eb3a536d91ee787" sha1="4a5558b96b71d8ecc386743357d778672393e66b"/>
-		<rom name="Wacky Races (Unknown) (Beta) (2000-03-16).gdi" size="84" crc="ec701238" md5="3cf3834599d677fb5ad735cf90b43ca9" sha1="9b85ad3794a2d4a43a3f9687eec74e5f35f6c197"/>
-	</game>
 	<game name="Wacky Races (Unknown) (Beta) (2000-02-08)">
 		<description>Wacky Races (Unknown) (Beta) (2000-02-08)</description>
 		<rom name="IP.BIN" size="32768" crc="c0c95158" md5="88028686eb26ca64294ac58caac3f182" sha1="1d90dbbcc42f54d61e43653a59dbb2c1965474a7"/>
@@ -1308,6 +1302,14 @@
 		<rom name="track02.raw" size="1166592" crc="6e05f61e" md5="c1774d74e7f31b8f2ef74af2d7f28010" sha1="f1849e96005ebd0d4e0762ec2357a08a723cda1f"/>
 		<rom name="track03.iso" size="1032499200" crc="17ad7dea" md5="477ebefb6de1b9e5313c478444082cc1" sha1="8602106f21ba31355210d9415cbd26ad23f12e22"/>
 		<rom name="Wacky Races (Unknown) (Beta) (2000-02-08).gdi" size="84" crc="3b15efbf" md5="b07a3de1e1e14a7d90fe09cd7cb5d5e9" sha1="ac03e56e9c20cc32c21b524c2d8a0c6f070bc7c2"/>
+	</game>
+	<game name="Wacky Races (Unknown) (Beta) (2000-03-16)">
+		<description>Wacky Races (Unknown) (Beta) (2000-03-16)</description>
+		<rom name="IP.BIN" size="32768" crc="f434d11e" md5="b998e2e42db7ba11f0758f099fbf5295" sha1="1ad6bd9838b7eb42c61133081044177c451bca9b"/>
+		<rom name="track01.iso" size="3164160" crc="1177daa5" md5="187c0a7f19c94bb8049a60c753732ede" sha1="63c46cc28e71ff4e42ade4bda26008940d4e4018"/>
+		<rom name="track02.raw" size="13994400" crc="15e73429" md5="d1838bcbca4a24b39deddeae2a9d371a" sha1="b643df4def042b6c23f90f54c690ac7df431233f"/>
+		<rom name="track03.iso" size="1032499200" crc="13504eb7" md5="e113a38aa4fd71af7eb3a536d91ee787" sha1="4a5558b96b71d8ecc386743357d778672393e66b"/>
+		<rom name="Wacky Races (Unknown) (Beta) (2000-03-16).gdi" size="84" crc="ec701238" md5="3cf3834599d677fb5ad735cf90b43ca9" sha1="9b85ad3794a2d4a43a3f9687eec74e5f35f6c197"/>
 	</game>
 	<game name="Wetrix+ (Unknown) (Beta) (1999-10-04)">
 		<description>Wetrix+ (Unknown) (Beta) (1999-10-04)</description>
@@ -1331,18 +1333,18 @@
 		<description>Yeah Yeah Beebiss II (Unknown) (Unl) [b]</description>
 		<rom name="Yeah Yeah Beebiss II (Unknown) (Unl) [b].cdi" size="809329050" crc="557dc487" md5="eae55d8f74ed0ade51c1832c58df4e77" sha1="1693c2cb54474e2c1d1ff2fc3fb3380ad6e63131" status="baddump"/>
 	</game>
-	<game name="Zombie Revenge (Unknown) (Beta) (1999-10-06)">
-		<description>Zombie Revenge (Unknown) (Beta) (1999-10-06)</description>
-		<rom name="track01.bin" size="705600" crc="2997e6f7" md5="c22900dc4b95013ba6038d0e8cce7621" sha1="e2d5beb6de74bde958e094dfac1055c351d30c0c"/>
-		<rom name="track02.raw" size="2036832" crc="8c403385" md5="fa3d5874ea22db5d7acf16b3b0ad9403" sha1="2677faa301e141757441a450974dbf33565a8801"/>
-		<rom name="track03.bin" size="1185760800" crc="9c7dc3e1" md5="3a7d2772f38eebd688e6daaa3316c439" sha1="0dc0c77a16f7074731c16d9003e0f8ee1173fd9e"/>
-		<rom name="Zombie Revenge (Unknown) (Beta) (1999-10-06).gdi" size="87" crc="d7ab4c6b" md5="b3ecdf113fd42344dd84142679e4cb36" sha1="9d50b816d3f69ad192f5986ab487769965c2e082"/>
-	</game>
 	<game name="Zombie Revenge (Unknown) (Beta) (1999-07-22)">
 		<description>Zombie Revenge (Unknown) (Beta) (1999-07-22)</description>
 		<rom name="track01.bin" size="705600" crc="38baba48" md5="bd6831f93489b5415279c07aeaf7574e" sha1="c07646936d4bdcebcb7d72ae3f9ceac5b51d3841"/>
 		<rom name="track02.raw" size="2036832" crc="8c403385" md5="fa3d5874ea22db5d7acf16b3b0ad9403" sha1="2677faa301e141757441a450974dbf33565a8801"/>
 		<rom name="track03.bin" size="1185760800" crc="791791dd" md5="88a0f4d2789bcd80993387b3bf741a58" sha1="19eccaba1437bc18e86cc11c6a08a8d750b718a3"/>
 		<rom name="Zombie Revenge (Unknown) (Beta) (1999-07-22).gdi" size="87" crc="d7ab4c6b" md5="b3ecdf113fd42344dd84142679e4cb36" sha1="9d50b816d3f69ad192f5986ab487769965c2e082"/>
+	</game>
+	<game name="Zombie Revenge (Unknown) (Beta) (1999-10-06)">
+		<description>Zombie Revenge (Unknown) (Beta) (1999-10-06)</description>
+		<rom name="track01.bin" size="705600" crc="2997e6f7" md5="c22900dc4b95013ba6038d0e8cce7621" sha1="e2d5beb6de74bde958e094dfac1055c351d30c0c"/>
+		<rom name="track02.raw" size="2036832" crc="8c403385" md5="fa3d5874ea22db5d7acf16b3b0ad9403" sha1="2677faa301e141757441a450974dbf33565a8801"/>
+		<rom name="track03.bin" size="1185760800" crc="9c7dc3e1" md5="3a7d2772f38eebd688e6daaa3316c439" sha1="0dc0c77a16f7074731c16d9003e0f8ee1173fd9e"/>
+		<rom name="Zombie Revenge (Unknown) (Beta) (1999-10-06).gdi" size="87" crc="d7ab4c6b" md5="b3ecdf113fd42344dd84142679e4cb36" sha1="9d50b816d3f69ad192f5986ab487769965c2e082"/>
 	</game>
 </datafile>

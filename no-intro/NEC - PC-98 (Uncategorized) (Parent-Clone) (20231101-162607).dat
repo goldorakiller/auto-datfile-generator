@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>243</id>
 		<name>NEC - PC-98 (Uncategorized) (Parent-Clone)</name>
@@ -8,6 +8,8 @@
 		<date>20231101-162607</date>
 		<author>MeguCocoa, NovaAurora</author>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
 	<game name="Ash. (Japan) (Disk 1)">
 		<description>Ash. (Japan) (Disk 1)</description>
@@ -25,17 +27,13 @@
 		<description>Atlas (Japan) (Game Disk)</description>
 		<rom name="Atlas (Japan) (Game Disk).fdi" size="1265664" crc="4e8acd74" md5="b4174c5abf68557a70adb6e7fe46b651" sha1="c1fcecd3e03f3b6b232485e513025ca69dd4bfa2"/>
 	</game>
-	<game name="Atlas (Japan) (User Disk)">
-		<description>Atlas (Japan) (User Disk)</description>
-		<rom name="Atlas (Japan) (User Disk).fdi" size="1265664" crc="b27f3356" md5="087b1c3ef81dfb39d0981397a8b9c8c2" sha1="7bc9ff60496f592048ee402ef21bb4e0ffa7d056"/>
-	</game>
 	<game name="Atlas (Japan) (System Disk)">
 		<description>Atlas (Japan) (System Disk)</description>
 		<rom name="Atlas (Japan) (System Disk).fdi" size="1265664" crc="5d52581f" md5="b3a7a175bf3cabb051611ad4e83548f0" sha1="1dbd448085100ec7ce433ef29b268943ed200e3b"/>
 	</game>
-	<game name="Atlas 2 (Japan) (Unknown, Vis)">
-		<description>Atlas 2 (Japan) (Unknown, Vis)</description>
-		<rom name="Atlas 2 (Japan) (Unknown, Vis).fdi" size="1265664" crc="5dc8da4b" md5="f3d0481f13007891a12a20a77853fe09" sha1="c3d50ec26408017206aabc0e479d77e09e03a62d"/>
+	<game name="Atlas (Japan) (User Disk)">
+		<description>Atlas (Japan) (User Disk)</description>
+		<rom name="Atlas (Japan) (User Disk).fdi" size="1265664" crc="b27f3356" md5="087b1c3ef81dfb39d0981397a8b9c8c2" sha1="7bc9ff60496f592048ee402ef21bb4e0ffa7d056"/>
 	</game>
 	<game name="Atlas 2 (Japan) (Data Disk)">
 		<description>Atlas 2 (Japan) (Data Disk)</description>
@@ -44,5 +42,9 @@
 	<game name="Atlas 2 (Japan) (System Disk)">
 		<description>Atlas 2 (Japan) (System Disk)</description>
 		<rom name="Atlas 2 (Japan) (System Disk).fdi" size="1265664" crc="eed77fc5" md5="50601adc484e78121d7ad78d7a64f2c8" sha1="d3881dd41eea10b67e0c4cb909be80368ebb331e"/>
+	</game>
+	<game name="Atlas 2 (Japan) (Unknown, Vis)">
+		<description>Atlas 2 (Japan) (Unknown, Vis)</description>
+		<rom name="Atlas 2 (Japan) (Unknown, Vis).fdi" size="1265664" crc="5dc8da4b" md5="f3d0481f13007891a12a20a77853fe09" sha1="c3d50ec26408017206aabc0e479d77e09e03a62d"/>
 	</game>
 </datafile>
