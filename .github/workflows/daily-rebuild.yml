@@ -142,6 +142,12 @@ jobs:
         continue-on-error: true
         run: pipenv run python3 pleasuredome-pinmame.py
 
+      - name: "Download AntoPISA mirrors (MAME_SupportFiles, MAME_Dats)"
+        id: antopisa
+        if: ${{ ! cancelled() }}
+        continue-on-error: true
+        run: pipenv run python3 antopisa.py
+
       - name: Build arcade subsets by board (FBNeo + MAME, from the dats above)
         # Apres fbneo.py et pleasuredome-mame.py (ses deux sources) et avant le
         # rafraichissement de retrobat-systems.json (qui doit voir les versions
@@ -270,6 +276,7 @@ jobs:
           if [ "${{ steps.libretro_dat.outcome }}" = "failure" ]; then failed="$failed|Libretro-database (dat)"; fi
           if [ "${{ steps.libretro_metadat.outcome }}" = "failure" ]; then failed="$failed|Libretro-database (metadat)"; fi
           if [ "${{ steps.pd_pinmame.outcome }}" = "failure" ]; then failed="$failed|Pleasuredome PinMAME"; fi
+          if [ "${{ steps.antopisa.outcome }}" = "failure" ]; then failed="$failed|AntoPISA (MAME_SupportFiles, MAME_Dats)"; fi
           if [ -z "$failed" ]; then
             echo "All sources refreshed." >> "$GITHUB_STEP_SUMMARY"
             exit 0
