@@ -5,9 +5,9 @@
 		<name>Non-Redump - IBM - PC Compatible (Discs) (Parent-Clone)</name>
 		<description>Non-Redump - IBM - PC Compatible (Discs) (Parent-Clone)</description>
 		<subset>Non-Redump</subset>
-		<version>20260611-054333</version>
-		<date>20260611-054333</date>
-		<author>1988reload, bikerspade, Hiccup, MeguCocoa, NovaAurora, rarenight, SonGoku, xuom2</author>
+		<version>20261217-211351</version>
+		<date>20261217-211351</date>
+		<author>1988reload, Arctic Circle System, bikerspade, Hiccup, MeguCocoa, NovaAurora, rarenight, SonGoku, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
 		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
@@ -262,7 +262,7 @@
 	</game>
 	<game name="De schippers van de Kameleon spel (Netherlands) [b]">
 		<description>De schippers van de Kameleon spel (Netherlands) [b]</description>
-		<release name="De schippers van de Kameleon spel (Netherlands) [b]" region="HOL"/>
+		<release name="De schippers van de Kameleon spel (Netherlands) [b]" region="NLD"/>
 		<rom name="De schippers van de Kameleon spel (Netherlands) [b].iso" size="124506112" crc="aabbca49" md5="6ba032c2ac619ae7905531cc5b5f8754" sha1="81ad788a93d8f4659762c8409c891673cc8bef96" status="baddump"/>
 	</game>
 	<game name="Dear My Sister (Japan)">
@@ -336,12 +336,12 @@
 	<game name="F1 Internacional (Argentina) (En) (Alt)">
 		<description>F1 Internacional (Argentina) (En) (Alt)</description>
 		<release name="F1 Internacional (Argentina) (En) (Alt)" region="ARG"/>
-		<rom name="GP98 (Track 1)" size="289462992" crc="d11e6949" md5="93d1002786bdadf8a1b5d807a28e7680" sha1="e85b47dae8dd64d6bb49af3e8774155c80b82228" status="verified"/>
-		<rom name="GP98 (Track 2)" size="70766976" crc="2cedb3ac" md5="9ea09fb0fb17623caee7b0ff9a6f88fe" sha1="331bcffd2cc3530102e71ad614e5847fa71b38f1" status="verified"/>
-		<rom name="GP98 (Track 3)" size="2377872" crc="520abf03" md5="669f80d8630a49309663358663b22cbe" sha1="cbeececf7f7a01c8ff0acd75ad8e5c7067bf4fc8" status="verified"/>
-		<rom name="GP98 (Track 4)" size="75703824" crc="ac792c68" md5="4edbaea03fef3217ffc10721a3801b26" sha1="369b5118b3c4e36a0653481c7b6afac46ed673f4" status="verified"/>
-		<rom name="GP98 (Track 5)" size="69301680" crc="e2733922" md5="2f5e7eacc20ad607d7d9c81b52d85cd6" sha1="9af002f2e26c939b4c9839d12613adf03f936f1d" status="verified"/>
-		<rom name="GP98 (Track 6)" size="2377872" crc="ee45036b" md5="9f5acda18646c6ba8fbcfaa5da85fe03" sha1="23b77a78a2d520f414a4b3314a09df7dff05fb73" status="verified"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 1).bin" size="289462992" crc="d11e6949" md5="93d1002786bdadf8a1b5d807a28e7680" sha1="e85b47dae8dd64d6bb49af3e8774155c80b82228"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 2).bin" size="70766976" crc="2cedb3ac" md5="9ea09fb0fb17623caee7b0ff9a6f88fe" sha1="331bcffd2cc3530102e71ad614e5847fa71b38f1"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 3).bin" size="2377872" crc="520abf03" md5="669f80d8630a49309663358663b22cbe" sha1="cbeececf7f7a01c8ff0acd75ad8e5c7067bf4fc8"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 4).bin" size="75703824" crc="ac792c68" md5="4edbaea03fef3217ffc10721a3801b26" sha1="369b5118b3c4e36a0653481c7b6afac46ed673f4"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 5).bin" size="69301680" crc="e2733922" md5="2f5e7eacc20ad607d7d9c81b52d85cd6" sha1="9af002f2e26c939b4c9839d12613adf03f936f1d"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 6).bin" size="2377872" crc="ee45036b" md5="9f5acda18646c6ba8fbcfaa5da85fe03" sha1="23b77a78a2d520f414a4b3314a09df7dff05fb73"/>
 	</game>
 	<game name="Feti - Omote no Kioku (Japan)">
 		<description>Feti - Omote no Kioku (Japan)</description>
@@ -1861,6 +1861,10 @@
 		<description>Wii Preview (Unknown) (Press Kit)</description>
 		<release name="Wii Preview (Unknown) (Press Kit)" region="USA"/>
 		<rom name="Wii Preview Disc.zip" size="146815159" crc="c28fec10" md5="59f2696604bab18f4d7d6bb9d0200ed0" sha1="e3466739a9fdff19f7772f06718ea9ce497a0b9f"/>
+	</game>
+	<game name="Winnie The Pooh - Disney's Print Studio (USA)">
+		<description>Winnie The Pooh - Disney's Print Studio (USA)</description>
+		<rom name="Winnie The Pooh - Disney's Print Studio (USA).bin" size="34492080" crc="b05bec62" md5="02401a563fde56a6870d50e964008c41" sha1="507016356afb08475542da9594e7c498dc299e00"/>
 	</game>
 	<game name="Yajuu Sentai Schwarkan (Japan) (Disc 1)">
 		<description>Yajuu Sentai Schwarkan (Japan) (Disc 1)</description>

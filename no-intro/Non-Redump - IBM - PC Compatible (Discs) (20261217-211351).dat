@@ -5,12 +5,12 @@
 		<name>Non-Redump - IBM - PC Compatible (Discs)</name>
 		<description>Non-Redump - IBM - PC Compatible (Discs)</description>
 		<subset>Non-Redump</subset>
-		<version>20260611-054333</version>
-		<author>1988reload, bikerspade, Hiccup, MeguCocoa, NovaAurora, rarenight, SonGoku, xuom2</author>
+		<version>20261217-211351</version>
+		<author>1988reload, Arctic Circle System, bikerspade, Hiccup, MeguCocoa, NovaAurora, rarenight, SonGoku, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
-		<trademarks>Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.</trademarks>
-		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.</piracy>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 		<clrmamepro forcenodump="required"/>
 	</header>
 	<game name="Ai-chan for Me Alpha - Ai to Reijuu no Maid (Japan)" id="0303">
@@ -337,12 +337,12 @@
 	</game>
 	<game name="F1 Internacional (Argentina) (En) (Alt)" id="0407">
 		<description>F1 Internacional (Argentina) (En) (Alt)</description>
-		<rom name="GP98 (Track 1)" size="289462992" crc="d11e6949" md5="93d1002786bdadf8a1b5d807a28e7680" sha1="e85b47dae8dd64d6bb49af3e8774155c80b82228" status="verified"/>
-		<rom name="GP98 (Track 2)" size="70766976" crc="2cedb3ac" md5="9ea09fb0fb17623caee7b0ff9a6f88fe" sha1="331bcffd2cc3530102e71ad614e5847fa71b38f1" status="verified"/>
-		<rom name="GP98 (Track 3)" size="2377872" crc="520abf03" md5="669f80d8630a49309663358663b22cbe" sha1="cbeececf7f7a01c8ff0acd75ad8e5c7067bf4fc8" status="verified"/>
-		<rom name="GP98 (Track 4)" size="75703824" crc="ac792c68" md5="4edbaea03fef3217ffc10721a3801b26" sha1="369b5118b3c4e36a0653481c7b6afac46ed673f4" status="verified"/>
-		<rom name="GP98 (Track 5)" size="69301680" crc="e2733922" md5="2f5e7eacc20ad607d7d9c81b52d85cd6" sha1="9af002f2e26c939b4c9839d12613adf03f936f1d" status="verified"/>
-		<rom name="GP98 (Track 6)" size="2377872" crc="ee45036b" md5="9f5acda18646c6ba8fbcfaa5da85fe03" sha1="23b77a78a2d520f414a4b3314a09df7dff05fb73" status="verified"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 1).bin" size="289462992" crc="d11e6949" md5="93d1002786bdadf8a1b5d807a28e7680" sha1="e85b47dae8dd64d6bb49af3e8774155c80b82228"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 2).bin" size="70766976" crc="2cedb3ac" md5="9ea09fb0fb17623caee7b0ff9a6f88fe" sha1="331bcffd2cc3530102e71ad614e5847fa71b38f1"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 3).bin" size="2377872" crc="520abf03" md5="669f80d8630a49309663358663b22cbe" sha1="cbeececf7f7a01c8ff0acd75ad8e5c7067bf4fc8"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 4).bin" size="75703824" crc="ac792c68" md5="4edbaea03fef3217ffc10721a3801b26" sha1="369b5118b3c4e36a0653481c7b6afac46ed673f4"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 5).bin" size="69301680" crc="e2733922" md5="2f5e7eacc20ad607d7d9c81b52d85cd6" sha1="9af002f2e26c939b4c9839d12613adf03f936f1d"/>
+		<rom name="F1 Internacional (Argentina) (En) (Alt) (Track 6).bin" size="2377872" crc="ee45036b" md5="9f5acda18646c6ba8fbcfaa5da85fe03" sha1="23b77a78a2d520f414a4b3314a09df7dff05fb73"/>
 	</game>
 	<game name="Feti - Omote no Kioku (Japan)" id="0306">
 		<description>Feti - Omote no Kioku (Japan)</description>
@@ -454,13 +454,13 @@
 		<rom name="五重奏.mdf" size="704059488" crc="18fdaae1" md5="951ad268429a043fe853338d2119f431" sha1="b344d30a1fff8871287e3967abc1b1bf73d7b208" sha256="5683b946521712f09dfc5d3776ead296d03b95f2f585a052c73b7e3a8f6136b0"/>
 		<rom name="五重奏.mds" size="662" crc="e4417c2b" md5="e829ad3b136df862aa52b763e1b6dc2f" sha1="9e921b989edb177713cabba5debf167a708ab39a" sha256="12d1fcc1d514bd052f91d8550e915a2ca19f4a51ae29afcbebe03a3208f0da6c"/>
 	</game>
-	<game name="Green - Akizora no Screen (Japan) (Disc 2)" id="0193">
-		<description>Green - Akizora no Screen (Japan) (Disc 2)</description>
-		<rom name="Green - Akizora no Screen (Japan) (Disc 2).cdi" size="441388379" crc="02b4fc7e" md5="300bcc21928035a81ee8c8dbaa5b26fd" sha1="93bb9573efadb75db4b444f0ae56f92dd7e4d6be" sha256="8fb1fc272aaed20c681248a5f43df98f287d658b8b79f16c636bcb6c355ac23f"/>
-	</game>
 	<game name="Green - Akizora no Screen (Japan) (Disc 1)" id="0192">
 		<description>Green - Akizora no Screen (Japan) (Disc 1)</description>
 		<rom name="Green - Akizora no Screen (Japan) (Disc 1).cdi" size="582343105" crc="8f27fab6" md5="761e1ada86b27992a1394e930fc82fb0" sha1="7d0645a9676cbd2baa72e88cd954e4d94cf31e6e" sha256="115a9f76d9bc1549804cd341c5b474f133cbebf27e46e26ac01359b633338723"/>
+	</game>
+	<game name="Green - Akizora no Screen (Japan) (Disc 2)" id="0193">
+		<description>Green - Akizora no Screen (Japan) (Disc 2)</description>
+		<rom name="Green - Akizora no Screen (Japan) (Disc 2).cdi" size="441388379" crc="02b4fc7e" md5="300bcc21928035a81ee8c8dbaa5b26fd" sha1="93bb9573efadb75db4b444f0ae56f92dd7e4d6be" sha256="8fb1fc272aaed20c681248a5f43df98f287d658b8b79f16c636bcb6c355ac23f"/>
 	</game>
 	<game name="Guren (Japan)" id="0210">
 		<description>Guren (Japan)</description>
@@ -1873,6 +1873,12 @@
 	<game name="Wii Preview (Unknown) (Press Kit)" id="0301">
 		<description>Wii Preview (Unknown) (Press Kit)</description>
 		<rom name="Wii Preview Disc.zip" size="146815159" crc="c28fec10" md5="59f2696604bab18f4d7d6bb9d0200ed0" sha1="e3466739a9fdff19f7772f06718ea9ce497a0b9f" sha256="64c123eee66cb3bf993eada828f93c633328056789688c0d48fd3ebe91ce35cb"/>
+	</game>
+	<game name="Winnie The Pooh - Disney's Print Studio (USA)" id="0417">
+		<category>Applications</category>
+		<category>Documents</category>
+		<description>Winnie The Pooh - Disney's Print Studio (USA)</description>
+		<rom name="Winnie The Pooh - Disney's Print Studio (USA).bin" size="34492080" crc="b05bec62" md5="02401a563fde56a6870d50e964008c41" sha1="507016356afb08475542da9594e7c498dc299e00" sha256="0a1da4d7142865c20b516fb3b0b9bc18cb579b086c312d935005b228f2cf68d4"/>
 	</game>
 	<game name="Yajuu Sentai Schwarkan (Japan) (Disc 1)" id="0322">
 		<description>Yajuu Sentai Schwarkan (Japan) (Disc 1)</description>

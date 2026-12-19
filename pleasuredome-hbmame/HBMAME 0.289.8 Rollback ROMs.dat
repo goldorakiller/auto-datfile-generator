@@ -4,7 +4,7 @@
 	<header>
 		<name>HBMAME Rollback ROMs</name>
 		<description>HBMAME Rollback ROMs</description>
-		<version>0.289.6</version>
+		<version>0.289.8</version>
 		<author>Pleasuredome</author>
 	</header>
 	<machine name="HBMAME (v0.148u1) - dinohc">
@@ -40815,6 +40815,450 @@
 		<rom name="211s06.v3" size="4194304" crc="4626b4ff" sha1="a3abe7a60e937a5df9cd24d418f9cfabcf9e7e48"/>
 		<rom name="211s06.v4" size="4194304" crc="48666336" sha1="391f6782b3e833e16667005161cb520562b3c5dc"/>
 	</machine>
+	<machine name="HBMAME (v0.289.6) - cosmogngn">
+		<description>HBMAME (v0.289.6) - cosmogngn</description>
+		<rom name="542.p1" size="1048576" crc="78adba0a" sha1="6220dd96fab1e6a3059a7d5b0acef051f410a80e"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - csw2s02">
+		<description>HBMAME (v0.289.6) - csw2s02</description>
+		<rom name="054s02.m1" size="131072" crc="67815eda" sha1="95732cff849659d10087972dd4bf568509bafb82"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - jetpac">
+		<description>HBMAME (v0.289.6) - jetpac</description>
+		<rom name="jetpac.ic10" size="61440" crc="f06281c4" sha1="6779514eee8e212c7bd46ff805784a3ae0beb4ac"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - knightsn">
+		<description>HBMAME (v0.289.6) - knightsn</description>
+		<rom name="543.p1" size="1048576" crc="399009aa" sha1="cb76d35e3c4ff0cd676ef50cc727fecb93c451a1"/>
+		<rom name="543.p2" size="1048576" crc="356027c5" sha1="a067563248df6b240c5a892f65f00bce0a4d51ae"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - kodn">
+		<description>HBMAME (v0.289.6) - kodn</description>
+		<rom name="544.c1" size="2097152" crc="ee6a06b9" sha1="f2981db9587b71a11a12741dab4a3c7173331e3c"/>
+		<rom name="544.c2" size="2097152" crc="ab59e980" sha1="8ce75259f12f12da5a32712db7f6e4bc7c00cacf"/>
+		<rom name="544.m1" size="131072" crc="ad0870b4" sha1="32779c5a3cc2e8a13509bfce855fb48ce77179b8"/>
+		<rom name="544.p1" size="2097152" crc="defe9d25" sha1="f82b5c7771031d75b5930191a560dac400b6a9c9"/>
+		<rom name="544.s1" size="131072" crc="c121499c" sha1="0d711fc6af155311f20cd161621c7cc2ef0db98b"/>
+		<rom name="544.v1" size="16777216" crc="767527ad" sha1="9b34fb6819098caddcc3959732034c1da58f437a"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - lhpb">
+		<description>HBMAME (v0.289.6) - lhpb</description>
+		<rom name="300pb.p1" size="1048576" crc="25c1867d" sha1="e061e84d4a90afc114ab43dc7ceda0f8e99ebf2b"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - mshvsfej">
+		<description>HBMAME (v0.289.6) - mshvsfej</description>
+		<rom name="mvs.05h" size="524288" crc="396204a6" sha1="5711412f86926a8c06a19fa2254c271566752dc4"/>
+		<rom name="mvs.10b" size="524288" crc="1b9b86fe" sha1="a176f13f16bd11c784907a7179497df3e79312e4"/>
+		<rom name="mvs.13m" size="4194304" crc="e8568cf0" sha1="de22f0bc1ed07a6e5e9df31a8d5a0c663ef7458f"/>
+		<rom name="mvs.15m" size="4194304" crc="dc4d9fba" sha1="74feb57676babf9df02cb8c1a0999817c3113cd9"/>
+		<rom name="mvs.17m" size="4194304" crc="9345ae44" sha1="c6c9a61bd540205277ad4598f7f0876d4c509f2f"/>
+		<rom name="mvs.19m" size="4194304" crc="72ab2cfc" sha1="171f0f6f44024d378edd4037bafcf2c66b334743"/>
+		<rom name="mvsj.03i" size="524288" crc="797b67a0" sha1="ef0499e29c8e4c899f05eee80dfc3164348c37ca"/>
+		<rom name="mvsj.04i" size="524288" crc="d04210e8" sha1="28355c232af413b44c72b6aef2a1396d906cc405"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - mshvsfex">
+		<description>HBMAME (v0.289.6) - mshvsfex</description>
+		<rom name="mvs.05h" size="524288" crc="85d44f70" sha1="e46a2b328ae37c394435111ab2b5fa7ef4ea3d85"/>
+		<rom name="mvs.13m" size="4194304" crc="9fcf617c" sha1="6bc93b0cf527332799085da13eebf240d034b933"/>
+		<rom name="mvs.15m" size="4194304" crc="c055f1b7" sha1="ff0b318147f7a7db182bbfb0fdf960949073fa33"/>
+		<rom name="mvs.17m" size="4194304" crc="0119e3d8" sha1="7373dd617368234426580f41c363662f2c845cd7"/>
+		<rom name="mvs.19m" size="4194304" crc="bf4bce8f" sha1="263a1170e4fc68d2d7d425cc3c864c27e1c0394b"/>
+		<rom name="mvsj.03i" size="524288" crc="631a8b65" sha1="acd6886083f9922a3a843ee46744bf116c22bf44"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - mysticrin">
+		<description>HBMAME (v0.289.6) - mysticrin</description>
+		<rom name="557.p1" size="4194304" crc="4c17cfc9" sha1="5c9e079639ccf604570c8126e62a8b98eb5281f9"/>
+		<rom name="557.s1" size="131072" crc="4a015a38" sha1="b3d53ba1e5e25e45d111dd4b063b2793b821f415"/>
+		<rom name="557.v1" size="16777216" crc="78495cab" sha1="044dca2cab89f61ed4b4f8216e1166f3e07b0c1a"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - nwarrru">
+		<description>HBMAME (v0.289.6) - nwarrru</description>
+		<rom name="vphj.03f" size="524288" crc="8bb491f7" sha1="3a0f226634bbad4c8da7214a017ec1ba22d756d2"/>
+		<rom name="vphj.04c" size="524288" crc="5a592e49" sha1="f9c239aaeaa39142f9476166f8ff7daec719d23c"/>
+		<rom name="vphj.05d" size="524288" crc="832ea9f4" sha1="50f45407e0d21932428a8d9dd14877c5a6da4f58"/>
+		<rom name="vphj.10b" size="524288" crc="daa98fe2" sha1="3cd5c82710407678cf881fa3660a8a18f5fd0d2c"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - outrunn">
+		<description>HBMAME (v0.289.6) - outrunn</description>
+		<rom name="541.m1" size="131072" crc="f4309dd8" sha1="06ec1fd208bdd701f6cdc03e791afd846885d9b1"/>
+		<rom name="541.p1" size="8388608" crc="60186e29" sha1="a9b479eb48aa499253174211298404679944ed1a"/>
+		<rom name="541.s1" size="131072" crc="1f21c37f" sha1="36bc8732f73fe93fd1b8655a57cdf078ce00b78d"/>
+		<rom name="541.v1" size="16777216" crc="c7f9348d" sha1="11c5a404886ecbc645d6186bc8fd2214f1545f6f"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - perfectf">
+		<description>HBMAME (v0.289.6) - perfectf</description>
+		<rom name="527.c1" size="16777216" crc="0f9f7188" sha1="699194d1eaca08f423eb24cefc3bbb7701d9c1e2"/>
+		<rom name="527.c2" size="16777216" crc="c62eef02" sha1="6f109699b0835e9ba0aa3fb8247adacb40fd6eba"/>
+		<rom name="527.m1" size="131072" crc="5fbc49a7" sha1="321d815a71354841f1235220f517fa9f016f13b0"/>
+		<rom name="527.p1" size="2097152" crc="5578a712" sha1="f391d5993118377f1894a25c2fa8c2ac1d7cecee"/>
+		<rom name="527.s1" size="131072" crc="b0b1e3c3" sha1="471c97f930606898b463cfc9854e47853fc53387"/>
+		<rom name="527.v1" size="1048576" crc="c1cf0e48" sha1="a50afa4b49d528916f26451fbd93f19c29f523ee"/>
+		<rom name="527.v21" size="16777216" crc="a16dfc27" sha1="54fb5bff6c780c22f123631ba63b4ddfaffb674e"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - polepos2n">
+		<description>HBMAME (v0.289.6) - polepos2n</description>
+		<rom name="548.p1" size="1048576" crc="aa71bcdc" sha1="725202a9cf11a2af63cc92c7ef3711390e646843"/>
+		<rom name="548.s1" size="131072" crc="7436043e" sha1="a5721298471a5f2dd687f150af142e65cdc959e7"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - rtypen">
+		<description>HBMAME (v0.289.6) - rtypen</description>
+		<rom name="547.c1" size="4194304" crc="204b348c" sha1="41b16560f153ece9839c1f61fed6caf5b8769987"/>
+		<rom name="547.c2" size="4194304" crc="ee2e7cf4" sha1="d4e5e4f73cd214dbf8e834138dd2a63e725742e0"/>
+		<rom name="547.m1" size="131072" crc="4db45ee4" sha1="ecfb4b1061195b1cef5086c76412f21686039e9c"/>
+		<rom name="547.p1" size="1048576" crc="cd016cdb" sha1="eef6d8b2cb92b635b1e9f6aa36ef753c7bb3f0e5"/>
+		<rom name="547.p2" size="1048576" crc="eb53d24e" sha1="7453ac1ba9afc7437cc1f06c8d8c704db2b06b21"/>
+		<rom name="547.s1" size="131072" crc="19a9ce65" sha1="4ca71ce32aca093420d786fc267dbed0c2b238fe"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfa2d">
+		<description>HBMAME (v0.289.6) - sfa2d</description>
+		<rom name="szaa.03" size="524288" crc="a6f359df" sha1="b0a0454285477a802119937b91331f0993634576"/>
+		<rom name="szaa.04" size="524288" crc="92835284" sha1="a861a2e67f9fcfbc36dc027bec6e9d256d471377"/>
+		<rom name="szaa.08" size="524288" crc="562cee20" sha1="1a83a22ff58da531f99c3ac32b534fd26ddd4adf"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfa2ex">
+		<description>HBMAME (v0.289.6) - sfa2ex</description>
+		<rom name="sza.01" size="131072" crc="4e851238" sha1="99ef14643d04ac216058b4a9ea7175f5f591ff6d"/>
+		<rom name="sza.13m" size="4194304" crc="de625384" sha1="a6c5b005a489529ba7e8abc8d140efeb96715dda"/>
+		<rom name="sza.15m" size="4194304" crc="81afcd2f" sha1="fe02bdf4866e49bc88b46000873141aad8ee579d"/>
+		<rom name="sza.17m" size="4194304" crc="c126e330" sha1="6ea14fc691eeb9425a15484bd5868881e0042a45"/>
+		<rom name="sza.19m" size="4194304" crc="4c5e071f" sha1="cbb1cd678f269ca221ef31ca09e75d9a66b4f9b7"/>
+		<rom name="szaa.03" size="524288" crc="cab02ec5" sha1="bf55b877f07dfa48b439ac4a597fb06b94f10657"/>
+		<rom name="szaa.04" size="524288" crc="ac70fe47" sha1="fa30774287db5731a5705b9251420322c83c7343"/>
+		<rom name="szaa.07" size="524288" crc="c9e88963" sha1="8f30487f1a54e81c97eba0c597598ff59b152cab"/>
+		<rom name="szaa.08" size="524288" crc="f4f009ef" sha1="4b907eee0340bc2fd76219d7cba549d6cf47e7e1"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfa2g">
+		<description>HBMAME (v0.289.6) - sfa2g</description>
+		<rom name="szaa.03" size="524288" crc="7d3538de" sha1="654e298d9a65b0995b8e278de63c1fb33a162e30"/>
+		<rom name="szaa.04" size="524288" crc="c93524dc" sha1="11088cb6f6859a5ef1537b985bd1a8c5340d8d7f"/>
+		<rom name="szaa.08" size="524288" crc="634c4e4f" sha1="6139dfa732227858528c6249cf4cd14b718df46e"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfa3ru">
+		<description>HBMAME (v0.289.6) - sfa3ru</description>
+		<rom name="sz3.08c" size="524288" crc="743184e5" sha1="fd8035d5b553f6a4a8e9be6773a54b7f1a15f09d"/>
+		<rom name="sz3j.03c" size="524288" crc="67ffd763" sha1="339f6f3142ce56c9d3f4a2d853ca0148e30c9d12"/>
+		<rom name="sz3j.04c" size="524288" crc="400cc57a" sha1="435356e51d587bf2b1192b9be7ed34a5b426982e"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfa3up">
+		<description>HBMAME (v0.289.6) - sfa3up</description>
+		<rom name="sz3up.01" size="131072" crc="0fa3c428" sha1="b5caaef2b2f699a17442e2c9409335b99cb2ff46"/>
+		<rom name="sz3up.02" size="131072" crc="92270c80" sha1="68c32a205d6bcedb266d834cb65286bec3633f96"/>
+		<rom name="sz3up.snd" size="25165824" crc="d5181cc2" sha1="001c8e4be8972c8c30ac17cb47bfbb010e05ed2c"/>
+		<rom name="sz3up.z80" size="262144" crc="56e83605" sha1="9d31ffe035ad86b7bdea90529162cf88b0402fe1"/>
+		<rom name="sz3upu.03c" size="524288" crc="89c29894" sha1="082e1bbb68c54770d9b1ff3c09c439ca53eb05d7"/>
+		<rom name="sz3upu.04c" size="524288" crc="ed71f59c" sha1="c0200e44ec14cfb8d4bf645a49f882a1d8597f3e"/>
+		<rom name="sz3upu.08c" size="524288" crc="fcdd63d4" sha1="4696a2c5bf848319d24234899cdbfb532dff1645"/>
+		<rom name="sz3upu.09c" size="524288" crc="a24a635c" sha1="5618f048c6eb29d5edff36ccb06ab42a8ae90abb"/>
+		<rom name="sz3upu.10b" size="524288" crc="d84061aa" sha1="19f8fb4706e683fbc163622c945a77ca49cd9106"/>
+		<rom name="sz3upu.13m" size="4194304" crc="f29eeda5" sha1="0f2cb8a73053f76fca0965b58b7e752c3c01dc5b"/>
+		<rom name="sz3upu.14m" size="4194304" crc="8598055a" sha1="46c739aa5c4964328e167ea5403f1c5d91550f1c"/>
+		<rom name="sz3upu.15m" size="4194304" crc="b76718e3" sha1="78d6e19cb7a24c1bb8bec8df0268ec5eb9d60f61"/>
+		<rom name="sz3upu.16m" size="4194304" crc="579b0116" sha1="dc99bc2a69b22126cca4a927fa0be603689e6fa1"/>
+		<rom name="sz3upu.18m" size="4194304" crc="688028bc" sha1="ef423f7508e144465a48b5aca8af133cddc5f35a"/>
+		<rom name="sz3upu.20m" size="4194304" crc="e56e5e97" sha1="71b6f30cff99f18b5b5cf8fc5e0ab5cbc08ed733"/>
+		<rom name="sz3upu.gfx" size="33554432" crc="043efdec" sha1="423af79ddba000e54898d4aaa53dac91111d9969"/>
+		<rom name="sz3upu.prg" size="4194304" crc="4d8a117d" sha1="12180332ac7530193b894c55429bf000b8d89cd0"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfaexu">
+		<description>HBMAME (v0.289.6) - sfaexu</description>
+		<rom name="sfz.01" size="131072" crc="4d1ae4aa" sha1="a67e7e4b44dc895eede68580ed4947e679f4c01e"/>
+		<rom name="sfz.05a" size="524288" crc="8cf0a98f" sha1="285f6a2aa5efc6d2c6e659dac119b444a9750d45"/>
+		<rom name="sfz.06" size="524288" crc="abb7c1e4" sha1="a43725617be4bdc20a0ccc0b1a08b04bf019104f"/>
+		<rom name="sfz.14m" size="2097152" crc="3bde48c1" sha1="c894948622568c7b060c5f707cd3146482c725c1"/>
+		<rom name="sfz.16m" size="2097152" crc="fc141c24" sha1="e1ac9120ab47a603f09fdc72c6bf774c6f71edd6"/>
+		<rom name="sfz.18m" size="2097152" crc="3f4bd971" sha1="c0babb5ae20314e3beb8d87a372870170732081c"/>
+		<rom name="sfz.20m" size="2097152" crc="28e80350" sha1="a8d467f1542583e5e13f49c40a7ba3073f500c94"/>
+		<rom name="sfzj.03c" size="524288" crc="4a41cb2b" sha1="f503a7683be9c80c44a96f60a254193737f9cf08"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfaru">
+		<description>HBMAME (v0.289.6) - sfaru</description>
+		<rom name="sfz.06" size="524288" crc="63b58796" sha1="c7868fb0b42ccd9a4c0981dd36ed7ef7d28a4f5e"/>
+		<rom name="sfzj.03c" size="524288" crc="1cc762a9" sha1="35339d47305f20c29e6cba3a7e9ba077f2ba022a"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfz2d">
+		<description>HBMAME (v0.289.6) - sfz2d</description>
+		<rom name="szaj.03a" size="524288" crc="02e7d3e4" sha1="9d56e0c277e18feebb06298a5ead15c958ad1e4c"/>
+		<rom name="szaj.04a" size="524288" crc="4c44fb7b" sha1="55dccc30096f74595ebabb5273d12f7553081316"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfz2da">
+		<description>HBMAME (v0.289.6) - sfz2da</description>
+		<rom name="szaa.03" size="524288" crc="fb6d1338" sha1="c46a148c655b27517e3c89558f73f3050ff0e44e"/>
+		<rom name="szaa.04" size="524288" crc="2d077581" sha1="ad162c75defcb9cba0235e6acf9d8bbc6c3387a7"/>
+		<rom name="szaa.08" size="524288" crc="531ceaf5" sha1="398938511007dc5f05982816f0baa2eefa65841d"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfz2ex">
+		<description>HBMAME (v0.289.6) - sfz2ex</description>
+		<rom name="sza.13m" size="4194304" crc="284ec827" sha1="d91e1335f85d84342202d3c472cf5c9f35a19396"/>
+		<rom name="sza.15m" size="4194304" crc="4c67f78b" sha1="510b095e3cb8456ea2a979bc332bc8024b8be15a"/>
+		<rom name="sza.17m" size="4194304" crc="26f22f13" sha1="f542d59e10a92fb6eed34f8ba814894376003456"/>
+		<rom name="sza.19m" size="4194304" crc="fa03a330" sha1="d70d6bdaf83149804d1aed5c509c44b47aa6fa0f"/>
+		<rom name="szaj.03a" size="524288" crc="23f7323a" sha1="015081c91d3bed59623fe72ec0fd4b6ca9738014"/>
+		<rom name="szaj.04a" size="524288" crc="f7f1b100" sha1="2bc2ed0d63712a9d6fe67eeaf51f2c8dea7b4e5a"/>
+		<rom name="szaj.07a" size="524288" crc="2f2a53da" sha1="b9c291f8bd5dc23f5993a924eb829abd7378a42d"/>
+		<rom name="szaj.08a" size="524288" crc="337428b3" sha1="f4aca1556f379dfd88f03f49dc215277fc27dbb1"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfz3rj">
+		<description>HBMAME (v0.289.6) - sfz3rj</description>
+		<rom name="sz3j.03c" size="524288" crc="afc5b63b" sha1="895a181354dc8cdb3ce4a1483c38de8d24ec3684"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfz3up">
+		<description>HBMAME (v0.289.6) - sfz3up</description>
+		<rom name="sz3upj.03c" size="524288" crc="4c118703" sha1="f9e0cdc8cc8bb7e8b533c466c5dd9aa2628de774"/>
+		<rom name="sz3upj.04c" size="524288" crc="9dc27607" sha1="ed5f62bf0f05e9286f28ffc90110f27b354f8154"/>
+		<rom name="sz3upj.08c" size="524288" crc="afac9595" sha1="7b816b949f68befd5ca25f24fa3aca869367a107"/>
+		<rom name="sz3upj.09c" size="524288" crc="087e31c9" sha1="761f4dc25dc5b73f86bd295b120f881e35b65030"/>
+		<rom name="sz3upj.10b" size="524288" crc="e31a9996" sha1="a6fada9be1d26fb46f145d7df4fc6b0b86ec8822"/>
+		<rom name="sz3upj.13m" size="4194304" crc="cc0b69c2" sha1="69f4461d4f05376cf857a8df98feae59d2e077e1"/>
+		<rom name="sz3upj.14m" size="4194304" crc="49bb1d15" sha1="90c46dc595c715684658e88c56dfb8a69306e4f5"/>
+		<rom name="sz3upj.15m" size="4194304" crc="49ce546c" sha1="0899bf9fc20b9b1e8bfbe59c084450db2806c9fe"/>
+		<rom name="sz3upj.16m" size="4194304" crc="fb120e2d" sha1="77d0993c2a50c64decfcb77f4fa2b16994a678e8"/>
+		<rom name="sz3upj.18m" size="4194304" crc="8a98076a" sha1="f2511378f4d2d6b707a4e8fc4aedfe164a7b3158"/>
+		<rom name="sz3upj.20m" size="4194304" crc="c0522ff7" sha1="74bbb215144a91af0b7e4e57d0c7c831d601ca68"/>
+		<rom name="sz3upj.gfx" size="33554432" crc="a9f62ece" sha1="35feabed953d43f332c62ee0223317efff1f6f23"/>
+		<rom name="sz3upj.prg" size="4194304" crc="799d0d12" sha1="0672a0dfdd9b76b63c9c6e2c1595d3efda20bf20"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfzexa">
+		<description>HBMAME (v0.289.6) - sfzexa</description>
+		<rom name="sfz.06" size="524288" crc="716ddbe6" sha1="1a2df8aa0160f75580b28220a6811c2f6b807b99"/>
+		<rom name="sfz.14m" size="2097152" crc="8dfe3a8d" sha1="a1bb9a5881be74beb82e4927f112731765b36da5"/>
+		<rom name="sfz.16m" size="2097152" crc="68633ef7" sha1="6e89ffe12e729b2b0988cdd9f119039e00ff0687"/>
+		<rom name="sfz.18m" size="2097152" crc="b65f9daf" sha1="f7cef0167dccd0eaade02ccb6375b62568ce0422"/>
+		<rom name="sfz.20m" size="2097152" crc="082e0602" sha1="97ec79a9c4ff2c055d44b838ec5b7f439c25d1d2"/>
+		<rom name="sfzj.03c" size="524288" crc="6ddb3415" sha1="8ab148a6a566bf112d44dfbf321ea06739d90b61"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfzexj">
+		<description>HBMAME (v0.289.6) - sfzexj</description>
+		<rom name="sfz.06" size="524288" crc="26dec358" sha1="66e59ebb2c94c9cc4c3c9039ad428a750de0a2d6"/>
+		<rom name="sfz.14m" size="2097152" crc="fa3d104f" sha1="751a78a82eb02b305623a16c71b02ddb1e87f2f9"/>
+		<rom name="sfz.16m" size="2097152" crc="ab6dad9c" sha1="ad7f2a58fa836dcf5536e750f0b81f0bb250ded1"/>
+		<rom name="sfz.18m" size="2097152" crc="1fe09b6d" sha1="04ed7f6ac3ed1fce5f08c4c1ccad463f8170f79e"/>
+		<rom name="sfz.20m" size="2097152" crc="567d7ba4" sha1="78c681a51f8517397ba13593a70debc20ce98b79"/>
+		<rom name="sfzj.03c" size="524288" crc="4b95bf4e" sha1="89872a6f670a2388ed56250ac6c2b79308d3d07f"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfzra">
+		<description>HBMAME (v0.289.6) - sfzra</description>
+		<rom name="sfzj.03c" size="524288" crc="c4e79fb7" sha1="fd809ff40a5fd0fe8759d218505eb58d109ad258"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sfzrj">
+		<description>HBMAME (v0.289.6) - sfzrj</description>
+		<rom name="sfzj.03c" size="524288" crc="2c69cf4c" sha1="d4043b57171ae288b194290c55e0ca04127f95f7"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - skimaxx">
+		<description>HBMAME (v0.289.6) - skimaxx</description>
+		<rom name="main2_0.u2" size="524288" crc="c84b3c46" sha1="b956358518495aa822a5b699cbad1abac212dd09"/>
+		<rom name="main2_0.u3" size="524288" crc="24d8c6ad" sha1="06f51a4c380c91c930d646826246f62c4e1f9cda"/>
+		<rom name="main2_0.u5" size="524288" crc="e2ba07ad" sha1="cf82753975f7b6756cca4e10b5372e00135440bf"/>
+		<rom name="main2_0.ve2" size="524288" crc="0e139138" sha1="b28b0f5dba7810712cee99a9a9748ca2dabddf15"/>
+		<rom name="main2_0.ve3" size="524288" crc="53887cfd" sha1="79d9547e0e9c4c41913279f977bf25cdbe800356"/>
+		<rom name="main2_0.ve4" size="524288" crc="4e0502cf" sha1="451efd82656dd32e696f572d848b2717453f05c8"/>
+		<rom name="main2_0.ve5" size="524288" crc="6317f54d" sha1="057141acd2a8a804d8cc0487d5cacc286c344866"/>
+		<rom name="vc10v2_0" size="524288" crc="433651cd" sha1="9b9801703d16adbbca2b03e1714490fb166d48a0"/>
+		<rom name="vc11v2_0" size="524288" crc="a906fc72" sha1="c61ad560f203c7f507cc7b7dc8834f529a6501a7"/>
+		<rom name="vc8v-2_0" size="524288" crc="a6e9ef81" sha1="59a0fb149e17d3773adb980428a0b107647bd4fa"/>
+		<rom name="vc9v-2_0" size="524288" crc="b1e8ba65" sha1="b91cf93ecd9b6067664780ab2c1b69f632c7ae05"/>
+		<rom name="ve10v2_0" size="1048576" crc="c2a16a62" sha1="3663c19a6517b0a01fb454523b995be3cdf2e4b3"/>
+		<rom name="ve1v-2_0" size="1048576" crc="871e16d2" sha1="9318ebcff4032fffcbe53c8fb805b14578eaebac"/>
+		<rom name="ve2v-2_0" size="1048576" crc="17b01a96" sha1="79ef3bd6a22abf774095741c29deeb6af53d1585"/>
+		<rom name="ve3v-2_0" size="1048576" crc="c1491795" sha1="3a527ea4bf8cfdab072153b1cd66b0d090ef4d31"/>
+		<rom name="ve4v-2_0" size="1048576" crc="950773bb" sha1="68e4a5780701488a934104eb87d10c36d736f049"/>
+		<rom name="ve5v-2_0" size="1048576" crc="b95544a3" sha1="1ad49da54d36543229e241887c3dd8411ef5c89a"/>
+		<rom name="ve6v-2_0" size="1048576" crc="d98bf89a" sha1="f7fd66487f7696b53ee90a4cf45a810ec791df59"/>
+		<rom name="ve7v-2_0" size="1048576" crc="a927716b" sha1="0189d7b08b65b6a8a8d4c3e2affe93612db38155"/>
+		<rom name="ve8v-2_0" size="1048576" crc="ad8ed4a4" sha1="5d1339b3d6ce59fea062273fa2da35988ba94a80"/>
+		<rom name="ve9v-2_0" size="1048576" crc="587b364d" sha1="b53412bdcc804727990d959e5b2399a7e5e7fbf3"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - snowbrosn">
+		<description>HBMAME (v0.289.6) - snowbrosn</description>
+		<rom name="528.p1" size="1048576" crc="d906e59b" sha1="6715a2c02f389a605bacc0113568ba2dbac53f44"/>
+		<rom name="528.p2" size="1048576" crc="a5738f53" sha1="330c5c840b3973d1d690188acfbd9f72e2ed7b13"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - sotbn">
+		<description>HBMAME (v0.289.6) - sotbn</description>
+		<rom name="540.c1" size="2097152" crc="fc5116a4" sha1="b557cbcc257768cb9879932a8c3786e4b8dae1a3"/>
+		<rom name="540.c2" size="2097152" crc="b976ca99" sha1="de9791fe6a08c7670a03ca31942ec2f3e97fc173"/>
+		<rom name="540.p1" size="1048576" crc="747a756b" sha1="13bd74addd3b4f1472b32b96dfb41116fca7344f"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - ssf2tuc">
+		<description>HBMAME (v0.289.6) - ssf2tuc</description>
+		<rom name="sfx.01" size="131072" crc="567b38e8" sha1="d5790d59e410baab336a215a29877eec5e4b9b38"/>
+		<rom name="sfx.21m" size="1048576" crc="607d1bfd" sha1="b82c5eae14b592045573f01a9803ce24363aad14"/>
+		<rom name="sfx.23m" size="1048576" crc="84905f31" sha1="daa8e507363bb50f4cf292270665a42a55dea6ff"/>
+		<rom name="sfx.25m" size="1048576" crc="e88e200d" sha1="f22bd78ecc64c8aa9bc97aa705bde36e8a29a4f4"/>
+		<rom name="sfx.27m" size="1048576" crc="a2807877" sha1="cf8f5537672bb460e78e2d59fc6fef8bd0118b36"/>
+		<rom name="sfxj.03d" size="524288" crc="d54cc193" sha1="3602a993dc5cd3356ff4491575d0f70f4e7f75da"/>
+		<rom name="sfxj.04a" size="524288" crc="559132c5" sha1="a603090ce1a5d643e2b79dda188097cb4e740429"/>
+		<rom name="sfxj.06b" size="524288" crc="f483b814" sha1="b2cac16400c1b7968b070efcdd9d9c208398b905"/>
+		<rom name="sfxj.07a" size="524288" crc="c29228d0" sha1="e98800fc8122d0a06bdac87cf67f78b50fcb3132"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - ssf2xuc">
+		<description>HBMAME (v0.289.6) - ssf2xuc</description>
+		<rom name="sfx.01" size="131072" crc="2e6944e0" sha1="9aa1068829ad1c2a372cb4dc5418b4f579cec96f"/>
+		<rom name="sfxj.03d" size="524288" crc="a2797f83" sha1="3e584a7accb85aad23f3df6e19004fc6894d666e"/>
+		<rom name="sfxj.04a" size="524288" crc="7cf6194b" sha1="b08ab13df000c1006f239e312fa46de20fedc1d6"/>
+		<rom name="sfxj.06b" size="524288" crc="eb206bc6" sha1="6a05a6b6b856d4632e5285247723ebd8e01ea25d"/>
+		<rom name="sfxj.07a" size="524288" crc="a9301465" sha1="276ce2107e988b89eb66efd6f42b7d92e940cede"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - ssridersn">
+		<description>HBMAME (v0.289.6) - ssridersn</description>
+		<rom name="550.c1" size="16777216" crc="d18f70d0" sha1="b704e90bebde0a857c5d9d33d1481302111a45df"/>
+		<rom name="550.c2" size="16777216" crc="b05bceec" sha1="9e74c16a24e0e7d491381dd3210eceabc4132799"/>
+		<rom name="550.m1" size="131072" crc="40b8da88" sha1="3f2d598899795d4af569423493dd8674b0a95860"/>
+		<rom name="550.p1" size="1048576" crc="f42a315f" sha1="c5d25defc8a2acbf51286f49f51b5df26df1c870"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - tmntn">
+		<description>HBMAME (v0.289.6) - tmntn</description>
+		<rom name="561.c1" size="2097152" crc="d01b9ea4" sha1="8354906620d384f218edffbe2b48e18e8157eaf4"/>
+		<rom name="561.c2" size="2097152" crc="e9871d67" sha1="e55b9839f9ece0e6070b0c576e3ea7d76ed86fc7"/>
+		<rom name="561.m1" size="131072" crc="a3e3b973" sha1="ede09bda81fb6760104f0dca122a2d04a22f08a0"/>
+		<rom name="561.p1" size="1048576" crc="98619c13" sha1="034aeebdef1e30c5feccbebb3bed5adf420cde99"/>
+		<rom name="561.p2" size="1048576" crc="0d19adcf" sha1="01d39d583a14fd20227d131c5ae4f67c105f1ded"/>
+		<rom name="561.s1" size="131072" crc="9184cfdd" sha1="97d0c5ac7f1df94d08a8ae06f81329609a36573e"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - usf2j">
+		<description>HBMAME (v0.289.6) - usf2j</description>
+		<rom name="sfx.01" size="131072" crc="52786071" sha1="1ed6cb3838f519040bac66e1429134265a61ff80"/>
+		<rom name="sfx.02" size="131072" crc="cee8762f" sha1="ff36535584e366b9efdc7b95a17994b42f4adb5a"/>
+		<rom name="sfx.09" size="524288" crc="e218c32a" sha1="81cdcce8fdf62e4868dbec017b33cbe3c9a32b66"/>
+		<rom name="sfx.11m" size="2097152" crc="61c13a0b" sha1="34e2f306b23247597b783e33bbd76004ab9af1b5"/>
+		<rom name="sfx.12m" size="2097152" crc="8c1b4475" sha1="4063704ec9b38f0d028700b1bdb3062e6a27b30a"/>
+		<rom name="sfx.14m" size="1048576" crc="778ea0b2" sha1="b86b0be9c6b236fe6a477fbfb52648693fb67fc4"/>
+		<rom name="sfx.16m" size="1048576" crc="564337e3" sha1="5f99d8b190f4aa5256a6bfa937f91fd8ddd4f01c"/>
+		<rom name="sfx.18m" size="1048576" crc="92fefae6" sha1="d7984eb131ea0ca14ca4820a21a46321068ce924"/>
+		<rom name="sfx.20m" size="1048576" crc="bede6d71" sha1="a0df71eebe806ad62c2c2f2d4d68ab53bebca21b"/>
+		<rom name="sfx.21m" size="1048576" crc="8de97b2d" sha1="63175aa189827c8989cf21319346c41b15728e48"/>
+		<rom name="sfx.23m" size="1048576" crc="a2362ec2" sha1="e0e954afe7d415105087b500cd895e677cc3f9a2"/>
+		<rom name="sfx.25m" size="1048576" crc="2915872f" sha1="b8cd83d93baf6568dd35054e21a6eb7dfdba26fc"/>
+		<rom name="sfx.27m" size="1048576" crc="c0a8072b" sha1="38dbc452ab16c06373d127f7e01a3d98295d767c"/>
+		<rom name="sfxj.03d" size="524288" crc="fb6d9378" sha1="8967086b35d221f0ff631d6ee36553c7899c87fe"/>
+		<rom name="sfxj.04a" size="524288" crc="f2e86661" sha1="173f6e59896964b92816d4f1457d19d94eaebb57"/>
+		<rom name="sfxj.07a" size="524288" crc="32c849b4" sha1="b475da0d81447948d4957eb41cc7b217c0e6fc30"/>
+		<rom name="usf2.10" size="524288" crc="c200cd1d" sha1="05f5c41f2048b64a7df346e8e435e758f4e710ce"/>
+		<rom name="usf2.13m" size="2097152" crc="51e4ab24" sha1="c9e74ffa9db69593c0b6f7f957fa63fef9386fa9"/>
+		<rom name="usf2.14m" size="2097152" crc="28bd8ba5" sha1="8579ba3466be67903510af9bff2263a2c87e6df4"/>
+		<rom name="usf2.29m" size="4194304" crc="efb2b592" sha1="8417f5114843b48831f84a99c7224032b59a73ab"/>
+		<rom name="usf2.31m" size="4194304" crc="93d6b145" sha1="66ae78dd88974d2854ae64fbc49c74283e369ea4"/>
+		<rom name="usf2.33m" size="4194304" crc="eb984064" sha1="9718b0de1a452641fba516a0c1026be9a1e39a46"/>
+		<rom name="usf2.35m" size="4194304" crc="439cf35d" sha1="fab62e959d7579b13aed88ad6d4b9b0a9ac04792"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - usf2u">
+		<description>HBMAME (v0.289.6) - usf2u</description>
+		<rom name="sfx.01" size="131072" crc="01a00f5c" sha1="e78d3f52cea742e1b83e4cbb48f0dd5abd7451b3"/>
+		<rom name="sfx.02" size="131072" crc="5a093b64" sha1="abdc4ed64911bb0d034f28007106d859da2e208d"/>
+		<rom name="sfx.11m" size="2097152" crc="b8f86e23" sha1="61195920a17cff2843169d712adc9b229b2b29dc"/>
+		<rom name="sfx.12m" size="2097152" crc="e31f7fe5" sha1="85eccce249cebd644cb91afb6f9e06f9317cc00b"/>
+		<rom name="sfx.21m" size="1048576" crc="fcb707d2" sha1="bea1b62d90f7c17b53f76fab9b6aa199507ee5f4"/>
+		<rom name="sfx.23m" size="1048576" crc="aed5bc4c" sha1="9b2649b39850a0d268330ea7e85d415932677ac8"/>
+		<rom name="sfx.25m" size="1048576" crc="a1e1529a" sha1="136594722868a92f3169994f8859af8ba2e99b9c"/>
+		<rom name="sfx.27m" size="1048576" crc="fd861a9a" sha1="7f984f8841ff31909f66e6d6084d5512fe44273b"/>
+		<rom name="sfxj.03d" size="524288" crc="2ca9acaf" sha1="931d38a0a4e8bb73941ea963bc9f94caeff72e4f"/>
+		<rom name="sfxj.04a" size="524288" crc="8d459084" sha1="27bee5631ff6cecf9ed2274aa319816556e030d0"/>
+		<rom name="sfxj.07a" size="524288" crc="a2d9c979" sha1="6e71be436738f48dbeceddc3c9fd783b28d508e8"/>
+		<rom name="usf2.10" size="524288" crc="aebbc847" sha1="10481477f38ab14b1b438ed02dd572dd46bf88e5"/>
+		<rom name="usf2.13m" size="2097152" crc="57d70c16" sha1="4a39772aa7d426448d7dcead0b21296562a6dded"/>
+		<rom name="usf2.14m" size="2097152" crc="f9804a9d" sha1="576f3fa2dcec78924625cb90f963da82df6b6496"/>
+		<rom name="usf2.29m" size="4194304" crc="a2d56d09" sha1="4a62cbd75f26e6b5c9ffbe42521d405d84a9acfa"/>
+		<rom name="usf2.31m" size="4194304" crc="8a284e49" sha1="e1f4d0268fac3252d6f77620df6170a1ddfcb723"/>
+		<rom name="usf2.33m" size="4194304" crc="f838f250" sha1="eb79b79647f66c206c889cc373af6449aca4fee0"/>
+		<rom name="usf2.35m" size="4194304" crc="64e3f674" sha1="f4d34b5c418fafe0008b971cda67a1bc669ec330"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vamprest">
+		<description>HBMAME (v0.289.6) - vamprest</description>
+		<rom name="vamj.03a" size="524288" crc="f36d0886" sha1="8ee2c79a657c539b376f2ca37f9541fc0d53c4a0"/>
+		<rom name="vamj.04b" size="524288" crc="48f49597" sha1="5e87069d2bfe288cef41e6d2edfd4292442f40a5"/>
+		<rom name="vamj.09a" size="524288" crc="744507a9" sha1="590f4a6b9160aac42fa0f585d21ac765f2fd28be"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vhunt2s01">
+		<description>HBMAME (v0.289.6) - vhunt2s01</description>
+		<rom name="c75s01.p1" size="524288" crc="1d20cdec" sha1="34199a1a9b6ae759c2d8f06886c76ad05e6a389a"/>
+		<rom name="c75s01.p2" size="524288" crc="15206969" sha1="94368127ea33bb3c3db4983713df8ab747c8ab92"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vhunt2s02">
+		<description>HBMAME (v0.289.6) - vhunt2s02</description>
+		<rom name="c75s02.p1" size="524288" crc="9d74a0fa" sha1="5433405f27172c85477f5ac0daa7869c08fdb9a7"/>
+		<rom name="c75s02.p2" size="524288" crc="cf3d720e" sha1="271ca59a03f1430f2e415e9679282ab94021c8ad"/>
+		<rom name="c75s02.p9" size="4194304" crc="f8185048" sha1="6f64c64af49d0067ee98159160292430f0a05070"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vhunt2s03">
+		<description>HBMAME (v0.289.6) - vhunt2s03</description>
+		<rom name="c75s03.p1" size="524288" crc="91821bf8" sha1="2fd19c8137712c3748005e5763b43398d7ac71d3"/>
+		<rom name="c75s03.p2" size="524288" crc="dfedfa26" sha1="9b09f31860a43fda2ce30e103dcc677974552a77"/>
+		<rom name="c75s03.p9" size="4194304" crc="a79aede9" sha1="f6cf74d24ba30ea2a00958022c16fe34b29554a9"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vsav2s04">
+		<description>HBMAME (v0.289.6) - vsav2s04</description>
+		<rom name="c76s04.p1" size="524288" crc="5181d5a3" sha1="257d909eadfb3b108f02f18d8d6fd766b2605f56"/>
+		<rom name="c76s04.p2" size="524288" crc="5ef14412" sha1="9d3f31bcd5ca09f7b80a5fee2d3dd1a94d3915fd"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vsav2s05">
+		<description>HBMAME (v0.289.6) - vsav2s05</description>
+		<rom name="c76s05.p1" size="524288" crc="5b3b62ee" sha1="58105f3ebfc9989cfbc7684e9a001e93f78f97bd"/>
+		<rom name="c76s05.p2" size="524288" crc="91d138c4" sha1="95a838ad3828d759e7bf78613d2a81aa7325bbc4"/>
+		<rom name="c76s05.p9" size="4194304" crc="98c1de3d" sha1="56fd053f2913c7142d22b589e64d1a8135f608f6"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vsav2s06">
+		<description>HBMAME (v0.289.6) - vsav2s06</description>
+		<rom name="c76s06.p1" size="524288" crc="9b826cd8" sha1="dd5304929764c49b6f27ff3315b1bb52b2ea9691"/>
+		<rom name="c76s06.p2" size="524288" crc="da110fde" sha1="5613b3a9f6c25607e1761495612eb6029c0b6600"/>
+		<rom name="c76s06.p9" size="4194304" crc="172b96e3" sha1="eec6f057c43279c3f8f1e10d460edb1ac215f9e5"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vsavru">
+		<description>HBMAME (v0.289.6) - vsavru</description>
+		<rom name="vm3j.03d" size="524288" crc="87184d16" sha1="2336e291fb87e4edb19cdab99f338d7d8f5521dd"/>
+		<rom name="vm3j.04d" size="524288" crc="c623f797" sha1="b10a80e7d3483cfa2af4b46617a58ab34a6caaac"/>
+		<rom name="vm3j.10b" size="524288" crc="434518e9" sha1="ce1c8557a9e6c5451ab41a96f01b0cd4ba02ea3e"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vsavs01">
+		<description>HBMAME (v0.289.6) - vsavs01</description>
+		<rom name="c71s01.p1" size="524288" crc="1d96e0fc" sha1="3392664b109ca60c6038747e86c6580fb9f86f9e"/>
+		<rom name="c71s01.p2" size="524288" crc="b7ea777f" sha1="ebdd97dd746215e79874ef7c35bc59dec398d096"/>
+		<rom name="c71s01.p5" size="524288" crc="769386e9" sha1="919f3c69b0659ef6b8a8b49b2b81d70e4cff56fa"/>
+		<rom name="c71s01.p9" size="4194304" crc="0b55e4f0" sha1="543ba182cb7a21bb1027b197304f82154a4db4a8"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - vsavs02">
+		<description>HBMAME (v0.289.6) - vsavs02</description>
+		<rom name="c71s02.p1" size="524288" crc="2b9d3d1c" sha1="9649aa188cb37551dbb0004684ae7105e76a56f8"/>
+		<rom name="c71s02.p2" size="524288" crc="6997ee42" sha1="51ba4961da8948b4c5a79f17a949180704779ed5"/>
+		<rom name="c71s02.p5" size="524288" crc="8956090b" sha1="e5e667c6ee41226af75d15e8f616515948f08e12"/>
+		<rom name="c71s02.p9" size="4194304" crc="4ebc2cce" sha1="b0249a0834f561c250fd8a583d52b410742e97f9"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - whpbho">
+		<description>HBMAME (v0.289.6) - whpbho</description>
+		<rom name="090bho.p1" size="2097152" crc="341f360f" sha1="8a52866a5751021d20b8400dfa840e589024a7e9"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - whpbho2">
+		<description>HBMAME (v0.289.6) - whpbho2</description>
+		<rom name="090bho2.p1" size="2097152" crc="cbfa58ef" sha1="87941fbb79c82a4639103cbaec6fd013d180b3e9"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - whpeho">
+		<description>HBMAME (v0.289.6) - whpeho</description>
+		<rom name="090eho.p1" size="2097152" crc="92134471" sha1="52dc270118e9b3d5ec42b320c8bb778743cf88f5"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - xmvsfex">
+		<description>HBMAME (v0.289.6) - xmvsfex</description>
+		<rom name="xvsex.03m" size="524288" crc="1c84f758" sha1="7dda5530e2230caccc0afc97cebbc0ef751bdf1c"/>
+		<rom name="xvsex.04m" size="524288" crc="29ba42f3" sha1="80bf6e0af01bc4cfb953366af9b114fda34e200f"/>
+		<rom name="xvsex.05a" size="524288" crc="1f529c46" sha1="4b900322f559ef1cce46e058c7bbc2dd9192c2c5"/>
+		<rom name="xvsex.06a" size="524288" crc="d092a016" sha1="7707cd5b3a4c8bd861f9f389b6362292e2591247"/>
+		<rom name="xvsex.07" size="524288" crc="3c5a5031" sha1="e489c719d1506acc37e3349051b1c1c1aafd6266"/>
+		<rom name="xvsex.13m" size="4194304" crc="cf87c0be" sha1="57527136cbd670fd8ada0ab454e1a968e0e08cce"/>
+		<rom name="xvsex.15m" size="4194304" crc="3a12cda0" sha1="c7db9935ab6ed3e54d656d43a29968bb19832341"/>
+		<rom name="xvsex.17m" size="4194304" crc="763cc53a" sha1="9be6b1ea11eb1b7eb84810efe0067e8eeb42ee03"/>
+		<rom name="xvsex.19m" size="4194304" crc="e3c599b0" sha1="c4ff22a49ff9179a126f5c70c6b9f28ed6f32915"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - xmvsfexj">
+		<description>HBMAME (v0.289.6) - xmvsfexj</description>
+		<rom name="xvsexj.03m" size="524288" crc="2e1de732" sha1="b088d18b52ee648333bd6f2e3b22fc12dc722ebf"/>
+		<rom name="xvsexj.04m" size="524288" crc="1841d050" sha1="242f1724de56c79b849a9e7e008f314db32cbc48"/>
+		<rom name="xvsexj.05a" size="524288" crc="b955087d" sha1="5ff96b7b32ecc3b2ef4ab7d6e2b43f21ca79ab21"/>
+		<rom name="xvsexj.07" size="524288" crc="ea60b417" sha1="d28787353bc51e38c663f8416c2bec26f44efefb"/>
+	</machine>
+	<machine name="HBMAME (v0.289.6) - yosaku">
+		<description>HBMAME (v0.289.6) - yosaku</description>
+		<rom name="yosaku.1" size="2048" crc="37fecee4" sha1="e1ca44dcf42d7c9ed67044cef8d23bb5fd044f97"/>
+		<rom name="yosaku.2" size="2048" crc="ceb6c3b4" sha1="603392413124eec1acf8bd3a07590e270d41bfb7"/>
+		<rom name="yosaku.3" size="2048" crc="c433a113" sha1="ae793e9e550f88d875854fa585d56c089971bbb8"/>
+		<rom name="yosaku.4" size="2048" crc="6cac14c1" sha1="db3e37771ed8b440fdd7f8b6b4fd74c8da131977"/>
+	</machine>
 	<machine name="MisfitMAME (v0.111) - 1942">
 		<description>MisfitMAME (v0.111) - 1942</description>
 		<rom name="1-n3a.bin" size="16384" crc="40201bab" sha1="4886c07a4602223c21419118e10aadce9c99fa5a"/>
@@ -41588,6 +42032,10 @@
 	<machine name="MisfitMAME (v0.121.A) - decodemo">
 		<description>MisfitMAME (v0.121.A) - decodemo</description>
 		<rom name="decodemo.25" size="32768" crc="011ffca6" sha1="5188431849b4613152fd7bdba6a3ff0a4fd6424b"/>
+	</machine>
+	<machine name="MisfitMAME (v0.121.A) - pgmdemo">
+		<description>MisfitMAME (v0.121.A) - pgmdemo</description>
+		<rom name="a0101dem.rom" size="4194304" crc="1147406a" sha1="2bccbd2f38f15c13eb7d5a89fd9d85f595e23bc3"/>
 	</machine>
 	<machine name="MisfitMAME (v0.122) - mspacii">
 		<description>MisfitMAME (v0.122) - mspacii</description>

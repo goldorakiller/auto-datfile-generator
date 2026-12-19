@@ -4,7 +4,7 @@
 		<id>47</id>
 		<name>Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>20261209-142358</version>
+		<version>20261217-115253</version>
 		<author>1988reload, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, ChuckD, coraz, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, Flashfire42, foxe, fuzzball, Gefflon, Goratrix, gordonj, Hiccup, hking0036, InternalLoss, Jack, Just001Kim, kaos, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, Tauwasser, togemet2, UnlockerPT, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -7159,6 +7159,11 @@
 	<game name="Toki Tori (USA, Europe) (En,Ja,Fr,De,Es)" id="1208">
 		<description>Toki Tori (USA, Europe) (En,Ja,Fr,De,Es)</description>
 		<rom name="Toki Tori (USA, Europe) (En,Ja,Fr,De,Es).gbc" size="1048576" crc="0a0f9289" md5="e1bf59102bcd5e3601f4b24b3e873fd2" sha1="2025275bb55710594e990ab61cde622947a2fa8d"/>
+	</game>
+	<game name="Toki Tori (World) (Limited Run Games)" id="1617" cloneofid="1208">
+		<category>Games</category>
+		<description>Toki Tori (World) (Limited Run Games)</description>
+		<rom name="Toki Tori (World) (Limited Run Games).gbc" size="1048576" crc="95ed1bbb" md5="c4cd01431ee31f93df2b6693dec77cfd" sha1="4879f77037a440d40bb6c5360f7d6eafdc11cf35" sha256="5f532ceee8cfd524ae924853becb42a68aa30ba9154c466337f37dd014bc0dab"/>
 	</game>
 	<game name="Toki Tori - Ultimate Edition (World) (ModRetro Chromatic)" id="2590" cloneofid="1208">
 		<description>Toki Tori - Ultimate Edition (World) (ModRetro Chromatic)</description>
