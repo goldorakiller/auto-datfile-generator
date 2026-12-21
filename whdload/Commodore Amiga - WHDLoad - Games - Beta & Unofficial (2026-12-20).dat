@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</name>
 		<description>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-19</version>
-		<date>2026-12-19</date>
+		<version>2026-12-20</version>
+		<date>2026-12-20</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -94,6 +94,7 @@
 	</machine>
 	<machine name="F">
 		<description>F</description>
+		<rom name="F1_v1.0_AGA.lha" size="646933" crc="06dfff56" md5="96ec7757a2bfb648f40963dc5763ec37" sha1="8ba6eab7f478f2e9862c729cb8f00967ea0ce049"/>
 		<rom name="F29Retaliator_v3.0b_0022.lha" size="629799" crc="3bb6e04d" md5="782ca48335855bfe51adc688c293864a" sha1="a0ad11b03e8c7fb17706c63157414c018cee8b7a"/>
 		<rom name="F29Retaliator_v3.0b_Early2Disk.lha" size="624568" crc="9b10cf0f" md5="d6f2921afb7d685771d0fd149c6ce0ea" sha1="232ca1516e89fad8058a9f163eb7bb9233ba85b1"/>
 		<rom name="F29Retaliator_v3.0b_NTSC.lha" size="658727" crc="813e48e1" md5="8b6fe2bb991d5f06277c78accb78727b" sha1="d83b62fc69e336f6afefcd3b5bb358d27e8c953a"/>

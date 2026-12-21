@@ -4,8 +4,8 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System (Parent-Clone)</name>
 		<description>Nintendo - Super Nintendo Entertainment System (Parent-Clone)</description>
-		<version>20261214-030347</version>
-		<date>20261214-030347</date>
+		<version>20261219-194819</version>
+		<date>20261219-194819</date>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -17490,6 +17490,14 @@
 		<description>Super Variable Geo (Japan)</description>
 		<release name="Super Variable Geo (Japan)" region="JPN"/>
 		<rom name="Super Variable Geo (Japan).sfc" size="3145728" crc="de3262e7" md5="10e13bd9987fd6152015c6047e67dd16" sha1="44e00647d681a5157fb935138fa1eda5fb3e07ff"/>
+	</game>
+	<game name="Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="2e44c535" md5="dd8f4ec2ddb558277cc0028c5f675937" sha1="69f49d598d88e8448047dfbdecc478ae33e9de91"/>
+	</game>
+	<game name="Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate)" cloneof="Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="f7f07820" md5="882d5918075e8d9f28e0471968fc1c7a" sha1="3775915c05f1f70ab968107deadd27a33de525d9"/>
 	</game>
 	<game name="Super Wagyan Land (Japan)">
 		<description>Super Wagyan Land (Japan)</description>
