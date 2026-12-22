@@ -10345,20 +10345,20 @@
 	</game>
 	<game name="xmvsfplus" cloneof="xmvsf" romof="xmvsf" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>X-Men vs Street Fighter PLUS (Europe 961004, v1.0, Hack)</description>
+		<description>X-Men vs Street Fighter PLUS (Europe 961004, v1.5, Hack)</description>
 		<year>2026</year>
 		<manufacturer>rob2d</manufacturer>
-		<rom name="xvsplus.03f" size="524288" crc="5ad5cbcc" />
-		<rom name="xvsplus.04f" size="524288" crc="8f54364f" />
-		<rom name="xvsplus.05a" size="524288" crc="37043f19" />
-		<rom name="xvs.06a" merge="xvs.06a" size="524288" crc="e8e2c75c" />
+		<rom name="xvsplus.03f" size="524288" crc="387a5855" />
+		<rom name="xvsplus.04f" size="524288" crc="2cdf254d" />
+		<rom name="xvsplus.05a" size="524288" crc="e167fd0c" />
+		<rom name="xvs.06a" size="524288" crc="ce2f9ed1" />
 		<rom name="xvs.07" merge="xvs.07" size="524288" crc="08f0abed" />
-		<rom name="xvsplus.08" size="524288" crc="755bc53a" />
-		<rom name="xvsplus.09" size="524288" crc="1e356679" />
-		<rom name="xvsplus.13m" size="4194304" crc="4cc93228" />
-		<rom name="xvsplus.15m" size="4194304" crc="64681ae8" />
-		<rom name="xvsplus.17m" size="4194304" crc="2693a030" />
-		<rom name="xvsplus.19m" size="4194304" crc="1754a1bf" />
+		<rom name="xvsplus.08" size="524288" crc="5654270f" />
+		<rom name="xvsplus.09" size="524288" crc="157e452a" />
+		<rom name="xvsplus.13m" size="4194304" crc="655125e8" />
+		<rom name="xvsplus.15m" size="4194304" crc="bd3562d2" />
+		<rom name="xvsplus.17m" size="4194304" crc="dcaf0ec4" />
+		<rom name="xvsplus.19m" size="4194304" crc="ee89c22c" />
 		<rom name="xvs.14m" merge="xvs.14m" size="4194304" crc="bcac2e41" />
 		<rom name="xvs.16m" merge="xvs.16m" size="4194304" crc="ea04a272" />
 		<rom name="xvs.18m" merge="xvs.18m" size="4194304" crc="b0def86a" />

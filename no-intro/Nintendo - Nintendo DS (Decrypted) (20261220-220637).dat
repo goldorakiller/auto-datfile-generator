@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261212-193635</version>
+		<version>20261220-220637</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -819,6 +819,11 @@
 		<description>Air Traffic Chaos (USA)</description>
 		<rom name="Air Traffic Chaos (USA).nds" size="16777216" crc="43a5568c" md5="d5303e912294f0b834180234a5e7ab26" sha1="4f36e459b6d2472c403a008a61140377a6c53229" serial="CAOE"/>
 	</game>
+	<game name="Air Traffic Controller by DS (Europe) (En,Fr,De,Es,It)" id="3856">
+		<category>Games</category>
+		<description>Air Traffic Controller by DS (Europe) (En,Fr,De,Es,It)</description>
+		<rom name="Air Traffic Controller by DS (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="4c4e4667" md5="9a0bfac83734d7496547d81331523d0c" sha1="37f243229fb5f2115f3e3ac21f8473a640a1027b" sha256="515d400317b53cf64cbc06125b173f42c7176d1098ef9396d59c734f3c5e9438" status="verified" serial="CAOP"/>
+	</game>
 	<game name="Akachan wa Doko kara Kuru no (Japan)" id="0167" cloneofid="0328">
 		<description>Akachan wa Doko kara Kuru no (Japan)</description>
 		<rom name="Akachan wa Doko kara Kuru no (Japan).nds" size="134217728" crc="381d31a0" md5="bd835116c4f53250615364b8c1a82068" sha1="9af62b419a43fc1df31ada777747d1f28c832f4e" sha256="e0605293798a028ec92df1e6c534be18062964f9ef25f3441976b60823e75166" serial="AKAJ"/>
@@ -1230,7 +1235,7 @@
 	<game name="Angel Cat Sugar (Europe) (En,Fr,De,Es,It)" id="4332">
 		<category>Games</category>
 		<description>Angel Cat Sugar (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Angel Cat Sugar (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="e61f21fb" md5="ce40f8c8e5568c092a0335591eaf48f2" sha1="de44d00fa3ea34f03c088c67f9afea68e4611e19" status="verified" serial="C5OP"/>
+		<rom name="Angel Cat Sugar (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="e61f21fb" md5="ce40f8c8e5568c092a0335591eaf48f2" sha1="de44d00fa3ea34f03c088c67f9afea68e4611e19" sha256="7069317d72daedb4c2f4923d0450071f114c9d5be40a281a141f633c8c360598" status="verified" serial="C5OP"/>
 	</game>
 	<game name="Angelique Duet (Japan)" id="0397">
 		<description>Angelique Duet (Japan)</description>
@@ -3158,7 +3163,7 @@
 	<game name="Bob the Builder - Festival of Fun (Europe) (En,Pt,No,Da,Fi)" id="6748" cloneofid="2909">
 		<category>Games</category>
 		<description>Bob the Builder - Festival of Fun (Europe) (En,Pt,No,Da,Fi)</description>
-		<rom name="Bob the Builder - Festival of Fun (Europe) (En,Pt,No,Da,Fi).nds" size="33554432" crc="7220d016" md5="cc67aeffec248cd0a07914ba4a8c71f0" sha1="a42752018ea95ff0f81b162f0ec1257cc8ac14fa" serial="YBBY"/>
+		<rom name="Bob the Builder - Festival of Fun (Europe) (En,Pt,No,Da,Fi).nds" size="33554432" crc="7220d016" md5="cc67aeffec248cd0a07914ba4a8c71f0" sha1="a42752018ea95ff0f81b162f0ec1257cc8ac14fa" sha256="3518e4db55443272509cf7e0b22a604296648768a60d20f64003930521170399" status="verified" serial="YBBY"/>
 	</game>
 	<game name="Boing! Docomodake DS (Europe) (En,Fr,De,Es,It)" id="2725">
 		<description>Boing! Docomodake DS (Europe) (En,Fr,De,Es,It)</description>
@@ -3902,8 +3907,9 @@
 		<rom name="Call of Duty 4 - Modern Warfare (USA).nds" size="67108864" crc="e9dcbafc" md5="b147d310022ec95ea9b429337ea2e0cb" sha1="96bf98a88c3e3278975339bfcd69c03a24896c8d" serial="YCOE"/>
 	</game>
 	<game name="Call of Duty 4 - Modern Warfare (United Kingdom)" id="1634">
+		<category>Games</category>
 		<description>Call of Duty 4 - Modern Warfare (United Kingdom)</description>
-		<rom name="Call of Duty 4 - Modern Warfare (United Kingdom).nds" size="67108864" crc="780986d1" md5="e69ead562d1e81e565af9d17d6d787ae" sha1="fdbf10b584cbb330fded019e18979c96504f7ab3" status="verified" serial="YCOP"/>
+		<rom name="Call of Duty 4 - Modern Warfare (United Kingdom).nds" size="67108864" crc="780986d1" md5="e69ead562d1e81e565af9d17d6d787ae" sha1="fdbf10b584cbb330fded019e18979c96504f7ab3" sha256="d269841273425420faced6350fe0054978037edbf5d806faf9cf831e3c91cd65" status="verified" serial="YCOP"/>
 	</game>
 	<game name="Call of Duty 4 - Modern Warfare (Germany)" id="1636" cloneofid="1634">
 		<description>Call of Duty 4 - Modern Warfare (Germany)</description>
@@ -4001,8 +4007,9 @@
 		<rom name="Card Game 9 (Japan).nds" size="33554432" crc="519b5f5a" md5="4841247c34cf1850cca9b4d2181218ee" sha1="e9c795db2387ed7f684aaf17f18e7633cbff5400" serial="ACQJ"/>
 	</game>
 	<game name="Card Games - The Classics (Europe) (En,Fr,De,Es,It)" id="6031">
+		<category>Games</category>
 		<description>Card Games - The Classics (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Card Games - The Classics (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="946c6480" md5="9ce89b2eb2d1da2461e660e52ab735c2" sha1="5260bb964854cfd5f856f496c5a1dcc72c21b8af" serial="B7CP"/>
+		<rom name="Card Games - The Classics (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="946c6480" md5="9ce89b2eb2d1da2461e660e52ab735c2" sha1="5260bb964854cfd5f856f496c5a1dcc72c21b8af" sha256="95635ee6d8db345e0bb0d8b6be1f62d563d0854bc1296d2a5b0c3b50ae9f9ffe" serial="B7CP"/>
 	</game>
 	<game name="Carl Jiisan no Soratobu Ie (Japan)" id="4516" cloneofid="4126">
 		<description>Carl Jiisan no Soratobu Ie (Japan)</description>
@@ -5897,9 +5904,10 @@
 		<description>Deal or No Deal - The Banker Is Back! (Europe)</description>
 		<rom name="Deal or No Deal - The Banker Is Back! (Europe).nds" size="8388608" crc="edd1cc23" md5="75314c45fe0bbe5396a9d2552651d1c6" sha1="eca0528dcc334afcd640145c2fbc552e36f1f90a" sha256="48a722eab14431cdebfb85f0e13123632bf5ab14c2810bfe33cb33da318e11f0" status="verified" serial="CD4P"/>
 	</game>
-	<game name="Deal or No Deal - The Official Nintendo DS Game (Europe)" id="1622">
-		<description>Deal or No Deal - The Official Nintendo DS Game (Europe)</description>
-		<rom name="Deal or No Deal - The Official Nintendo DS Game (Europe).nds" size="8388608" crc="f2a9edfd" md5="aa3b11cd9478a3ec61377cfcbc5bbcc1" sha1="37bdae562bf29604e5e10721b6905f8cd4147c2d" serial="YLAP"/>
+	<game name="Deal or No Deal - The Official Nintendo DS Game (United Kingdom)" id="1622">
+		<category>Games</category>
+		<description>Deal or No Deal - The Official Nintendo DS Game (United Kingdom)</description>
+		<rom name="Deal or No Deal - The Official Nintendo DS Game (United Kingdom).nds" size="8388608" crc="f2a9edfd" md5="aa3b11cd9478a3ec61377cfcbc5bbcc1" sha1="37bdae562bf29604e5e10721b6905f8cd4147c2d" sha256="52b260c00ac8092cb0496cfc8db334ccf2e52235c9c1ce7d9717a4ba1d8d53b9" status="verified" serial="YLAP"/>
 	</game>
 	<game name="Dear Girl - Stories - Hibiki - Hibiki Tokkun Daisakusen! (Japan)" id="4611">
 		<description>Dear Girl - Stories - Hibiki - Hibiki Tokkun Daisakusen! (Japan)</description>
@@ -7140,8 +7148,9 @@
 		<rom name="Drawn to Life - SpongeBob SquarePants Edition (Europe) (En,Fr,De,It,Nl).nds" size="33554432" crc="34ab0aa4" md5="051ae13f1ef03ef23e5152ba742557ae" sha1="0770edcf2f7de11bc060f1fe53f1575cf8d6beed" sha256="ee37aedb8f06989b820e98ab64b9ec0ae528e37a9cc55a795bfbff6cb8c13fe9" status="verified" serial="CDLP"/>
 	</game>
 	<game name="Drawn to Life - SpongeBob SquarePants Edition (Greece) (En,El)" id="6571" cloneofid="2726">
+		<category>Games</category>
 		<description>Drawn to Life - SpongeBob SquarePants Edition (Greece) (En,El)</description>
-		<rom name="Drawn to Life - SpongeBob SquarePants Edition (Greece) (En,El).nds" size="33554432" crc="66b7a941" md5="0ec4388a92c63d0291b7419a4a7913f8" sha1="5b818c92a43e3f604a8f135a72c2a4ae5e0cdb7b" serial="CDLG"/>
+		<rom name="Drawn to Life - SpongeBob SquarePants Edition (Greece) (En,El).nds" size="33554432" crc="66b7a941" md5="0ec4388a92c63d0291b7419a4a7913f8" sha1="5b818c92a43e3f604a8f135a72c2a4ae5e0cdb7b" sha256="b2dfb7b0488a90b6a6490b8063aa163d155a07776111c0e25298cf350d177190" serial="CDLG"/>
 	</game>
 	<game name="Drawn to Life - SpongeBob SquarePants Edition (Europe) (En,Sv,No,Da,Fi)" id="z029" cloneofid="2726">
 		<category>Games</category>
@@ -10462,6 +10471,12 @@
 		<description>Hannah Montana - The Movie (USA) (En,Fr) (Rev 1)</description>
 		<rom name="Hannah Montana - The Movie (USA) (En,Fr) (Rev 1).nds" size="67108864" crc="7a9b0ded" md5="ab7614d54d5edc2ce3e8eba8df743f09" sha1="da664b1fab552b1cc1f80d4759088dc121bae9f4" serial="CI7E"/>
 	</game>
+	<game name="Hannah Montana - The Movie (USA) (Beta) (2007-10-10)" id="z697" cloneofid="3786">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Hannah Montana - The Movie (USA) (Beta) (2007-10-10)</description>
+		<rom name="Hannah Montana - The Movie (USA) (Beta) (2007-10-10).nds" size="268435456" crc="29ba08b7" md5="3cd6081176ade5631acfca37132a7c02" sha1="aaa44fd06f5aa22e05a8ee90373e6c0690c9fc69" sha256="01bb0815e30fe0ad4e150485dcd5362686e58b2053ccc015579524c944cf9fd7" serial="AGEE"/>
+	</game>
 	<game name="Hanshin Tigers DS (Japan)" id="2753">
 		<description>Hanshin Tigers DS (Japan)</description>
 		<rom name="Hanshin Tigers DS (Japan).nds" size="67108864" crc="e18d1e7f" md5="40a4283872629210886c9b91e94671db" sha1="3b7c6b2061f72e09bf405ea0dc4763e12db7886c" serial="CHTJ"/>
@@ -10956,7 +10971,7 @@
 	<game name="Hidden Mysteries - Buckingham Palace (Europe) (En,Fr,It)" id="5371">
 		<category>Games</category>
 		<description>Hidden Mysteries - Buckingham Palace (Europe) (En,Fr,It)</description>
-		<rom name="Hidden Mysteries - Buckingham Palace (Europe) (En,Fr,It).nds" size="33554432" crc="84ef3217" md5="aaf3ef4ec7f481be4f4ddeecd6a3a24b" sha1="d4ea8d24ec3794a3fe81de0768f789d2b6271429" serial="BHYP"/>
+		<rom name="Hidden Mysteries - Buckingham Palace (Europe) (En,Fr,It).nds" size="33554432" crc="84ef3217" md5="aaf3ef4ec7f481be4f4ddeecd6a3a24b" sha1="d4ea8d24ec3794a3fe81de0768f789d2b6271429" sha256="3db99260ecd877398bf698664779766f4dc78191a0235d7b67177fd8be66afaa" serial="BHYP"/>
 	</game>
 	<game name="Hidden Mysteries - Buckingham Palace - Auf den Spuren der Royals (Germany)" id="5716" cloneofid="5371">
 		<description>Hidden Mysteries - Buckingham Palace - Auf den Spuren der Royals (Germany)</description>
@@ -11543,10 +11558,6 @@
 		<description>Hysteria Hospital - Emergency Ward (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Hysteria Hospital - Emergency Ward (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="a96f5827" md5="560a312ba5d3d2ebd9608487ad5bd6b1" sha1="51102a72ff62cefc842ab933786d7e74414b9181" serial="CJQP"/>
 	</game>
-	<game name="I Am an... Air Traffic Controller by DS (Europe) (En,Fr,De,Es,It)" id="3856">
-		<description>I Am an... Air Traffic Controller by DS (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="I Am an... Air Traffic Controller by DS (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="4c4e4667" md5="9a0bfac83734d7496547d81331523d0c" sha1="37f243229fb5f2115f3e3ac21f8473a640a1027b" sha256="515d400317b53cf64cbc06125b173f42c7176d1098ef9396d59c734f3c5e9438" status="verified" serial="CAOP"/>
-	</game>
 	<game name="I Did It Mum! - Boy (Europe) (En,Fr,De,Es,It)" id="1620">
 		<description>I Did It Mum! - Boy (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="I Did It Mum! - Boy (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="f2ac0a2b" md5="78e8c5cd12fa9c4c28d6df14e0bfe2f4" sha1="604a583235aee497c7d6a815c92d9e0a9ca0e501" serial="A2HP"/>
@@ -11568,8 +11579,9 @@
 		<rom name="I Did It Mum! - Spelling (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="24a7496f" md5="5c678c7099f3451da5b2f9dcb0be9327" sha1="713d3dc32bd77a27190dbdd13d27920e5a3d6b5e" sha256="ff5c5a6fc30ec69d209ce68ed5895bfb3ed3c583a566fca099a8c660c8965e71" serial="BSJP"/>
 	</game>
 	<game name="I Did It Mum! 2 - Boy (Europe) (En,Fr,De,Es,It)" id="2912">
+		<category>Games</category>
 		<description>I Did It Mum! 2 - Boy (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="I Did It Mum! 2 - Boy (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="973b5975" md5="7d0efc90e6901d7aa39a5294d2c30e1e" sha1="9dc42626b17ef4df707daaa6d0ec5cf3719acb10" serial="COTP"/>
+		<rom name="I Did It Mum! 2 - Boy (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="973b5975" md5="7d0efc90e6901d7aa39a5294d2c30e1e" sha1="9dc42626b17ef4df707daaa6d0ec5cf3719acb10" sha256="bf1fe69126db518204ffc70052d3a5e166abad274cc9abe787f60c7be01c5bf0" status="verified" serial="COTP"/>
 	</game>
 	<game name="I Did It Mum! 2 - Girl (Europe) (En,Fr,De,Es,It)" id="2913">
 		<description>I Did It Mum! 2 - Girl (Europe) (En,Fr,De,Es,It)</description>
@@ -13344,7 +13356,7 @@
 	<game name="Junior Mystery Stories (Europe) (En)" id="5712" cloneofid="5807">
 		<category>Games</category>
 		<description>Junior Mystery Stories (Europe) (En)</description>
-		<rom name="Junior Mystery Stories (Europe) (En).nds" size="16777216" crc="b32f6d49" md5="d0c55a77f7dfc809245f4f9324291829" sha1="0523b64c1de14990aebc4e8efa93fa1c2d7a6783" serial="BJRP"/>
+		<rom name="Junior Mystery Stories (Europe) (En).nds" size="16777216" crc="b32f6d49" md5="d0c55a77f7dfc809245f4f9324291829" sha1="0523b64c1de14990aebc4e8efa93fa1c2d7a6783" sha256="3ebfc91769e52796991994354296e0a45fe565dae58d8b32bb4070892c446ab4" status="verified" serial="BJRP"/>
 	</game>
 	<game name="Junior Mystery Stories (Europe) (En,Fr,De,Es,It) (Rev 1)" id="5807">
 		<category>Games</category>
@@ -13384,8 +13396,9 @@
 		<rom name="Just Sing! - Vol. 2 (Europe) (En,Fr,De) (VJVP) (NDSi Enhanced).nds" size="67108864" crc="7da8b427" md5="38c2a89de66c2e26461db7c0b0cac28f" sha1="a2b5de5023258d97ee51e47caaf876d809da6e99" sha256="87ade6761bc49c93a08bccc028623d7f7057bf3ec0c6e81dc9dc55d13c695ca5" serial="VJVP"/>
 	</game>
 	<game name="Just Sing! - Vol. 2 (Europe) (En,Fr,De) (VJVV) (NDSi Enhanced)" id="6527" cloneofid="6505">
+		<category>Games</category>
 		<description>Just Sing! - Vol. 2 (Europe) (En,Fr,De) (VJVV) (NDSi Enhanced)</description>
-		<rom name="Just Sing! - Vol. 2 (Europe) (En,Fr,De) (VJVV) (NDSi Enhanced).nds" size="67108864" crc="1f44afaa" md5="ef15826463938872dda4d0905780137e" sha1="2f6f08c589136affd3aaf9ab17883092b186d477" serial="VJVV"/>
+		<rom name="Just Sing! - Vol. 2 (Europe) (En,Fr,De) (VJVV) (NDSi Enhanced).nds" size="67108864" crc="1f44afaa" md5="ef15826463938872dda4d0905780137e" sha1="2f6f08c589136affd3aaf9ab17883092b186d477" sha256="656013e5584cc43e2b15cec02bd96b9605405093e94e4a00133c8f7792ff8e94" status="verified" serial="VJVV"/>
 	</game>
 	<game name="Just Sing! - Vol. 3 (Europe) (En,Fr,De) (NDSi Enhanced)" id="5918">
 		<description>Just Sing! - Vol. 3 (Europe) (En,Fr,De) (NDSi Enhanced)</description>
@@ -15095,8 +15108,9 @@
 		<rom name="LEGO Legends of Chima - Laval's Journey (Germany) (En,Fr,De,Es,It,Nl,Da).nds" size="134217728" crc="15259d27" md5="424738199da13c3b31e21956d232783a" sha1="6709c519d0e7296f90f9db78e73ea5c35c057b90" sha256="c75a0004aaee0319f01a0efbd22e837eb641cefac9e03ba9c140864d7afb7920" serial="TCBD"/>
 	</game>
 	<game name="LEGO Legends of Chima - Laval's Journey (Europe) (En,Fr,De,Es,It,Nl,Da)" id="6284">
+		<category>Games</category>
 		<description>LEGO Legends of Chima - Laval's Journey (Europe) (En,Fr,De,Es,It,Nl,Da)</description>
-		<rom name="LEGO Legends of Chima - Laval's Journey (Europe) (En,Fr,De,Es,It,Nl,Da).nds" size="134217728" crc="2617e433" md5="0d4a2b59c1d7b4257ab7acbf8c24e5a0" sha1="8e663d4434a5c0e4e158c535c2c7dc5ce6fb5180" sha256="81dc62a01962d2e253850852e25c0905058774b00d6da7572e33592d56590b77" serial="TCBP"/>
+		<rom name="LEGO Legends of Chima - Laval's Journey (Europe) (En,Fr,De,Es,It,Nl,Da).nds" size="134217728" crc="2617e433" md5="0d4a2b59c1d7b4257ab7acbf8c24e5a0" sha1="8e663d4434a5c0e4e158c535c2c7dc5ce6fb5180" sha256="81dc62a01962d2e253850852e25c0905058774b00d6da7572e33592d56590b77" status="verified" serial="TCBP"/>
 	</game>
 	<game name="LEGO Legends of Chima - Laval's Journey (France) (En,Fr,De,Es,It,Nl,Da)" id="6351" cloneofid="6284">
 		<description>LEGO Legends of Chima - Laval's Journey (France) (En,Fr,De,Es,It,Nl,Da)</description>
@@ -24159,6 +24173,12 @@
 		<description>Rayman - Raving Rabbids 2 (USA) (En,Fr,Es)</description>
 		<rom name="Rayman - Raving Rabbids 2 (USA) (En,Fr,Es).nds" size="33554432" crc="d6bc2d0f" md5="526214080e2525143e513c6410e8387a" sha1="f23b13644f8acef712b773419a99ab5f6507d1e1" serial="YRRE"/>
 	</game>
+	<game name="Rayman - Raving Rabbids 2 (Europe) (En,Fr,De,Es,It,Nl) (Beta)" id="z698" cloneofid="1657">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Rayman - Raving Rabbids 2 (Europe) (En,Fr,De,Es,It,Nl) (Beta)</description>
+		<rom name="Rayman - Raving Rabbids 2 (Europe) (En,Fr,De,Es,It,Nl) (Beta).nds" size="33554432" crc="f45f7dda" md5="14c6f894d3fb8b9a6c26cf62271ced7c" sha1="5edb87e3159515c91773fa52feeee36fc2fdb033" sha256="54669fecadc7ca065c798a46004cfd6b54d4134da40181e1464f4198ffe8f9af" serial="YRRP"/>
+	</game>
 	<game name="Rayman - Yeopgitokki - TV Party (Korea)" id="3661" cloneofid="2930">
 		<description>Rayman - Yeopgitokki - TV Party (Korea)</description>
 		<rom name="Rayman - Yeopgitokki - TV Party (Korea).nds" size="33554432" crc="8df48540" md5="28ab3aa4f2d0e06ea770079e0bd6cd14" sha1="6d830fa4f59cb5f1f398d1ac5a25fc3b8820c6f4" sha256="b3a229db7b583b05711c9870ca5bf39286b4ace449a058fcc8da118c8d851004" serial="CRIK"/>
@@ -29896,8 +29916,9 @@
 		<rom name="Transformers - Dark of the Moon - Autobots (USA) (En,Fr).nds" size="67108864" crc="e8bde64b" md5="6190b8a40c823cbdcdfd22572391a725" sha1="30284a3253752c335f536295153a35f6ccbaa231" serial="BXEE"/>
 	</game>
 	<game name="Transformers - Dark of the Moon - Autobots (Europe) (En,Fr,De,Es,It)" id="6156">
+		<category>Games</category>
 		<description>Transformers - Dark of the Moon - Autobots (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Transformers - Dark of the Moon - Autobots (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="ed4e7b36" md5="e1f036da28bdf4dcd517db7d73c46b29" sha1="a79ab0cb71d22579625fb26524ffbcaa3ee6d4c8" serial="BXEP"/>
+		<rom name="Transformers - Dark of the Moon - Autobots (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="ed4e7b36" md5="e1f036da28bdf4dcd517db7d73c46b29" sha1="a79ab0cb71d22579625fb26524ffbcaa3ee6d4c8" sha256="85d7121a652688c610f24e52099007ce1335530081750d6c100d28c737ceb906" serial="BXEP"/>
 	</game>
 	<game name="Transformers - Dark of the Moon - Decepticons (USA) (En,Fr)" id="5737" cloneofid="6155">
 		<description>Transformers - Dark of the Moon - Decepticons (USA) (En,Fr)</description>
@@ -30466,7 +30487,7 @@
 	<game name="Up (Greece)" id="6634" cloneofid="4126">
 		<category>Games</category>
 		<description>Up (Greece)</description>
-		<rom name="Up (Greece).nds" size="33554432" crc="cabe0499" md5="5c697b99c9d4dcec910a60f7148dc1b4" sha1="481a8ddf38df9ace1c1a898f8dfb819433322317" serial="CUYG"/>
+		<rom name="Up (Greece).nds" size="33554432" crc="cabe0499" md5="5c697b99c9d4dcec910a60f7148dc1b4" sha1="481a8ddf38df9ace1c1a898f8dfb819433322317" sha256="88c5f6d4cd0821c867419dd27575d28eaf338c3dc40b92acbd6b8595296025ce" serial="CUYG"/>
 	</game>
 	<game name="Up (USA) (Proto)" id="z681">
 		<category>Games</category>
@@ -30899,8 +30920,10 @@
 		<rom name="WarioWare - Touched! (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="8caf8639" md5="0459c65aec45bb43d8e8b7c5372db4a8" sha1="c021d77090ebbd882805bf519bbf4f7fd1934d41" sha256="3213ac27a02a3e776cdb29182cf2311f6350e85baa2ecf35940e23eb8d244e0b" status="verified" serial="AZWP"/>
 	</game>
 	<game name="WarioWare - Touched! (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk)" id="x002" cloneofid="0018">
+		<category>Demos</category>
+		<category>Games</category>
 		<description>WarioWare - Touched! (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk)</description>
-		<rom name="WarioWare - Touched! (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk).nds" size="16777216" crc="1ce5e154" md5="8d8ece5d26fafb4e2aa9b30b0fbfa913" sha1="4239a470a1d5a6aa14e653c616d74bd59b091e33" status="verified" serial="A22P"/>
+		<rom name="WarioWare - Touched! (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk).nds" size="16777216" crc="1ce5e154" md5="8d8ece5d26fafb4e2aa9b30b0fbfa913" sha1="4239a470a1d5a6aa14e653c616d74bd59b091e33" sha256="2bce8399327ec01e422ffb566d41a2362c49ebee5207fb9c2f3413205288043b" status="verified" serial="A22P"/>
 	</game>
 	<game name="WarioWare - Touched! (USA) (Demo) (Kiosk)" id="x012" cloneofid="0018">
 		<description>WarioWare - Touched! (USA) (Demo) (Kiosk)</description>
@@ -31419,8 +31442,9 @@
 		<rom name="World Destruction - Michibikareshi Ishi (Japan).nds" size="268435456" crc="1a16206a" md5="569fe5e2422477cc4c770268dbe58ff5" sha1="bf2011a44fc4536aabf085fc293c8764048aeb70" status="verified" serial="YSLJ"/>
 	</game>
 	<game name="World Ends with You, The (Europe)" id="2230">
+		<category>Games</category>
 		<description>World Ends with You, The (Europe)</description>
-		<rom name="World Ends with You, The (Europe).nds" size="134217728" crc="5e8118ed" md5="84046d58fa6ecf5fb6f7e2a0c8fe7864" sha1="38fc2f870c7b4be2f7a4955a692dc8b2dbbea3c1" status="verified" serial="AWLP"/>
+		<rom name="World Ends with You, The (Europe).nds" size="134217728" crc="5e8118ed" md5="84046d58fa6ecf5fb6f7e2a0c8fe7864" sha1="38fc2f870c7b4be2f7a4955a692dc8b2dbbea3c1" sha256="97fa1431108c72c2e1cf41629d5e9f2aee63a397698de8b1f59e6aa2816f6c76" status="verified" serial="AWLP"/>
 	</game>
 	<game name="World Ends with You, The (USA)" id="2252" cloneofid="2230">
 		<description>World Ends with You, The (USA)</description>
