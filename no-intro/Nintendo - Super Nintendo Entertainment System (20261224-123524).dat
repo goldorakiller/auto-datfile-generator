@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261222-233410</version>
+		<version>20261224-123524</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -11015,10 +11015,20 @@
 		<description>Ninja Gaiden Trilogy (USA)</description>
 		<rom name="Ninja Gaiden Trilogy (USA).sfc" size="1572864" crc="066fe797" md5="a641a33a829154f656ca00ab1ef35500" sha1="d65b3b940fce0bfd493f783170c364dac2ea198d" sha256="fccc96af24a2463b1c53253e1c5c8ef63641355fae53c0fb410427f29743262b" status="verified"/>
 	</game>
+	<game name="Ninja Gaiden Trilogy (USA) (Xbox)" id="4647" cloneofid="1820">
+		<category>Games</category>
+		<description>Ninja Gaiden Trilogy (USA) (Xbox)</description>
+		<rom name="Ninja Gaiden Trilogy (USA) (Xbox).sfc" size="1572864" crc="7b4cfd69" md5="04730423aebbcd2f249a1ab1386a2051" sha1="43d74d58f3b66c69742dd1e65a546a8fa9c3ed58" sha256="f7571d6cde6744f305af9378637e081df63487c90539e49ffd1cdda74efd3f21" serial="ANRE (USA)"/>
+	</game>
 	<game name="Ninja Ryuuken Den Tomoe (Japan)" id="1821" cloneofid="1820">
 		<category>Games</category>
 		<description>Ninja Ryuuken Den Tomoe (Japan)</description>
 		<rom name="Ninja Ryuuken Den Tomoe (Japan).sfc" size="1572864" crc="5995cf46" md5="bd4759afcffd0bd51354f4b620b87457" sha1="9a58b5d4fe833c17972cf0ba6061ce75ec9d8627" sha256="97c5dcdc457fb29e6294ed93bc2a74117126c45eb399c7caf5920eca36fb63ec"/>
+	</game>
+	<game name="Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox)" id="4648" cloneofid="1820">
+		<category>Games</category>
+		<description>Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox)</description>
+		<rom name="Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox).sfc" size="1572864" crc="61043643" md5="153d042c149706434b6e9b677981a5c9" sha1="66416ab528cefea57a877e96b9e73b868a392c33" sha256="57bde3640497ecdbc176e2e511e1872114fa0fb8aa8d233458e761408b557ed4" serial="ANRE (USA)"/>
 	</game>
 	<game name="Ninjawarriors (USA)" id="1823" cloneofid="1824">
 		<category>Games</category>
@@ -17725,11 +17735,6 @@
 	<game name="Super R-Type (USA)" id="2836" cloneofid="2834">
 		<description>Super R-Type (USA)</description>
 		<rom name="Super R-Type (USA).sfc" size="1048576" crc="8b22c830" md5="cfcd1ff3da5309e5021efaa58012058d" sha1="44b0a3b66756b04ebc5753f78613feadb85d6b74" sha256="05c7f6461209020785fba33007e1830820aa44ada4b1a6f991d936bf2335b15b" status="verified"/>
-	</game>
-	<game name="Super R-Type (USA) (Retro-Bit)" id="4627" cloneofid="2834">
-		<category>Games</category>
-		<description>Super R-Type (USA) (Retro-Bit)</description>
-		<rom name="Super R-Type (USA) (Retro-Bit).sfc" size="1048576" crc="ca468ca4" md5="74df3176c2fd2920473905cdc46fb886" sha1="5b903b8354d99f76fb3c2958e4a54bfc843efae9" sha256="9c9afb2b76fc5bc3c1f609e265d86cd33174c73cfe77a5f430001438fbde609c"/>
 	</game>
 	<game name="Super R.B.I. Baseball (USA)" id="2837">
 		<category>Games</category>

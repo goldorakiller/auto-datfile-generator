@@ -4,8 +4,8 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted) (Parent-Clone)</name>
 		<description>Nintendo - Nintendo DS (Decrypted) (Parent-Clone)</description>
-		<version>20261220-220637</version>
-		<date>20261220-220637</date>
+		<version>20261224-115317</version>
+		<date>20261224-115317</date>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -2324,7 +2324,7 @@
 	<game name="Baby Pals (Europe) (En,Fr,De,Es,It)">
 		<description>Baby Pals (Europe) (En,Fr,De,Es,It)</description>
 		<release name="Baby Pals (Europe) (En,Fr,De,Es,It)" region="EUR"/>
-		<rom name="Baby Pals (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="d9e5fb82" md5="a6e414ad6ce5cb29c221a1e9fce797b8" sha1="fa2319339bf3d0201f581b068be8530a72e2efab"/>
+		<rom name="Baby Pals (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="d9e5fb82" md5="a6e414ad6ce5cb29c221a1e9fce797b8" sha1="fa2319339bf3d0201f581b068be8530a72e2efab" status="verified"/>
 	</game>
 	<game name="Baby Pals (USA)" cloneof="Baby Pals (Europe) (En,Fr,De,Es,It)">
 		<description>Baby Pals (USA)</description>
@@ -10431,7 +10431,7 @@
 	<game name="Franzis Gedaechtnis Trainer (Germany)">
 		<description>Franzis Gedaechtnis Trainer (Germany)</description>
 		<release name="Franzis Gedaechtnis Trainer (Germany)" region="DEU"/>
-		<rom name="Franzis Gedaechtnis Trainer (Germany).nds" size="8388608" crc="eb0017be" md5="f1b839ed0e0adb5a36984ba9ecf20ffd" sha1="98664d6603e4c2af7f6e8aa021cce17848c625db"/>
+		<rom name="Franzis Gedaechtnis Trainer (Germany).nds" size="8388608" crc="eb0017be" md5="f1b839ed0e0adb5a36984ba9ecf20ffd" sha1="98664d6603e4c2af7f6e8aa021cce17848c625db" status="verified"/>
 	</game>
 	<game name="Franzoesisch Buddy (Europe) (Fr,De,Es,It)">
 		<description>Franzoesisch Buddy (Europe) (Fr,De,Es,It)</description>
@@ -14880,7 +14880,7 @@
 	<game name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl)" cloneof="Jewel Master - Cradle of Rome (Europe) (En,Fr,De,Es,It,Nl)">
 		<description>Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl)</description>
 		<release name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl)" region="DEU"/>
-		<rom name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl).nds" size="8388608" crc="8332c624" md5="f59acd7757f8ec1074d2a7a425ac5bd6" sha1="ddb92277eb862d4e4cfb93f841f3705321db3d39"/>
+		<rom name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl).nds" size="8388608" crc="8332c624" md5="f59acd7757f8ec1074d2a7a425ac5bd6" sha1="ddb92277eb862d4e4cfb93f841f3705321db3d39" status="verified"/>
 	</game>
 	<game name="Jewel Master - Cradle of Rome 2 (Europe) (En,Fr,De,Es,It,Nl)">
 		<description>Jewel Master - Cradle of Rome 2 (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -20065,16 +20065,6 @@
 		<release name="Mein Traumjob - Kinderaerztin (Germany)" region="DEU"/>
 		<rom name="Mein Traumjob - Kinderaerztin (Germany).nds" size="16777216" crc="3be94a88" md5="029726e56ae8ad0a643795009406652c" sha1="457e25f44b1743ee3d36a839fcf0c25fbb6908a3"/>
 	</game>
-	<game name="Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced)">
-		<description>Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced)</description>
-		<release name="Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced)" region="EUR"/>
-		<rom name="Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced).nds" size="33554432" crc="de95b9c6" md5="4202c2ca8fe817efe3c7a75a4170522e" sha1="6cb6a156d8ef9aa6a7767a8911a324712cdcfe42"/>
-	</game>
-	<game name="Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced)" cloneof="Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced)">
-		<description>Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced)</description>
-		<release name="Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced)" region="USA"/>
-		<rom name="Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced).nds" size="33554432" crc="9399f68d" md5="c5b9dd4781a1e0d0fe7afbacb7ecfc7a" sha1="5d9ba3a988306918f21da44b3ca0145e8f77511d"/>
-	</game>
 	<game name="Meine Tierpension 2 (Germany) (En,De)">
 		<description>Meine Tierpension 2 (Germany) (En,De)</description>
 		<release name="Meine Tierpension 2 (Germany) (En,De)" region="EUR"/>
@@ -22186,6 +22176,16 @@
 		<description>Paws &amp; Claws - Pet Vet 2 (USA)</description>
 		<release name="Paws &amp; Claws - Pet Vet 2 (USA)" region="USA"/>
 		<rom name="Paws &amp; Claws - Pet Vet 2 (USA).nds" size="67108864" crc="188c57ec" md5="dfbf05062a60ada648f95097df50b715" sha1="846473ce7c927a9fd164712a294a6c52d408741a"/>
+	</game>
+	<game name="My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced)">
+		<description>My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced)</description>
+		<release name="My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced)" region="EUR"/>
+		<rom name="My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced).nds" size="33554432" crc="de95b9c6" md5="4202c2ca8fe817efe3c7a75a4170522e" sha1="6cb6a156d8ef9aa6a7767a8911a324712cdcfe42"/>
+	</game>
+	<game name="Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced)" cloneof="My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced)">
+		<description>Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced)</description>
+		<release name="Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced)" region="USA"/>
+		<rom name="Paws &amp; Claws - Marine Rescue (USA) (NDSi Enhanced).nds" size="33554432" crc="9399f68d" md5="c5b9dd4781a1e0d0fe7afbacb7ecfc7a" sha1="5d9ba3a988306918f21da44b3ca0145e8f77511d"/>
 	</game>
 	<game name="My Virtual Tutor - Reading - 1st Grade to 2nd Grade (USA)">
 		<description>My Virtual Tutor - Reading - 1st Grade to 2nd Grade (USA)</description>

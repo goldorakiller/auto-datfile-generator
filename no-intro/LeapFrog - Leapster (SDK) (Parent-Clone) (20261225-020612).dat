@@ -4,14 +4,25 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster (SDK) (Parent-Clone)</name>
 		<description>LeapFrog - Leapster (SDK) (Parent-Clone)</description>
-		<version>20261221-040418</version>
-		<date>20261221-040418</date>
+		<version>20261225-020612</version>
+		<date>20261225-020612</date>
 		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
 		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 	</header>
-	<game name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)">
+	<game name="Batman, The - Strength in Numbers (USA, Europe)">
+		<description>Batman, The - Strength in Numbers (USA, Europe)</description>
+		<release name="Batman, The - Strength in Numbers (USA, Europe)" region="EUR"/>
+		<release name="Batman, The - Strength in Numbers (USA, Europe)" region="USA"/>
+		<rom name="Batman, The - Strength in Numbers (USA, Europe).lbk" size="8388680" crc="a8699aed" md5="d4decbea390aae3383f976dfb956fc72" sha1="29b728ec068153a077194a2d12a9a3f5a36e40cd"/>
+	</game>
+	<game name="Batman, The - El poder de los numeros (Spain)" cloneof="Batman, The - Strength in Numbers (USA, Europe)">
+		<description>Batman, The - El poder de los numeros (Spain)</description>
+		<release name="Batman, The - El poder de los numeros (Spain)" region="ESP"/>
+		<rom name="Batman, The - El poder de los numeros (Spain).lbk" size="8388680" crc="af8d5b3f" md5="24e4478264fa13ec486de0b1dda05ec4" sha1="c3be9d8d605c5da195ef6fd5841070530aae832e"/>
+	</game>
+	<game name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)" cloneof="Batman, The - Strength in Numbers (USA, Europe)">
 		<description>Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)</description>
 		<rom name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28).lbk" size="8388680" crc="e5595240" md5="bd73b02193303a589719a104c695e362" sha1="706c872f62f36aeb0571214aa11d47bf1c0ede3c"/>
 	</game>
@@ -103,5 +114,10 @@
 	<game name="Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced)" cloneof="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)">
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced)</description>
 		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced).lbk" size="8068380" crc="89adfbb3" md5="6559af47e6fb1363e1193b3dff8a2131" sha1="2734ed2fe4b0a578d11d0fd09171ee811c4f58c2"/>
+	</game>
+	<game name="Rock the World (USA) (L-MAX Enhanced)">
+		<description>Rock the World (USA) (L-MAX Enhanced)</description>
+		<release name="Rock the World (USA) (L-MAX Enhanced)" region="USA"/>
+		<rom name="Rock the World (USA) (L-MAX Enhanced).lbk" size="8388680" crc="5ba3d665" md5="2c9f0306e1c0a5a5afa0d0959f4fd8de" sha1="683018c39f4e3583c8068724951de044832255b1"/>
 	</game>
 </datafile>

@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Encrypted)</name>
 		<description>Nintendo - Nintendo DS (Encrypted)</description>
-		<version>20261220-220637</version>
+		<version>20261224-115317</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1985,8 +1985,9 @@
 		<rom name="Baby Pals (USA).nds" size="67108864" crc="65646990" md5="693d432030d90c405976df85db6cdd23" sha1="bf81ac1ae59a0d8c38599f00491058f7d03c97e3" serial="YBRE"/>
 	</game>
 	<game name="Baby Pals (Europe) (En,Fr,De,Es,It)" id="2091">
+		<category>Games</category>
 		<description>Baby Pals (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Baby Pals (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="a7cbf3dc" md5="7c51dd34f4a3595f9574f1f7cf4e1a2b" sha1="0c871193be8d517d803196d32fac999f4c8224c4" sha256="72dea4974002b9e66f8a1beb215b90ca9bbeba7abb464db96bea0b215d8132e7" serial="YBRP"/>
+		<rom name="Baby Pals (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="a7cbf3dc" md5="7c51dd34f4a3595f9574f1f7cf4e1a2b" sha1="0c871193be8d517d803196d32fac999f4c8224c4" sha256="72dea4974002b9e66f8a1beb215b90ca9bbeba7abb464db96bea0b215d8132e7" status="verified" serial="YBRP"/>
 	</game>
 	<game name="Baby Wild Katzen (Germany)" id="4265">
 		<description>Baby Wild Katzen (Germany)</description>
@@ -8245,8 +8246,9 @@
 		<rom name="Etrian Odyssey (USA).nds" size="16777216" crc="08a69874" md5="6318fe45cd5904d6d543cf9d912fb7f2" sha1="039a7cf32798c39c0c912983796cbe59e4ac2304" status="verified" serial="AKYE"/>
 	</game>
 	<game name="Etrian Odyssey (Europe) (En,Fr,De,Es,It)" id="2338">
+		<category>Games</category>
 		<description>Etrian Odyssey (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Etrian Odyssey (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="bf385667" md5="3d7b870a5eb74f08dac0edfcf6988429" sha1="acc469f50bd1c08f04183e105c344f136149a796" status="verified" serial="AKYP"/>
+		<rom name="Etrian Odyssey (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="bf385667" md5="3d7b870a5eb74f08dac0edfcf6988429" sha1="acc469f50bd1c08f04183e105c344f136149a796" sha256="c3d6323b7794b213b4c76b0e96abca3318f9ba19b23c131c75147c7dae65467c" status="verified" serial="AKYP"/>
 	</game>
 	<game name="Etrian Odyssey II - Heroes of Lagaard (USA)" id="2364">
 		<description>Etrian Odyssey II - Heroes of Lagaard (USA)</description>
@@ -8989,8 +8991,9 @@
 		<rom name="Franklin's Great Adventures (USA) (En,Fr,Es).nds" size="8388608" crc="c6c048b3" md5="a90ec13fc151a4a65a2fd3f1cbe9eb79" sha1="d0be9d009b8445ebd934dcc5ced5b19fab14a2f3" serial="AFLE"/>
 	</game>
 	<game name="Franzis Gedaechtnis Trainer (Germany)" id="3610">
+		<category>Applications</category>
 		<description>Franzis Gedaechtnis Trainer (Germany)</description>
-		<rom name="Franzis Gedaechtnis Trainer (Germany).nds" size="8388608" crc="7acc2334" md5="c1327549022a1bd819a62d0c9a393350" sha1="0f8e104a3612a1a17c499affcc12f0e8ccba45e6" serial="CGZP"/>
+		<rom name="Franzis Gedaechtnis Trainer (Germany).nds" size="8388608" crc="7acc2334" md5="c1327549022a1bd819a62d0c9a393350" sha1="0f8e104a3612a1a17c499affcc12f0e8ccba45e6" sha256="566351ab5ccb21b1206642ae713c253604a8c087b83579a25cb7aa18ef150156" status="verified" serial="CGZP"/>
 	</game>
 	<game name="Franzoesisch Buddy (Europe) (Fr,De,Es,It)" id="3384">
 		<category>Applications</category>
@@ -12798,8 +12801,9 @@
 		<rom name="Jewel Master - Cradle of Persia (USA) (En,Fr,Es).nds" size="8388608" crc="7018b9df" md5="2567f3efbf5418d71031f0d1ec68f019" sha1="ce4eb1694882b5adbdc42a0ecf9e8a2a84e11673" serial="TCRE"/>
 	</game>
 	<game name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl)" id="2427" cloneofid="3716">
+		<category>Games</category>
 		<description>Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl)</description>
-		<rom name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl).nds" size="8388608" crc="0a0047e1" md5="e9228e9731c13a84e108860eb60a9dca" sha1="7645b69fca62ee48431691e9db686174a93178c0" serial="CRAP"/>
+		<rom name="Jewel Master - Cradle of Rome (Germany) (En,Fr,De,Es,It,Nl).nds" size="8388608" crc="0a0047e1" md5="e9228e9731c13a84e108860eb60a9dca" sha1="7645b69fca62ee48431691e9db686174a93178c0" sha256="a0b241be6a91079d21031359f0a320272add776278a2e9773acfbd371498e1b3" status="verified" serial="CRAP"/>
 	</game>
 	<game name="Jewel Master - Cradle of Rome (Europe) (En,Fr,De,Es,It,Nl)" id="3716">
 		<description>Jewel Master - Cradle of Rome (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -17418,10 +17422,6 @@
 		<description>Meine Tierarztpraxis - Einsatz auf dem Land (Germany)</description>
 		<rom name="Meine Tierarztpraxis - Einsatz auf dem Land (Germany).nds" size="67108864" crc="8c8c548c" md5="58bb05a68b79215812eefb850a3e62fb" sha1="f6cf75a21e9a014bc1e486973d19298a90389a7f" sha256="31a9617ef67abbfb44fd2934f4e12860e0c4ef9f17150591a77f50b4a1dde9b2" serial="YMUD"/>
 	</game>
-	<game name="Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced)" id="5249">
-		<description>Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced)</description>
-		<rom name="Meine Tierarztpraxis - SOS am Ozean (Europe) (En,De) (NDSi Enhanced).nds" size="33554432" crc="7ba71524" md5="68d6eb3b3188b3d8a3c21b4ba4eb776f" sha1="a616fd9ad7cd8dba916e5fb54380c2f3d07b681b" serial="VMEP"/>
-	</game>
 	<game name="Meine Tierarztpraxis in Australien (Germany)" id="3041" cloneofid="3838">
 		<description>Meine Tierarztpraxis in Australien (Germany)</description>
 		<rom name="Meine Tierarztpraxis in Australien (Germany).nds" size="67108864" crc="bd5e0bb2" md5="e88087bbc7769485df9f758655e81d21" sha1="645320bbd2561e4c2fd36c98a04b46d7869ebd6c" sha256="d53a9191f2d665a9b719044297f7f4457e0e62f8ee58a0e1d7c8135a16efddfb" serial="CTDD"/>
@@ -19062,6 +19062,11 @@
 	<game name="My Vet Practice - In the Country (Europe) (En,Fr,De,Es,It)" id="2968">
 		<description>My Vet Practice - In the Country (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="My Vet Practice - In the Country (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="94bdcf95" md5="e76fcd40abdef7e5815867b2006056de" sha1="44d870c54f7f9f43e5c9ff0e421cb6a75415df4a" serial="YMUP"/>
+	</game>
+	<game name="My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced)" id="5249">
+		<category>Games</category>
+		<description>My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced)</description>
+		<rom name="My Vet Practice - Marine Patrol (Europe) (En,De) (NDSi Enhanced).nds" size="33554432" crc="7ba71524" md5="68d6eb3b3188b3d8a3c21b4ba4eb776f" sha1="a616fd9ad7cd8dba916e5fb54380c2f3d07b681b" sha256="59264a8a6b56e2a15282508b826d1923023c9b6cd556e795caf3bb8263d2a94a" serial="VMEP"/>
 	</game>
 	<game name="My Virtual Tutor - Reading - 1st Grade to 2nd Grade (USA)" id="6263">
 		<description>My Virtual Tutor - Reading - 1st Grade to 2nd Grade (USA)</description>
@@ -23097,6 +23102,7 @@
 		<rom name="Ppiyodamari DS (Korea).nds" size="33554432" crc="4c759f0c" md5="408ccae238f75985ae140bee013727aa" sha1="a0389ccc5d4e22cb9a5033e37ebd18573394ed92" serial="B2YK"/>
 	</game>
 	<game name="Practise English! (Europe) (Fr,De,Es,It)" id="1556">
+		<category>Applications</category>
 		<description>Practise English! (Europe) (Fr,De,Es,It)</description>
 		<rom name="Practise English! (Europe) (Fr,De,Es,It).nds" size="134217728" crc="c5aa8dd0" md5="55b657aeef5a37dd85716628c15df02a" sha1="746443bd9d0f958bcd66cd57805fecfefc157f03" sha256="38cc3e9ce907ba9980af04dfab291a2577a69225d4476d916fdd11d80babed77" status="verified" serial="ANHP"/>
 	</game>
@@ -26889,8 +26895,9 @@
 		<rom name="Spiegel Online - Die Wissenstrainer-Serie - Life Coach (Germany).nds" size="8388608" crc="87f8ed46" md5="4c2e19ee722dc43238ee12951021d8a2" sha1="46608fec191622cded43a84fd2fdfbafbb48074c" sha256="524618e2fdd59473e3df59ffd12dd46ea4757ec6084a021bebc930a52aaa7671" serial="BY4D"/>
 	</game>
 	<game name="Spiegel Online - Die Wissenstrainer-Serie - Weltreise (Germany)" id="5705">
+		<category>Applications</category>
 		<description>Spiegel Online - Die Wissenstrainer-Serie - Weltreise (Germany)</description>
-		<rom name="Spiegel Online - Die Wissenstrainer-Serie - Weltreise (Germany).nds" size="8388608" crc="a5b2e07d" md5="871e2fd7e9c5e20c11b96bffe3516621" sha1="47e9e60284e157c8f25aa2952c502522c6c20fcf" serial="BY5D"/>
+		<rom name="Spiegel Online - Die Wissenstrainer-Serie - Weltreise (Germany).nds" size="8388608" crc="a5b2e07d" md5="871e2fd7e9c5e20c11b96bffe3516621" sha1="47e9e60284e157c8f25aa2952c502522c6c20fcf" sha256="c506ae42c38403f7b5eb00eec97ff6d87fd992cc250c694192f92b3f029c2b8a" serial="BY5D"/>
 	</game>
 	<game name="Spielend Mathe Lernen (Germany)" id="5797">
 		<description>Spielend Mathe Lernen (Germany)</description>
@@ -29839,8 +29846,9 @@
 		<rom name="Transformers - Autobots (Italy).nds" size="67108864" crc="eed4cce0" md5="5e567e9def1dd6f4fe421847a1d271d4" sha1="82acfb6985084745ce9cde046562e04829ebb5fa" sha256="e71e283db908e3f82e5c3414da2cf0698b297a2cc77bec16a441e63b719d8bde" serial="AFZI"/>
 	</game>
 	<game name="Transformers - Autobots (Germany) (Rev 1)" id="3550" cloneofid="5542">
+		<category>Games</category>
 		<description>Transformers - Autobots (Germany) (Rev 1)</description>
-		<rom name="Transformers - Autobots (Germany) (Rev 1).nds" size="67108864" crc="b04a25d1" md5="eb31fdc0ad834b0246aff790ae145e9f" sha1="5ccc9b3bf16452e1d97f3a7147c96fc801aedc26" serial="AFZD"/>
+		<rom name="Transformers - Autobots (Germany) (Rev 1).nds" size="67108864" crc="b04a25d1" md5="eb31fdc0ad834b0246aff790ae145e9f" sha1="5ccc9b3bf16452e1d97f3a7147c96fc801aedc26" sha256="c70a5df814d70b9941195c74df3fffb9f1607702c8bdaf1ac65812c82ffa0931" serial="AFZD"/>
 	</game>
 	<game name="Transformers - Autobots (USA) (Rev 1)" id="5221" cloneofid="5542">
 		<description>Transformers - Autobots (USA) (Rev 1)</description>

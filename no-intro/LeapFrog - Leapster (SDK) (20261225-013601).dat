@@ -4,7 +4,7 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster (SDK)</name>
 		<description>LeapFrog - Leapster (SDK)</description>
-		<version>20261221-040418</version>
+		<version>20261225-012057</version>
 		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -12,11 +12,21 @@
 		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 		<clrmamepro forcenodump="required"/>
 	</header>
+	<game name="Batman, The - El poder de los numeros (Spain)" id="0073" cloneofid="0031">
+		<category>Games</category>
+		<description>Batman, The - El poder de los numeros (Spain)</description>
+		<rom name="Batman, The - El poder de los numeros (Spain).lbk" size="8388680" crc="af8d5b3f" md5="24e4478264fa13ec486de0b1dda05ec4" sha1="c3be9d8d605c5da195ef6fd5841070530aae832e" sha256="7da743103fdec76f3f17c7164d273af157194a6e2dcf0378d868d5c2c954afda" date="2007-06-19 12:21:41" serial="152-11855"/>
+	</game>
 	<game name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)" id="0150" cloneofid="0031">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)</description>
 		<rom name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28).lbk" size="8388680" crc="e5595240" md5="bd73b02193303a589719a104c695e362" sha1="706c872f62f36aeb0571214aa11d47bf1c0ede3c" sha256="f5b4796ce2bea2231a380f3a058142dfcb55ddabd61c5d07847d5d854ae6a555" date="2006-11-28 15:33:18" serial="152-10859"/>
+	</game>
+	<game name="Batman, The - Strength in Numbers (USA, Europe)" id="0031">
+		<category>Games</category>
+		<description>Batman, The - Strength in Numbers (USA, Europe)</description>
+		<rom name="Batman, The - Strength in Numbers (USA, Europe).lbk" size="8388680" crc="a8699aed" md5="d4decbea390aae3383f976dfb956fc72" sha1="29b728ec068153a077194a2d12a9a3f5a36e40cd" sha256="82f5c372baa524e18490b78768480cf8543b0bfa5381eac2cebcb3d0e7f42ce5" date="2007-03-16 12:11:32" serial="152-11804"/>
 	</game>
 	<game name="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)" id="0038">
 		<category>Games</category>
