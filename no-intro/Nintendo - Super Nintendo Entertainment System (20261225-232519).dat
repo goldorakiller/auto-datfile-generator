@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261224-123524</version>
+		<version>20261225-232519</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -17735,6 +17735,11 @@
 	<game name="Super R-Type (USA)" id="2836" cloneofid="2834">
 		<description>Super R-Type (USA)</description>
 		<rom name="Super R-Type (USA).sfc" size="1048576" crc="8b22c830" md5="cfcd1ff3da5309e5021efaa58012058d" sha1="44b0a3b66756b04ebc5753f78613feadb85d6b74" sha256="05c7f6461209020785fba33007e1830820aa44ada4b1a6f991d936bf2335b15b" status="verified"/>
+	</game>
+	<game name="Super R-Type (USA) (Retro-Bit)" id="4627" cloneofid="2834">
+		<category>Games</category>
+		<description>Super R-Type (USA) (Retro-Bit)</description>
+		<rom name="Super R-Type (USA) (Retro-Bit).sfc" size="1048576" crc="ca468ca4" md5="74df3176c2fd2920473905cdc46fb886" sha1="5b903b8354d99f76fb3c2958e4a54bfc843efae9" sha256="9c9afb2b76fc5bc3c1f609e265d86cd33174c73cfe77a5f430001438fbde609c" mia="yes"/>
 	</game>
 	<game name="Super R.B.I. Baseball (USA)" id="2837">
 		<category>Games</category>

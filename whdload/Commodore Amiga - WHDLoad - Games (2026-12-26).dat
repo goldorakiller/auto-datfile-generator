@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games</name>
 		<description>Commodore Amiga - WHDLoad - Games</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-19</version>
-		<date>2026-12-19</date>
+		<version>2026-12-26</version>
+		<date>2026-12-26</date>
 		<author>Retroplay</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -105,7 +105,7 @@
 		<rom name="AirSupport_v1.2_NTSC_1325.lha" size="842521" crc="32d87350" md5="c9a575a5d1fd89d79dcab16815582bf3" sha1="16ba968ada3abc9a59417247aa08db57348bdb19"/>
 		<rom name="Akira_v1.3.lha" size="2222831" crc="469e2171" md5="dd3b8f305c5c4bb3b06ee11e9d0dce3b" sha1="dcf2a1914e50de6a42a1b3e3e7297f3d1e9b5698"/>
 		<rom name="Akira_v1.3_CD32.lha" size="5475332" crc="b929e595" md5="d3177240fb364dd908bafab01c25be3f" sha1="20aeb0862c96b2b47ffb306d7897acd5d471980d"/>
-		<rom name="Aladdin_v1.8_AGA_0420.lha" size="1982352" crc="c4b873e3" md5="37fc17d5067c910ae39f5a9693f50c8e" sha1="6fb49f54177a87807d1978cd440ed5605630a13c"/>
+		<rom name="Aladdin_v1.9_AGA_0420.lha" size="1982217" crc="6820a5da" md5="9a77597f7f9d5619a023e2a26cf5830e" sha1="57c8fd6015b76b239d8c0cc1b592d13614dfb067"/>
 		<rom name="AladdinsMagicLamp_v1.0.lha" size="307311" crc="2d3632ef" md5="09b539677894edf623da4edc363b8152" sha1="e89b3455f537cd0aca9b7bdc130e36da9573994c"/>
 		<rom name="Albedo_v1.0_Fr.lha" size="328875" crc="194f3dea" md5="9916d81e84ec92dcdbc06ad917471ff6" sha1="f112b0dde6b8eae69d81e21d7faf5f409d2d735e"/>
 		<rom name="Alcatraz_v1.3_2073.lha" size="1020005" crc="f3b60dfa" md5="af34247080ece779a3f8902f766753ce" sha1="7c0197761e2af6c5a9ec06ca31b31935127a5812"/>
@@ -1556,6 +1556,7 @@
 		<rom name="Goldrunner2_v1.0.lha" size="241981" crc="079c5deb" md5="2fd8f36c8e704a87ec187f7021173e72" sha1="f116f0ab6257152a5bbe0974f662462e6c45380f"/>
 		<rom name="Goldrunner_v1.2.lha" size="209619" crc="f64fda50" md5="fdc92030630c41d244066466e8abd4fc" sha1="b58e30e8a12b7f8a4bf0b57ab8cd0384141f076f"/>
 		<rom name="GoldRush_v1.0.lha" size="1241802" crc="33151e51" md5="5dc4f30af7bd6a964d741be3d513a242" sha1="60dc58a4832f934d104115d0ab02e4c901c8dad0"/>
+		<rom name="GoneFishn_v1.0.lha" size="314105" crc="78428e1b" md5="1299e4f60fc86228fb0169121b5b983f" sha1="0aff5684fab5cb77cb946b304f8c1aeb057f6f38"/>
 		<rom name="GoofysRailwayExpress_v1.0_2473.lha" size="260812" crc="6895b0bf" md5="2af5695b42c634639ce49cd2c8be952f" sha1="3b56b4482399abc49702b5e3e8a3f1ecdb3e16f6"/>
 		<rom name="GordianTomb_v1.0.lha" size="216890" crc="16a3b30f" md5="97dfa374f719af9683c9f4d449250b3f" sha1="e6a093400b6420f535f0ae4163218e932e5d3e5b"/>
 		<rom name="Gotcha_v1.0_Prestige.lha" size="423829" crc="c117e150" md5="8c6a24d7098e7170558adff1299df05d" sha1="00c67dbc3e433eadc7d29d7cd1f9d27d262db48c"/>
@@ -2886,6 +2887,7 @@
 		<rom name="RedStormRising_v1.0_1603.lha" size="583269" crc="de9f24d2" md5="81b5499ba12d8f58defadc224cbfe869" sha1="6f954281cc59566d0f4869820b55ff0e6dbb33e2"/>
 		<rom name="RedZone_v3.1.lha" size="1061002" crc="fce6b557" md5="b33f634f19f7d3e94591bd7445f72c0a" sha1="b962bf2f167f182028f433f4f62d61e408a146ce"/>
 		<rom name="RedZone_v3.1_NTSC.lha" size="1061300" crc="74af3cdf" md5="052cc21d3b9cd85a902de691d308d231" sha1="0cc876318703fefc1cbfd7a34467750bfd649d3a"/>
+		<rom name="ReelFishn_v1.0_NTSC.lha" size="429785" crc="268291bb" md5="46975558f7758b6d8c5ae209a483ee27" sha1="9dd2d55e96086f13be54ded165e4972a01dccaf0"/>
 		<rom name="Reflexity_v1.0.lha" size="435696" crc="5c032cb9" md5="3aba4d9247fedd935f05e21d92e6c783" sha1="3e92f12bf88ecb09d24038d362f12aca91a1632f"/>
 		<rom name="Regent_v1.0_De.lha" size="2692996" crc="05bca416" md5="a173a7b6e376e8074367c3dd0a44a2e5" sha1="f01a853f849c310bb06b6012697cd54b0a00779d"/>
 		<rom name="Regresja_v1.0_Pl.lha" size="659909" crc="2a5e5483" md5="48f5ba7f1405773e0b99b09dd22902fc" sha1="43eb4df30e64f57e12890e26a1beccb0f9e7d60e"/>

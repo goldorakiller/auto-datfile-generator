@@ -4,8 +4,8 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster (Parent-Clone)</name>
 		<description>LeapFrog - Leapster (Parent-Clone)</description>
-		<version>20261225-020612</version>
-		<date>20261225-020612</date>
+		<version>20261225-063047</version>
+		<date>20261225-063047</date>
 		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -328,6 +328,11 @@
 		<release name="Finding Nemo (USA, Europe)" region="USA"/>
 		<rom name="Finding Nemo (USA, Europe).bin" size="8388608" crc="1895f946" md5="0ad8e826a2a035bbafd5df091ef06116" sha1="8baf4f44f64d17333a82ce29e59c62e51e45c0c0"/>
 	</game>
+	<game name="Buscando a Nemo - Leer Bajo el Mar (Spain)" cloneof="Finding Nemo (USA, Europe)">
+		<description>Buscando a Nemo - Leer Bajo el Mar (Spain)</description>
+		<release name="Buscando a Nemo - Leer Bajo el Mar (Spain)" region="ESP"/>
+		<rom name="Buscando a Nemo - Leer Bajo el Mar (Spain).bin" size="8388608" crc="96468ab9" md5="0ed85242a1591018cbb6ba0225f4cd31" sha1="24fab31e1b0aec1c963867da485d22b97da10660"/>
+	</game>
 	<game name="Findet Nemo (Germany)" cloneof="Finding Nemo (USA, Europe)">
 		<description>Findet Nemo (Germany)</description>
 		<release name="Findet Nemo (Germany)" region="DEU"/>
@@ -463,6 +468,11 @@
 		<release name="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)" region="USA"/>
 		<rom name="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe).bin" size="8388608" crc="dbb767cc" md5="0c1d266867916e0f85e767d4ec85a5c1" sha1="280b18a8cdf3ae09c5c7b32b8e592a8e2890302c" status="verified"/>
 	</game>
+	<game name="Don Lapiz - Aprender a Dibujar y Escribir (Spain)" cloneof="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)">
+		<description>Don Lapiz - Aprender a Dibujar y Escribir (Spain)</description>
+		<release name="Don Lapiz - Aprender a Dibujar y Escribir (Spain)" region="ESP"/>
+		<rom name="Don Lapiz - Aprender a Dibujar y Escribir (Spain).bin" size="8388608" crc="e6e50c84" md5="3f2bf8671367c2f528a9cccccddd3e72" sha1="9fb971ac661618bad549f37fbad28ffdd3873a30"/>
+	</game>
 	<game name="Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany)" cloneof="Mr. Pencil's Learn to Draw &amp; Write (USA, Europe)">
 		<description>Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany)</description>
 		<release name="Mit Bruno Bleistift lernst du Malen &amp; Schreiben (Germany)" region="DEU"/>
@@ -492,6 +502,11 @@
 		<description>A la conquete des nombres (France)</description>
 		<release name="A la conquete des nombres (France)" region="FRA"/>
 		<rom name="A la conquete des nombres (France).bin" size="4194304" crc="c12334cf" md5="e85d38918b3d4236051dad2242ab7b21" sha1="b601d42a0cca30e3a4595cdd7f4ad24e89b82e41"/>
+	</game>
+	<game name="La Conquista de los Numeros (Spain)" cloneof="Number Raiders (USA) (v1.1)">
+		<description>La Conquista de los Numeros (Spain)</description>
+		<release name="La Conquista de los Numeros (Spain)" region="ESP"/>
+		<rom name="La Conquista de los Numeros (Spain).bin" size="4194304" crc="2fb737c6" md5="d9c274de42be39b54152933c7e876f22" sha1="6490a57d98f83ef96b0f4f783632a97c0fa460e4"/>
 	</game>
 	<game name="Number Raiders (USA)" cloneof="Number Raiders (USA) (v1.1)">
 		<description>Number Raiders (USA)</description>
@@ -680,7 +695,7 @@
 		<description>Sonic X (USA, Europe) (Leapster2 Enhanced)</description>
 		<release name="Sonic X (USA, Europe) (Leapster2 Enhanced)" region="EUR"/>
 		<release name="Sonic X (USA, Europe) (Leapster2 Enhanced)" region="USA"/>
-		<rom name="Sonic X (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="44000e5c" md5="65b358081260ea0edcc216288023a17d" sha1="e37c5a562dac8675553879a96ec86f0b422a47a4"/>
+		<rom name="Sonic X (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="44000e5c" md5="65b358081260ea0edcc216288023a17d" sha1="e37c5a562dac8675553879a96ec86f0b422a47a4" status="verified"/>
 	</game>
 	<game name="Sonic X (USA)" cloneof="Sonic X (USA, Europe) (Leapster2 Enhanced)">
 		<description>Sonic X (USA)</description>
@@ -830,6 +845,11 @@
 		<description>Word Chasers (USA)</description>
 		<release name="Word Chasers (USA)" region="USA"/>
 		<rom name="Word Chasers (USA).bin" size="4194304" crc="f5a3052a" md5="f7bd76f25baa9affc1f2bbf202df55b4" sha1="9fbc15da1fbec24c8d37aeaf759619cb129d542a"/>
+	</game>
+	<game name="El Laberinto de las Letras (Spain)" cloneof="Word Chasers (USA)">
+		<description>El Laberinto de las Letras (Spain)</description>
+		<release name="El Laberinto de las Letras (Spain)" region="ESP"/>
+		<rom name="El Laberinto de las Letras (Spain).bin" size="4194304" crc="4a999f60" md5="9b636453b6d9bf8ddf8543e24f548048" sha1="91f79a22a8f9f1af6d8ab11f7dc03858b58510d1"/>
 	</game>
 	<game name="Woerterjaeger (Germany)" cloneof="Word Chasers (USA)">
 		<description>Woerterjaeger (Germany)</description>

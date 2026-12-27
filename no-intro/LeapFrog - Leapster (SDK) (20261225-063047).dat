@@ -4,7 +4,7 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster (SDK)</name>
 		<description>LeapFrog - Leapster (SDK)</description>
-		<version>20261225-012057</version>
+		<version>20261225-063047</version>
 		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -153,5 +153,9 @@
 		<category>Preproduction</category>
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced)</description>
 		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced).lbk" size="8068380" crc="89adfbb3" md5="6559af47e6fb1363e1193b3dff8a2131" sha1="2734ed2fe4b0a578d11d0fd09171ee811c4f58c2" sha256="22d4bf6c71e3247eb152b2ce8ed1d868fb5904f3ea62641e0aae1e43ddf76fd1" date="2005-04-29 13:50:19" serial="123-4567"/>
+	</game>
+	<game name="Rock the World (USA) (L-MAX Enhanced)" id="0095">
+		<description>Rock the World (USA) (L-MAX Enhanced)</description>
+		<rom name="Rock the World (USA) (L-MAX Enhanced).lbk" size="8388680" crc="5ba3d665" md5="2c9f0306e1c0a5a5afa0d0959f4fd8de" sha1="683018c39f4e3583c8068724951de044832255b1" sha256="019611e5051e5a6fb4635dc6e7d53a36ea1aa0e01c8c333cf437632c1e67fe09" date="2005-08-10 18:59:21" serial="152-11107"/>
 	</game>
 </datafile>
