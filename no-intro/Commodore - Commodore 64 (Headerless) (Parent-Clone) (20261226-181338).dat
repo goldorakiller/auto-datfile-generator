@@ -4,8 +4,8 @@
 		<id>42</id>
 		<name>Commodore - Commodore 64 (Headerless) (Parent-Clone)</name>
 		<description>Commodore - Commodore 64 (Headerless) (Parent-Clone)</description>
-		<version>20261115-064949</version>
-		<date>20261115-064949</date>
+		<version>20261226-181338</version>
+		<date>20261226-181338</date>
 		<author>1988reload, baldjared, C. V. Reynolds, Hiccup, nnssxx, Psychofox11, psykopat, rarenight, smesgr, SonGoku, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -25,6 +25,8 @@
 	</game>
 	<game name="Activision Decathlon, The (USA, Europe)">
 		<description>Activision Decathlon, The (USA, Europe)</description>
+		<release name="Activision Decathlon, The (USA, Europe)" region="EUR"/>
+		<release name="Activision Decathlon, The (USA, Europe)" region="USA"/>
 		<rom name="Activision Decathlon, The (USA, Europe).bin" size="16384" crc="d8fc4b32" md5="c0a8a155cd65a41d406ad02492789fa0" sha1="c8f6ceb56f6bf402db7d11e39c91f979abb9c10a"/>
 	</game>
 	<game name="Adventure 1 - The Mutant Spiders (USA, Europe)">
@@ -55,9 +57,18 @@
 		<description>Alphabet Zoo (USA, Europe)</description>
 		<rom name="Alphabet Zoo (USA, Europe).bin" size="16384" crc="25110243" md5="1b93d940ba459204b42e859d18935d45" sha1="7bd6a648e1d1c84270e785d0759746b2d7a4ea44"/>
 	</game>
+	<game name="Arnie Armchair's Howzat Cricket Game (USA, Europe)">
+		<description>Arnie Armchair's Howzat Cricket Game (USA, Europe)</description>
+		<rom name="Arnie Armchair's Howzat Cricket Game (USA, Europe).bin" size="16384" crc="313a8cd0" md5="4676a7ce35ad22999cd04c0883f6d8e0" sha1="7dd412c1a15d2864b9df4c7936592f2351a4c9b6"/>
+	</game>
 	<game name="Astroblitz (USA, Europe)">
 		<description>Astroblitz (USA, Europe)</description>
 		<rom name="Astroblitz (USA, Europe).bin" size="8192" crc="a5e4f18e" md5="f5ccc5aaeb3c956fb58dd391149c591e" sha1="3967977ccf53742e132c8e238f2e5596f949d9d1"/>
+	</game>
+	<game name="Attack of the Mutant Camels (USA)">
+		<description>Attack of the Mutant Camels (USA)</description>
+		<release name="Attack of the Mutant Camels (USA)" region="USA"/>
+		<rom name="Attack of the Mutant Camels (USA).bin" size="8192" crc="fff380d8" md5="aad6ad6720e05a6f9ee763017a7632df" sha1="70eaf6bcf7f374aeedb088480d8a35eb7bd83570"/>
 	</game>
 	<game name="Beamrider (USA, Europe)">
 		<description>Beamrider (USA, Europe)</description>

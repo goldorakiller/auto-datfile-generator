@@ -4,8 +4,8 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System (Parent-Clone)</name>
 		<description>Nintendo - Super Nintendo Entertainment System (Parent-Clone)</description>
-		<version>20261225-232519</version>
-		<date>20261225-232519</date>
+		<version>20261227-014511</version>
+		<date>20261227-014511</date>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -3559,6 +3559,10 @@
 	<game name="Dragon - The Bruce Lee Story (USA) (Beta)" cloneof="Dragon - The Bruce Lee Story (Europe)">
 		<description>Dragon - The Bruce Lee Story (USA) (Beta)</description>
 		<rom name="Dragon - The Bruce Lee Story (USA) (Beta).sfc" size="442032" crc="6715e04e" md5="2f7db74c66532e1ef33a082a90cb8046" sha1="db0058c81772096a20d74b34de4a10128670f889"/>
+	</game>
+	<game name="Dragon Ball - Advanced Adventure (World) (Aftermarket) (Pirate)">
+		<description>Dragon Ball - Advanced Adventure (World) (Aftermarket) (Pirate)</description>
+		<rom name="Dragon Ball - Advanced Adventure (World) (Aftermarket) (Pirate).sfc" size="8388608" crc="deae4e55" md5="1a65d314249520d19c529b401f9296ea" sha1="082e1727b353a0092e9929d6f2df56939139605d"/>
 	</game>
 	<game name="Dragon Ball Z - Final Bout (USA) (Pirate)">
 		<description>Dragon Ball Z - Final Bout (USA) (Pirate)</description>
@@ -17506,6 +17510,30 @@
 	<game name="Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate)" cloneof="Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate)">
 		<description>Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate)</description>
 		<rom name="Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="f7f07820" md5="882d5918075e8d9f28e0471968fc1c7a" sha1="3775915c05f1f70ab968107deadd27a33de525d9"/>
+	</game>
+	<game name="Super Virtua Fighter (World) (v2.0) (PAL) (Aftermarket) (Pirate)" cloneof="Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Fighter (World) (v2.0) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Fighter (World) (v2.0) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="30c31681" md5="74021c7664491140034508d850856ee1" sha1="a05ab5c4288bcc6cdbfa3ba7da934188619e7892"/>
+	</game>
+	<game name="Super Virtua Fighter (World) (v2.0) (NTSC) (Aftermarket) (Pirate)" cloneof="Super Virtua Fighter (World) (v2.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Fighter (World) (v2.0) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Fighter (World) (v2.0) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="2aa3959c" md5="8c9bbe90b583b9a688656d6b5bd85eb7" sha1="d6dcd8fc432d83128b9a89e63344abcd9e1576ad"/>
+	</game>
+	<game name="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="0ef48e23" md5="7bd35b39306317e516a5030232a5b2f6" sha1="e2a83c19b8c3da3079487fdb515fb49706a9e43e"/>
+	</game>
+	<game name="Super Virtua Racing (World) (v1.1) (NTSC) (Aftermarket) (Pirate)" cloneof="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Racing (World) (v1.1) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (v1.1) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="9a5ae11b" md5="f45f895fe957a6449b12ca736568e6a3" sha1="da97a614011f2e2a4e977b6688875945e88b9564"/>
+	</game>
+	<game name="Super Virtua Racing (World) (PAL) (Aftermarket) (Pirate)" cloneof="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Racing (World) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="d5ecdae9" md5="a0cf62ebef5d487de25399a380ae8b3e" sha1="1d049973fe13f64ac4dd432ab1b5cfa944fb735f"/>
+	</game>
+	<game name="Super Virtua Racing (World) (NTSC) (Aftermarket) (Pirate)" cloneof="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)">
+		<description>Super Virtua Racing (World) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="b82de768" md5="1409ffacaaa6ae8b6b1c9f4c5bde1e36" sha1="2a29ea5d54c204c92c394f51bf5c3d1654a38527"/>
 	</game>
 	<game name="Super Wagyan Land (Japan)">
 		<description>Super Wagyan Land (Japan)</description>

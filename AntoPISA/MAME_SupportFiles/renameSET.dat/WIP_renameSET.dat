@@ -1,5 +1,5 @@
 ﻿#     ==========================================================
-#     MAME RENAMESET.DAT v0.290git  Latest update:  Dec 23, 2026
+#     MAME RENAMESET.DAT v0.290git  Latest update:  Dec 27, 2026
 #     ==========================================================
 #
 #     Home-page: https://www.progettosnaps.net/renameset/
@@ -19352,11 +19352,11 @@ mpatrol            > mpatrolw          (mID:    67) M
 
 $0.30 [#035] ['starforc' removed old machines and added a new version in this release]
 1998/01/07
-346 total items, 137 drivers (-1/+28), 346 machines (-2/+90), 224 parents (-2/+48), 122 clones (+42), 0 BIOSes, 0 devices, 0 requires CHDs, 52 use samples (+18), 253 audio mono (-2/+84), 19 audio stereo (+5), 0 audio multichannel, 74 no audio (+1)
+346 total items, 136 drivers (-1/+27), 346 machines (-2/+90), 224 parents (-2/+48), 122 clones (+42), 0 BIOSes, 0 devices, 0 requires CHDs, 49 use samples (+8), 259 audio mono (-2/+85), 19 audio stereo (+5), 0 audio multichannel, 68 no audio
 309 working (-2/+85), 37 not working (+5), 0 mechanicals, 346 not mechanicals (-2/+90), 0 save supported, 346 save unsupported (-2/+90)
 119 horizontal screen (-1/+36), 227 vertical screen (-1/+54), 34 vector graphics (-1/+15), 312 raster graphics (-1/+75), 0 lcd graphics, 0 svg graphics, 0 screenless, 67 one player (+19), 269 two players (-2/+65), 02 three players, 8 more than three players (+6)
 5 use stick (+1), 0 use gambling, 305 use joystick (-2/+75), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 5 use paddle (+1), 0 use pedal, 0 use positional, 17 use dial (+7), 10 use trackball (+2), 0 use hanafuda
-4.121 total roms (+1205), 4.121 machine roms (+1205), 0 device roms, 0 BIOS roms, 0 CHDs, 287 sample files (-18/+146), 27 sample packs (+7), 4.116 good dumps (+1211), 5 no dumps (-6), 0 bad dumps, 0 bugs fixed
+4.135 total roms (+1211), 4.121 machine roms (+1205), 0 device roms, 0 BIOS roms, 0 CHDs, 210 sample files (-25/+57), 22 sample packs (-1/+2), 4.135 good dumps (+1215), 0 no dumps (-4), 0 bad dumps, 0 bugs fixed
 2 ren (2/0/0):
 gunsmoke           > gunsmrom          (mID:   235) M
 joust              > joustr            (mID:   118) M
@@ -19365,35 +19365,34 @@ spacfury                               (mID: 50096) M
 starforc                               (mID:   143) M
 0 sample ren:
 -
-0 sample del:
--
+1 sample del:
+gyruss
 
 
 $0.29 [#034]
 1997/10/20
-258 total items, 110 drivers (+7), 258 machines (+33), 178 parents (+23), 80 clones (+10), 0 BIOSes, 0 devices, 0 requires CHDs, 34 use samples (+1), 171 audio mono (+21), 14 audio stereo (+1), 0 audio multichannel, 73 no audio (+11)
+258 total items, 110 drivers (+7), 258 machines (+33), 178 parents (+22), 80 clones (+11), 0 BIOSes, 0 devices, 0 requires CHDs, 41 use samples, 176 audio mono (+26), 14 audio stereo (+1), 0 audio multichannel, 68 no audio (+6)
 226 working (+33), 32 not working, 0 mechanicals, 258 not mechanicals (+33), 0 save supported, 258 save unsupported (+33)
 84 horizontal screen (+14), 174 vertical screen (+19), 20 vector graphics (+2), 238 raster graphics (+31), 0 lcd graphics, 0 svg graphics, 0 screenless (+3), 48 one player (+9), 206 two players (+24), 2 three players, 2 more than three players
 4 use stick, 0 use gambling, 232 use joystick (+32), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 4 use paddle, 0 use pedal, 0 use positional, 10 use dial, 8 use trackball (+1), 0 use hanafuda
-2.916 total roms (+449),  2.916 machine roms (+449), 0 device roms, 0 BIOS roms, 0 CHDs, 159 sample files (-106-+22), 20 sample packs (-2/+6), 2.905 good dumps (+461), 11 no dumps (-12), 0 bad dumps, 0 bugs fixed
+2.924 total roms (+450),  2.916 machine roms (+449), 0 device roms, 0 BIOS roms, 0 CHDs, 178 sample files (-64/+41), 21 sample packs (-1/+6), 2.920 good dumps (+464), 4 no dumps (-14), 0 bad dumps, 0 bugs fixed
 1 ren (1/0/0):
 gyruss             > gyrussce          (mID:   104) M
 0 del (0/0/0):
 -
 0 sample ren:
 -
-2 samples del:
-gottlieb
+1 samples del:
 williams
 
 
 $0.28 [#033] [First 68000 game emulated (Rastan). Cocktail mode added]
 1997/09/07
-225 total items, 103 drivers (+8), 225 machines (+25), 155 parents (+21), 70 clones (+4), 0 BIOSes, 0 devices, 0 requires CHDs, 33 use samples (+1), 150 audio mono (+13), 13 audio stereo (+12), 0 audio multichannel, 62 no audio
+2225 total items, 103 drivers (+9), 225 machines (+25), 156 parents (+21), 69 clones (+4), 0 BIOSes, 0 devices, 0 requires CHDs, 41 use samples, 150 audio mono (+13), 13 audio stereo (+12), 0 audio multichannel, 62 no audio
 193 working (+20), 32 not working (+5), 0 mechanicals, 225 not mechanicals (+25), 0 save supported, 225 save unsupported (+25)
 70 horizontal screen (+13), 155 vertical screen (+12), 18 vector graphics (+1), 207 raster graphics (+24), 0 lcd graphics, 0 svg graphics, 0 screenless, 39 one player (+5), 182 two players (+18), 2 three players (+1), 2 more than three players (+1)
 4 use stick, 0 use gambling, 200 use joystick (+16), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 4 use paddle (+1), 0 use pedal, 0 use positional, 10 use dial (+6), 7 use trackball (+2), 0 use hanafuda
-2.467 total roms (+343), 2.467 machine roms (+343), 0 device roms, 0 BIOS roms, 0 CHDs, 243 sample files (-6), 16 sample packs (-1/+1), 2.444 good dumps (+329), 23 no dumps (+14), 0 bad dumps, 0 bugs fixed
+2.474 total roms (+365), 2.467 machine roms (+343), 0 device roms, 0 BIOS roms, 0 CHDs, 201 sample files (-42/+2), 16 sample packs (-1/+2), 2.456 good dumps (+347), 18 no dumps (+18), 0 bad dumps, 0 bugs fixed
 0 ren (0/0/0):
 -
 0 del (0/0/0):
@@ -19401,16 +19400,16 @@ $0.28 [#033] [First 68000 game emulated (Rastan). Cocktail mode added]
 0 sample ren:
 -
 1 sample del:
-kungfum
+gottlieb
 
 
 $0.27 [#032]
 1997/08/10
-200 total items, 95 drivers (+13), 200 machines (-1/+33), 134 parents (+21), 66 clones (-1/+12), 0 BIOSes, 0 devices, 0 requires CHDs, 32 use samples (+4), 137 audio mono (-1/+37), 1 audio stereo, 0 audio multichannel, 62 no audio (-4)
+200 total items, 94 drivers (+11), 200 machines (-1/+33), 135 parents (+20), 65 clones (-1/+13), 0 BIOSes, 0 devices, 0 requires CHDs, 41 use samples (+5), 137 audio mono (-1/+30), 1 audio stereo, 0 audio multichannel, 62 no audio (+3)
 173 working (-1/+29), 27 not working (+4), 0 mechanicals, 200 not mechanicals (-1/+33), 0 save supported, 200 save unsupported (-1/+33)
 57 horizontal screen (+16), 143 vertical screen (-1/+17), 183 raster graphics (-1/+24), 17 vector graphics (+9), 0 lcd graphics, 0 svg graphics, 0 screenless (-1/+1), 34 one player (+6), 164 two players (-1/+26), 1 three players, 1 more than three players (+1)
 4 use stick (+1), 0 use gambling, 184 use joystick (-1/+28), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 3 use paddle (+1), 0 use pedal, 0 use positional, 4 use dial (+3), 5 use trackball, 0 use hanafuda
-2.124 total roms (+377), 2.124 machine roms (+377), 0 device roms, 0 BIOS roms, 0 CHDs, 249 sample files (+90), 16 sample packs (+7), 2.115 good dumps (+375), 9 no dumps (+2), 0 bad dumps, 0 bugs fixed
+2.109 total roms (+397), 2.124 machine roms (+377), 0 device roms, 0 BIOS roms, 0 CHDs, 241 sample files (+90), 15 sample packs (+7), 2.109 good dumps (+397), 0 no dumps, 0 bad dumps, 0 bugs fixed
 2 ren (2/0/0):
 phoenix            > phoenixt          (mID:    42) M
 phoenixa           > phoenix           (mID:   116) M
@@ -19424,11 +19423,11 @@ pengopop                               (mID:   162) M
 
 $0.26a [#031]
 1997/07/18
-168 total items, 82 drivers, 168 machines (+1), 113 parents (+1), 55 clones, 0 BIOSes, 0 devices, 0 requires CHDs, 28 use samples (+1), 101 audio mono (+1), 1 audio stereo, 0 audio multichannel, 66 no audio
+168 total items, 83 drivers, 168 machines (+1), 115 parents (+1), 53 clones, 0 BIOSes, 0 devices, 0 requires CHDs, 36 use samples, 108 audio mono (+8), 1 audio stereo, 0 audio multichannel, 59 no audio (-7)
 145 working (+1), 23 not working, 0 mechanicals, 168 not mechanicals (+1), 0 save supported, 168 save unsupported (+1)
 41 horizontal screen (+1), 127 vertical screen, 8 vector graphics, 160 raster graphics (+1), 0 lcd graphics, 0 svg graphics, 0 screenless, 28 one player, 139 two players (+1), 1 three players, 0 more than three players
 3 use stick, 0 use gambling, 157 use joystick (+1), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 2 use paddle, 0 use pedal, 0 use positional, 1 use dial, 5 use trackball, 0 use hanafuda
-1.747 total roms (+5), 1.747 machine roms (+5), 0 device roms, 0 BIOS roms, 0 CHDs, 159 sample files, 9 sample packs, 1.740 good dumps (-2), 7 no dumps (+7), 0 bad dumps, 0 bugs fixed
+1.712 total roms (+2), 1.747 machine roms (+5), 0 device roms, 0 BIOS roms, 0 CHDs, 151 sample files, 8 sample packs, 1.712 good dumps (+2), 0 no dumps (-2), 0 bad dumps, 0 bugs fixed
 1 ren (1/0/0):
 digdug             > digdugat          (mID:   153) M
 0 del (0/0/0):
@@ -19441,11 +19440,11 @@ digdug             > digdugat          (mID:   153) M
 
 $0.26 [#030] [First vector graphics added to MAME]
 1997/07/14
-167 total items, 82 drivers (+13), 167 machines (+21), 112 parents (+17), 55 clones (+4), 0 BIOSes, 0 devices, 0 requires CHDs, 27 use samples (-1), 100 audio mono (+18), 1 audio stereo, 0 audio multichannel, 66 no audio (+3)
+167 total items, 83 drivers (+13), 167 machines (+21), 114 parents (+18), 53 clones (+3), 0 BIOSes, 0 devices, 0 requires CHDs, 36 use samples, 100 audio mono (+18), 1 audio stereo, 0 audio multichannel, 66 no audio (+3)
 144 working (+20), 23 not working (+1), 0 mechanicals, 167 not mechanicals (+21), 0 save supported, 167 save unsupported (+21)
 40 horizontal screen (+13), 127 vertical screen (+8), 159 raster graphics (+13), 8 vector graphics (+8), 0 lcd graphics, 0 svg graphics, 0 screenless, 28 one player (+8), 138 two players (+12), 1 three players (+1), 0 more than three players
 3 use stick (+1), 0 use gambling, 156 use joystick (+15), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 2 use paddle (+2), 0 use pedal, 0 use positional, 1 use dial (+1), 5 use trackball (+2), 0 use hanafuda
-1.742 total roms (+181), 1.742 machine roms (+181), 0 device roms, 0 BIOS roms, 0 CHDs, 159 sample files, 9 sample packs (-1), 1.742 good dumps (+181), 0 no dumps, 0 bad dumps, 0 bugs fixed
+1.710 total roms (+181), 1.742 machine roms (+181), 0 device roms, 0 BIOS roms, 0 CHDs, 151 sample files, 8 sample packs, 1.710 good dumps (+183), 2 no dumps, 0 bad dumps, 0 bugs fixed
 0 ren (0/0/0):
 -
 0 del (0/0/0):
@@ -19458,11 +19457,11 @@ $0.26 [#030] [First vector graphics added to MAME]
 
 $0.25 [#029]
 1997/06/28
-146 total items, 69 drivers (+7), 146 machines (+12), 95 parents (+10), 51 clones (+2), 0 BIOSes, 0 devices, 0 requires CHDs, 28 use samples (+4), 82 audio mono (+6), 1 audio stereo, 0 audio multichannel, 63 no audio (+6)
+146 total items, 70 drivers (+6), 146 machines (+12), 96 parents (+9), 50 clones (+3), 0 BIOSes, 0 devices, 0 requires CHDs, 36 use samples (+15), 82 audio mono (+6), 1 audio stereo, 0 audio multichannel, 63 no audio (+6)
 124 working (+9), 22 not working (+3), 0 mechanicals, 146 not mechanicals (+12), 0 save supported, 146 save unsupported (+12)
 27 horizontal screen, 119 vertical screen (+12), 146 raster graphics (+12), 0 vector graphics, 0 lcd graphics, 0 svg graphics, 0 screenless, 20 one player (+2), 126 two players (+10), 0 three players, 0 more than three players
 2 use stick, 0 use gambling, 141 use joystick (+12), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 0 use paddle, 0 use pedal, 0 use positional, 0 use dial, 3 use trackball, 0 use hanafuda
-1.561 total roms (+145), 1.561 machine roms (+145), 0 device roms, 0 BIOS roms, 0 CHDs, 159 sample files (+1), 9 sample packs (+1), 1.561 good dumps (+145), 0 no dumps, 0 bad dumps, 0 bugs fixed
+1.529 total roms (+143), 1.561 machine roms (+145), 0 device roms, 0 BIOS roms, 0 CHDs, 151 sample files (+1), 8 sample packs (+1), 1.527 good dumps (+141), 2 no dumps (+2), 0 bad dumps, 0 bugs fixed
 0 ren (0/0/0):
 -
 0 del (0/0/0):
@@ -19475,28 +19474,28 @@ $0.25 [#029]
 
 $0.24 [#028]
 1997/06/13
-134 total items, 62 drivers (+2), 134 machines (+10), 85 parents (+8), 49 clones (+2), 0 BIOSes, 0 devices, 0 requires CHDs, 24 use samples (+5), 76 audio mono (+11), 1 audio stereo, 0 audio multichannel, 57 no audio (-1)
+134 total items, 64 drivers (+3), 134 machines (+10), 87 parents (+8), 47 clones (+2), 0 BIOSes, 0 devices, 0 requires CHDs, 21 use samples (+5), 76 audio mono (+11), 1 audio stereo, 0 audio multichannel, 57 no audio (-1)
 115 working (+11), 19 not working (-1), 0 mechanicals, 134 not mechanicals (+10), 0 save supported, 134 save unsupported (+10)
 27 horizontal screen (+5), 107 vertical screen (+5), 134 raster graphics (+10), 0 vector graphics, 0 lcd graphics, 0 svg graphics, 0 screenless (+1), 18 one player (+5), 116 two players (+5), 0 three players, 0 more than three players
 2 use stick (+2), 0 use gambling, 129 use joystick (+8), 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 0 use paddle, 0 use pedal, 0 use positional, 0 use dial, 3 use trackball, 0 use hanafuda
-1.416 total roms (+141), 1.416 machine roms (+141), 0 device roms, 0 BIOS roms, 0 CHDs, 158 sample files (-54/+64), 8 sample packs, 1.416 good dumps (+141), 0 no dumps, 0 bad dumps, 0 bugs fixed
+1.386 total roms (+118), 1.416 machine roms (+141), 0 device roms, 0 BIOS roms, 0 CHDs, 150 sample files (-71/+64), 7 sample packs (-1), 1.386 good dumps (+118), 0 no dumps, 0 bad dumps, 0 bugs fixed
 1 ren (1/0/0):
 kungfum            > kungfub           (mID:   119) M
 0 del (0/0/0):
 -
 0 sample ren:
 -
-0 sample del:
--
+1 sample del:
+kungfum
 
 
 $0.23.1 [#027]
 1997/06/03
-124 total items, 60 drivers, 124 machines, 77 parents, 47 clones, 0 BIOSes, 0 devices, 0 requires CHDs, 19 use samples, 65 audio mono, 1 audio stereo, 0 audio multichannel, 58 no audio
+124 total items, 61 drivers, 124 machines, 79 parents, 45 clones, 0 BIOSes, 0 devices, 0 requires CHDs, 16 use samples, 65 audio mono, 1 audio stereo, 0 audio multichannel, 58 no audio
 104 working, 20 not working, 0 mechanicals, 124 not mechanicals, 0 save supported, 124 save unsupported
 22 horizontal screen, 102 vertical screen, 124 raster graphics, 0 vector graphics, 0 lcd graphics, 0 svg graphics, 0 screenless, 13 one player, 111 two players, 0 three players, 0 more than three players
 0 use stick, 0 use gambling, 121 use joystick, 0 use keyboard, 0 use keypad, 0 use lightgun, 0 use mahjong, 0 use mouse, 0 use buttons only, 0 use paddle, 0 use pedal, 0 use positional, 0 use dial, 3 use trackball, 0 use hanafuda
-1.275 total roms, 1.275 machine roms, 0 device roms, 0 BIOS roms, 0 CHDs, 148 sample files (-20), 8 sample packs, 1.275 good dumps, 0 no dumps, 0 bad dumps, 0 bugs fixed
+1.268 total roms, 1.275 machine roms, 0 device roms, 0 BIOS roms, 0 CHDs, 157 sample files, 8 sample packs, 1.268 good dumps, 0 no dumps, 0 bad dumps, 0 bugs fixed
 0 ren (0/0/0):
 -
 0 del (0/0/0):

@@ -4,7 +4,7 @@
 		<id>42</id>
 		<name>Commodore - Commodore 64 (Headerless)</name>
 		<description>Commodore - Commodore 64 (Headerless)</description>
-		<version>20261115-064949</version>
+		<version>20261226-181338</version>
 		<author>1988reload, baldjared, C. V. Reynolds, Hiccup, nnssxx, Psychofox11, psykopat, rarenight, smesgr, SonGoku, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -25,6 +25,7 @@
 		<rom name="64MON (USA, Europe) (v1.03) (Program).bin" size="8192" crc="548a5f53" md5="5170a94b43aafa747bfcbbdc64fd48c8" sha1="1b626cc055e5c59e852cb89ab3d6eefb57f78efd" sha256="57ebf40ed8a9fee7bb536afeef05b234c8d386fa12dc51e403a06944d7d75131"/>
 	</game>
 	<game name="Activision Decathlon, The (USA, Europe)" id="0117">
+		<category>Games</category>
 		<description>Activision Decathlon, The (USA, Europe)</description>
 		<rom name="Activision Decathlon, The (USA, Europe).bin" size="16384" crc="d8fc4b32" md5="c0a8a155cd65a41d406ad02492789fa0" sha1="c8f6ceb56f6bf402db7d11e39c91f979abb9c10a" sha256="cb2383b7b825a130864391f4eb9cc954e2c524486de478460b9805a4c4bcb248"/>
 	</game>
@@ -56,9 +57,18 @@
 		<description>Alphabet Zoo (USA, Europe)</description>
 		<rom name="Alphabet Zoo (USA, Europe).bin" size="16384" crc="25110243" md5="1b93d940ba459204b42e859d18935d45" sha1="7bd6a648e1d1c84270e785d0759746b2d7a4ea44" sha256="ff66cb7414abc08418bad130db47559c46870e85ffdfd4b91a16665abbd9af87"/>
 	</game>
+	<game name="Arnie Armchair's Howzat Cricket Game (USA, Europe)" id="0127">
+		<description>Arnie Armchair's Howzat Cricket Game (USA, Europe)</description>
+		<rom name="Arnie Armchair's Howzat Cricket Game (USA, Europe).bin" size="16384" crc="313a8cd0" md5="4676a7ce35ad22999cd04c0883f6d8e0" sha1="7dd412c1a15d2864b9df4c7936592f2351a4c9b6" sha256="f06cc485fe2bc75e041e23da6c586c89d1ce5c300115fab320bf4475f6d6687a"/>
+	</game>
 	<game name="Astroblitz (USA, Europe)" id="0128">
 		<description>Astroblitz (USA, Europe)</description>
 		<rom name="Astroblitz (USA, Europe).bin" size="8192" crc="a5e4f18e" md5="f5ccc5aaeb3c956fb58dd391149c591e" sha1="3967977ccf53742e132c8e238f2e5596f949d9d1" sha256="ae9d98d70304943a790964679d5e4f0c269ae018d0dbb6ed046e7318f1388328"/>
+	</game>
+	<game name="Attack of the Mutant Camels (USA)" id="0129">
+		<category>Games</category>
+		<description>Attack of the Mutant Camels (USA)</description>
+		<rom name="Attack of the Mutant Camels (USA).bin" size="8192" crc="fff380d8" md5="aad6ad6720e05a6f9ee763017a7632df" sha1="70eaf6bcf7f374aeedb088480d8a35eb7bd83570" sha256="3166f118ef902038b1ed51f9dc4d939033ee8c2e89d0d26e1510607d80096b92"/>
 	</game>
 	<game name="Beamrider (USA, Europe)" id="0135">
 		<description>Beamrider (USA, Europe)</description>

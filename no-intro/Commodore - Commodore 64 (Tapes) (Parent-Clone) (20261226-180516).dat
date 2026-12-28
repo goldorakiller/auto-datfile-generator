@@ -4,8 +4,8 @@
 		<id>44</id>
 		<name>Commodore - Commodore 64 (Tapes) (Parent-Clone)</name>
 		<description>Commodore - Commodore 64 (Tapes) (Parent-Clone)</description>
-		<version>20261128-111627</version>
-		<date>20261128-111627</date>
+		<version>20261226-180516</version>
+		<date>20261226-180516</date>
 		<author>1988reload, C. V. Reynolds, SonGoku</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -13,10 +13,12 @@
 	</header>
 	<game name="007 - A View to a Kill (Europe)">
 		<description>007 - A View to a Kill (Europe)</description>
+		<release name="007 - A View to a Kill (Europe)" region="EUR"/>
 		<rom name="007 - A View to a Kill (Europe).tap" size="2012545" crc="98d571c5" md5="edfbc18c2ddabe2df3b28650ac7e489d" sha1="b0c815c67c404862de2094c4d9ff8664d5d292c1"/>
 	</game>
 	<game name="007 - Licence to Kill (Europe)">
 		<description>007 - Licence to Kill (Europe)</description>
+		<release name="007 - Licence to Kill (Europe)" region="EUR"/>
 		<rom name="007 - Licence to Kill (Europe).tap" size="514497" crc="d596479d" md5="a8abdba1a2acbbc6710f6ddcc6edfba6" sha1="65d673b877600b08a1fb4dbbb71c81cdaaf66132"/>
 	</game>
 	<game name="007 - Live and Let Die (Europe)">
@@ -111,6 +113,7 @@
 	</game>
 	<game name="ACE 2088 (Europe)">
 		<description>ACE 2088 (Europe)</description>
+		<release name="ACE 2088 (Europe)" region="EUR"/>
 		<rom name="ACE 2088 (Europe).tap" size="598994" crc="a2b9a579" md5="7f166526a4e2d2819b7dcfde8e3aa3d3" sha1="386e91a577b060e5cfea4099bbb35e2362f27ff9"/>
 	</game>
 	<game name="Ace II (Europe)">
@@ -644,46 +647,55 @@
 	</game>
 	<game name="Beach-Head II (Europe)">
 		<description>Beach-Head II (Europe)</description>
+		<release name="Beach-Head II (Europe)" region="EUR"/>
 		<rom name="Beach-Head II (Europe).tap" size="945354" crc="f763a4a4" md5="a9818498387fb6068897277dd8ccc0b2" sha1="3dffa016c7ae1f7f5495675ee8d8e82219664513"/>
 	</game>
-	<game name="Beach-Head II (Europe) (Alt)">
+	<game name="Beach-Head II (Europe) (Alt)" cloneof="Beach-Head II (Europe)">
 		<description>Beach-Head II (Europe) (Alt)</description>
 		<rom name="Beach-Head II (Europe) (Alt).tap" size="484338" crc="30d4a8a2" md5="b636cb2599a68fc9a78c63d429e4adba" sha1="2b8f81c1719bb3f72f2b64f4ed17f89eeee555c3"/>
 	</game>
 	<game name="Beamrider (Europe) (Activision)">
 		<description>Beamrider (Europe) (Activision)</description>
+		<release name="Beamrider (Europe) (Activision)" region="EUR"/>
 		<rom name="Beamrider (Europe) (Activision).tap" size="966464" crc="58e82731" md5="5375060069dd0457dc1856a5ec6ca2f5" sha1="88bfc3175e503d7a25ae1373e29c4826a6f5ae00"/>
 	</game>
-	<game name="Beamrider (Europe) (Firebird)">
+	<game name="Beamrider (Europe) (Firebird)" cloneof="Beamrider (Europe) (Activision)">
 		<description>Beamrider (Europe) (Firebird)</description>
 		<rom name="Beamrider (Europe) (Firebird).tap" size="276806" crc="463c307d" md5="f9a9452e34d46b4a8ff2f402a8105868" sha1="28a3a89a72ebef71113e250e9503d47570f80c12"/>
 	</game>
 	<game name="Beat It! - Jammin' II (Europe)">
 		<description>Beat It! - Jammin' II (Europe)</description>
+		<release name="Beat It! - Jammin' II (Europe)" region="EUR"/>
 		<rom name="Beat It! - Jammin' II (Europe).tap" size="550094" crc="b50f7490" md5="a6bb88a715df13360df3552292f3751e" sha1="cc16e34707200146ac955740112aacb5e7dff3f9"/>
 	</game>
 	<game name="Bedlam (Europe)">
 		<description>Bedlam (Europe)</description>
+		<release name="Bedlam (Europe)" region="EUR"/>
 		<rom name="Bedlam (Europe).tap" size="661914" crc="4ab0cf8c" md5="5cdfba3b50ab42c9d0f8f1607bd41ada" sha1="a031f14b4217e4be5c76920ce2d293590e700c61"/>
 	</game>
 	<game name="Beverly Hills Cop (Europe)">
 		<description>Beverly Hills Cop (Europe)</description>
+		<release name="Beverly Hills Cop (Europe)" region="EUR"/>
 		<rom name="Beverly Hills Cop (Europe).tap" size="3140393" crc="44557c97" md5="f821159329a398fd9cf80a972f4b1b92" sha1="2ff3fb7c1a61192db6ad0c6ae72dc9a677959c25"/>
 	</game>
 	<game name="Beyond the Ice Palace (Europe)">
 		<description>Beyond the Ice Palace (Europe)</description>
+		<release name="Beyond the Ice Palace (Europe)" region="EUR"/>
 		<rom name="Beyond the Ice Palace (Europe).tap" size="721721" crc="be3b004d" md5="1a6d84f889644d271bc6c1047c9668b2" sha1="08a04f2864d7d6a49e277e2f96a42fa2da5012c0"/>
 	</game>
 	<game name="Biff (Europe)">
 		<description>Biff (Europe)</description>
+		<release name="Biff (Europe)" region="EUR"/>
 		<rom name="Biff (Europe).tap" size="457042" crc="d267b63e" md5="1bf529db67b9795615560304e1076814" sha1="57afb5a321f457d2c35f5bb0b4b052417cf0f13d"/>
 	</game>
 	<game name="Big Mac - The Mad Maintenance Man (Europe)">
 		<description>Big Mac - The Mad Maintenance Man (Europe)</description>
+		<release name="Big Mac - The Mad Maintenance Man (Europe)" region="EUR"/>
 		<rom name="Big Mac - The Mad Maintenance Man (Europe).tap" size="363818" crc="b8691939" md5="8e7b16f59326b30dbdc3b8d55b080926" sha1="6235f4b4413553d040e03efba22cf3908f0623cf"/>
 	</game>
 	<game name="Big Trouble in Little China (Europe)">
 		<description>Big Trouble in Little China (Europe)</description>
+		<release name="Big Trouble in Little China (Europe)" region="EUR"/>
 		<rom name="Big Trouble in Little China (Europe).tap" size="571241" crc="a485a301" md5="9ce8d463b01e7488ee4a88af0cd9b066" sha1="9017548b830b798a282020ca7b111b2bd602f995"/>
 	</game>
 	<game name="Bigfoot (Europe)">
