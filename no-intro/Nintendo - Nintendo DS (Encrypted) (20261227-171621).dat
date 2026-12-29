@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Encrypted)</name>
 		<description>Nintendo - Nintendo DS (Encrypted)</description>
-		<version>20261225-111355</version>
+		<version>20261227-171621</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -411,7 +411,7 @@
 	<game name="3 Game Pack! - Cradle of Rome + Cradle of Athena + Cradle of Egypt (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)" id="6724">
 		<category>Games</category>
 		<description>3 Game Pack! - Cradle of Rome + Cradle of Athena + Cradle of Egypt (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)</description>
-		<rom name="3 Game Pack! - Cradle of Rome + Cradle of Athena + Cradle of Egypt (Europe) (En,Fr,De,Es,It,Nl) (Rev 1).nds" size="16777216" crc="2b629fa2" md5="f7ba8257e872f01175f317db1312da86" sha1="73579473a099afa7b020690015f1470bcc3dafb4" serial="B38P"/>
+		<rom name="3 Game Pack! - Cradle of Rome + Cradle of Athena + Cradle of Egypt (Europe) (En,Fr,De,Es,It,Nl) (Rev 1).nds" size="16777216" crc="2b629fa2" md5="f7ba8257e872f01175f317db1312da86" sha1="73579473a099afa7b020690015f1470bcc3dafb4" sha256="ba2b36858747c0351cf68addc2985987a6f3eca6a237b9652e5776809bcc43e5" serial="B38P"/>
 	</game>
 	<game name="3 Game Pack! - Uno &amp; Skip-Bo &amp; Uno Free Fall (Europe) (En,Fr,De,Es,It)" id="1112">
 		<description>3 Game Pack! - Uno &amp; Skip-Bo &amp; Uno Free Fall (Europe) (En,Fr,De,Es,It)</description>
@@ -2498,8 +2498,9 @@
 		<rom name="Bejeweled 3 (USA).nds" size="33554432" crc="49f42ce4" md5="5529fcddd9723a5761eda2c27eef44ad" sha1="a2744a35efe34cef6c16934363e6657c0dada2fa" sha256="1de43c529f63b1ae93cf893734bc6b8aed7c40081a00d1c1d324658cf63fbc14" serial="B2XE"/>
 	</game>
 	<game name="Bejeweled 3 (Europe) (En,Fr,De)" id="6019">
+		<category>Games</category>
 		<description>Bejeweled 3 (Europe) (En,Fr,De)</description>
-		<rom name="Bejeweled 3 (Europe) (En,Fr,De).nds" size="33554432" crc="0b3de72f" md5="de9a60f6701d1fc6336f438de2abd103" sha1="de6418bdf1245020b60f72706551c0bf161d3d5d" serial="B2XP"/>
+		<rom name="Bejeweled 3 (Europe) (En,Fr,De).nds" size="33554432" crc="0b3de72f" md5="de9a60f6701d1fc6336f438de2abd103" sha1="de6418bdf1245020b60f72706551c0bf161d3d5d" sha256="78e9d4c2664aef3f6626b025189f921efb63a1ceb5fd01eaf08092e27d4f4689" serial="B2XP"/>
 	</game>
 	<game name="Bejeweled Twist (USA) (NDSi Enhanced)" id="4678" cloneofid="5703">
 		<description>Bejeweled Twist (USA) (NDSi Enhanced)</description>
@@ -5295,6 +5296,7 @@
 		<rom name="Cooking Mama 2 - Dinner with Friends (USA).nds" size="67108864" crc="45df430c" md5="e05933f92c8b6813098138a7800ecf5b" sha1="c10d6ada04c1f535f86224d1c7d974c2772e12e1" sha256="f0d15be1134d3fda07723240af0aa78eedefc2ce36344166f9438608f972e471" status="verified" serial="YCQE"/>
 	</game>
 	<game name="Cooking Mama 2 - Dinner with Friends (Europe) (En,Fr,De,Es,It)" id="2011">
+		<category>Games</category>
 		<description>Cooking Mama 2 - Dinner with Friends (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Cooking Mama 2 - Dinner with Friends (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="93b98ff2" md5="4be2bf78dfb9d91d9af3ad9c7a3888fe" sha1="2cd300f14ff039851ff9c7903bf8b1a7815d3ce3" sha256="e39b0e5a018002b09a8feee567ff1852d4c6a1a65e5c41f4bd862e1ecaf8e697" status="verified" serial="YCQP"/>
 	</game>
@@ -13240,8 +13242,9 @@
 		<rom name="Juggler DS (Japan).nds" size="33554432" crc="799acd67" md5="35cc7c00fc8b76ceb57f461fe00db66f" sha1="b6042bedb57683a2e4a5fd0600578cf92ad6366c" serial="CJ5J"/>
 	</game>
 	<game name="Juiced 2 - Hot Import Nights (Europe) (En,Fr,De,Es,It)" id="1435">
+		<category>Games</category>
 		<description>Juiced 2 - Hot Import Nights (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Juiced 2 - Hot Import Nights (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="9317614e" md5="015fc350e48a19c1f6283e21676c3f9e" sha1="84f0e6a26fd571328a3e52380706b7520d9071eb" serial="YJ2P"/>
+		<rom name="Juiced 2 - Hot Import Nights (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="9317614e" md5="015fc350e48a19c1f6283e21676c3f9e" sha1="84f0e6a26fd571328a3e52380706b7520d9071eb" sha256="bf8cdee46c3190957c9ec9f3cb628114a01dfc7e3ca34ba46f6dd6dc4e563213" serial="YJ2P"/>
 	</game>
 	<game name="Juiced 2 - Hot Import Nights (USA)" id="1437" cloneofid="1435">
 		<description>Juiced 2 - Hot Import Nights (USA)</description>
@@ -15384,8 +15387,9 @@
 		<rom name="Let's Play Schools (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="85dda916" md5="c24fb34713ac1ec64e045d662568b320" sha1="900b150052f9d1ffc62b2b6bf652b5b4e9f8b887" sha256="8d14e89438401db372fc3a56ea91d1751c4a0b845c3516aa52f24444f3ac0525" status="verified" serial="CVSP"/>
 	</game>
 	<game name="Let's Play Shops (Europe) (En,Fr,De,Es,It)" id="3180">
+		<category>Games</category>
 		<description>Let's Play Shops (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Let's Play Shops (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="a69ff672" md5="aa22ab7c830cff38e17bb430536ebeee" sha1="02ee0115a1bf2f780e89dd5ba2aa1f3544f53201" status="verified" serial="CXSP"/>
+		<rom name="Let's Play Shops (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="a69ff672" md5="aa22ab7c830cff38e17bb430536ebeee" sha1="02ee0115a1bf2f780e89dd5ba2aa1f3544f53201" sha256="8b8596231e2d9973c4fafa6363e8848cde85965cab7a4d6a6585326ac9c8edd3" status="verified" serial="CXSP"/>
 	</game>
 	<game name="Let's Ride - Friends Forever (USA)" id="2103" cloneofid="4487">
 		<description>Let's Ride - Friends Forever (USA)</description>
@@ -19119,8 +19123,9 @@
 		<rom name="MySims (Korea).nds" size="33554432" crc="a05fc8aa" md5="3d31f0ebbfbcbebc190eec09924fd7cc" sha1="c3dfa81e3b67826c6ec639c8c1f04ddc3bde6057" sha256="77c68f632fe2215075fe776ffdba314aac0861ddf3b822d3b8cbb4052a21d54d" serial="AQIK"/>
 	</game>
 	<game name="MySims - Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)" id="4212">
+		<category>Games</category>
 		<description>MySims - Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)</description>
-		<rom name="MySims - Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da).nds" size="67108864" crc="67ef7302" md5="ee9d43e87c75ec0f76e75d7e6ebc106e" sha1="8d1e7d04bf251027cbfe2fc08f506245741ca5b6" serial="C38P"/>
+		<rom name="MySims - Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da).nds" size="67108864" crc="67ef7302" md5="ee9d43e87c75ec0f76e75d7e6ebc106e" sha1="8d1e7d04bf251027cbfe2fc08f506245741ca5b6" sha256="c3bf70bcec849bacc6487338f289ea6ff97342e114b410f7ac80060c5bd7cd69" status="verified" serial="C38P"/>
 	</game>
 	<game name="MySims - Agents (USA) (En,Fr,Es)" id="4607" cloneofid="4212">
 		<description>MySims - Agents (USA) (En,Fr,Es)</description>
@@ -21309,8 +21314,9 @@
 		<rom name="Peppa Pig - Theme Park Fun (Europe).nds" size="16777216" crc="1efde13b" md5="9ce092ec84f706036d35fab5b6527966" sha1="d486318f47568aeb65b3eab31b33930bba1f78ef" serial="BZPP"/>
 	</game>
 	<game name="Percy Jackson &amp; the Lightning Thief (Europe) (En,Fr,De,Es,It)" id="4696">
+		<category>Games</category>
 		<description>Percy Jackson &amp; the Lightning Thief (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Percy Jackson &amp; the Lightning Thief (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="c6a9d287" md5="b5e9452893da6dbcb6156ac036a52aab" sha1="55c89b57561fd9aff1fdebc11ec1dab9862b8f96" status="verified" serial="BJOP"/>
+		<rom name="Percy Jackson &amp; the Lightning Thief (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="c6a9d287" md5="b5e9452893da6dbcb6156ac036a52aab" sha1="55c89b57561fd9aff1fdebc11ec1dab9862b8f96" sha256="fcb6bee7defa116827aeb1760a3e49aab9fbd867f1ae560d258b49d8f836365f" status="verified" serial="BJOP"/>
 	</game>
 	<game name="Percy Jackson and the Olympians - The Lightning Thief (USA) (En,Fr)" id="5000" cloneofid="4696">
 		<description>Percy Jackson and the Olympians - The Lightning Thief (USA) (En,Fr)</description>
@@ -26427,8 +26433,9 @@
 		<rom name="Sofie - Josefines Lillesoester - Syng, Lek og Laer (Norway).nds" size="67108864" crc="38df8892" md5="faa1a4ef411a3d3a1ec7994dd320c9fd" sha1="aadd731e2402cc980f1bb851ea3f7432509e6a75" status="verified" serial="BLYN"/>
 	</game>
 	<game name="Sokoban DS (Europe) (En,Fr,De,Es,It)" id="2730">
+		<category>Games</category>
 		<description>Sokoban DS (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Sokoban DS (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="a2f84607" md5="d462dbf338b19946f0f7cd1f3c4da2a5" sha1="bdb783c5e17da68a77d07fd2a04ee4d68cf85c84" serial="CSOP"/>
+		<rom name="Sokoban DS (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="a2f84607" md5="d462dbf338b19946f0f7cd1f3c4da2a5" sha1="bdb783c5e17da68a77d07fd2a04ee4d68cf85c84" sha256="56bdcc7c33dd4e5ec1cac986151781f3e800a81ef149f56039711e3e29ceb8c3" status="verified" serial="CSOP"/>
 	</game>
 	<game name="Solatorobo - Red the Hunter (Europe) (En,Fr,De,Es,It) (NDSi Enhanced)" id="5749">
 		<description>Solatorobo - Red the Hunter (Europe) (En,Fr,De,Es,It) (NDSi Enhanced)</description>
@@ -27440,8 +27447,10 @@
 		<rom name="Subbuteo (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="656ed8d4" md5="f2c80b30acb0ea4b556b55ed1e3d4c3e" sha1="c99eecf221fb59a3aa1be80bdbb7af16c16ca83d" sha256="26374fb498c774159ce6e1fb6ec579d558345e7b305020e3933cd7bce091248b" status="verified" serial="YSJP"/>
 	</game>
 	<game name="Successfully Learning English (Europe) (En,Fr,De,Es,It,Tr)" id="5984">
+		<category>Educational</category>
+		<category>Games</category>
 		<description>Successfully Learning English (Europe) (En,Fr,De,Es,It,Tr)</description>
-		<rom name="Successfully Learning English (Europe) (En,Fr,De,Es,It,Tr).nds" size="33554432" crc="aaf0331e" md5="66d81057c84e912775f1f0eff7111152" sha1="eb1365e07e4f59d8f8170e5b29a9b8505ebfe2fe" serial="CLEP"/>
+		<rom name="Successfully Learning English (Europe) (En,Fr,De,Es,It,Tr).nds" size="33554432" crc="aaf0331e" md5="66d81057c84e912775f1f0eff7111152" sha1="eb1365e07e4f59d8f8170e5b29a9b8505ebfe2fe" sha256="8b23defea09cfe6dfadb1d7d5a76812d14b30975fd75d5b693d2d099e8e321ca" serial="CLEP"/>
 	</game>
 	<game name="Successfully Learning English - Year 2+3 (Europe) (En,Fr,De,Es,It,Tr)" id="6236">
 		<description>Successfully Learning English - Year 2+3 (Europe) (En,Fr,De,Es,It,Tr)</description>

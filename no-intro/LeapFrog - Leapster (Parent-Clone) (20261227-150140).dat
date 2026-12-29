@@ -4,8 +4,8 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster (Parent-Clone)</name>
 		<description>LeapFrog - Leapster (Parent-Clone)</description>
-		<version>20261225-063047</version>
-		<date>20261225-063047</date>
+		<version>20261227-150140</version>
+		<date>20261227-150140</date>
 		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -99,6 +99,7 @@
 	</game>
 	<game name="Animal Genius (USA)">
 		<description>Animal Genius (USA)</description>
+		<release name="Animal Genius (USA)" region="USA"/>
 		<rom name="Animal Genius (USA).bin" size="8388608" crc="af063ba4" md5="980cede87737b573f146bd672c97920a" sha1="af22fdbb0466e1a078e68fe26752e606b529fcca"/>
 	</game>
 	<game name="Backyardigans, The (USA) (Leapster2 Enhanced)">
@@ -172,6 +173,7 @@
 	</game>
 	<game name="Cars 2 (USA)">
 		<description>Cars 2 (USA)</description>
+		<release name="Cars 2 (USA)" region="USA"/>
 		<rom name="Cars 2 (USA).bin" size="8388608" crc="29af42ba" md5="e15774c0b767079f6b64714c7a3eb92d" sha1="01263c4b6b178599eca818a514f9a668bdf9081d"/>
 	</game>
 	<game name="Clifford - The Big Red Dog - Reading (USA)">
@@ -201,6 +203,7 @@
 	</game>
 	<game name="Creature Create (USA)">
 		<description>Creature Create (USA)</description>
+		<release name="Creature Create (USA)" region="USA"/>
 		<rom name="Creature Create (USA).bin" size="8388608" crc="9f08d02a" md5="bf0e9c00406f1d17e2cf6349d51d336c" sha1="82a408b87ff5df6f17d314af17cd20ff4847b30f"/>
 	</game>
 	<game name="Demo - Herbst 2004 II (Germany)">
@@ -250,6 +253,7 @@
 	</game>
 	<game name="Disney Princesse - La magie d'apprendre (France)" cloneof="Disney Princess (USA) (Leapster2 Enhanced)">
 		<description>Disney Princesse - La magie d'apprendre (France)</description>
+		<release name="Disney Princesse - La magie d'apprendre (France)" region="FRA"/>
 		<rom name="Disney Princesse - La magie d'apprendre (France).bin" size="8388608" crc="69eaa1ea" md5="e52909939b7dafd2884616aa851726df" sha1="a7072e5fe5d143ad65fb16ad13bf738b1b43552f" status="verified"/>
 	</game>
 	<game name="Disney Prinzessinnen - Zauberhaftes Lernen (Germany)" cloneof="Disney Princess (USA) (Leapster2 Enhanced)">
@@ -369,9 +373,10 @@
 		<release name="Grammar Rock - School House Rock! (USA)" region="USA"/>
 		<rom name="Grammar Rock - School House Rock! (USA).bin" size="16777216" crc="53c9d9b2" md5="fd07b243e0f798e33715be0d452f70f9" sha1="3dc06fcb257cb8a6e7e14c4b1fce078dd41a0bb5"/>
 	</game>
-	<game name="I Spy - Challenger (USA)">
-		<description>I Spy - Challenger (USA)</description>
-		<rom name="I Spy - Challenger (USA).bin" size="8388608" crc="da56181c" md5="5302dacd1849b580c06dab9dc80fb104" sha1="952a3135131b6543b7e6b4f784c7a239cfd6e75a" status="verified"/>
+	<game name="I Spy - Challenger! (USA)">
+		<description>I Spy - Challenger! (USA)</description>
+		<release name="I Spy - Challenger! (USA)" region="USA"/>
+		<rom name="I Spy - Challenger! (USA).bin" size="8388608" crc="da56181c" md5="5302dacd1849b580c06dab9dc80fb104" sha1="952a3135131b6543b7e6b4f784c7a239cfd6e75a" status="verified"/>
 	</game>
 	<game name="I Spy - Treasure Hunt (USA) (Leapster2 Enhanced)">
 		<description>I Spy - Treasure Hunt (USA) (Leapster2 Enhanced)</description>
@@ -394,6 +399,7 @@
 	</game>
 	<game name="Kindergarten (USA)">
 		<description>Kindergarten (USA)</description>
+		<release name="Kindergarten (USA)" region="USA"/>
 		<rom name="Kindergarten (USA).bin" size="8388608" crc="db262164" md5="644b433172c8c29ef6ea7bc3d1eec67c" sha1="2ece5050d65d020cce70e220af3c11c9827029ac"/>
 	</game>
 	<game name="Kindergarten (USA) (Beta) (2003-09-09)" cloneof="Kindergarten (USA)">
@@ -407,6 +413,7 @@
 	</game>
 	<game name="La riviere des lapins + L'atelier de peinture (France)">
 		<description>La riviere des lapins + L'atelier de peinture (France)</description>
+		<release name="La riviere des lapins + L'atelier de peinture (France)" region="FRA"/>
 		<rom name="La riviere des lapins + L'atelier de peinture (France).bin" size="4194304" crc="e8c84241" md5="28b6da8f607d1f82347d148fc8f5701a" sha1="dfdf21c90ce5807459c90d515f28f838effacde6"/>
 	</game>
 	<game name="Lapin Malin - Danse avec les mots (France)">
@@ -421,6 +428,7 @@
 	</game>
 	<game name="Learning with Leap (USA)">
 		<description>Learning with Leap (USA)</description>
+		<release name="Learning with Leap (USA)" region="USA"/>
 		<rom name="Learning with Leap (USA).bin" size="8388608" crc="2c1fcf40" md5="33983143ecfb58da16dbd98125fd04c4" sha1="ee9dbfa8aabda493cc2a34dc82b253122fa96c91"/>
 	</game>
 	<game name="Learning with Leap (USA) (Beta) (2003-08-24)" cloneof="Learning with Leap (USA)">
@@ -684,6 +692,7 @@
 	</game>
 	<game name="Scooby-Doo! - Spooky Snacks! (USA)">
 		<description>Scooby-Doo! - Spooky Snacks! (USA)</description>
+		<release name="Scooby-Doo! - Spooky Snacks! (USA)" region="USA"/>
 		<rom name="Scooby-Doo! - Spooky Snacks! (USA).bin" size="4194304" crc="19da3dd8" md5="620bf020a2ec75945914552000f01ea9" sha1="8966d8d1e65ea0f778c9b435de94da793a874efe"/>
 	</game>
 	<game name="Scooby-Doo! - Et les nombres fous ! (France)" cloneof="Scooby-Doo! - Spooky Snacks! (USA)">
@@ -787,6 +796,7 @@
 	</game>
 	<game name="Thomas &amp; Friends - Calling All Engines! (USA)">
 		<description>Thomas &amp; Friends - Calling All Engines! (USA)</description>
+		<release name="Thomas &amp; Friends - Calling All Engines! (USA)" region="USA"/>
 		<rom name="Thomas &amp; Friends - Calling All Engines! (USA).bin" size="8388608" crc="5303d366" md5="5df6c5ec641fb5cda621419945f4664e" sha1="a7a65b5027d742634dd0860d3db44981c2351a05"/>
 	</game>
 	<game name="Top-Secret - Personal Beeswax - Share a Journal with Junie B (USA)">

@@ -4,7 +4,7 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster</name>
 		<description>LeapFrog - Leapster</description>
-		<version>20261225-063047</version>
+		<version>20261227-150140</version>
 		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -91,6 +91,7 @@
 		<rom name="America Rock - School House Rock! (USA).bin" size="16777216" crc="f3c31faf" md5="9fc587eaf70edc39c1f8a507891101de" sha1="46479498b98289d947463fda0ea79a434eb96d05" sha256="4a473193e6cac9832e16787f524f5979b6fc0e5cfd71a2e544789dda8a582faa" date="2004-11-23 15:24:11" serial="152-10992"/>
 	</game>
 	<game name="Animal Genius (USA)" id="0051">
+		<category>Games</category>
 		<description>Animal Genius (USA)</description>
 		<rom name="Animal Genius (USA).bin" size="8388608" crc="af063ba4" md5="980cede87737b573f146bd672c97920a" sha1="af22fdbb0466e1a078e68fe26752e606b529fcca" sha256="8f38a42a4030ad446bb88fdc3691b43f6f93186fd7d950200b25b34e64bf9ac9" serial="152-11568"/>
 	</game>
@@ -179,6 +180,7 @@
 		<rom name="Cars - Supercharged (USA) (Beta) (2007-01-10).bin" size="8388608" crc="85cace4b" md5="56348e9a87250053898bbc2799c11c6f" sha1="6dd4b18bfbdee230bb7e5dad9fabd532f952b2d6" sha256="9438d53ca5e8768be3acfa09c16d8f9f3409a16f2b6ec4cd65d10e1b58ffa569" date="2007-01-10 20:56:50" serial="152-11453"/>
 	</game>
 	<game name="Cars 2 (USA)" id="0059">
+		<category>Games</category>
 		<description>Cars 2 (USA)</description>
 		<rom name="Cars 2 (USA).bin" size="8388608" crc="29af42ba" md5="e15774c0b767079f6b64714c7a3eb92d" sha1="01263c4b6b178599eca818a514f9a668bdf9081d" sha256="3c8dd5b21934b251afce46177e0f4ca6ecf0a77ef528c7eefa4fa72e4b1ecd04" serial="152-12507"/>
 	</game>
@@ -202,6 +204,7 @@
 		<rom name="Crayola Art Adventure (USA).bin" size="8388608" crc="0eec61a7" md5="e051da79d6451d74a98f235ef4cff6a7" sha1="fee48855b67de532f64848dabaf41b6390841060" sha256="9c4d22cb7e32e267e512d60e19a1dbfdf03e9683fcb2e449459caa2fb09029d2" date="2011-06-01 16:57:00" serial="152-12559"/>
 	</game>
 	<game name="Creature Create (USA)" id="0053">
+		<category>Games</category>
 		<description>Creature Create (USA)</description>
 		<rom name="Creature Create (USA).bin" size="8388608" crc="9f08d02a" md5="bf0e9c00406f1d17e2cf6349d51d336c" sha1="82a408b87ff5df6f17d314af17cd20ff4847b30f" sha256="9fbcf2e4fb5e4a9cd58421b0c63f74fa9ae2c12bb7e00c285af44d61c624cc02" serial="152-11782"/>
 	</game>
@@ -268,6 +271,7 @@
 		<rom name="Disney Princess - Worlds of Enchantment (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="2465f01d" md5="b7ac2ddec54ecc8ed017488703104237" sha1="d37d7ea21cf8ed01ecf497c3c99185529aee59af" sha256="66b4d71b1edac3502b039e1ad2a2395b6dafe07e3b57972bc019fc3d07cc25ad" date="2008-03-26 16:26:33" serial="152-12034"/>
 	</game>
 	<game name="Disney Princesse - La magie d'apprendre (France)" id="0082" cloneofid="0027">
+		<category>Games</category>
 		<description>Disney Princesse - La magie d'apprendre (France)</description>
 		<rom name="Disney Princesse - La magie d'apprendre (France).bin" size="8388608" crc="69eaa1ea" md5="e52909939b7dafd2884616aa851726df" sha1="a7072e5fe5d143ad65fb16ad13bf738b1b43552f" sha256="db4db066a6961da3e9bd9d2c29993e7c23de1cc8655159f74372c56d7a9a1988" status="verified" serial="152-11612"/>
 	</game>
@@ -387,9 +391,10 @@
 		<description>Grundschule 2 - Musik in Gefahr (Germany)</description>
 		<rom name="Grundschule 2 - Musik in Gefahr (Germany).bin" size="8388608" crc="96d30f93" md5="f5f464ac8fac322bf8b47cf9fc43385c" sha1="61dd156ae456a370a021061da9b3a4e33bda371e" sha256="b748d69d07d2872f81a938d52915b1660ae02b18464083288154580bbcf5d5a4" serial="152-10976"/>
 	</game>
-	<game name="I Spy - Challenger (USA)" id="0048">
-		<description>I Spy - Challenger (USA)</description>
-		<rom name="I Spy - Challenger (USA).bin" size="8388608" crc="da56181c" md5="5302dacd1849b580c06dab9dc80fb104" sha1="952a3135131b6543b7e6b4f784c7a239cfd6e75a" sha256="3192d763f5a64a48e647b82d445bb211056ab4bb824026ef26897ff55a289763" status="verified" date="2005-06-06 15:42:52" serial="152-11384"/>
+	<game name="I Spy - Challenger! (USA)" id="0048">
+		<category>Games</category>
+		<description>I Spy - Challenger! (USA)</description>
+		<rom name="I Spy - Challenger! (USA).bin" size="8388608" crc="da56181c" md5="5302dacd1849b580c06dab9dc80fb104" sha1="952a3135131b6543b7e6b4f784c7a239cfd6e75a" sha256="3192d763f5a64a48e647b82d445bb211056ab4bb824026ef26897ff55a289763" status="verified" date="2005-06-06 15:42:52" serial="152-11384"/>
 	</game>
 	<game name="I Spy - Treasure Hunt (USA) (Leapster2 Enhanced)" id="0033">
 		<category>Games</category>
@@ -414,6 +419,7 @@
 		<rom name="Incredibles, The (USA, Europe).bin" size="8388608" crc="f1d6db36" md5="1699905d010bc5fa1014977a5b88bf70" sha1="ecb356d64b386b8f5a1aa8145995ef5ab0818b31" sha256="24417f30f59dcff44398945fce3f87305774ece0b8cc7c591368186b56efcd16" date="2004-08-25 21:33:41" serial="152-10662"/>
 	</game>
 	<game name="Kindergarten (USA)" id="0046">
+		<category>Games</category>
 		<description>Kindergarten (USA)</description>
 		<rom name="Kindergarten (USA).bin" size="8388608" crc="db262164" md5="644b433172c8c29ef6ea7bc3d1eec67c" sha1="2ece5050d65d020cce70e220af3c11c9827029ac" sha256="461523c7dcea1c8a49d54cb50444b83fe8b6ba9bce1151eb4b76a3b856818fe8" serial="152-01507"/>
 	</game>
@@ -429,6 +435,7 @@
 		<rom name="La Conquista de los Numeros (Spain).bin" size="4194304" crc="2fb737c6" md5="d9c274de42be39b54152933c7e876f22" sha1="6490a57d98f83ef96b0f4f783632a97c0fa460e4" sha256="e28ed245d5ee330925bf512e93e61c987f48139b677a6ba7bd8d14880908c0e4" date="2006-05-02 22:41:21" serial="152-11526"/>
 	</game>
 	<game name="La riviere des lapins + L'atelier de peinture (France)" id="0081">
+		<category>Games</category>
 		<description>La riviere des lapins + L'atelier de peinture (France)</description>
 		<rom name="La riviere des lapins + L'atelier de peinture (France).bin" size="4194304" crc="e8c84241" md5="28b6da8f607d1f82347d148fc8f5701a" sha1="dfdf21c90ce5807459c90d515f28f838effacde6" sha256="3ce8eee6571f31d0d7e085718fa329f705e8bd57afbf4472276c2a3eb889ebdc" date="2006-05-10 23:36:38" serial="152-11611"/>
 	</game>
@@ -443,6 +450,7 @@
 		<rom name="Leapster 2 Cartridge 2010 Gaming POP (USA).bin" size="8388608" crc="4a0321b6" md5="974b0e5e64a282024d9034d5a43902e9" sha1="7cc9b9080c54c7789d3df7d3b681e867411a805a" sha256="d8328801ac0ab2951fc393f1046238d67a46b3aec5d8af2f22067e5bbefa8bea" date="2010-04-13 15:25:26" serial="152-12206"/>
 	</game>
 	<game name="Learning with Leap (USA)" id="0045">
+		<category>Games</category>
 		<description>Learning with Leap (USA)</description>
 		<rom name="Learning with Leap (USA).bin" size="8388608" crc="2c1fcf40" md5="33983143ecfb58da16dbd98125fd04c4" sha1="ee9dbfa8aabda493cc2a34dc82b253122fa96c91" sha256="f7630695589ff81caa828715fe10882443c3bab7fb19fbd76fb1dd0e626541a5" date="2003-08-24 13:00:57" serial="152-10253"/>
 	</game>
@@ -735,6 +743,7 @@
 		<rom name="Scooby-Doo! - Maths Times Two! (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="4cd2c497" md5="369e564d58ff6906592973c6c8a0ab6c" sha1="9f06cb4aba2399464a799910be9df1d5678bb23a" sha256="3ca17a5af53c7169440338868debbd398591498a7cb5ce0370a4a13f969678b4" serial="152-12341"/>
 	</game>
 	<game name="Scooby-Doo! - Spooky Snacks! (USA)" id="0050">
+		<category>Games</category>
 		<description>Scooby-Doo! - Spooky Snacks! (USA)</description>
 		<rom name="Scooby-Doo! - Spooky Snacks! (USA).bin" size="4194304" crc="19da3dd8" md5="620bf020a2ec75945914552000f01ea9" sha1="8966d8d1e65ea0f778c9b435de94da793a874efe" sha256="fe884d1014a0d587be04f0f0fb1dd20929e70eee204c574c3cf5a8a493c331c6" serial="152-11496"/>
 	</game>
@@ -844,6 +853,7 @@
 		<rom name="Talking Words Factory (USA) [b].bin" size="16777216" crc="58d08f36" md5="29b8ba5b40b2f926869e52023ee02609" sha1="14932442f9970ff0352e50a72c7e0cb18a64948d" sha256="526ffcaf65a540ffe771cb2a7707e326a6b7498b56da25b045826b0e2fb66212" status="baddump" serial="152-10377"/>
 	</game>
 	<game name="Thomas &amp; Friends - Calling All Engines! (USA)" id="0047">
+		<category>Games</category>
 		<description>Thomas &amp; Friends - Calling All Engines! (USA)</description>
 		<rom name="Thomas &amp; Friends - Calling All Engines! (USA).bin" size="8388608" crc="5303d366" md5="5df6c5ec641fb5cda621419945f4664e" sha1="a7a65b5027d742634dd0860d3db44981c2351a05" sha256="ddf487fdbdd7a3a619cd8339c432709bb0088addc979b9a6a5d3a1676c295aa5" serial="152-10861"/>
 	</game>
