@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261227-014511</version>
+		<version>20261228-200351</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -12779,6 +12779,24 @@
 		<category>Preproduction</category>
 		<description>Quik the Thunder Rabbit (Europe) (Proto)</description>
 		<rom name="Quik the Thunder Rabbit (Europe) (Proto).sfc" size="1277952" crc="b6ab0fdd" md5="6e02b3929e63007b2be4a40ebd7fb851" sha1="f4f377ccc3de608f7e1d5c480b85abb57d962067" sha256="c66cf616de3f511c4ad1d026ea61a20de6e0efc23581483331621736530d5809"/>
+	</game>
+	<game name="Quinty (Japan) (Proto 3)" id="4656">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Quinty (Japan) (Proto 3)</description>
+		<rom name="Quinty (Japan) (Proto 3).sfc" size="2097152" crc="1225927b" md5="757285a7fdb2fc53a67d5115e59dbd0a" sha1="8dca2a3e28131ef3db3f6b1bfb5bc3393c2d27be" sha256="3a038faa9065ab2d388a5fc4e5dfa589dc5c569e68895bd6b7363f4dd90c002e"/>
+	</game>
+	<game name="Quinty (Japan) (Proto 2)" id="4657" cloneofid="4656">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Quinty (Japan) (Proto 2)</description>
+		<rom name="Quinty (Japan) (Proto 2).sfc" size="2097152" crc="0bde485c" md5="51549cf5aa319761b48b1da18a5bba2d" sha1="e3d9c16cbe0aa86d9f668e11b9e5eb470385f137" sha256="68d1ce86cde9a342a944194a08096edf50e3cb88ec932c72b9c253ba97841fb7"/>
+	</game>
+	<game name="Quinty (Japan) (Proto 1)" id="4658" cloneofid="4656">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Quinty (Japan) (Proto 1)</description>
+		<rom name="Quinty (Japan) (Proto 1).sfc" size="1048576" crc="27c1a8a3" md5="8f20bd0be02dde3bbbe2ca88a9ddbed3" sha1="63b4d7f471272dc5b605417bccf334740890ae59" sha256="b3bd8bc9c7fb1032670a5a62cb4f48d4fd1c4dbb2cc52f705a441664e7ce98c7"/>
 	</game>
 	<game name="R-Type III (Europe)" id="2093">
 		<category>Games</category>

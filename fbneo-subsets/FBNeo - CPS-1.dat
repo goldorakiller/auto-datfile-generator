@@ -9347,6 +9347,109 @@
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
+	<game name="sf2mdtd" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 5)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="3.ic172" size="524288" crc="da0ea75d" />
+		<rom name="1.ic171" size="524288" crc="dfc296c4" />
+		<rom name="4.ic176" size="131072" crc="1073b7b6" />
+		<rom name="2.ic175" size="131072" crc="924c6ce2" />
+		<rom name="7.ic90" size="524288" crc="896eaf48" />
+		<rom name="13.ic89" size="524288" crc="305dd72a" />
+		<rom name="10.ic88" size="524288" crc="ef3f5be8" />
+		<rom name="16.ic87" size="524288" crc="e57f6db9" />
+		<rom name="6.ic91" size="524288" crc="054cd5c4" />
+		<rom name="12.ic92" size="524288" crc="87e069e8" />
+		<rom name="9.ic93" size="524288" crc="818ca33d" />
+		<rom name="15.ic94" size="524288" crc="5dfb44d1" />
+		<rom name="8.ic86" size="524288" crc="b715dd25" />
+		<rom name="14.ic85" size="524288" crc="f594acf0" />
+		<rom name="11.ic84" size="524288" crc="c9473997" />
+		<rom name="17.ic83" size="524288" crc="20b51bad" />
+		<rom name="5.ic26" size="131072" crc="17d5ba8a" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
+	<game name="sf2mdte" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 6)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="3.ic172" size="524288" crc="83d162a1" />
+		<rom name="1.ic171" size="524288" crc="283c2083" />
+		<rom name="4.ic176" size="131072" crc="1073b7b6" />
+		<rom name="2.ic175" size="131072" crc="924c6ce2" />
+		<rom name="7.ic90" size="524288" crc="896eaf48" />
+		<rom name="13.ic89" size="524288" crc="305dd72a" />
+		<rom name="10.ic88" size="524288" crc="ef3f5be8" />
+		<rom name="16.ic87" size="524288" crc="e57f6db9" />
+		<rom name="6.ic91" size="524288" crc="054cd5c4" />
+		<rom name="12.ic92" size="524288" crc="87e069e8" />
+		<rom name="9.ic93" size="524288" crc="818ca33d" />
+		<rom name="15.ic94" size="524288" crc="5dfb44d1" />
+		<rom name="8.ic86" size="524288" crc="34bbb3fa" />
+		<rom name="14.ic85" size="524288" crc="7d9f1a67" />
+		<rom name="11.ic84" size="524288" crc="cea6d1d6" />
+		<rom name="17.ic83" size="524288" crc="91a9a05d" />
+		<rom name="5.ic26" size="131072" crc="17d5ba8a" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
+	<game name="sf2mdtf" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 7)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="3.ic172" size="524288" crc="82d48ee0" />
+		<rom name="1.ic171" size="524288" crc="9476bc44" />
+		<rom name="4.ic176" size="131072" crc="1073b7b6" />
+		<rom name="2.ic175" size="131072" crc="924c6ce2" />
+		<rom name="7.ic90" size="524288" crc="896eaf48" />
+		<rom name="13.ic89" size="524288" crc="305dd72a" />
+		<rom name="10.ic88" size="524288" crc="ef3f5be8" />
+		<rom name="16.ic87" size="524288" crc="e57f6db9" />
+		<rom name="6.ic91" size="524288" crc="054cd5c4" />
+		<rom name="12.ic92" size="524288" crc="87e069e8" />
+		<rom name="9.ic93" size="524288" crc="818ca33d" />
+		<rom name="15.ic94" size="524288" crc="5dfb44d1" />
+		<rom name="8.ic86" size="524288" crc="b715dd25" />
+		<rom name="14.ic85" size="524288" crc="f594acf0" />
+		<rom name="11.ic84" size="524288" crc="c9473997" />
+		<rom name="17.ic83" size="524288" crc="20b51bad" />
+		<rom name="5.ic28" size="131072" crc="d5bee9cc" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
+	<game name="sf2mdtg" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 8)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="u222-2i" size="262144" crc="e4170d16" />
+		<rom name="u196-2i" size="262144" crc="2957f944" />
+		<rom name="u222-2s" size="262144" crc="720cea3e" />
+		<rom name="u196-2s" size="262144" crc="4b294cda" />
+		<rom name="s92_21a.bin" merge="s92_21a.6f" size="524288" crc="925a7877" />
+		<rom name="s92_01.bin" merge="s92-1m.3a" size="524288" crc="03b0d852" />
+		<rom name="s92_02.bin" merge="s92-3m.5a" size="524288" crc="840289ec" />
+		<rom name="s92_03.bin" merge="s92-2m.4a" size="524288" crc="cdb5f027" />
+		<rom name="s92_04.bin" merge="s92-4m.6a" size="524288" crc="e2799472" />
+		<rom name="s92_05.bin" merge="s92-5m.7a" size="524288" crc="ba8a2761" />
+		<rom name="s92_06.bin" merge="s92-7m.9a" size="524288" crc="e584bfb5" />
+		<rom name="s92_07.bin" merge="s92-6m.8a" size="524288" crc="21e3f87d" />
+		<rom name="s92_08.bin" merge="s92-8m.10a" size="524288" crc="befc47df" />
+		<rom name="s92_10.bin" merge="s92-10m.3c" size="524288" crc="960687d5" />
+		<rom name="s92_11.bin" merge="s92-12m.5c" size="524288" crc="978ecd18" />
+		<rom name="s92_12.bin" merge="s92-11m.4c" size="524288" crc="d6ec9a0a" />
+		<rom name="s92_13.bin" merge="s92-13m.6c" size="524288" crc="ed2c67f6" />
+		<rom name="s92_09.bin" merge="s92_09.11a" size="65536" crc="08f6b60e" />
+		<rom name="s92_18.bin" size="131072" crc="597440ab" />
+		<rom name="s92_19.bin" merge="s92_19.12c" size="131072" crc="beade53f" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
 	<game name="sf2mkot" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
 		<comment>Bootleg</comment>
 		<description>Street Fighter II': Magic KO Turbo!! - Nightmare Crack (set 1)</description>

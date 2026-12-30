@@ -4,8 +4,8 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System (Parent-Clone)</name>
 		<description>Nintendo - Super Nintendo Entertainment System (Parent-Clone)</description>
-		<version>20261227-014511</version>
-		<date>20261227-014511</date>
+		<version>20261228-200351</version>
+		<date>20261228-200351</date>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -8643,6 +8643,14 @@
 		<description>Lufia &amp; the Fortress of Doom (USA) (Beta)</description>
 		<rom name="Lufia &amp; the Fortress of Doom (USA) (Beta).sfc" size="1048576" crc="ef4473c0" md5="306bc6ccc971eafbec70af68d94483d3" sha1="0afe70d30bcc08ec3315f196c6d566d40fbcb259"/>
 	</game>
+	<game name="Luigi FX Mansion (World) (Demo) (PAL) (Aftermarket) (Unl)">
+		<description>Luigi FX Mansion (World) (Demo) (PAL) (Aftermarket) (Unl)</description>
+		<rom name="Luigi FX Mansion (World) (Demo) (PAL) (Aftermarket) (Unl).sfc" size="2097152" crc="c44fdffb" md5="9bc3736061689e30e705d2ac6de61c5d" sha1="989dfdcf95994e371baf09e1ab5dd9add5bda476"/>
+	</game>
+	<game name="Luigi FX Mansion (World) (Demo) (NTSC) (Aftermarket) (Unl)" cloneof="Luigi FX Mansion (World) (Demo) (PAL) (Aftermarket) (Unl)">
+		<description>Luigi FX Mansion (World) (Demo) (NTSC) (Aftermarket) (Unl)</description>
+		<rom name="Luigi FX Mansion (World) (Demo) (NTSC) (Aftermarket) (Unl).sfc" size="2097152" crc="992a62c2" md5="aa48434df7448476e464ffae9e615ed6" sha1="3b2b3b8d66db9c1d861d846879dc134960d1750f"/>
+	</game>
 	<game name="Lupin Sansei - Densetsu no Hihou o Oe! (Japan)">
 		<description>Lupin Sansei - Densetsu no Hihou o Oe! (Japan)</description>
 		<release name="Lupin Sansei - Densetsu no Hihou o Oe! (Japan)" region="JPN"/>
@@ -12374,6 +12382,18 @@
 	<game name="Quik the Thunder Rabbit (Europe) (Proto)">
 		<description>Quik the Thunder Rabbit (Europe) (Proto)</description>
 		<rom name="Quik the Thunder Rabbit (Europe) (Proto).sfc" size="1277952" crc="b6ab0fdd" md5="6e02b3929e63007b2be4a40ebd7fb851" sha1="f4f377ccc3de608f7e1d5c480b85abb57d962067"/>
+	</game>
+	<game name="Quinty (Japan) (Proto 3)">
+		<description>Quinty (Japan) (Proto 3)</description>
+		<rom name="Quinty (Japan) (Proto 3).sfc" size="2097152" crc="1225927b" md5="757285a7fdb2fc53a67d5115e59dbd0a" sha1="8dca2a3e28131ef3db3f6b1bfb5bc3393c2d27be"/>
+	</game>
+	<game name="Quinty (Japan) (Proto 2)" cloneof="Quinty (Japan) (Proto 3)">
+		<description>Quinty (Japan) (Proto 2)</description>
+		<rom name="Quinty (Japan) (Proto 2).sfc" size="2097152" crc="0bde485c" md5="51549cf5aa319761b48b1da18a5bba2d" sha1="e3d9c16cbe0aa86d9f668e11b9e5eb470385f137"/>
+	</game>
+	<game name="Quinty (Japan) (Proto 1)" cloneof="Quinty (Japan) (Proto 3)">
+		<description>Quinty (Japan) (Proto 1)</description>
+		<rom name="Quinty (Japan) (Proto 1).sfc" size="1048576" crc="27c1a8a3" md5="8f20bd0be02dde3bbbe2ca88a9ddbed3" sha1="63b4d7f471272dc5b605417bccf334740890ae59"/>
 	</game>
 	<game name="Qwak (World) (Aftermarket) (Unl)">
 		<description>Qwak (World) (Aftermarket) (Unl)</description>

@@ -1093,11 +1093,11 @@
 	</game>
 	<game name="cybotsre" cloneof="cybots" romof="cybots" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Cyberbots: Fullmetal Madness (Hack, English Restoration RC1)</description>
+		<description>Cyberbots: Fullmetal Madness (Hack, English Restoration RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="cybre.03" size="524288" crc="f3e24a5f" />
-		<rom name="cybre.04" size="524288" crc="58ffcf73" />
+		<rom name="cybre.03" size="524288" crc="028c5299" />
+		<rom name="cybre.04" size="524288" crc="105592c5" />
 		<rom name="cyb.05" merge="cyb.05" size="524288" crc="ec40408e" />
 		<rom name="cyb.06" merge="cyb.06" size="524288" crc="1ad0bed2" />
 		<rom name="cyb.07" merge="cyb.07" size="524288" crc="6245a39a" />
@@ -1462,17 +1462,17 @@
 	</game>
 	<game name="dstlkex" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Darkstalkers: The Night Warriors EX (Hack, USA RC1)</description>
+		<description>Darkstalkers: The Night Warriors EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vamex.03a" size="524288" crc="4632ccd9" />
-		<rom name="vamex.04b" size="524288" crc="02ff804f" />
+		<rom name="vamex.03a" size="524288" crc="24f95fc3" />
+		<rom name="vamex.04b" size="524288" crc="413deabe" />
 		<rom name="vamex.05a" size="524288" crc="45304bd3" />
 		<rom name="vamex.06a" size="524288" crc="23afa78b" />
 		<rom name="vamex.07a" size="524288" crc="cc6f6d00" />
 		<rom name="vamj.08a" size="524288" crc="4b89f41f" />
 		<rom name="vamex.09a" size="524288" crc="30b930f3" />
-		<rom name="vamex.10a" size="524288" crc="74d3dcc8" />
+		<rom name="vamex.10a" size="524288" crc="e3ff152a" />
 		<rom name="vamex.13m" size="4194304" crc="a0d67452" />
 		<rom name="vamex.15m" size="4194304" crc="91ad50c9" />
 		<rom name="vamex.17m" size="4194304" crc="2e9e821a" />
@@ -2538,87 +2538,87 @@
 	</game>
 	<game name="ffex2r" cloneof="ffex2u" romof="ffex2u" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Final Fight EX (Hack, CPS2 hardware, English Restoration RC4)</description>
+		<description>Final Fight EX (Hack, CPS2 hardware, English Restoration RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="ffexrd.03c" size="524288" crc="11e9f898" />
-		<rom name="ffexrd.04c" size="524288" crc="8254491c" />
+		<rom name="ffexrd.03c" size="524288" crc="d4e3e45f" />
+		<rom name="ffexrd.04c" size="524288" crc="d4e81e6d" />
 		<rom name="ffex.05c" merge="ffex.05c" size="524288" crc="787bb7f2" />
-		<rom name="ffex.06c" merge="ffex.06c" size="524288" crc="5652684a" />
-		<rom name="ffex.07c" merge="ffex.07c" size="524288" crc="6e430b5c" />
-		<rom name="ffexr.08c" size="524288" crc="7c046385" />
-		<rom name="ffexr.09c" size="524288" crc="ce748441" />
-		<rom name="ffexr.10b" size="524288" crc="9539a4aa" />
-		<rom name="ffexr.13m" size="4194304" crc="84a045ca" />
-		<rom name="ffexr.15m" size="4194304" crc="1110687f" />
-		<rom name="ffexr.17m" size="4194304" crc="b83d7194" />
-		<rom name="ffexr.19m" size="4194304" crc="f2ef0da6" />
+		<rom name="ffex.06c" merge="ffex.06c" size="524288" crc="215d2ac2" />
+		<rom name="ffex.07c" merge="ffex.07c" size="524288" crc="20df54e8" />
+		<rom name="ffexr.08c" size="524288" crc="3a2e5b90" />
+		<rom name="ffexr.09c" size="524288" crc="d6311ad1" />
+		<rom name="ffexr.10b" size="524288" crc="05309866" />
+		<rom name="ffexr.13m" size="4194304" crc="9f1d4f84" />
+		<rom name="ffexr.15m" size="4194304" crc="39523b30" />
+		<rom name="ffexr.17m" size="4194304" crc="1969991e" />
+		<rom name="ffexr.19m" size="4194304" crc="0d351d21" />
 		<rom name="ffex.14m" merge="ffex.14m" size="4194304" crc="eca6de34" />
 		<rom name="ffex.16m" merge="ffex.16m" size="4194304" crc="17069cbd" />
 		<rom name="ffex.18m" merge="ffex.18m" size="4194304" crc="0f560d8c" />
 		<rom name="ffex.20m" merge="ffex.20m" size="4194304" crc="e96d3923" />
-		<rom name="ffexr.01" size="131072" crc="2c516f71" />
+		<rom name="ffexr.01" size="131072" crc="3223cd01" />
 		<rom name="ffex.02" merge="ffex.02" size="131072" crc="7ee8cdcd" />
-		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="bea96b44" />
-		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="df5e34c3" />
+		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="62f28913" />
+		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="d275b290" />
 		<rom name="phoenix.key" merge="phoenix.key" size="20" crc="2cf772b0" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
 	<game name="ffex2j" cloneof="ffex2u" romof="ffex2u" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Final Fight EX (Hack, CPS2 hardware, Japan RC4)</description>
+		<description>Final Fight EX (Hack, CPS2 hardware, Japan RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="ffexjd.03c" size="524288" crc="a5d8cb27" />
-		<rom name="ffexjd.04c" size="524288" crc="08dcc323" />
+		<rom name="ffexjd.03c" size="524288" crc="0218a502" />
+		<rom name="ffexjd.04c" size="524288" crc="25a8bdd8" />
 		<rom name="ffex.05c" merge="ffex.05c" size="524288" crc="787bb7f2" />
-		<rom name="ffexj.06c" size="524288" crc="a8d2d10b" />
-		<rom name="ffexj.07c" size="524288" crc="bcf7297e" />
-		<rom name="ffexj.08c" size="524288" crc="620b8381" />
-		<rom name="ffexj.09c" size="524288" crc="755fb040" />
-		<rom name="ffexj.10b" size="524288" crc="b4208a79" />
-		<rom name="ffexj.13m" size="4194304" crc="75fef436" />
-		<rom name="ffexj.15m" size="4194304" crc="f92e6cf6" />
-		<rom name="ffexj.17m" size="4194304" crc="4963c068" />
-		<rom name="ffexj.19m" size="4194304" crc="1ad1092f" />
+		<rom name="ffexj.06c" size="524288" crc="dfdd9383" />
+		<rom name="ffexj.07c" size="524288" crc="f26b76ca" />
+		<rom name="ffexj.08c" size="524288" crc="2421bb94" />
+		<rom name="ffexj.09c" size="524288" crc="6d1a2ed0" />
+		<rom name="ffexj.10b" size="524288" crc="d086fdb4" />
+		<rom name="ffexj.13m" size="4194304" crc="6e43fe78" />
+		<rom name="ffexj.15m" size="4194304" crc="d16c3fb9" />
+		<rom name="ffexj.17m" size="4194304" crc="e83728e2" />
+		<rom name="ffexj.19m" size="4194304" crc="e50b19a8" />
 		<rom name="ffexj.14m" size="4194304" crc="ae054c04" />
 		<rom name="ffexj.16m" size="4194304" crc="0e09c2ba" />
 		<rom name="ffex.18m" merge="ffex.18m" size="4194304" crc="0f560d8c" />
 		<rom name="ffex.20m" merge="ffex.20m" size="4194304" crc="e96d3923" />
-		<rom name="ffexj.01" size="131072" crc="26a27438" />
+		<rom name="ffexj.01" size="131072" crc="38d0d648" />
 		<rom name="ffex.02" merge="ffex.02" size="131072" crc="7ee8cdcd" />
-		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="bea96b44" />
-		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="df5e34c3" />
+		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="62f28913" />
+		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="d275b290" />
 		<rom name="phoenix.key" merge="phoenix.key" size="20" crc="2cf772b0" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
 	<game name="ffex2u" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Final Fight EX (Hack, CPS2 hardware, USA RC4)</description>
+		<description>Final Fight EX (Hack, CPS2 hardware, USA RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="ffexd.03c" size="524288" crc="f2f7872c" />
-		<rom name="ffexd.04c" size="524288" crc="b0c7a701" />
+		<rom name="ffexd.03c" size="524288" crc="22095487" />
+		<rom name="ffexd.04c" size="524288" crc="68a4b9fb" />
 		<rom name="ffex.05c" size="524288" crc="787bb7f2" />
-		<rom name="ffex.06c" size="524288" crc="5652684a" />
-		<rom name="ffex.07c" size="524288" crc="6e430b5c" />
-		<rom name="ffex.08c" size="524288" crc="13c78e36" />
+		<rom name="ffex.06c" size="524288" crc="215d2ac2" />
+		<rom name="ffex.07c" size="524288" crc="20df54e8" />
+		<rom name="ffex.08c" size="524288" crc="55edb623" />
 		<rom name="ffex.09c" size="524288" crc="04faa57d" />
-		<rom name="ffex.10b" size="524288" crc="85f1c748" />
-		<rom name="ffex.13m" size="4194304" crc="ef7405fc" />
-		<rom name="ffex.15m" size="4194304" crc="cafe39ef" />
-		<rom name="ffex.17m" size="4194304" crc="178dfdc1" />
-		<rom name="ffex.19m" size="4194304" crc="afe84e9d" />
+		<rom name="ffex.10b" size="524288" crc="dbf23137" />
+		<rom name="ffex.13m" size="4194304" crc="4c3df95c" />
+		<rom name="ffex.15m" size="4194304" crc="2d87a2f3" />
+		<rom name="ffex.17m" size="4194304" crc="09dc012b" />
+		<rom name="ffex.19m" size="4194304" crc="e5f6c3fc" />
 		<rom name="ffex.14m" size="4194304" crc="eca6de34" />
 		<rom name="ffex.16m" size="4194304" crc="17069cbd" />
 		<rom name="ffex.18m" size="4194304" crc="0f560d8c" />
 		<rom name="ffex.20m" size="4194304" crc="e96d3923" />
-		<rom name="ffex.01" size="131072" crc="139a6c64" />
+		<rom name="ffex.01" size="131072" crc="8d68dc51" />
 		<rom name="ffex.02" size="131072" crc="7ee8cdcd" />
-		<rom name="ffex.11m" size="4194304" crc="bea96b44" />
-		<rom name="ffex.12m" size="4194304" crc="df5e34c3" />
+		<rom name="ffex.11m" size="4194304" crc="62f28913" />
+		<rom name="ffex.12m" size="4194304" crc="d275b290" />
 		<rom name="phoenix.key" size="20" crc="2cf772b0" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
@@ -5190,17 +5190,17 @@
 	</game>
 	<game name="nwarrre" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors: Darkstalkers' Revenge (Hack, English Restoration RC2)</description>
+		<description>Night Warriors: Darkstalkers' Revenge (Hack, English Restoration RC3)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphre.03f" size="524288" crc="6b0dc5c2" />
+		<rom name="vphre.03f" size="524288" crc="5403b5ba" />
 		<rom name="vphre.04c" size="524288" crc="949779aa" />
 		<rom name="vphre.05d" size="524288" crc="ca91a84e" />
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5" />
 		<rom name="vphj.07b" size="524288" crc="0761309f" />
 		<rom name="vphj.08b" size="524288" crc="5a5c2bf5" />
 		<rom name="vphre.09b" size="524288" crc="d39f8352" />
-		<rom name="vphre.10b" size="524288" crc="36e38766" />
+		<rom name="vphre.10b" size="524288" crc="36a9ed52" />
 		<rom name="vphre.13m" size="4194304" crc="da6e5f0d" />
 		<rom name="vphre.15m" size="4194304" crc="82fe8661" />
 		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0" />
@@ -5304,17 +5304,17 @@
 	</game>
 	<game name="nwarrex" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors: Darkstalkers' Revenge EX (Hack, USA RC1)</description>
+		<description>Night Warriors: Darkstalkers' Revenge EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphex.03f" size="524288" crc="4c672835" />
+		<rom name="vphex.03f" size="524288" crc="d896fb4d" />
 		<rom name="vphex.04c" size="524288" crc="53f8f199" />
 		<rom name="vphex.05d" size="524288" crc="7a4c77c7" />
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5" />
 		<rom name="vphj.07b" size="524288" crc="0761309f" />
 		<rom name="vphj.08b" size="524288" crc="5a5c2bf5" />
 		<rom name="vphex.09b" size="524288" crc="d39f8352" />
-		<rom name="vphex.10b" size="524288" crc="b2b30682" />
+		<rom name="vphex.10b" size="524288" crc="b2f96cb6" />
 		<rom name="vphex.13m" size="4194304" crc="da6e5f0d" />
 		<rom name="vphex.15m" size="4194304" crc="82fe8661" />
 		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0" />
@@ -6073,15 +6073,15 @@
 	</game>
 	<game name="sfa2ex" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 2 EX (Hack, USA RC6)</description>
+		<description>Street Fighter Alpha 2 EX (Hack, USA RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz2ex.03" size="524288" crc="364acc47" />
-		<rom name="sz2ex.04" size="524288" crc="2dd78ce9" />
-		<rom name="sz2ds.05" size="524288" crc="cce081ef" />
+		<rom name="sz2ex.03" size="524288" crc="7dd08c89" />
+		<rom name="sz2ex.04" size="524288" crc="72d52cff" />
+		<rom name="sz2ds.05" size="524288" crc="6b45a015" />
 		<rom name="szaa.06" merge="szaa.06" size="524288" crc="cfc0e7a8" />
-		<rom name="sz2ex.07" size="524288" crc="3871316e" />
-		<rom name="sz2ex.08" size="524288" crc="21bed5de" />
+		<rom name="sz2ex.07" size="524288" crc="dadb758b" />
+		<rom name="sz2ex.08" size="524288" crc="8f407d51" />
 		<rom name="sz2ex.13m" size="4194304" crc="e6916bd4" />
 		<rom name="sz2ex.15m" size="4194304" crc="5318d916" />
 		<rom name="sz2ex.17m" size="4194304" crc="d8913c84" />
@@ -6464,11 +6464,11 @@
 	</game>
 	<game name="sfa3re" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC8)</description>
+		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC9)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3re.03c" size="524288" crc="38da4992" />
-		<rom name="sz3re.04c" size="524288" crc="7033f13d" />
+		<rom name="sz3re.03c" size="524288" crc="33de0069" />
+		<rom name="sz3re.04c" size="524288" crc="9e919e7c" />
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40" />
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b" />
 		<rom name="sz3.07c" merge="sz3.07c" size="524288" crc="6eab0f6f" />
@@ -6550,13 +6550,13 @@
 	</game>
 	<game name="sfaex" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC5)</description>
+		<description>Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzex.03c" size="524288" crc="ab214870" />
+		<rom name="sfzex.03c" size="524288" crc="431d0d35" />
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480" />
 		<rom name="sfzre.05a" size="524288" crc="850f4a9e" />
-		<rom name="sfzex.06" size="524288" crc="0619f32d" />
+		<rom name="sfzex.06" size="524288" crc="de47c37d" />
 		<rom name="sfzex.14m" size="2097152" crc="ff2ac658" />
 		<rom name="sfzex.16m" size="2097152" crc="9dfe65e1" />
 		<rom name="sfzex.18m" size="2097152" crc="890afdc6" />
@@ -7462,14 +7462,14 @@
 	</game>
 	<game name="sfz2exj" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 2 EX (Hack, Japan RC6)</description>
+		<description>Street Fighter Zero 2 EX (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz2exj.03a" size="524288" crc="ad429e06" />
-		<rom name="sz2exj.04a" size="524288" crc="e275e217" />
+		<rom name="sz2exj.03a" size="524288" crc="fb6b0c56" />
+		<rom name="sz2exj.04a" size="524288" crc="319c1c47" />
 		<rom name="szaj.05a" size="524288" crc="c88ebf88" />
 		<rom name="szaj.06a" size="524288" crc="35ed5b7a" />
-		<rom name="sz2exj.07a" size="524288" crc="53fb9b75" />
+		<rom name="sz2exj.07a" size="524288" crc="9c878c96" />
 		<rom name="sz2exj.08a" size="524288" crc="7b7ef8d5" />
 		<rom name="sz2exj.13m" size="4194304" crc="f6276b29" />
 		<rom name="sz2exj.15m" size="4194304" crc="454a3881" />
@@ -7741,10 +7741,10 @@
 	</game>
 	<game name="sfz3rej" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC8)</description>
+		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC9)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3rej.03c" size="524288" crc="8fd34f02" />
+		<rom name="sz3rej.03c" size="524288" crc="c452baa9" />
 		<rom name="sz3rej.04c" size="524288" crc="44c06332" />
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40" />
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b" />
@@ -7799,13 +7799,13 @@
 	</game>
 	<game name="sfzexa" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero EX (Hack, Asia RC5)</description>
+		<description>Street Fighter Zero EX (Hack, Asia RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzexa.03c" size="524288" crc="892e3275" />
+		<rom name="sfzexa.03c" size="524288" crc="61127730" />
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480" />
 		<rom name="sfzre.05a" size="524288" crc="850f4a9e" />
-		<rom name="sfzexa.06" size="524288" crc="dcc3e92f" />
+		<rom name="sfzexa.06" size="524288" crc="049dd97f" />
 		<rom name="sfzexa.14m" size="2097152" crc="c2bfe98d" />
 		<rom name="sfzexa.16m" size="2097152" crc="8ddc870b" />
 		<rom name="sfzexa.18m" size="2097152" crc="74628879" />
@@ -7820,13 +7820,13 @@
 	</game>
 	<game name="sfzexj" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero EX (Hack, Japan RC5)</description>
+		<description>Street Fighter Zero EX (Hack, Japan RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzexj.03c" size="524288" crc="43765233" />
+		<rom name="sfzexj.03c" size="524288" crc="feb4c046" />
 		<rom name="sfzex.04b" size="524288" crc="8d9b2480" />
 		<rom name="sfzrej.05a" size="524288" crc="fa9ceda6" />
-		<rom name="sfzexj.06" size="524288" crc="e58ed63e" />
+		<rom name="sfzexj.06" size="524288" crc="c2d922a3" />
 		<rom name="sfzexj.14m" size="2097152" crc="b57cc34f" />
 		<rom name="sfzexj.16m" size="2097152" crc="4ed21460" />
 		<rom name="sfzexj.18m" size="2097152" crc="dddd8ebb" />
@@ -8229,14 +8229,14 @@
 	</game>
 	<game name="ssf2xucj" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, Japan RC16)</description>
+		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, Japan RC17)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfxucj.03d" size="524288" crc="78fb0e53" />
-		<rom name="sfxucj.04a" size="524288" crc="1c25e0ba" />
+		<rom name="sfxucj.03d" size="524288" crc="ab2c7259" />
+		<rom name="sfxucj.04a" size="524288" crc="98788878" />
 		<rom name="sfxuc.05" size="524288" crc="477b0a5e" />
-		<rom name="sfxucj.06b" size="524288" crc="c7875314" />
-		<rom name="sfxucj.07a" size="524288" crc="a26ea41c" />
+		<rom name="sfxucj.06b" size="524288" crc="2dcf69af" />
+		<rom name="sfxucj.07a" size="524288" crc="09f9f27e" />
 		<rom name="sfxuc.08" size="524288" crc="f7587a54" />
 		<rom name="sfxucj.09" size="524288" crc="e06f41f4" />
 		<rom name="sfxucj.13m" size="2097152" crc="5ee3c4c7" />
@@ -8249,11 +8249,11 @@
 		<rom name="sfxucj.20m" size="1048576" crc="c1595c87" />
 		<rom name="sfxuc.21m" size="1048576" crc="325b3cbe" />
 		<rom name="sfxuc.23m" size="1048576" crc="28ef0016" />
-		<rom name="sfxuc.25m" size="1048576" crc="cf4b60d7" />
-		<rom name="sfxuc.27m" size="1048576" crc="194efa52" />
-		<rom name="sfxucj.01" size="131072" crc="dfeb7a6d" />
-		<rom name="sfxuc.02" size="131072" crc="0328f08c" />
-		<rom name="sfxuc.11m" size="2097152" crc="e33ef750" />
+		<rom name="sfxuc.25m" size="1048576" crc="506c177a" />
+		<rom name="sfxuc.27m" size="1048576" crc="86698dff" />
+		<rom name="sfxucj.01" size="131072" crc="a579f3a9" />
+		<rom name="sfxuc.02" size="131072" crc="02cd863d" />
+		<rom name="sfxuc.11m" size="2097152" crc="75b39290" />
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab" />
 		<rom name="ssf2xj.key" size="20" crc="160d1424" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
@@ -8261,14 +8261,14 @@
 	</game>
 	<game name="ssf2tuc" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, USA RC16)</description>
+		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, USA RC17)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfxuc.03d" size="524288" crc="daed2584" />
-		<rom name="sfxuc.04a" size="524288" crc="3542cb34" />
+		<rom name="sfxuc.03d" size="524288" crc="edc97c13" />
+		<rom name="sfxuc.04a" size="524288" crc="b11fa3f6" />
 		<rom name="sfxuc.05" size="524288" crc="477b0a5e" />
-		<rom name="sfxuc.06b" size="524288" crc="d82480c6" />
-		<rom name="sfxuc.07a" size="524288" crc="214661b4" />
+		<rom name="sfxuc.06b" size="524288" crc="326cba7d" />
+		<rom name="sfxuc.07a" size="524288" crc="ffab195e" />
 		<rom name="sfxuc.08" size="524288" crc="f7587a54" />
 		<rom name="sfxuc.09" size="524288" crc="acf110a7" />
 		<rom name="sfxuc.13m" size="2097152" crc="e4add659" />
@@ -8281,11 +8281,11 @@
 		<rom name="sfxuc.20m" size="1048576" crc="2380f43c" />
 		<rom name="sfxuc.21m" size="1048576" crc="325b3cbe" />
 		<rom name="sfxuc.23m" size="1048576" crc="28ef0016" />
-		<rom name="sfxuc.25m" size="1048576" crc="cf4b60d7" />
-		<rom name="sfxuc.27m" size="1048576" crc="194efa52" />
-		<rom name="sfxuc.01" size="131072" crc="f5b8c12c" />
-		<rom name="sfxuc.02" size="131072" crc="0328f08c" />
-		<rom name="sfxuc.11m" size="2097152" crc="e33ef750" />
+		<rom name="sfxuc.25m" size="1048576" crc="506c177a" />
+		<rom name="sfxuc.27m" size="1048576" crc="86698dff" />
+		<rom name="sfxuc.01" size="131072" crc="8f2a48e8" />
+		<rom name="sfxuc.02" size="131072" crc="02cd863d" />
+		<rom name="sfxuc.11m" size="2097152" crc="75b39290" />
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab" />
 		<rom name="ssf2xj.key" size="20" crc="160d1424" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
@@ -9585,17 +9585,17 @@
 	</game>
 	<game name="usf2j" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Ultra Street Fighter II: The Final Challengers (Japan, Backport RC9)</description>
+		<description>Ultra Street Fighter II: The Final Challengers (Japan, Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="usfxj.03d" size="524288" crc="5f573653" />
-		<rom name="usfxj.04a" size="524288" crc="ac47b1aa" />
+		<rom name="usfxj.03d" size="524288" crc="ba5220bd" />
+		<rom name="usfxj.04a" size="524288" crc="232ab2ce" />
 		<rom name="sfxj.05" size="524288" crc="f4ff18f5" />
 		<rom name="sfxj.06b" size="524288" crc="413477c2" />
-		<rom name="usfxj.07a" size="524288" crc="906ac61c" />
+		<rom name="usfxj.07a" size="524288" crc="ed289281" />
 		<rom name="usfx.08" size="524288" crc="5859ada7" />
 		<rom name="usfx.09" size="524288" crc="419f1593" />
-		<rom name="usfxj.10" size="524288" crc="b8cde0b6" />
+		<rom name="usfxj.10" size="524288" crc="2507420c" />
 		<rom name="usfxj.13m" size="2097152" crc="503aaf69" />
 		<rom name="usfxj.15m" size="2097152" crc="18411df5" />
 		<rom name="usfxj.17m" size="2097152" crc="172e5175" />
@@ -9606,35 +9606,35 @@
 		<rom name="usfx.20m" size="1048576" crc="d884f1f4" />
 		<rom name="usfxj.21m" size="1048576" crc="000feaa0" />
 		<rom name="usfxj.23m" size="1048576" crc="b7d45c8a" />
-		<rom name="usfxj.25m" size="1048576" crc="e5f137a8" />
-		<rom name="usfxj.27m" size="1048576" crc="73c7f518" />
-		<rom name="usfxj.22m" size="4194304" crc="df4878c9" />
-		<rom name="usfxj.24m" size="4194304" crc="e65785ab" />
-		<rom name="usfxj.26m" size="4194304" crc="a6b1f2ff" />
-		<rom name="usfxj.28m" size="4194304" crc="db0c8c47" />
-		<rom name="usfxj.01" size="131072" crc="f22edf64" />
-		<rom name="usfxj.02" size="131072" crc="b4e1e182" />
-		<rom name="usfxj.11m" size="2097152" crc="12b4418e" />
-		<rom name="usfxj.12m" size="2097152" crc="445a1c88" />
-		<rom name="usfxj.q3" size="2097152" crc="b81b4e4f" />
-		<rom name="usfxj.q4" size="2097152" crc="d834ec9d" />
+		<rom name="usfxj.25m" size="1048576" crc="7ad64005" />
+		<rom name="usfxj.27m" size="1048576" crc="ece082b5" />
+		<rom name="usfxj.22m" size="4194304" crc="92366640" />
+		<rom name="usfxj.24m" size="4194304" crc="19799231" />
+		<rom name="usfxj.26m" size="4194304" crc="2b56ca8f" />
+		<rom name="usfxj.28m" size="4194304" crc="80109dac" />
+		<rom name="usfxj.01" size="131072" crc="1f87810e" />
+		<rom name="usfxj.02" size="131072" crc="d8e295fd" />
+		<rom name="usfxj.11m" size="2097152" crc="b976b389" />
+		<rom name="usfxj.12m" size="2097152" crc="d08f67d3" />
+		<rom name="usfxj.q3" size="2097152" crc="754bbe4f" />
+		<rom name="usfxj.q4" size="2097152" crc="13c259b3" />
 		<rom name="ssf2xj.key" size="20" crc="160d1424" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>
 	<game name="usf2u" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Ultra Street Fighter II: The Final Challengers (USA, Backport RC9)</description>
+		<description>Ultra Street Fighter II: The Final Challengers (USA, Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="usfx.03d" size="524288" crc="0484ebc0" />
-		<rom name="usfx.04a" size="524288" crc="d3ea474f" />
+		<rom name="usfx.03d" size="524288" crc="ee572685" />
+		<rom name="usfx.04a" size="524288" crc="5c87442b" />
 		<rom name="sfxj.05" size="524288" crc="f4ff18f5" />
 		<rom name="sfxj.06b" size="524288" crc="413477c2" />
-		<rom name="usfx.07a" size="524288" crc="931ab32b" />
+		<rom name="usfx.07a" size="524288" crc="ee58e7b6" />
 		<rom name="usfx.08" size="524288" crc="5859ada7" />
 		<rom name="usfx.09" size="524288" crc="0f9231da" />
-		<rom name="usfx.10" size="524288" crc="b519821c" />
+		<rom name="usfx.10" size="524288" crc="ee180086" />
 		<rom name="usfx.13m" size="2097152" crc="ea74bdf7" />
 		<rom name="usfx.15m" size="2097152" crc="c22ade63" />
 		<rom name="usfx.17m" size="2097152" crc="5742ad7c" />
@@ -9645,18 +9645,18 @@
 		<rom name="usfx.20m" size="1048576" crc="07b445e9" />
 		<rom name="usfx.21m" size="1048576" crc="35b3fc1c" />
 		<rom name="usfx.23m" size="1048576" crc="b923ba85" />
-		<rom name="usfx.25m" size="1048576" crc="c0b524f2" />
-		<rom name="usfx.27m" size="1048576" crc="05276b2d" />
-		<rom name="usfx.22m" size="4194304" crc="58250b69" />
-		<rom name="usfx.24m" size="4194304" crc="485095f5" />
-		<rom name="usfx.26m" size="4194304" crc="cbae458d" />
-		<rom name="usfx.28m" size="4194304" crc="5627adb7" />
-		<rom name="usfx.01" size="131072" crc="708508f9" />
-		<rom name="usfx.02" size="131072" crc="98507e11" />
-		<rom name="usfx.11m" size="2097152" crc="57d6a63d" />
-		<rom name="usfx.12m" size="2097152" crc="b3bacd29" />
-		<rom name="usfx.q3" size="2097152" crc="2a2c99d2" />
-		<rom name="usfx.q4" size="2097152" crc="a4d5c052" />
+		<rom name="usfx.25m" size="1048576" crc="5f92535f" />
+		<rom name="usfx.27m" size="1048576" crc="9a001c80" />
+		<rom name="usfx.22m" size="4194304" crc="155b15e0" />
+		<rom name="usfx.24m" size="4194304" crc="b77e826f" />
+		<rom name="usfx.26m" size="4194304" crc="46497dfd" />
+		<rom name="usfx.28m" size="4194304" crc="0d3bbc5c" />
+		<rom name="usfx.01" size="131072" crc="b1bfda42" />
+		<rom name="usfx.02" size="131072" crc="07193ccd" />
+		<rom name="usfx.11m" size="2097152" crc="41d36e5e" />
+		<rom name="usfx.12m" size="2097152" crc="44b25f73" />
+		<rom name="usfx.q3" size="2097152" crc="d67cfa0f" />
+		<rom name="usfx.q4" size="2097152" crc="cda8ccba" />
 		<rom name="ssf2xj.key" size="20" crc="160d1424" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
@@ -9860,10 +9860,10 @@
 	</game>
 	<game name="nwarrexj" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Hunter: Darkstalkers' Revenge EX (Hack, Japan RC1)</description>
+		<description>Vampire Hunter: Darkstalkers' Revenge EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphexj.03f" size="524288" crc="dfe33ad6" />
+		<rom name="vphexj.03f" size="524288" crc="8c6951cc" />
 		<rom name="vphexj.04c" size="524288" crc="6c6ce49c" />
 		<rom name="vphexj.05d" size="524288" crc="53fd4b31" />
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5" />
@@ -10316,17 +10316,17 @@
 	</game>
 	<game name="dstlkexj" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire: The Night Warriors EX (Hack, Japan RC1)</description>
+		<description>Vampire: The Night Warriors EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vamexj.03a" size="524288" crc="390fc7b4" />
-		<rom name="vamexj.04b" size="524288" crc="88689ec0" />
+		<rom name="vamexj.03a" size="524288" crc="a5ca9907" />
+		<rom name="vamexj.04b" size="524288" crc="cbaaf431" />
 		<rom name="vamex.05a" size="524288" crc="45304bd3" />
 		<rom name="vamex.06a" size="524288" crc="23afa78b" />
 		<rom name="vamex.07a" size="524288" crc="cc6f6d00" />
 		<rom name="vamj.08a" size="524288" crc="4b89f41f" />
 		<rom name="vamexj.09a" size="524288" crc="188d6ef0" />
-		<rom name="vamexj.10a" size="524288" crc="69246ff0" />
+		<rom name="vamexj.10a" size="524288" crc="fe08a612" />
 		<rom name="vamexj.13m" size="4194304" crc="58da88f7" />
 		<rom name="vamexj.15m" size="4194304" crc="804baee1" />
 		<rom name="vamexj.17m" size="4194304" crc="02c74fd2" />

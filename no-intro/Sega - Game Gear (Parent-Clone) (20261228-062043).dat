@@ -4,9 +4,9 @@
 		<id>25</id>
 		<name>Sega - Game Gear (Parent-Clone)</name>
 		<description>Sega - Game Gear (Parent-Clone)</description>
-		<version>20261201-111354</version>
-		<date>20261201-111354</date>
-		<author>1988reload, Arctic Circle System, Aringon, BigFred, BitLooter, BlueMoon, C. V. Reynolds, fuzzball, Gefflon, Hiccup, jimmsu, kazumi213, nnssxx, omonim2007, Powerpuff, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, TeamEurope, xuom2</author>
+		<version>20261228-062043</version>
+		<date>20261228-062043</date>
+		<author>1988reload, Arctic Circle System, Aringon, BigFred, BitLooter, BlueMoon, C. V. Reynolds, fuzzball, Gefflon, Hiccup, jimmsu, kazumi213, nnssxx, norkmetnoil577, omonim2007, Powerpuff, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, TeamEurope, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
 		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
@@ -4007,10 +4007,10 @@
 		<release name="Tengen World Cup Soccer (USA, Europe)" region="USA"/>
 		<rom name="Tengen World Cup Soccer (USA, Europe).gg" size="262144" crc="dd6d2e34" md5="c7570d82d91dc353d7df445453fc0646" sha1="8e1beab60e120924656d8a741a38b112abd7ef97" status="verified"/>
 	</game>
-	<game name="Kick &amp; Rush (Japan)" cloneof="Tengen World Cup Soccer (USA, Europe)">
-		<description>Kick &amp; Rush (Japan)</description>
-		<release name="Kick &amp; Rush (Japan)" region="JPN"/>
-		<rom name="Kick &amp; Rush (Japan).gg" size="262144" crc="fd14ce00" md5="686cbd73ff62c8decdef3e76890a3e83" sha1="d1c04a94a21684be2e83fbd0e0677bbc8ef86f57" status="verified"/>
+	<game name="Kick &amp; Rush (Japan) (En)" cloneof="Tengen World Cup Soccer (USA, Europe)">
+		<description>Kick &amp; Rush (Japan) (En)</description>
+		<release name="Kick &amp; Rush (Japan) (En)" region="JPN"/>
+		<rom name="Kick &amp; Rush (Japan) (En).gg" size="262144" crc="fd14ce00" md5="686cbd73ff62c8decdef3e76890a3e83" sha1="d1c04a94a21684be2e83fbd0e0677bbc8ef86f57" status="verified"/>
 	</game>
 	<game name="Tengen World Cup Soccer (USA, Europe) (Beta)" cloneof="Tengen World Cup Soccer (USA, Europe)">
 		<description>Tengen World Cup Soccer (USA, Europe) (Beta)</description>
