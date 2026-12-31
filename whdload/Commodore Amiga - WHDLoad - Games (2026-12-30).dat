@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games</name>
 		<description>Commodore Amiga - WHDLoad - Games</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-28</version>
-		<date>2026-12-28</date>
+		<version>2026-12-30</version>
+		<date>2026-12-30</date>
 		<author>Retroplay</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -641,7 +641,7 @@
 		<rom name="CastleVania_v1.2.lha" size="563700" crc="66b32c19" md5="9860b73e94b6ecb4d9ac4a285b54885a" sha1="e964e8bf4f0df36a308f5486a10b023ac48dff31"/>
 		<rom name="CastleWarrior_v1.1_2289.lha" size="703032" crc="6048a3f7" md5="70576fa5df6a7dad9f2ee7c3b09d404c" sha1="80e188866177546826e733c2b9e3aa7cdbb42bfc"/>
 		<rom name="CastorsJuniorsDansLaForet_v1.0_Fr.lha" size="428597" crc="62c69a14" md5="a13ab1fd60627cc5eaa876704098e27e" sha1="c9443e3635fe66ea504d3bbbea59acfb9d0b7a22"/>
-		<rom name="CatchEm_v1.0.lha" size="717650" crc="953c0269" md5="a3fa6b936c3a2f73de84f11b72f62cb1" sha1="76a9e55544bc9d81b1d6328e63a370517840ab6b"/>
+		<rom name="CatchEm_v2.0_2606.lha" size="753254" crc="1af80952" md5="40b74705e6a2d158c5d4fc9610c22a7e" sha1="a5df222d9c1285ff3d486d979b625d96bb702bc6"/>
 		<rom name="Cattivik_v1.0_2752.lha" size="786920" crc="70d7a096" md5="efa989f926f5e9fe4a0a5f1904df35d1" sha1="b6a1dff5d760b9d3ab347ba79d58215dd940a142"/>
 		<rom name="CaveMania_v1.2_2220.lha" size="218128" crc="27c089ca" md5="67aa95877f38ddb4c17e5b1b010e8c8b" sha1="a4ed01c6f9151ce6d7f8c02021dcb7d5172d8cc9"/>
 		<rom name="CaveRunner_v1.0.lha" size="75526" crc="a47d4ea9" md5="657235945c7cfd8fa2c6eab905ae08d5" sha1="44fbf7b25d54612c27bf43c245f229dd74016786"/>
@@ -1795,6 +1795,7 @@
 		<rom name="Interphase_v1.9_0067.lha" size="212125" crc="5e2ba405" md5="a5bc9b3c6db7a3b2e0b50bda7ca15968" sha1="e83e7fbba1d9865fbb40e5dfa4390731d75ab303"/>
 		<rom name="Interphase_v1.9_AmigaFormat.lha" size="216933" crc="81768139" md5="7708f158f15c9f5044f70af12b300362" sha1="2bf494fde700cdaba868a5f3717fe65ff2d9b81f"/>
 		<rom name="IntoTheEaglesNest_v1.1.lha" size="249005" crc="2756048c" md5="007b29bdbf2ee20e7ddf75ce1f4940f9" sha1="beefee9cdd2c070544bd180a3cd2bf64e4b6dc6a"/>
+		<rom name="Intrigue_v1.0.lha" size="114915" crc="647b557d" md5="1a437bd7cd36b5c985d68ece17aa934c" sha1="296fe5150df91e81f5d044f7747b85042ba3c2de"/>
 		<rom name="IntrigueALaRenaissance_v1.0_Fr.lha" size="498797" crc="6335793f" md5="0665e0068ff71c32a785ea688d681821" sha1="4347a88c8badc9f10fa0d3a5998d170276adbad2"/>
 		<rom name="Invasion_v1.0.lha" size="101010" crc="e55c0036" md5="fa27fa2c8f923980931b25b1e8aed0ba" sha1="a9a28567bda6dcf66314e2257dcc57a65b4cb534"/>
 		<rom name="Invest_v1.2_De_1Disk.lha" size="738157" crc="7df7e2fd" md5="ced0d885f244310b81886dd6bdea7b63" sha1="5ce7c3ec0cd2d461bdb0c46b1a85743e9f2fce27"/>
@@ -1888,7 +1889,7 @@
 		<rom name="Jouster3_v1.0.lha" size="611253" crc="f72302d2" md5="358ba96a6934323512967ad0729fd65e" sha1="5d227304080d4eedfa6cde6f0815afd1f653a9f9"/>
 		<rom name="JudgeDredd_v1.1.lha" size="612305" crc="9e3eba83" md5="9b7de198247612d68d894d793cebd5c2" sha1="be226f20e6b41d2308b547914c7ad0694d74a808"/>
 		<rom name="Jug_v1.0.lha" size="299960" crc="08cad1aa" md5="62958985dce4c990dcec3c726052d940" sha1="c77b7907313be29f53ed3bfbfd9b87696309fb49"/>
-		<rom name="JumpingJackSon_v2.0_1040.lha" size="537066" crc="19c63dd8" md5="32d8eeb39a2bf3cbd6a4ed7411cd38d3" sha1="6906c4de4830cf8567cf78c403498e2de6ee5a16"/>
+		<rom name="JumpingJackSon_v2.1_1040.lha" size="538234" crc="69e26953" md5="08b5957eadcce658d809fbc40425f50d" sha1="188dbb1c0e80d5181a8a4e25d60f898693ba2741"/>
 		<rom name="JumpMachine_v1.0.lha" size="292406" crc="73e37326" md5="e07d6e3a46304cf71f2400475823516b" sha1="bb3dca453619f4924bf5f9974d0a68a83af8074f"/>
 		<rom name="JumpNRoll_v1.0.lha" size="63018" crc="6e245706" md5="1874c6d0f0c31973d065b5159f26fe82" sha1="21520c5afa4847b4a8b5caddae037215e1553eef"/>
 		<rom name="JungleBook_v1.0_0516.lha" size="392026" crc="db4ea379" md5="967bb78a637d8be62fda858728584e33" sha1="444ce2e1730e2fcd6b936802733cf4bd1b88f410"/>
@@ -3775,7 +3776,7 @@
 		<rom name="Turrican_v2.2_CDTV.lha" size="786499" crc="f68e4b71" md5="1701faf6b15a94869925de7713de1b10" sha1="23afbd7b01ebbbeb05fe2dcbf0ae98cbd50dc416"/>
 		<rom name="Turrican_v2.2_NTSC_1838.lha" size="912479" crc="d0d5b962" md5="0383934da45a9fd2fcc00cf2d8bc53be" sha1="6fbf8e572a53b00d2feca846a1674b13e5e3b1ac"/>
 		<rom name="TurricanDemo_v1.0.lha" size="167393" crc="e6f85e11" md5="36d952b7b030017ddd4b65d4eff30177" sha1="eb69cf103dfdc5c8a611906513da3c96335aedb0"/>
-		<rom name="Tusker_v1.2.lha" size="432502" crc="be1f1283" md5="75c9494b0360975ceed4ae4bcd9ad912" sha1="a468f351672cb8e3b3a45b8f3a03ad763dc8660d"/>
+		<rom name="Tusker_v1.3.lha" size="455997" crc="b29e8154" md5="3c0917e9271a28fa749179dfb421c59c" sha1="0e571e3c79bcf3f16c64f3907e78c2125995ae45"/>
 		<rom name="TVSportsBaseball_v1.0_0754.lha" size="562053" crc="464f6a44" md5="1693335c4aa4c62d1ec85c5ccb6a387e" sha1="617b5ce2293d99e6a6199790b5d22db1b36f5539"/>
 		<rom name="TVSportsBasketball2223_v1.3.lha" size="785444" crc="3ca9b102" md5="641e96e577d1482950a83a07d736e543" sha1="bd55db7b88dd1c7736dd64dd5ba774b85df8bd01"/>
 		<rom name="TVSportsBasketball2223_v1.3_It.lha" size="785684" crc="e969babb" md5="7afc23f048dbd3c6c7db603a4cda8f39" sha1="eddd82368a77d951961bec116452309a07e06b73"/>

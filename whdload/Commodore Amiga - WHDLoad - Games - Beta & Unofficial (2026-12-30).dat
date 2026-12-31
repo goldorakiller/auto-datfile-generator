@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</name>
 		<description>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-26</version>
-		<date>2026-12-26</date>
+		<version>2026-12-30</version>
+		<date>2026-12-30</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -32,6 +32,9 @@
 		<rom name="AlienBreed3D_v2.0b_CD32.lha" size="1655303" crc="4f4f64c7" md5="cc4b03a97523eaab30811667ba53e3d9" sha1="1a4104bf8358c87cea15e4ddb03c08b4bc69f17a"/>
 		<rom name="AlienBreed3D_v2.0b_NoMusic_AGA_0624.lha" size="1542661" crc="305285f5" md5="0bee1353094ebcd46757b36a7e9d0392" sha1="43983c425161af151c4660a6d688bbf2e17b7d60"/>
 		<rom name="AlienBreed3D_v2.0b_NoMusic_CD32.lha" size="1546847" crc="2f1baccd" md5="f6452ee906792ce307ad7fe3017e0d3d" sha1="bf8073fec4e3674b9e50ab75f48ea8ea783089ad"/>
+		<rom name="AlienSyndrome_v1.1_AGA.lha" size="856692" crc="3fa007c8" md5="314e22c99d5e8bfba5bc568456475edc" sha1="ddfe0d68dd28474e460acfe1426d0c661b0e0730"/>
+		<rom name="AlienVsPredator_v0.14.7_8MB_AGA.lha" size="5825167" crc="9350637e" md5="5129cb8166f93ffd941591dd90ecf225" sha1="b11668e4e59c0aa56a8b12e708e3b8784ae052a0"/>
+		<rom name="AlienVsPredator_v0.14.7_AGA.lha" size="5825056" crc="7decdf35" md5="4776d9a30230524a15280229bf409338" sha1="6cb725bc8a862d4b030ef04a713bc4613ccca7d9"/>
 		<rom name="AllTerrainRacingXmasDemo_v1.3.lha" size="398708" crc="a2cbe550" md5="1c7104d1f9a584526e824685c410e90d" sha1="1b708b1f54987026d3032277105399fb9bb24af0"/>
 		<rom name="Amidar_v1.0.lha" size="228930" crc="b77635da" md5="14ff3c5949c89df0b0c9d38ea8b51a1d" sha1="9d146d08adf8da28ef007b80eb0242cc5905f045"/>
 		<rom name="AmiRobbo2Demo_v1.0.lha" size="358348" crc="201c34b9" md5="2efb0280363dbc6986a5096a095050d0" sha1="d8d616752f146e5d31901dd0a115564da300c938"/>
@@ -45,7 +48,9 @@
 		<description>B</description>
 		<rom name="BadDudesVsDragonNinja_v1.4_AGA.lha" size="3158035" crc="1b1fe8ba" md5="30f7f1de972cabdb36afcb43f1c5a8cd" sha1="6f756db1360561c756466b154a166b16346bbd6a"/>
 		<rom name="Bagman_v1.0.lha" size="170427" crc="c2960994" md5="4173edfd78412c1b40ffc475e7c16012" sha1="2e8e3e4fc6efaa9bd27989a8311eff3856de5c9e"/>
+		<rom name="Banshee_v4.0_AGA_50fps.lha" size="2964778" crc="60fd6e77" md5="aa0c8627bc5d54aa52f31fb02b1f6ca9" sha1="5b1770b2fba4b628d2a410a6b3666458e4967115"/>
 		<rom name="Battlehawks1942_v2.0b_0053.lha" size="1010071" crc="a75e7fc1" md5="f0b91e7df06c41c82130445172d01dd1" sha1="29b5c3fab6401fc3081fc55ea18dda2c6a3035bd"/>
+		<rom name="BionicCommando_v1.2_AGA.lha" size="275849" crc="01f34d82" md5="6b4b2c62778a61798ce5a8944197a636" sha1="7bf7330d4c9442c155a42f5781b5c863fd9b78b1"/>
 		<rom name="BlackTiger_MegaDrive.lha" size="1552795" crc="807a76db" md5="0be48e137af48bf469b3291736688851" sha1="fc705562052cc96ac20060f3864cc21fb05a5e15"/>
 		<rom name="Boppin_v1.0.lha" size="775002" crc="ab8749d9" md5="c2cf0a219107a9932e763a36d3530dc0" sha1="fabac37d234f3f3297fa370797e56d3502067971"/>
 		<rom name="Bosconian_v1.0.lha" size="134403" crc="d40c41a0" md5="5fe776af8f5d87d2479ef3d06d969256" sha1="aa659d2988b0fd6b7efcc5ffebbe8dd7feb64582"/>
@@ -59,9 +64,13 @@
 	</machine>
 	<machine name="C">
 		<description>C</description>
+		<rom name="CannonFodder2_v1.17_50fps.lha" size="1556024" crc="5ec5f7a0" md5="79c5e9472e975c8752d24272b3c74343" sha1="82b412b1a68d1aaa96a8bfe46b85e797c4701ae4"/>
+		<rom name="CannonFodder_v1.1_AGA.lha" size="2238128" crc="bfa8bec7" md5="688d86c77a111613e4b15b148bda0086" sha1="87d598d100d931074ed0789e5a5e711e3b21e32b"/>
+		<rom name="CannonFodder_v3.3_50fps.lha" size="1655216" crc="b78e5ccd" md5="9403b1c1e69a804468738ea60ec6b435" sha1="4b2e3bbb24024d3dd5006b6afca06ec8b9069798"/>
 		<rom name="CannonFodderEditor_v1.2.5.lha" size="2142808" crc="8c29cd98" md5="4072e0a80bda4a61f687bee587daaa45" sha1="8742b540048eb4cb6ac8effc10856c3e8179e3aa"/>
 		<rom name="Castlevania_v1.2_AGA_September2026.lha" size="2191341" crc="602c769d" md5="48bf24bc0a0f3347a0c0fc97f7acc3e7" sha1="54b16c5eb57b27f4872da785bf76b2c9ff936e9f"/>
 		<rom name="ChaosEngine_v1.4_TwinStick_0106.lha" size="1660563" crc="80ab8784" md5="0d1c542e2bd160e2002e40f38d364896" sha1="eebccd8306266a9a6db239fa916ec96998462033"/>
+		<rom name="ChaosEngine_v2.1_50fps.lha" size="1663168" crc="d5d2e597" md5="d069bd18534d58a49fe75c450ae1335f" sha1="3f76fd4882d6d96adc392ec79d3d98cc17561f8b"/>
 		<rom name="ChuckRock_v1.3_Hexaae.lha" size="1135406" crc="a55f6c16" md5="850aec42c9377e4ea741830301ade201" sha1="a5c10554a42eff353460709748f66e5de1201bf2"/>
 		<rom name="Citadel_v1.4_RemonsteredEdition.lha" size="3705127" crc="cfc32130" md5="1cbfabb63973c75791946bd764365d50" sha1="e5a1c9f1970bc882ba09bb4979afb10072ab6f91"/>
 		<rom name="CityConnection_v1.2_AGA.lha" size="804594" crc="19dd1e17" md5="8648e68308c7d6dbb6339f0e7fd1194d" sha1="3203536154b6b2e9cc56d76ecfc62eaded042e0e"/>
@@ -76,6 +85,7 @@
 		<rom name="DonkeyKong_v1.2.lha" size="187368" crc="ef84cbe3" md5="ad69e759b6c4f3a805a9a61c10deab96" sha1="134e5477c982d9729e9aedf44f479edf4b691509"/>
 		<rom name="DoubleDragon_v1.0_AGA.lha" size="3669285" crc="ae2737e4" md5="db17c42a4615778bcd544c696091b56e" sha1="a802cff6ddc9f297e83b0a3fb2b126312c305352"/>
 		<rom name="DoubleDragon_v1.0_AGA_Decrunched.lha" size="3611648" crc="7d2e9c85" md5="3c7543bff48b778bf570a4684f129f58" sha1="14bbda4b91ff7a593eeb25bc1e94ad506446c5fa"/>
+		<rom name="DragonSpirit_v1.3_AGA_50fps.lha" size="579190" crc="dfaf640d" md5="22294d701bdcca90e77d95c41c73ed25" sha1="54d4ec329065e7be6a1733671251e42afcbc8e1d"/>
 		<rom name="Dune2_v1.01_AGA.lha" size="3360565" crc="da683a3b" md5="36824a53d57cf88ce9523a86ff77fbaf" sha1="85c0f3115a98ef6249c68b6a48495e708c3999c8"/>
 	</machine>
 	<machine name="E">
@@ -100,8 +110,14 @@
 		<rom name="F29Retaliator_v3.0b_Early2Disk.lha" size="624568" crc="9b10cf0f" md5="d6f2921afb7d685771d0fd149c6ce0ea" sha1="232ca1516e89fad8058a9f163eb7bb9233ba85b1"/>
 		<rom name="F29Retaliator_v3.0b_NTSC.lha" size="658727" crc="813e48e1" md5="8b6fe2bb991d5f06277c78accb78727b" sha1="d83b62fc69e336f6afefcd3b5bb358d27e8c953a"/>
 		<rom name="FA18Interceptor_v3.0b_0119.lha" size="417089" crc="5e1c5d4c" md5="249a4590cd0f9c9c769408623a5b7c55" sha1="8c2a64b12ab6ce4f1c04b2413586830637845aa1"/>
+		<rom name="FantasticDizzy_v2.3_AGA_Hexaae.lha" size="984416" crc="c35505a4" md5="972471404ffadc6acb31dd4e4237b4b2" sha1="cd6ebe5aeaaec08810524af5cd730c27f3a6e56b"/>
 		<rom name="FerrariFormulaOne_v2.0b_0481.lha" size="624177" crc="8add5580" md5="4ee5af9739e77ad76975734bd71c92a3" sha1="71dec8a706d02223f6746579ee544c28b35f3fb8"/>
 		<rom name="FinalFightEnhanced_v1.0.lha" size="1340442" crc="efbacc6b" md5="a06c08a06ac0fd76ae0ea4d2e73b6662" sha1="3ddc66e7c40ee46a347eb4e89320a861dfb1a25a"/>
+		<rom name="Flink_v2.5_CD32_Enhanced.lha" size="295799223" crc="83476f9c" md5="c4b283eb88c93b1d82750c36375dbff3" sha1="032b579ac15e1248d079c7f3a97c93bbe51d0d04"/>
+		<rom name="Flink_v2.5_CD32_Enhanced_CD_11khz.lha" size="14403214" crc="76ec44c7" md5="a760bb1fbc04e79bf6bae9573ed96e81" sha1="08b6f1398a1e8de396ee72dc46f90e789e303057"/>
+		<rom name="Flink_v2.5_CD32_Enhanced_CD_22khz.lha" size="26232592" crc="15e98c5c" md5="679f31e9d8c2583afcf86b7986d851e2" sha1="dc765677582885bbea41a979cad95711d2b808c0"/>
+		<rom name="Flink_v2.5_CD32_Enhanced_MegaDrive_11khz.lha" size="9402773" crc="653e6dd6" md5="617afb7851d37a3be34cca287dbbf08d" sha1="50b02d27fe5736ef1912d01d525425a8928a50ae"/>
+		<rom name="Flink_v2.5_CD32_Enhanced_MegaDrive_22khz.lha" size="16509224" crc="65e3e8b8" md5="4017278aeb1d408f16a337b932a58276" sha1="7aa0cd792b25fc2caca406f1ccbdfee10d208beb"/>
 		<rom name="FlyingSharkSpecialEdition_v1.0_Hack_by_Earok.lha" size="330561" crc="9678528a" md5="6ca9cfffc4cc21cea6dc51ff5a80cb41" sha1="e5dd447b44b8e2d551587ae843fcad6cae0625f8"/>
 		<rom name="FormulaOneGrandPrix_v2.0b_0325.lha" size="1536653" crc="31a76cee" md5="e95df579bd93da1dbb919c1caad0de06" sha1="407ea021a9fd4c4a99c3ce770221a490ac9de3e2"/>
 		<rom name="FormulaOneGrandPrix_v2.0b_WildWeirdWicked.lha" size="1173346" crc="f03e4bb3" md5="cfd34ba8dce984afe8696c6532ef1027" sha1="d9d115c7ed4de08dc7fa78ab8d786d1690f69da7"/>
@@ -118,6 +134,9 @@
 		<rom name="Giana2_v1.02_HardNHeavyHack.lha" size="314434" crc="59751d89" md5="1be69134d460eb57a9e3c6bc41039ec2" sha1="b8733b7e6ac69ded333f32d257ced4946cc867d8"/>
 		<rom name="GianaSistersSE_v1.2.lha" size="1412870" crc="ff45ed6e" md5="0f5c496ea298e9f6bb9d359f0e219fec" sha1="bc47df0bb506b581dfaa0e4f0f41c618b00a1e66"/>
 		<rom name="Gods_v3.2_0666_ControllableJump.lha" size="1237444" crc="dac66974" md5="562e038f6235413785be02b94de05436" sha1="73a3e5188906a35b824d1dec8965200242529fd9"/>
+		<rom name="Gods_v3.2_AGA_50fps.lha" size="15610856" crc="2e8eda95" md5="a5d723b18e8632b97bf4a390483e0518" sha1="d788f0c5b7f7974ef21f24f2d8529a749774b965"/>
+		<rom name="GoldenAxe_v1.5_AGA.lha" size="1793296" crc="17b10dbe" md5="868a7c92715d02e411b252d6ee05d2f0" sha1="455889f63baf917e303e018b9453d23f191b4ac6"/>
+		<rom name="GoldenAxe_v1.5_ArcadeMusic_AGA.lha" size="8331917" crc="56a7cd9b" md5="bc8d9432750d9d117e87bf34a8dc8fd8" sha1="7a4c1236ee06a54c370b1e4040174e102bcc2d99"/>
 		<rom name="GrandPrixCircuit_v2.0b_0008.lha" size="451135" crc="350e1308" md5="a1ef4294517da0234653e5194433c0a0" sha1="6d2d86f4371612e0a503dc4ef72b7089a9ece37f"/>
 		<rom name="Gravitar_v1.1.lha" size="99758" crc="2f606905" md5="32b63034573931ef6526168cdba527cc" sha1="4be9f33ea567812a3b413d3b0d9e01afaf5e4514"/>
 		<rom name="Gravitar_v1.1_68020.lha" size="99689" crc="a4d0b65b" md5="25f5a52ede1353aa5504ee1a8501816f" sha1="44927068d2be7cf7ca4aee1d4634b4f4b2bd8616"/>
@@ -185,6 +204,7 @@
 		<rom name="LemmingsEditorV1_v1.2.1.lha" size="1408739" crc="0a13e494" md5="4b69bc1944ba64a8acb92c962bb120e2" sha1="751683cfbff43a91691575307960b7ac5a1fd464"/>
 		<rom name="LemmingsEditorV2_v2.3.1.lha" size="1464486" crc="1181346c" md5="403236c615fae25476eacdd5107e1bbe" sha1="73dfa092d8533ff90e9c137c8b6effa22f543cc7"/>
 		<rom name="LemmingsHoliday1994Editor_v2.3.1.lha" size="359277" crc="fce3a65e" md5="4bf4f2469bb3a9bb28630850bd590e6a" sha1="98b267a9c16ca4734b8ce0a1035add66629600a5"/>
+		<rom name="LethalXcess_v1.3_AGA_50fps.lha" size="1202501" crc="738bd5b0" md5="165dca172a3d8193c5db05abb6507b90" sha1="cd4607f2ceba9af8bd8642c6056ab9b76affbae2"/>
 		<rom name="Liberation_v1.0_0617.lha" size="3394590" crc="74b91c81" md5="e4cd9a8dc605ca0672db0f3aabe9b424" sha1="29ed611cba3ac9c96bd1b7cadbf919662e2ab4e3"/>
 		<rom name="Liberation_v1.0_CD32.lha" size="9741456" crc="22c76d3d" md5="bc349df5fd7a71a4c6a2f031b7971bde" sha1="741429b101e80fd8855566b4764e0b050a5a5978"/>
 		<rom name="Links&amp;DataDisks_v2.0b_2481.lha" size="2896322" crc="c219d429" md5="0124664a82d6bfa2c97a9c28165d7fb1" sha1="968f5cb82723f7ceb55ff21bdf687ea2db03b54f"/>
@@ -201,8 +221,10 @@
 		<description>M</description>
 		<rom name="Mappy_v1.0.lha" size="255768" crc="0ecbeea7" md5="64dad90e24f43f8790ab401671716822" sha1="d2565059b382d45d1f9fc10ce3c719c4b0a941bb"/>
 		<rom name="Mappy_v1.0_AGA.lha" size="249075" crc="91345bd5" md5="dbccfa7b8f2b3faa00c05847b98d0916" sha1="93a5f9ff21db885a7ced7fd80bdc8febf05ff962"/>
-		<rom name="MarbleMadness2_v1.1.lha" size="3380895" crc="84c0c41e" md5="e83d117677a2fed601a51fa4f7e4c8fc" sha1="4ad6aa738084ed9f03708a4ccb91b09cdc5838d2"/>
-		<rom name="MarbleMadness2_v1.1_AGA.lha" size="3864929" crc="357fc35b" md5="58b58850c3278b4cb52f3d409b02e140" sha1="4b0a42ee711f757103f5b8a51d7832969bf3bdfb"/>
+		<rom name="MarbleMadness2_v1.3.lha" size="3385375" crc="b4dc5626" md5="97d38f12645d62d9b67d1357e32efd4e" sha1="e1081ceb945da6d9e40149b5c32f8a40784157fc"/>
+		<rom name="MarbleMadness2_v1.3_AGA.lha" size="3912998" crc="cd7022fe" md5="1c55b4f53575e0ec6f35e1d272a67175" sha1="fe72dd68988b7a365eef822079041bb6d7425006"/>
+		<rom name="MarbleMadness_v1.2_AGA.lha" size="1191807" crc="1070993c" md5="8071801c6ce997ef79cfe7b2f227bf8e" sha1="f51f7541dcd761c8795e7aa75e20c2804506d388"/>
+		<rom name="MarbleMadness_v1.2_CD32.lha" size="1191998" crc="dbe9e17a" md5="38f1bd5c5c61935f39e6a7494f339220" sha1="d32fab0bb8e261847fc39a5fe9c989a0c1d4c903"/>
 		<rom name="MarbleMadness_v3.0b_0013.lha" size="401479" crc="76bc55e9" md5="09e2fac76711f88abca10fa559100c5a" sha1="f738f92f1f72a7bf194e9d339baabc25b6cc12c1"/>
 		<rom name="MariaRenardsRevenge_v1.2_AGA.lha" size="1083429" crc="9c6bd95b" md5="90eb527cab2f9eb87ce692aa7086cdeb" sha1="bcc54a6a4ff5dcaa0377a630446da460fae426ba"/>
 		<rom name="MegaBlock2_v1.0.lha" size="578122" crc="9b1d750a" md5="9629b084581ee7489285fbc97049e002" sha1="563dd68808fd8985fa8c1839aeb8183580b620d9"/>
@@ -243,6 +265,7 @@
 		<rom name="Pengo_v1.0.lha" size="234998" crc="bc513194" md5="173c2f48200ad39b1a57b1e34137645f" sha1="d460926feb4695e58230bd72848fe4476d0b97c6"/>
 		<rom name="Phoenix_v1.02.lha" size="96722" crc="fc901f02" md5="4a539f21251897601b7c5469b47305ff" sha1="df26fdeceaa39af3d84e3f8660bed6016e902679"/>
 		<rom name="Phoenix_v1.02_AGA.lha" size="101267" crc="1e6ff29a" md5="3b896b3ab73bc97564f5d81f9780ab4a" sha1="cd549b595a362da20a92dfd3006222b99c000675"/>
+		<rom name="PinballIllusions_v0.7_VikingsTable_AGA.lha" size="3742938" crc="ff370d77" md5="c1773d57a056b943a1eae7febf01f36f" sha1="b9a1cdc30e814ffc672dee7066d77d27897b74db"/>
 		<rom name="PolyPlay_v1.0.lha" size="54837" crc="e5ebf632" md5="a8f5f8d7c8eee11d843dab9f30a71701" sha1="d88c991690f770e2081df8643369b626a037ad75"/>
 		<rom name="PolyPlay_v1.0_De.lha" size="53198" crc="7f072ae8" md5="319753d128da99b5fd3aba309748df05" sha1="aead9c3c9e143556ecffcf0976a603fb9ddb1b90"/>
 		<rom name="Pooyan_v1.01.lha" size="283706" crc="ca662500" md5="4e62c6d72f2f9fa427adc0d66519db16" sha1="156eca8e579e1f3deb2814c7202fbccb25952cc6"/>
@@ -261,6 +284,7 @@
 		<rom name="Renegades_v1.0_PublicDomain.lha" size="558763" crc="c47f0788" md5="f506b9c21086a4fa7cacaf4bc4a8ec8b" sha1="0f536d82b71bf1f018e716073d90b3b42999b4a6"/>
 		<rom name="RenegadesDeluxe_v1.0_PublicDomain.lha" size="511746" crc="b85943fe" md5="de4ad8633e20f86c7d136bb713f8b6c5" sha1="9260bafb735cc15d2d8a7567db0f691950f13d70"/>
 		<rom name="RickDangerous_v1.2_AGA.lha" size="1192673" crc="a37932f2" md5="250a45fb27ca95d044b814b2bf9d34c0" sha1="27f7aafcb36e45594c5a0e1a5054a00332b742df"/>
+		<rom name="RiskyWoods_v1.2_AGA_50fps.lha" size="1075367" crc="16697e68" md5="f8ed71a6cd6db775005e6cb23d01237f" sha1="77afb611d17fb3eca2939e758eacbab043f78017"/>
 		<rom name="RoadFighter_v1.0.lha" size="167416" crc="8e54c814" md5="e05fa815d06bb951a7dcc0345eabd50b" sha1="8ee88d02b10473937f9a552b70dc8c2c6ae86235"/>
 		<rom name="RoadRash_v3.0b_1313.lha" size="1294998" crc="21e45fac" md5="deced833ab486560f3cb0bf153fafd4c" sha1="69864bcb1959aaac4bdb62f5a2789f953c4351fa"/>
 		<rom name="RobinsonsRequiem_v2.0b.lha" size="1735085" crc="54603e92" md5="967d0cdb4aedb1c4ca760c6942de5685" sha1="ae6cde6cb5f6b255be287ab5f1e5c6f59ad3133f"/>
@@ -271,6 +295,7 @@
 		<rom name="RogueDeclanZero_v1.0.lha" size="281122" crc="9f3408ed" md5="c1c800f379cd8fdbd77c2636a042f6c8" sha1="3d8c7390a56733cfcd0c1342c1aab221b10516a8"/>
 		<rom name="RogueDeclanZeroAmigaAddictEdition_v1.0.2.lha" size="530542" crc="761ccb8c" md5="ee587b9fc93629c7b7f4995b16ad3142" sha1="95e662638e4f84c81f3b28eedec12ecabdf9dc1a"/>
 		<rom name="RollingThunder_v1.0_AGA.lha" size="3520206" crc="110d97b3" md5="f41a915f5c47fcdf083695e8bd3c3421" sha1="2744ddd252ebd6039f167cba533e2177591a70e4"/>
+		<rom name="RType2_v2.1_AGA_50fps.lha" size="625309" crc="06547853" md5="c7cee6dfb2ca35c27d57754584d51285" sha1="e01feb14493ec23169890281cf8728d403c0acbf"/>
 		<rom name="RuffNTumble_v1.2_ForestJumpFix.lha" size="1546445" crc="d612b2b4" md5="5dcb90b96309a557d8a8f8c702fce385" sha1="74ccddc95e145519556e51ca953cceca24df6ed6"/>
 		<rom name="RuffNTumble_v1.2_ForestJumpFix_512k.lha" size="1546516" crc="5972ace2" md5="47d7f7c90ce47319b9d2178e872f7248" sha1="c7ebd896a7bca9d177de8239ff059d40752c7d28"/>
 		<rom name="RuffNTumble_v1.7_Hexaae.lha" size="1549524" crc="68a88ed8" md5="4ed0ab4131b84ed24d94f0a2dd57ab4b" sha1="222544277b076feb40caf8422f41cdd0bc0dea19"/>
@@ -300,6 +325,7 @@
 		<rom name="SuperCars2_v0.91_AGA.lha" size="3467332" crc="2c0870d0" md5="411cfcae2e8b5d825a21a68de18d554d" sha1="e7ccc51136cdadb901b0554ccdc568b2845e95a0"/>
 		<rom name="SuperHangOn_v1.5_Hack_by_Earok.lha" size="386401" crc="17ae1fe7" md5="e025bfeb943bd07b43a5e392e547f4c7" sha1="189c5008611a8b7517ef9f907fde6f94d1ad108b"/>
 		<rom name="SuperStreetFighter2DX2026_v2.0_AGA.lha" size="5451223" crc="24e24fc1" md5="9ed614045c310183bb3df169f02cb7d2" sha1="9d8ec4930eca9547f85503bbe38af10757883de5"/>
+		<rom name="SWIV_v1.9_AGA_50fps.lha" size="812645" crc="f22b7a2d" md5="82bb2f1fd5d71556c8f8097c16e2af2d" sha1="d7704b40fd90a860ee11c08cc143bcaf97821e57"/>
 	</machine>
 	<machine name="T">
 		<description>T</description>
@@ -316,6 +342,7 @@
 		<rom name="Track&amp;Field_v1.09.lha" size="303337" crc="bcd0b5bb" md5="600b65b62542599020f81e45fc0bb59a" sha1="74ce582965119a8454d1b4d39662b0d0fb9912f5"/>
 		<rom name="Track&amp;Field_v1.09_AGA.lha" size="399790" crc="79847407" md5="5678da86ba09f1a7197a3566bd3b2450" sha1="87f84c49b60fedb6fd200da0eacc95b0b56886c0"/>
 		<rom name="TrapsNTreasures_v1.1_Hexaae.lha" size="972779" crc="b384dce9" md5="bec7f32fba88fc1ed57fb30c2b7ee255" sha1="115ffd91bb794f1add809736de76d55285570195"/>
+		<rom name="Truxton_v8_AGA.lha" size="1997424" crc="f7cf5726" md5="81fed5a9e335ea96680b3a91539fb79e" sha1="0b3f53ba089a116f61a9342d40b916e4fd981801"/>
 		<rom name="TumblePop_v1.1_AGA.lha" size="7977355" crc="134ec4c7" md5="6f26b8b939c7bfc68c957922e0466990" sha1="d9e8e7378e1a537968b585e7cff2e833d2b820c2"/>
 		<rom name="Turrican2_v1.21_AGA.lha" size="2362195" crc="fff286c4" md5="819037cd5b84d19d5e04f948f0bf7a49" sha1="4b83bc865283f7c028ea649a9f88fefabba1e874"/>
 	</machine>
@@ -323,6 +350,7 @@
 		<description>U</description>
 		<rom name="Ultima6_v1.2_0294.lha" size="2033823" crc="ec1810cb" md5="cc55178beefa637af5862af1bcfbfd53" sha1="599b8eb9585082876646881be11f32f34dd9e119"/>
 		<rom name="Ultima6_v1.2_NTSC.lha" size="2033450" crc="6f62b30a" md5="231a35980a7eb6f69ec9e94df95041c2" sha1="bbba8b5cef92cc6332c9b5f50ab125c84e8a8cd4"/>
+		<rom name="Ultracore_g127_AGA.lha" size="7945940" crc="1a9209df" md5="c7695f43ca332cee94c86ff6ad16d2f1" sha1="79c4f5352677f9428d644dbade86967d3c3ee074"/>
 		<rom name="UNSquadron_v1.2_Hack_by_Earok.lha" size="763836" crc="b8032572" md5="a4e9d32dcc87b39967aaf4cb36e1e1b6" sha1="0968200b28e0c763a96ebae1d3f4bcad6451ce37"/>
 		<rom name="UntouchablesSpecialEdition_v2.0_Hack_by_Earok.lha" size="1160131" crc="b5d251f3" md5="5fc9d9b07734b5bcb1f671b62a9c3283" sha1="181e10357008b3b974630ece4254f6de489b0ed4"/>
 		<rom name="Usas_v1.0.lha" size="257316" crc="b85b0a48" md5="97cdeea9ead6f9a32e945bc253a64b8c" sha1="68447bb121dae2025f69de9d6f3feed9883de30f"/>
@@ -344,6 +372,7 @@
 		<rom name="WhalesVoyage_v1.0_De.lha" size="2685056" crc="429e0158" md5="9c5a97045e8e88fc27ae33be00b7ffe9" sha1="860af068b53fe6530f32484c9f447f47c09dba3c"/>
 		<rom name="WingCommander_v2.0b_1657&amp;0824.lha" size="2675231" crc="eab882fd" md5="67c204f2e0cd484a5fce3fe077347f5e" sha1="b86a0e2e3159c33dabdd47e0fee0f064a4777548"/>
 		<rom name="WingCommander_v2.0b_CD32.lha" size="3715188" crc="5f486b2d" md5="b9f99f027e3db3468fa232971412aa38" sha1="54a26e81eb13cb473d4de341deb09a53cb3117a2"/>
+		<rom name="WingsOfDeath_v1.03_AGA_50fps.lha" size="907968" crc="6a69d62c" md5="c6ae37a87ec32fc1f1f1d774513fbef1" sha1="02c6bd9ce04cf49fde7b72a03f168b50de81012c"/>
 		<rom name="WinterlandMegaLoMania_v1.7.lha" size="1056651" crc="572cb279" md5="cb227754a8aa449b1d4cfffb81500599" sha1="6fe02202105d45f5714c7e086713d9b16d0e141c"/>
 		<rom name="Wolf500_v0.92b.lha" size="472285" crc="79a61a93" md5="4626c17ad532ca2711ff2dfd221d364e" sha1="b4d68caf4f30a59b87be3da85382c38a461fb333"/>
 		<rom name="WonderboyInMonsterlandSE_v1.1_Hack_by_Earok.lha" size="427211" crc="b674c267" md5="ad8b6182dc25a08c46f320454a0b4bbd" sha1="3426502942365f7b8984c388d472ad7a7ec5fa37"/>
@@ -352,6 +381,7 @@
 	</machine>
 	<machine name="X">
 		<description>X</description>
+		<rom name="Xenon2_v1.13_AGA_50fps.lha" size="1006126" crc="7b854856" md5="a738c7869297d9c723d788f510353b11" sha1="7fd3249f3464ab6cd404df2c7818417c573266a3"/>
 		<rom name="Xenon2Audio_v0.2b_BETA.lha" size="13050458" crc="58179d83" md5="c43874a53bd25ff1842955ccc61081f0" sha1="196e715f1ba63ac135ff33846348cb58a96ca992"/>
 		<rom name="Xevious_v1.01_AGA.lha" size="307346" crc="92c61b8c" md5="7619ef0f9517280e3ff9ba6dd00ef091" sha1="8cdc3bd572169e179bdefc5c09ec5f655c835a42"/>
 		<rom name="XWing_v1.0_AGA.lha" size="8379753" crc="dcdaf7b5" md5="f603b7bdd27ca730b4a641c8866673bb" sha1="ca86b4c99fe7b83f3f6ecc5216e6efc782ced380"/>

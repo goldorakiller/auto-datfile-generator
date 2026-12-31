@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Encrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Encrypted)</description>
-		<version>20261224-104750</version>
+		<version>20261229-110607</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -69,7 +69,7 @@
 		<category>Games</category>
 		<description>2in1 - My Riding Stables 3D - Rivals in the Saddle + Jumping for the Team 3D (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>000400000011EC00</game_id>
-		<rom name="2in1 - My Riding Stables 3D - Rivals in the Saddle + Jumping for the Team 3D (Europe) (En,Fr,De,Es,It).3ds" size="134217728" crc="b1a65298" md5="4373601294f517da23603ea7081c34ae" sha1="9f29d4f77a4325e38bcb3846919b81e03444b6bb" serial="CTR-P-BMRP"/>
+		<rom name="2in1 - My Riding Stables 3D - Rivals in the Saddle + Jumping for the Team 3D (Europe) (En,Fr,De,Es,It).3ds" size="134217728" crc="b1a65298" md5="4373601294f517da23603ea7081c34ae" sha1="9f29d4f77a4325e38bcb3846919b81e03444b6bb" sha256="cee80e714e25754338f953f2d0d1179dbf116bd978af8282a3df63d2132fc302" status="verified" serial="CTR-P-BMRP"/>
 	</game>
 	<game name="2in1 - My Vet Practice 3D - In the Country + My Baby Pet Hotel 3D (Europe) (En,Fr,De,Es,It,Nl)" id="1064">
 		<category>Games</category>
@@ -705,9 +705,10 @@
 		<rom name="Best of Arcade Games (Europe) (En,Fr,De,Es,It,Nl).3ds" size="134217728" crc="765e8759" md5="0c92700c8d85b03d71fd38d5caf66862" sha1="2d9c4484e8f211d815b70d0f676b72f1b5b2c367" sha256="6e7663cf5323c946aaf81c88c424d78828a29cacc116351a52d0f3dab20f3923" status="verified" serial="CTR-P-AYHP"/>
 	</game>
 	<game name="Best of Board Games (Europe) (En,Fr,De,Es,It,Nl)" id="0760">
+		<category>Games</category>
 		<description>Best of Board Games (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<game_id>00040000000FBB00</game_id>
-		<rom name="Best of Board Games (Europe) (En,Fr,De,Es,It,Nl).3ds" size="134217728" crc="aaf2d097" md5="2ec8f9300623e2ef6a5764d9a525eb0e" sha1="bdb45e62e7546c87f8c69b909c1092cfc78b6538" serial="CTR-P-AYFP"/>
+		<rom name="Best of Board Games (Europe) (En,Fr,De,Es,It,Nl).3ds" size="134217728" crc="aaf2d097" md5="2ec8f9300623e2ef6a5764d9a525eb0e" sha1="bdb45e62e7546c87f8c69b909c1092cfc78b6538" sha256="b1ccae0c076d2511665132eb5b21af5e5dbeadc860abb3267d360a7fb2fd03cd" status="verified" serial="CTR-P-AYFP"/>
 	</game>
 	<game name="Best of Casual Games (Europe) (En,Fr,De,Es,It,Nl)" id="0897">
 		<description>Best of Casual Games (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -8460,9 +8461,10 @@
 		<rom name="Puyo Puyo Tetris (Japan).3ds" size="536870912" crc="e47d279b" md5="7a6377acc9f46234e7d6c2bff9b46f29" sha1="d68bb1a812259de8b46e3d4fd18e7c77c391a23b" serial="CTR-P-BPTJ"/>
 	</game>
 	<game name="Puyo Puyo!! 20th Anniversary (Japan)" id="0728">
+		<category>Games</category>
 		<description>Puyo Puyo!! 20th Anniversary (Japan)</description>
 		<game_id>0004000000056600</game_id>
-		<rom name="Puyo Puyo!! 20th Anniversary (Japan).3ds" size="536870912" crc="dad168f7" md5="3da78a833cce11a76a65e3e861bf4122" sha1="14ee9b214c260fa1d1b908423deba16b82485031" sha256="4ffd26d0da582dfff67f823d51a6c2a881ad52b1a2845638c4896be419c01b4d" serial="CTR-P-AP2J"/>
+		<rom name="Puyo Puyo!! 20th Anniversary (Japan).3ds" size="536870912" crc="dad168f7" md5="3da78a833cce11a76a65e3e861bf4122" sha1="14ee9b214c260fa1d1b908423deba16b82485031" sha256="4ffd26d0da582dfff67f823d51a6c2a881ad52b1a2845638c4896be419c01b4d" status="verified" serial="CTR-P-AP2J"/>
 	</game>
 	<game name="Puzzle &amp; Dragons - Super Mario Bros. Edition (Japan)" id="1239" cloneofid="1245">
 		<description>Puzzle &amp; Dragons - Super Mario Bros. Edition (Japan)</description>

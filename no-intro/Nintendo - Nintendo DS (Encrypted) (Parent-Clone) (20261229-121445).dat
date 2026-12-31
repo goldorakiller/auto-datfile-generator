@@ -4,8 +4,8 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Encrypted) (Parent-Clone)</name>
 		<description>Nintendo - Nintendo DS (Encrypted) (Parent-Clone)</description>
-		<version>20261227-171621</version>
-		<date>20261227-171621</date>
+		<version>20261229-121445</version>
+		<date>20261229-121445</date>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -17335,6 +17335,16 @@
 		<release name="LEGO Marvel Super Heroes - Universe in Peril (USA) (En,Fr,Es,Pt)" region="USA"/>
 		<rom name="LEGO Marvel Super Heroes - Universe in Peril (USA) (En,Fr,Es,Pt).nds" size="134217728" crc="256cdb33" md5="c88635d0563915c8ef4fac3bc96b8004" sha1="a275e734c15b6eb74d808275a98f72dc46642a0e"/>
 	</game>
+	<game name="LEGO Ninjago (USA) (Proto)">
+		<description>LEGO Ninjago (USA) (Proto)</description>
+		<release name="LEGO Ninjago (USA) (Proto)" region="USA"/>
+		<rom name="LEGO Ninjago (USA) (Proto).nds" size="268435456" crc="0f08ad8a" md5="9fd50cd757a708139f63d36677b57d55" sha1="d53a3016847b972a042515db312ac7fccf04cf6d"/>
+	</game>
+	<game name="LEGO Ninjago Tech Demo (USA) (Demo)" cloneof="LEGO Ninjago (USA) (Proto)">
+		<description>LEGO Ninjago Tech Demo (USA) (Demo)</description>
+		<release name="LEGO Ninjago Tech Demo (USA) (Demo)" region="USA"/>
+		<rom name="LEGO Ninjago Tech Demo (USA) (Demo).nds" size="2097152" crc="136c041b" md5="c849a60399bd19bb7215343676ff95cd" sha1="7ca455df3144074ef6b149d60de1d1d31260970f"/>
+	</game>
 	<game name="LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da) (Rev 1)">
 		<description>LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da) (Rev 1)</description>
 		<release name="LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da) (Rev 1)" region="EUR"/>
@@ -17348,11 +17358,6 @@
 	<game name="LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da)" cloneof="LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da) (Rev 1)">
 		<description>LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da)</description>
 		<rom name="LEGO Ninjago - The Videogame (Europe) (En,Fr,De,Es,It,Nl,Da).nds" size="134217728" crc="ceaaf5e4" md5="7fed9124c393dcd9429d8a5b2af5be7f" sha1="b002536753cd8d8d3a1defa18df58801738e01ba"/>
-	</game>
-	<game name="LEGO Ninjago Tech Demo (USA) (Demo)">
-		<description>LEGO Ninjago Tech Demo (USA) (Demo)</description>
-		<release name="LEGO Ninjago Tech Demo (USA) (Demo)" region="USA"/>
-		<rom name="LEGO Ninjago Tech Demo (USA) (Demo).nds" size="2097152" crc="136c041b" md5="c849a60399bd19bb7215343676ff95cd" sha1="7ca455df3144074ef6b149d60de1d1d31260970f"/>
 	</game>
 	<game name="LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)">
 		<description>LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)</description>

@@ -4,8 +4,8 @@
 		<id>26</id>
 		<name>Sega - Master System - Mark III (Parent-Clone)</name>
 		<description>Sega - Master System - Mark III (Parent-Clone)</description>
-		<version>20261121-041132</version>
-		<date>20261121-041132</date>
+		<version>20261229-094251</version>
+		<date>20261229-094251</date>
 		<author>1988reload, Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, ChuckD, fuzzball, Gefflon, gigadeath, Goratrix, Hiccup, kazumi213, nnssxx, NovaAurora, omonim2007, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, TeamEurope, xuom2</author>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -1660,12 +1660,12 @@
 		<description>Dinobasher Starring Bignose the Caveman (Europe) (Proto)</description>
 		<rom name="Dinobasher Starring Bignose the Caveman (Europe) (Proto).sms" size="262144" crc="ea5c3a6f" md5="bb448ca5ce1ec7d86636c6571d6e94cb" sha1="05b4f23e33ada08e0a8b1fc6feccd8a97c690a21"/>
 	</game>
-	<game name="Dinosaur Dooley, The (Korea) (En) (Unl)">
-		<description>Dinosaur Dooley, The (Korea) (En) (Unl)</description>
-		<release name="Dinosaur Dooley, The (Korea) (En) (Unl)" region="KOR"/>
-		<rom name="Dinosaur Dooley, The (Korea) (En) (Unl).sms" size="131072" crc="32f4b791" md5="e5c7ba1a2a6e1e9de597479add641d1d" sha1="f9e14ea9ce5f11ca5cb831f3eaf87609d7aea8f2"/>
+	<game name="Dinosaur Dooley, The (Korea) (En) (Proto) (Unl)">
+		<description>Dinosaur Dooley, The (Korea) (En) (Proto) (Unl)</description>
+		<release name="Dinosaur Dooley, The (Korea) (En) (Proto) (Unl)" region="KOR"/>
+		<rom name="Dinosaur Dooley, The (Korea) (En) (Proto) (Unl).sms" size="131072" crc="32f4b791" md5="e5c7ba1a2a6e1e9de597479add641d1d" sha1="f9e14ea9ce5f11ca5cb831f3eaf87609d7aea8f2"/>
 	</game>
-	<game name="Agigongnyong Dooly (Korea) (Unl)" cloneof="Dinosaur Dooley, The (Korea) (En) (Unl)">
+	<game name="Agigongnyong Dooly (Korea) (Unl)" cloneof="Dinosaur Dooley, The (Korea) (En) (Proto) (Unl)">
 		<description>Agigongnyong Dooly (Korea) (Unl)</description>
 		<rom name="Agigongnyong Dooly (Korea) (Unl).sms" size="131072" crc="4f1be9fa" md5="f40a7f432b88ea9b25f9e902fafe189b" sha1="19a82099f0277264ce518bd9dd86235016f7abf7" status="verified"/>
 	</game>
