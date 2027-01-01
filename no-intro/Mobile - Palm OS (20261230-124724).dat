@@ -1,13 +1,15 @@
 <?xml version="1.0"?>
-<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v3.xsd">
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
 	<header>
 		<id>125</id>
 		<name>Mobile - Palm OS</name>
 		<description>Mobile - Palm OS</description>
-		<version>20240922-194030</version>
-		<author>Hiccup, NovaAurora, SonGoku</author>
+		<version>20261230-124724</version>
+		<author>Hiccup, norkmetnoil577, NovaAurora, SonGoku</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
 		<clrmamepro forcenodump="required"/>
 	</header>
 	<game name="16 MB Expansion Card (USA)" id="0022">
@@ -47,9 +49,9 @@
 		<description>PalmPak Productivity Card (USA)</description>
 		<rom name="PalmPak Productivity Card (USA).bin" size="2097152" crc="cdb41425" md5="c3e653f187ecea29edc18d4b2aef7ba0" sha1="0b4b784d684a5533d264e50a50dae42611dea788"/>
 	</game>
-	<game name="SEGA Classics (USA)" id="0003">
-		<description>SEGA Classics (USA)</description>
-		<rom name="SEGA Classics (USA).bin" size="8388608" crc="510fbfb4" md5="e2110021bacfed97338ad048d2964531" sha1="e13dd2cfe7f9f3bc5cd047b87dd34357feaf5701" sha256="e99ce19837c591ef51c78363c757741776f74231ef974bc08df90659ed60d585" serial="750-0923-CARD"/>
+	<game name="Sega Classics (USA)" id="0003">
+		<description>Sega Classics (USA)</description>
+		<rom name="Sega Classics (USA).bin" size="8388608" crc="510fbfb4" md5="e2110021bacfed97338ad048d2964531" sha1="e13dd2cfe7f9f3bc5cd047b87dd34357feaf5701" sha256="e99ce19837c591ef51c78363c757741776f74231ef974bc08df90659ed60d585" serial="750-0923-CARD"/>
 	</game>
 	<game name="Tetris Classic Game Pak (USA)" id="0002">
 		<description>Tetris Classic Game Pak (USA)</description>

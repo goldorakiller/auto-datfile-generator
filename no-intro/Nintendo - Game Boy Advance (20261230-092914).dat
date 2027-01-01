@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261221-110137</version>
+		<version>20261230-092914</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -7487,6 +7487,11 @@
 	<game name="Mario &amp; Luigi RPG (Japan) (Virtual Console)" id="x400" cloneofid="1227">
 		<description>Mario &amp; Luigi RPG (Japan) (Virtual Console)</description>
 		<rom name="Mario &amp; Luigi RPG (Japan) (Virtual Console).gba" size="16777216" crc="bee3055a" md5="6c3b602d9f8db3d36afb5c0046d01ba9" sha1="ec9f3584f4552a5e59e8fe4b5179b7a007448185" sha256="4a67d65e92f05f036fe93b907f832dd1c9df2e9513127c20cc6c35dbba1acaa7" serial="A88J"/>
+	</game>
+	<game name="Mario Cart (USA) (Pirate)" id="3378">
+		<description>Mario Cart (USA) (Pirate)</description>
+		<rom name="Mario Cart (USA) (Pirate).gba" size="33554432" crc="9b142a27" md5="5c60a1f39b8d51f76c3dc848e0d11755" sha1="065db56928148313a9662572a82e56a835f109ed" sha256="f29f5154dada8fd945d67704b8f3810b1133d58069cccc25786a2f49561faa1d"/>
+		<rom name="Mario Cart (USA) (Pirate).unl" size="120072" crc="2842395e" md5="98b05e3bf1b41bd8dc4754c585bdd0fa" sha1="c2890a1129f0a8a4bc918f1c9f531a5b720b4c63" sha256="62a5003fc7e8bf86f8a7a570f5e54c022d51b6d67d634242f8a02b36270b151d"/>
 	</game>
 	<game name="Mario DX (USA) (Unl)" id="2940">
 		<description>Mario DX (USA) (Unl)</description>

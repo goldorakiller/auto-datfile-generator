@@ -6493,11 +6493,11 @@
 	</game>
 	<game name="sfa3re" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC9)</description>
+		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC10)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3re.03c" size="524288" crc="33de0069" />
-		<rom name="sz3re.04c" size="524288" crc="9e919e7c" />
+		<rom name="sz3re.03c" size="524288" crc="fcce66a9" />
+		<rom name="sz3re.04c" size="524288" crc="3250ebaa" />
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40" />
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b" />
 		<rom name="sz3.07c" merge="sz3.07c" size="524288" crc="6eab0f6f" />
@@ -7770,11 +7770,11 @@
 	</game>
 	<game name="sfz3rej" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC9)</description>
+		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC10)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3rej.03c" size="524288" crc="c452baa9" />
-		<rom name="sz3rej.04c" size="524288" crc="44c06332" />
+		<rom name="sz3rej.03c" size="524288" crc="6ea1e39f" />
+		<rom name="sz3rej.04c" size="524288" crc="e116377f" />
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40" />
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b" />
 		<rom name="sz3.07c" merge="sz3.07c" size="524288" crc="6eab0f6f" />
@@ -7907,6 +7907,32 @@
 		<rom name="sfz.11m" merge="sfz.11m" size="2097152" crc="c4b093cd" />
 		<rom name="sfz.12m" merge="sfz.12m" size="2097152" crc="8bdbc4b4" />
 		<rom name="sfzj.key" size="20" crc="355d85b8" />
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
+		<driver status="good" />
+	</game>
+	<game name="sgemfre" cloneof="sgemf" romof="sgemf" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Super Gem Fighter Mini Mix Restoration (Hack, USA RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="pcfre.03" size="524288" crc="060c1ff3" />
+		<rom name="pcfre.04" size="524288" crc="6e9b4cfe" />
+		<rom name="pcf.05" merge="pcf.05" size="524288" crc="215655f6" />
+		<rom name="pcf.06" merge="pcf.06" size="524288" crc="ea6f13ea" />
+		<rom name="pcfre.07" size="524288" crc="c6b15e93" />
+		<rom name="pcfre.13m" size="4194304" crc="a487bf18" />
+		<rom name="pcfre.15m" size="4194304" crc="bd0569ae" />
+		<rom name="pcfre.17m" size="4194304" crc="66cb1a3d" />
+		<rom name="pcfre.19m" size="4194304" crc="77f51261" />
+		<rom name="pcf.14m" merge="pcf.14m" size="1048576" crc="0383897c" />
+		<rom name="pcf.16m" merge="pcf.16m" size="1048576" crc="76f91084" />
+		<rom name="pcf.18m" merge="pcf.18m" size="1048576" crc="756c3754" />
+		<rom name="pcf.20m" merge="pcf.20m" size="1048576" crc="9ec9277d" />
+		<rom name="pcf.01" merge="pcf.01" size="131072" crc="254e5f33" />
+		<rom name="pcf.02" merge="pcf.02" size="131072" crc="6902f4f9" />
+		<rom name="pcf.11m" merge="pcf.11m" size="4194304" crc="a5dea005" />
+		<rom name="pcf.12m" merge="pcf.12m" size="4194304" crc="4ce235fe" />
+		<rom name="pfghtj.key" size="20" crc="62297638" />
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" />
 		<driver status="good" />
 	</game>

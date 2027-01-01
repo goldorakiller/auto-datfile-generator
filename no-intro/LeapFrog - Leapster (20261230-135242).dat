@@ -4,8 +4,8 @@
 		<id>80</id>
 		<name>LeapFrog - Leapster</name>
 		<description>LeapFrog - Leapster</description>
-		<version>20261227-150140</version>
-		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
+		<version>20261230-135242</version>
+		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, Gefflon, nnssxx, norkmetnoil577, relax, SonGoku, TeamEurope, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
 		<tos>https://datomatic.no-intro.org/terms.html</tos>
@@ -106,15 +106,15 @@
 		<description>Backyardigans, The (USA) (Beta) (2005-11-15)</description>
 		<rom name="Backyardigans, The (USA) (Beta) (2005-11-15).bin" size="8388608" crc="7a65fa2b" md5="e21cb013efae633213607c03afe313ed" sha1="7677d8a4d1f493c2aecbdc0fcb6aa1a9ac0736a2" sha256="cda3d43a441678317cca88f44542b8228e8df968b3e7e929994e6213f723afee" date="2005-11-15 13:30:25" serial="123-01507"/>
 	</game>
-	<game name="Batman, The - El poder de los numeros (Spain)" id="0073" cloneofid="0031">
+	<game name="Batman, The - El Poder de los Numeros (Spain)" id="0073" cloneofid="0031">
 		<category>Games</category>
-		<description>Batman, The - El poder de los numeros (Spain)</description>
-		<rom name="Batman, The - El poder de los numeros (Spain).bin" size="8388608" crc="6a7afd1c" md5="add1591747bd97581135309312bde7d6" sha1="3ae1372253b852b2cef8bfd549050b324375bda9" sha256="042b9f41d1df46adbe397e1b64eb0f9ba6dec6834cb2d940985ecf281fdb6aad" date="2007-06-19 12:21:41" serial="152-11855"/>
+		<description>Batman, The - El Poder de los Numeros (Spain)</description>
+		<rom name="Batman, The - El Poder de los Numeros (Spain).bin" size="8388608" crc="6a7afd1c" md5="add1591747bd97581135309312bde7d6" sha1="3ae1372253b852b2cef8bfd549050b324375bda9" sha256="042b9f41d1df46adbe397e1b64eb0f9ba6dec6834cb2d940985ecf281fdb6aad" date="2007-06-19 12:21:41" serial="152-11855"/>
 	</game>
-	<game name="Batman, The - Multipliziere, dividiere und regiere (Germany)" id="0023" cloneofid="0031">
+	<game name="Batman, The - Multipliziere, Dividiere und Regiere (Germany)" id="0023" cloneofid="0031">
 		<category>Games</category>
-		<description>Batman, The - Multipliziere, dividiere und regiere (Germany)</description>
-		<rom name="Batman, The - Multipliziere, dividiere und regiere (Germany).bin" size="8388608" crc="a0a362aa" md5="c8c3dd43e6280fbda171369142f218e6" sha1="442455a0bf2c3ca4c1084a1e8761eb80a4cd71e2" sha256="429791b547e32976570002a77698826badf6b8eadb08eeea22b044bbe99f3403" date="2006-01-19 17:24:33" serial="152-11396"/>
+		<description>Batman, The - Multipliziere, Dividiere und Regiere (Germany)</description>
+		<rom name="Batman, The - Multipliziere, Dividiere und Regiere (Germany).bin" size="8388608" crc="a0a362aa" md5="c8c3dd43e6280fbda171369142f218e6" sha1="442455a0bf2c3ca4c1084a1e8761eb80a4cd71e2" sha256="429791b547e32976570002a77698826badf6b8eadb08eeea22b044bbe99f3403" date="2006-01-19 17:24:33" serial="152-11396"/>
 	</game>
 	<game name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)" id="0150" cloneofid="0031">
 		<category>Games</category>
@@ -189,6 +189,11 @@
 		<description>Clifford - The Big Red Dog - Reading (USA)</description>
 		<rom name="Clifford - The Big Red Dog - Reading (USA).bin" size="8388608" crc="0134af49" md5="19a127380133e0df5d4c7674c9340436" sha1="29c3e2e9d56aeee09c752776bfd8c096e02b75c5" sha256="fe680ef317ce7c03b812982d36cb44ef78aac9b2700cb11cc8aca88d4430b7eb" serial="152-11646"/>
 	</game>
+	<game name="Conquista de los Numeros, La (Spain)" id="0166" cloneofid="0145">
+		<category>Games</category>
+		<description>Conquista de los Numeros, La (Spain)</description>
+		<rom name="Conquista de los Numeros, La (Spain).bin" size="4194304" crc="2fb737c6" md5="d9c274de42be39b54152933c7e876f22" sha1="6490a57d98f83ef96b0f4f783632a97c0fa460e4" sha256="e28ed245d5ee330925bf512e93e61c987f48139b677a6ba7bd8d14880908c0e4" date="2006-05-02 22:41:21" serial="152-11526"/>
+	</game>
 	<game name="Cosmic Math (USA)" id="0024">
 		<category>Games</category>
 		<description>Cosmic Math (USA)</description>
@@ -223,10 +228,10 @@
 		<description>Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced)</description>
 		<rom name="Digging for Dinosaurs (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="822ca3da" md5="2c8433b2feed80376a8394652524e2df" sha1="ff0ac7f5fded346553e1a4697b45c27fc04ee3fe" sha256="994a3360977c7e4fb02b885b4ce92caf5b0dd626dddb2f00c32e7985ae536038" serial="152-12163"/>
 	</game>
-	<game name="Dis pourquoi Kirikou (France)" id="0093">
+	<game name="Dis Pourquoi Kirikou (France)" id="0093">
 		<category>Games</category>
-		<description>Dis pourquoi Kirikou (France)</description>
-		<rom name="Dis pourquoi Kirikou (France).bin" size="8388608" crc="fdcd1321" md5="fdcd19992dc6f04a07c256667ad2b5da" sha1="fbe422df83608a75f96168f83b32f45b700dacd5" sha256="78e1c60b3a75a361e4b07227ce435eadea1457ce715468932805dcd141bab65f" serial="152-11982"/>
+		<description>Dis Pourquoi Kirikou (France)</description>
+		<rom name="Dis Pourquoi Kirikou (France).bin" size="8388608" crc="fdcd1321" md5="fdcd19992dc6f04a07c256667ad2b5da" sha1="fbe422df83608a75f96168f83b32f45b700dacd5" sha256="78e1c60b3a75a361e4b07227ce435eadea1457ce715468932805dcd141bab65f" serial="152-11982"/>
 	</game>
 	<game name="Disney Fairies (Spain)" id="0078" cloneofid="0136">
 		<category>Games</category>
@@ -238,10 +243,10 @@
 		<description>Disney Fairies (USA, Europe) (Leapster2 Enhanced)</description>
 		<rom name="Disney Fairies (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="8a605512" md5="9a01faaf2ce3a3809e561130774e04a0" sha1="5f22ab2fd695795267fba88bba19ddea3a2bf9f5" sha256="1ed6ea8f40fb921f488d1ad023f2ede77dc53127f054518e6e4f534945d7f5fa" date="2009-03-17 15:15:43" serial="152-12192"/>
 	</game>
-	<game name="Disney Princesa - La magia de aprender (Spain)" id="0070" cloneofid="0027">
+	<game name="Disney Princesa - La Magia de Aprender (Spain)" id="0070" cloneofid="0027">
 		<category>Games</category>
-		<description>Disney Princesa - La magia de aprender (Spain)</description>
-		<rom name="Disney Princesa - La magia de aprender (Spain).bin" size="8388608" crc="5a52d3f0" md5="a96275ecc860141346c141180a41077b" sha1="072353a79c124855c5904137f15e8a84ad622914" sha256="49c9edadf7336494a5836040b1e8000e8969562e3007acde6c2f3088a1996db8" serial="152-11534"/>
+		<description>Disney Princesa - La Magia de Aprender (Spain)</description>
+		<rom name="Disney Princesa - La Magia de Aprender (Spain).bin" size="8388608" crc="5a52d3f0" md5="a96275ecc860141346c141180a41077b" sha1="072353a79c124855c5904137f15e8a84ad622914" sha256="49c9edadf7336494a5836040b1e8000e8969562e3007acde6c2f3088a1996db8" serial="152-11534"/>
 	</game>
 	<game name="Disney Princess (USA) (Leapster2 Enhanced)" id="0027">
 		<category>Games</category>
@@ -337,11 +342,6 @@
 		<description>Dora the Explorer - Wildlife Rescue (USA) (Beta) (L-MAX Enhanced) (2005-02-11) [b]</description>
 		<rom name="Dora the Explorer - Wildlife Rescue (USA) (Beta) (L-MAX Enhanced) (2005-02-11) [b].bin" size="8218736" crc="dfea2647" md5="0c7c81cbda64026d36c51aac0830e207" sha1="c6e4a704d529e8f5e58b401ddd7a23833d22162f" sha256="1783210a5207c28869a9a2535e505da2a0fb47e0fcd8ab4509fe6fa601c027b0" status="baddump" date="2005-02-11 17:02:26" serial="152-01505"/>
 	</game>
-	<game name="El Laberinto de las Letras (Spain)" id="0168" cloneofid="0097">
-		<category>Games</category>
-		<description>El Laberinto de las Letras (Spain)</description>
-		<rom name="El Laberinto de las Letras (Spain).bin" size="4194304" crc="4a999f60" md5="9b636453b6d9bf8ddf8543e24f548048" sha1="91f79a22a8f9f1af6d8ab11f7dc03858b58510d1" sha256="b40ed991364d190ae5a4d2b9d450aeb7bfce43ae575f7f2a3df65dcda0d9b5d4" date="2006-05-02 22:28:05" serial="152-11550"/>
-	</game>
 	<game name="Findet Nemo (Germany)" id="0004" cloneofid="0041">
 		<category>Games</category>
 		<description>Findet Nemo (Germany)</description>
@@ -429,15 +429,10 @@
 		<description>Kindergarten (USA) (Beta) (2003-09-09)</description>
 		<rom name="Kindergarten (USA) (Beta) (2003-09-09).bin" size="8388608" crc="8551c3dd" md5="1c15b205dce5a67f35581997accde8af" sha1="8e91af6e45625734db7ce40fab290469b831cd49" sha256="f6d8d880e7cdd6ac29e932087e402a5ab1749a8b7ef3452d5214456af2d86699" serial="152-01507"/>
 	</game>
-	<game name="La Conquista de los Numeros (Spain)" id="0166" cloneofid="0145">
+	<game name="Laberinto de las Letras, El (Spain)" id="0168" cloneofid="0097">
 		<category>Games</category>
-		<description>La Conquista de los Numeros (Spain)</description>
-		<rom name="La Conquista de los Numeros (Spain).bin" size="4194304" crc="2fb737c6" md5="d9c274de42be39b54152933c7e876f22" sha1="6490a57d98f83ef96b0f4f783632a97c0fa460e4" sha256="e28ed245d5ee330925bf512e93e61c987f48139b677a6ba7bd8d14880908c0e4" date="2006-05-02 22:41:21" serial="152-11526"/>
-	</game>
-	<game name="La riviere des lapins + L'atelier de peinture (France)" id="0081">
-		<category>Games</category>
-		<description>La riviere des lapins + L'atelier de peinture (France)</description>
-		<rom name="La riviere des lapins + L'atelier de peinture (France).bin" size="4194304" crc="e8c84241" md5="28b6da8f607d1f82347d148fc8f5701a" sha1="dfdf21c90ce5807459c90d515f28f838effacde6" sha256="3ce8eee6571f31d0d7e085718fa329f705e8bd57afbf4472276c2a3eb889ebdc" date="2006-05-10 23:36:38" serial="152-11611"/>
+		<description>Laberinto de las Letras, El (Spain)</description>
+		<rom name="Laberinto de las Letras, El (Spain).bin" size="4194304" crc="4a999f60" md5="9b636453b6d9bf8ddf8543e24f548048" sha1="91f79a22a8f9f1af6d8ab11f7dc03858b58510d1" sha256="b40ed991364d190ae5a4d2b9d450aeb7bfce43ae575f7f2a3df65dcda0d9b5d4" date="2006-05-02 22:28:05" serial="152-11550"/>
 	</game>
 	<game name="Lapin Malin - Danse avec les mots (France)" id="0091">
 		<category>Games</category>
@@ -628,31 +623,31 @@
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.8) (Alpha) (L-MAX Enhanced)</description>
-		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.8) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="a14f8c22" md5="e08529002ed6709a9a89bad49af40f7e" sha1="503afcb8ebae7da3aba1009a6726435c1f089778" sha256="6aaff1258846287e1d84d04b53b687e722c21ac376e86badc9241d03562936da" mia="yes" date="2005-05-05 08:46:38" serial="30440-99914"/>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.8) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="a14f8c22" md5="e08529002ed6709a9a89bad49af40f7e" sha1="503afcb8ebae7da3aba1009a6726435c1f089778" sha256="6aaff1258846287e1d84d04b53b687e722c21ac376e86badc9241d03562936da" date="2005-05-05 08:46:38" serial="30440-99914"/>
 	</game>
 	<game name="Numbers on the Run - Counting on Zero (USA) (v2.7) (Alpha) (L-MAX Enhanced)" id="0160" cloneofid="0038">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.7) (Alpha) (L-MAX Enhanced)</description>
-		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.7) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="48fb4410" md5="d5744ed6b0fc4c9b43160b0b47e183c2" sha1="ab2ff97ad32f2899970dd6e41745d140029ed08b" sha256="5a598346e062ce2bfd634ee33d82ca3cfbf36d3cb99dd3096e031e00586ed031" mia="yes" date="2005-05-04 18:31:56" serial="30440-99914"/>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.7) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="48fb4410" md5="d5744ed6b0fc4c9b43160b0b47e183c2" sha1="ab2ff97ad32f2899970dd6e41745d140029ed08b" sha256="5a598346e062ce2bfd634ee33d82ca3cfbf36d3cb99dd3096e031e00586ed031" date="2005-05-04 18:31:56" serial="30440-99914"/>
 	</game>
 	<game name="Numbers on the Run - Counting on Zero (USA) (v2.6) (Alpha) (L-MAX Enhanced)" id="0161" cloneofid="0038">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.6) (Alpha) (L-MAX Enhanced)</description>
-		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.6) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="95143005" md5="bc33965c833240295ee3addfd08f207f" sha1="1156aeaa56323ef547cf5932963bda7f93f4c472" sha256="348c015a6658f45e818ecc8d02a5c08540ac704636d1805a2d44edd0ae9c0d4f" mia="yes" date="2005-05-03 13:46:45" serial="30440-99914"/>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.6) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="95143005" md5="bc33965c833240295ee3addfd08f207f" sha1="1156aeaa56323ef547cf5932963bda7f93f4c472" sha256="348c015a6658f45e818ecc8d02a5c08540ac704636d1805a2d44edd0ae9c0d4f" date="2005-05-03 13:46:45" serial="30440-99914"/>
 	</game>
 	<game name="Numbers on the Run - Counting on Zero (USA) (v2.5) (Alpha) (L-MAX Enhanced)" id="0162" cloneofid="0038">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.5) (Alpha) (L-MAX Enhanced)</description>
-		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.5) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="6637658f" md5="9007873f4d1d76f080c3f9ed7fb43509" sha1="1e08e74b42f267b8ae710451f2625026fe4a21b9" sha256="8777562acdcad565babd337a0acf80cc728013050c6bc5b03a9a35ecea507c8a" mia="yes" date="2005-05-02 09:12:41" serial="123-4567"/>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.5) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="6637658f" md5="9007873f4d1d76f080c3f9ed7fb43509" sha1="1e08e74b42f267b8ae710451f2625026fe4a21b9" sha256="8777562acdcad565babd337a0acf80cc728013050c6bc5b03a9a35ecea507c8a" date="2005-05-02 09:12:41" serial="123-4567"/>
 	</game>
 	<game name="Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced)" id="0163" cloneofid="0038">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced)</description>
-		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="d0920aad" md5="f3810c29d6c4d1b773be89f0134adb5d" sha1="fbb7c9533a8aa33bd32a2f74ce9e5005a454ca1e" sha256="4dd5a843a9ef3de480f42ccb8f0de90f4cf70a3234ca9c78d71890386bbbff4b" mia="yes" date="2005-04-29 13:50:19" serial="123-4567"/>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v2.4) (Alpha) (L-MAX Enhanced).bin" size="8388608" crc="d0920aad" md5="f3810c29d6c4d1b773be89f0134adb5d" sha1="fbb7c9533a8aa33bd32a2f74ce9e5005a454ca1e" sha256="4dd5a843a9ef3de480f42ccb8f0de90f4cf70a3234ca9c78d71890386bbbff4b" date="2005-04-29 13:50:19" serial="123-4567"/>
 	</game>
 	<game name="Oui-Oui - Aventures au Pays des Jouets (France)" id="0090">
 		<category>Games</category>
@@ -715,6 +710,11 @@
 		<category>Games</category>
 		<description>Reading with Phonics - Mole's Huge Nose (USA, Europe)</description>
 		<rom name="Reading with Phonics - Mole's Huge Nose (USA, Europe).bin" size="8388608" crc="2c6e623e" md5="53ea373b21b286de3dd31d535da36afe" sha1="c298181f00109b7f863fdb12b5bd462085c4ff4f" sha256="456a0bb3bd85f4433aa97efd68af258cde24c346fecad5ea7223f4fd8c316d35" serial="152-10669"/>
+	</game>
+	<game name="Riviere des Lapins + L'atelier de Peinture, La (France)" id="0081">
+		<category>Games</category>
+		<description>Riviere des Lapins + L'atelier de Peinture, La (France)</description>
+		<rom name="Riviere des Lapins + L'atelier de Peinture, La (France).bin" size="4194304" crc="e8c84241" md5="28b6da8f607d1f82347d148fc8f5701a" sha1="dfdf21c90ce5807459c90d515f28f838effacde6" sha256="3ce8eee6571f31d0d7e085718fa329f705e8bd57afbf4472276c2a3eb889ebdc" date="2006-05-10 23:36:38" serial="152-11611"/>
 	</game>
 	<game name="Rock the World (USA) (L-MAX Enhanced)" id="0095">
 		<description>Rock the World (USA) (L-MAX Enhanced)</description>
@@ -887,26 +887,26 @@
 		<description>Vorschule (Germany)</description>
 		<rom name="Vorschule (Germany).bin" size="8388608" crc="4c5e775e" md5="98cb09fd310a652be3cb436241cfbdf4" sha1="87819e1a95f0d435fc94697423fcfca13f463a34" sha256="a5773afd0be1a143f7449142c457d42a6f0e762f2d577c09434c3683cbe282ff" serial="152-10745"/>
 	</game>
-	<game name="Wall-E (Germany)" id="0039" cloneofid="0054">
+	<game name="WALL-E (Germany)" id="0039" cloneofid="0054">
 		<category>Games</category>
-		<description>Wall-E (Germany)</description>
-		<rom name="Wall-E (Germany).bin" size="8388608" crc="ee2c39ea" md5="54817bc68af6dea51e2153071c6f1414" sha1="3606a63fb783ba1e16d0466766dd456eb84b4116" sha256="6a57e078747f8671d9673572624020f444d64b62ad9fc99531f3a23e656e6168" serial="152-12024"/>
+		<description>WALL-E (Germany)</description>
+		<rom name="WALL-E (Germany).bin" size="8388608" crc="ee2c39ea" md5="54817bc68af6dea51e2153071c6f1414" sha1="3606a63fb783ba1e16d0466766dd456eb84b4116" sha256="6a57e078747f8671d9673572624020f444d64b62ad9fc99531f3a23e656e6168" serial="152-12024"/>
 	</game>
-	<game name="Wall-E (USA, Europe) (Leapster2 Enhanced)" id="0054">
+	<game name="WALL-E (USA, Europe) (Leapster2 Enhanced)" id="0054">
 		<category>Games</category>
-		<description>Wall-E (USA, Europe) (Leapster2 Enhanced)</description>
-		<rom name="Wall-E (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="c71cff35" md5="f8efe217ea86f13cdb4875a324024f10" sha1="ac31af80cf3dedf13ddb94595e2914377f85f819" sha256="84d3a821a9a35584ca38c59fdffdec363145ddb625f9a91dc5a68f8727068fb9" date="2008-01-14 21:39:46" serial="152-11951"/>
+		<description>WALL-E (USA, Europe) (Leapster2 Enhanced)</description>
+		<rom name="WALL-E (USA, Europe) (Leapster2 Enhanced).bin" size="8388608" crc="c71cff35" md5="f8efe217ea86f13cdb4875a324024f10" sha1="ac31af80cf3dedf13ddb94595e2914377f85f819" sha256="84d3a821a9a35584ca38c59fdffdec363145ddb625f9a91dc5a68f8727068fb9" date="2008-01-14 21:39:46" serial="152-11951"/>
 	</game>
-	<game name="Wall-E (Spain)" id="0075" cloneofid="0054">
+	<game name="WALL-E (Spain)" id="0075" cloneofid="0054">
 		<category>Games</category>
-		<description>Wall-E (Spain)</description>
-		<rom name="Wall-E (Spain).bin" size="8388608" crc="c10ab3dd" md5="eb9d3fc279af0238185c7907092a510e" sha1="001d00815e42cd01c650d4cce81ea2a9de6d422c" sha256="3dbea40b797cf4b7eaf061afb6425d29ecc3882dde5cb6f95238a72b4424db17" serial="152-12007"/>
+		<description>WALL-E (Spain)</description>
+		<rom name="WALL-E (Spain).bin" size="8388608" crc="c10ab3dd" md5="eb9d3fc279af0238185c7907092a510e" sha1="001d00815e42cd01c650d4cce81ea2a9de6d422c" sha256="3dbea40b797cf4b7eaf061afb6425d29ecc3882dde5cb6f95238a72b4424db17" serial="152-12007"/>
 	</game>
-	<game name="Wall-E (USA) (Proto) (2007-12-20)" id="0137" cloneofid="0054">
+	<game name="WALL-E (USA) (Proto) (2007-12-20)" id="0137" cloneofid="0054">
 		<category>Games</category>
 		<category>Preproduction</category>
-		<description>Wall-E (USA) (Proto) (2007-12-20)</description>
-		<rom name="Wall-E (USA) (Proto) (2007-12-20).bin" size="8388608" crc="2c247582" md5="0a121654f293a476afaf0e9b1a225ab9" sha1="018f2d6e49feea808520514ec10c41375d0fbc22" sha256="cc2f1c93226a770c835b8e53daa4e4ae0785934be47fcc94f0616ea09298e328" date="2007-12-20 16:28:29" serial="155-11278"/>
+		<description>WALL-E (USA) (Proto) (2007-12-20)</description>
+		<rom name="WALL-E (USA) (Proto) (2007-12-20).bin" size="8388608" crc="2c247582" md5="0a121654f293a476afaf0e9b1a225ab9" sha1="018f2d6e49feea808520514ec10c41375d0fbc22" sha256="cc2f1c93226a770c835b8e53daa4e4ae0785934be47fcc94f0616ea09298e328" date="2007-12-20 16:28:29" serial="155-11278"/>
 	</game>
 	<game name="Weltraum-Mathe (Germany)" id="0010" cloneofid="0024">
 		<category>Games</category>

@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261228-165934</version>
+		<version>20261230-085724</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -11398,6 +11398,12 @@
 		<category>Games</category>
 		<description>Sonic The Hedgehog 2 (World) (Rev A) (Sonic Classic Collection)</description>
 		<rom name="Sonic The Hedgehog 2 (World) (Rev A) (Sonic Classic Collection).md" size="1048576" crc="582e0bf7" md5="30506b6577a8022a065abeeff6accfa4" sha1="fdc2caf8e450481b090fdcae025a90d817c13144" sha256="cfa21bfa47d3a20d92e978299c9e570214bf2578705fb0e951b4de3723bda49a" serial="00001051-01"/>
+	</game>
+	<game name="Sonic The Hedgehog 2 (World) (Rev B) (Proto)" id="4163" cloneofid="1234">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Sonic The Hedgehog 2 (World) (Rev B) (Proto)</description>
+		<rom name="Sonic The Hedgehog 2 (World) (Rev B) (Proto).md" size="1048576" crc="56edd23d" md5="4803e8ae154b17d4b563a1b7b9e4fe5b" sha1="17ff440f1f47aeda14e9314d0a797844a464aab4" sha256="e63f8ce24911120fd07f1353fc49c88fd92d512644eafdac66389c7e44e1fbd9" serial="GM 00001051-02"/>
 	</game>
 	<game name="Sonic The Hedgehog 3 (Japan, Korea) (En)" id="1236" cloneofid="1235">
 		<category>Games</category>
