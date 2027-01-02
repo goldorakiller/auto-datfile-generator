@@ -6,8 +6,8 @@
 		<name>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</name>
 		<description>Commodore Amiga - WHDLoad - Games - Beta &amp; Unofficial</description>
 		<category>Standard DatFile</category>
-		<version>2026-12-31</version>
-		<date>2026-12-31</date>
+		<version>2027-01-01</version>
+		<date>2027-01-01</date>
 		<author>-insert author-</author>
 		<email>-insert email-</email>
 		<homepage>-insert homepage-</homepage>
@@ -54,6 +54,7 @@
 		<rom name="BlackTiger_MegaDrive.lha" size="1552795" crc="807a76db" md5="0be48e137af48bf469b3291736688851" sha1="fc705562052cc96ac20060f3864cc21fb05a5e15"/>
 		<rom name="Boppin_v1.0.lha" size="775002" crc="ab8749d9" md5="c2cf0a219107a9932e763a36d3530dc0" sha1="fabac37d234f3f3297fa370797e56d3502067971"/>
 		<rom name="Bosconian_v1.0.lha" size="134403" crc="d40c41a0" md5="5fe776af8f5d87d2479ef3d06d969256" sha1="aa659d2988b0fd6b7efcc5ffebbe8dd7feb64582"/>
+		<rom name="BreaklineRugby5_v0.7.0_AGA.lha" size="903353" crc="f74422af" md5="b3e1f75b614a85a70eccf4fadafc9631" sha1="b773ccda920faa8caca60ed681837aa586350186"/>
 		<rom name="BubbaNStix_v3.2_Hexaae.lha" size="1461651" crc="02bbb5aa" md5="5b098f97e0f471d8f0efd40d338976cd" sha1="dbc5f857174cd3c9ee3c85a7b9133aa306d39ac5"/>
 		<rom name="BubbleAndSqueak_v2.3_AGA_Hexaae.lha" size="1086882" crc="a823914b" md5="019de5371d7620f4955912640f638395" sha1="a6af3502f77d7bafb9bed5ae9f9f83137f1a785d"/>
 		<rom name="Budokan_v2.0_AGA_Hexaae.lha" size="1904656" crc="35f52213" md5="bcca407d17e06c18cadb1d27302f4bd2" sha1="9bd3647f1e53ceac234084c24559e53d6999fe03"/>
@@ -136,7 +137,8 @@
 		<rom name="Giana2_v1.02_HardNHeavyHack.lha" size="314434" crc="59751d89" md5="1be69134d460eb57a9e3c6bc41039ec2" sha1="b8733b7e6ac69ded333f32d257ced4946cc867d8"/>
 		<rom name="GianaSistersSE_v1.2.lha" size="1412870" crc="ff45ed6e" md5="0f5c496ea298e9f6bb9d359f0e219fec" sha1="bc47df0bb506b581dfaa0e4f0f41c618b00a1e66"/>
 		<rom name="Gods_v3.2_0666_ControllableJump.lha" size="1237444" crc="dac66974" md5="562e038f6235413785be02b94de05436" sha1="73a3e5188906a35b824d1dec8965200242529fd9"/>
-		<rom name="Gods_v3.2_AGA_50fps_v13.lha" size="15610856" crc="2e8eda95" md5="a5d723b18e8632b97bf4a390483e0518" sha1="d788f0c5b7f7974ef21f24f2d8529a749774b965"/>
+		<rom name="Gods_v3.2_AGA_50fps_v16.lha" size="15611535" crc="b8a8c1fa" md5="bb8bf34ea8c39139badf033c9fb685f0" sha1="dbbf14ea10e9397e560b23c055b9cc724580599f"/>
+		<rom name="Gods_v3.2_AGA_50fps_v16_NoMusic.lha" size="1276397" crc="c74cfa5a" md5="5c60bbfec2048ec88c9ac65cfbf18348" sha1="275db61e82261fa31d610b7ef06f55185556390c"/>
 		<rom name="GoldenAxe_v1.5_AGA.lha" size="1793296" crc="17b10dbe" md5="868a7c92715d02e411b252d6ee05d2f0" sha1="455889f63baf917e303e018b9453d23f191b4ac6"/>
 		<rom name="GoldenAxe_v1.5_ArcadeMusic_AGA.lha" size="8331917" crc="56a7cd9b" md5="bc8d9432750d9d117e87bf34a8dc8fd8" sha1="7a4c1236ee06a54c370b1e4040174e102bcc2d99"/>
 		<rom name="GrandPrixCircuit_v2.0b_0008.lha" size="451135" crc="350e1308" md5="a1ef4294517da0234653e5194433c0a0" sha1="6d2d86f4371612e0a503dc4ef72b7089a9ece37f"/>
@@ -220,13 +222,14 @@
 		<rom name="Lollypop_v2.2_Hexaae.lha" size="3420395" crc="386b3d3a" md5="bd5ad8ba08c15898d211ffdc5fc2a5f9" sha1="4a2323d1f4d7712462d0344e9fd8ada4720f7db2"/>
 		<rom name="LordOfTheRingsVolume1_v1.0.lha" size="1792003" crc="73544f0c" md5="afb510e1d9ce20d4abecd08db34c7f8e" sha1="bbb3a818445535ebdf7006bb065dad7747773ab8"/>
 		<rom name="LostTreasuresOfInfocom_v1.0.lha" size="2829855" crc="e70dd022" md5="d607c39df128f1ad79c12d8b39fbc1aa" sha1="6a99e94597722062f066562b23f6ac9fbb65075a"/>
+		<rom name="Lotus_v1.1_AGA_50fps_v0.16.lha" size="712703" crc="c56517cd" md5="4d615090d40ac4f72dd6a1f67a9543c5" sha1="8ab78910b3f1d1662a27d676b0b18677d3fb9a53"/>
 	</machine>
 	<machine name="M">
 		<description>M</description>
 		<rom name="Mappy_v1.0.lha" size="255768" crc="0ecbeea7" md5="64dad90e24f43f8790ab401671716822" sha1="d2565059b382d45d1f9fc10ce3c719c4b0a941bb"/>
 		<rom name="Mappy_v1.0_AGA.lha" size="249075" crc="91345bd5" md5="dbccfa7b8f2b3faa00c05847b98d0916" sha1="93a5f9ff21db885a7ced7fd80bdc8febf05ff962"/>
-		<rom name="MarbleMadness2_v1.3.lha" size="3385375" crc="b4dc5626" md5="97d38f12645d62d9b67d1357e32efd4e" sha1="e1081ceb945da6d9e40149b5c32f8a40784157fc"/>
-		<rom name="MarbleMadness2_v1.3_AGA.lha" size="3912998" crc="cd7022fe" md5="1c55b4f53575e0ec6f35e1d272a67175" sha1="fe72dd68988b7a365eef822079041bb6d7425006"/>
+		<rom name="MarbleMadness2_v2.0.lha" size="3408111" crc="47c0f0fe" md5="f76fe3670d59433dd82c5917aaf712ac" sha1="217bb58b2e52a260f0249949230d9c3c88b0b627"/>
+		<rom name="MarbleMadness2_v2.0_AGA.lha" size="4077809" crc="490ae9ea" md5="fceaf80cd163f6d443e43e3284679b6b" sha1="b6bae57d41936a48a51c61bb32a44361dd8e7af6"/>
 		<rom name="MarbleMadness_v1.2_AGA.lha" size="1191807" crc="1070993c" md5="8071801c6ce997ef79cfe7b2f227bf8e" sha1="f51f7541dcd761c8795e7aa75e20c2804506d388"/>
 		<rom name="MarbleMadness_v1.2_CD32.lha" size="1191998" crc="dbe9e17a" md5="38f1bd5c5c61935f39e6a7494f339220" sha1="d32fab0bb8e261847fc39a5fe9c989a0c1d4c903"/>
 		<rom name="MarbleMadness_v3.0b_0013.lha" size="401479" crc="76bc55e9" md5="09e2fac76711f88abca10fa559100c5a" sha1="f738f92f1f72a7bf194e9d339baabc25b6cc12c1"/>
@@ -237,6 +240,7 @@
 		<rom name="Mercenary3_v2.0b_0356.lha" size="271440" crc="529e8b51" md5="b7d1dddf9819419a249c04a5a3df7147" sha1="b5b56c1eebc689363ace0a2e0e280005d97f9ab3"/>
 		<rom name="MetagalacticLlamas_v1.0.lha" size="69381" crc="891bdc70" md5="cc0d01e7a8db6d5faf0baea88b00bbf6" sha1="d9d7876970ce6fab1b23890a5dab11f2b85b0885"/>
 		<rom name="Millipede_v1.01.lha" size="46198" crc="47801bb7" md5="0296275c14cdf980525021a1e32d1ee1" sha1="284eed3d79b28706a9ae03bcd2ca606f5d1ed66c"/>
+		<rom name="MirrorSignalManslaughter_v1.0_BETA.lha" size="822228" crc="1d46d8bc" md5="d0e4c9853a220b47b81fd6604bdc084a" sha1="43a1cf59db0ef29f8c9818a4d6c7beb2bd8af7ed"/>
 		<rom name="MissileCommand_v1.02.lha" size="41176" crc="d4ec0a2d" md5="d316f3ee62dd05b5eccab4c1ad28f7c5" sha1="af4f0715bb165fc200ac45d744de99cd2d685e40"/>
 		<rom name="MoebiusGoatlizard_v0.1.lha" size="192381" crc="1642aa0f" md5="aa04e18227f7ce8d7b38c21e9e057c54" sha1="cb601ea7ad6c37b90e77b1330beae335386edbc1"/>
 		<rom name="MoonPatrol_v1.01_AGA.lha" size="198862" crc="c92c38b6" md5="92af19ea2c1769d6dc1fefc9c05cad72" sha1="7779115a43b580f5ccdb09eb7268ae9ea55db439"/>
@@ -288,6 +292,7 @@
 		<rom name="Renegades_v1.0_PublicDomain.lha" size="558763" crc="c47f0788" md5="f506b9c21086a4fa7cacaf4bc4a8ec8b" sha1="0f536d82b71bf1f018e716073d90b3b42999b4a6"/>
 		<rom name="RenegadesDeluxe_v1.0_PublicDomain.lha" size="511746" crc="b85943fe" md5="de4ad8633e20f86c7d136bb713f8b6c5" sha1="9260bafb735cc15d2d8a7567db0f691950f13d70"/>
 		<rom name="RickDangerous_v1.2_AGA.lha" size="1192673" crc="a37932f2" md5="250a45fb27ca95d044b814b2bf9d34c0" sha1="27f7aafcb36e45594c5a0e1a5054a00332b742df"/>
+		<rom name="Rise2Resurrection_v1.0_AGA.lha" size="141673089" crc="61caa6c3" md5="82d590ee701aefa3e6aa2c895938424d" sha1="795e7e4e9b10d9911ee66e3978160bcd5c7b10a8"/>
 		<rom name="RiskyWoods_v1.2_AGA_50fps_v5.lha" size="1075367" crc="16697e68" md5="f8ed71a6cd6db775005e6cb23d01237f" sha1="77afb611d17fb3eca2939e758eacbab043f78017"/>
 		<rom name="RoadFighter_v1.0.lha" size="167416" crc="8e54c814" md5="e05fa815d06bb951a7dcc0345eabd50b" sha1="8ee88d02b10473937f9a552b70dc8c2c6ae86235"/>
 		<rom name="RoadRash_v3.0b_1313.lha" size="1294998" crc="21e45fac" md5="deced833ab486560f3cb0bf153fafd4c" sha1="69864bcb1959aaac4bdb62f5a2789f953c4351fa"/>
